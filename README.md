@@ -44,9 +44,8 @@ Quick start for an operator:
 The site lists every checked submission. After a push, GitHub Actions rebuilds
 it from `results/`:
 
-- https://replicationresearch.github.io/initialcheck/
-- https://replicationresearch.github.io/initialcheck/<submission-id>/
+- https://replicationresearch.org/initialcheck/
+- https://replicationresearch.org/initialcheck/<submission-id>/
 
-To serve it at `https://replicationresearch.org/initialcheck/`, see
-[`_tools/build_site.py`](_tools/build_site.py) and the note in
-`CHECK_RUNBOOK.md` §9 about wiring the custom domain.
+(The GitHub Pages default is `https://replicationresearch.github.io/initialcheck/`;
+the custom domain `replicationresearch.org/initialcheck/` is already wired up.)

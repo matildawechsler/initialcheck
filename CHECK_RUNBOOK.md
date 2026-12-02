@@ -423,14 +423,11 @@ Action `.github/workflows/pages.yml` runs `_tools\build_site.py`, which scans
 `results\` and rebuilds the site.
 
 - Site index (lists every checked submission):
-  `https://replicationresearch.github.io/initialcheck/`
+  `https://replicationresearch.org/initialcheck/`
 - A single submission:
-  `https://replicationresearch.github.io/initialcheck/<submission-id>/`
+  `https://replicationresearch.org/initialcheck/<submission-id>/`
 
-**Custom domain (`replicationresearch.org/initialcheck/`).** A project repo's
-GitHub Pages site serves at the root of a custom domain, so to get the
-`/initialcheck/` path you must either (a) publish the built `_site\` output from
-the org site repo (`replicationresearch.github.io`) under `/initialcheck/`, or
-(b) use a subdomain such as `initialcheck.replicationresearch.org`. The site is
-built with relative links, so it works under any base path. `build_site.py`
-accepts `--base` to set the base path in the generated index links.
+The site is built with relative links, so it works under any base path.
+`build_site.py` accepts `--base` to set the base path in the generated index
+links, and `--out` to write the site elsewhere (e.g. for a subdirectory of the
+org site).

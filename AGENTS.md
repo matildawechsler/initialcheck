@@ -114,10 +114,8 @@ On push, `.github/workflows/pages.yml` runs `_tools/build_site.py`, which scans
 `results/` and regenerates the site. The result becomes browseable at:
 
 ```
-https://replicationresearch.github.io/initialcheck/<submission-id>/
+https://replicationresearch.org/initialcheck/<submission-id>/
 ```
-
-(and, once the custom domain is wired up, `https://replicationresearch.org/initialcheck/<submission-id>/`).
 
 ---
 
