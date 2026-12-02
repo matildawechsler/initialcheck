@@ -1,0 +1,28 @@
+{
+  "package": "R2 Brohmer",
+  "audit_date": "2026-11-13",
+  "input": {
+    "manuscript": "Submissions/Brohmer/paper_Brohmer_Wabnegger.docx",
+    "original_data": "https://osf.io/wsnuf/ (LONG.omv, WIDE.omv)",
+    "revised_data": "https://osf.io/ekzfp/ (Wabnegger_LONGnew_Brohmer.omv, Wabnegger_WIDEnew_Brohmer.omv, suppl_Brohmer_Wabnegger.pdf)",
+    "preregistration": "https://osf.io/kxrds (Wabnegger 2022; original study)"
+  },
+  "analysis": {
+    "mode": "independent R reimplementation",
+    "language": "R 4.6.1",
+    "packages": ["lme4", "lmerTest", "performance", "dplyr", "stats"],
+    "data_decode": "Decoded jamovi .omv embedded data.bin (column-major) into CSV",
+    "models_reproduced": [
+      "Original performance-based multilevel model (Table S2)",
+      "Original self-reported linear regression",
+      "New Model 1 (Table 1), Model 2 (Table 2), Model 3 (Table 3), Model 4 (Table 4)",
+      "Parsimonious models (Tables S3, S4, S5, S6)"
+    ]
+  },
+  "verification": {
+    "all_reported_statistics": "reproduced exactly at printed precision",
+    "scale_construction": "verified (CAM alt1, holistic alt2, full alt_full12) with item-9 exclusion caveat (ADV-001)",
+    "intercepts_multilevel": "differ by GAMLj vs lme4 centering convention (ADV-002)"
+  },
+  "findings_count": {"P0": 0, "P1": 0, "P2": 1, "P3": 3}
+}

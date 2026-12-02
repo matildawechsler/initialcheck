@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Testing the reproducibility and robustness of &quot;Cognitive causes of &apos;like me&apos; race and gender biases in human language production&quot;</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Marie</forename><surname>Klünter</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Rose</forename><surname>Hörsting</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Luca</forename><surname>Leppert</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Gina</forename><surname>Reinhard</surname></persName>
+						</author>
+						<author>
+							<persName><forename type="first">Elen</forename><surname>Le Foll</surname></persName>
+						</author>
+						<title level="a" type="main">Testing the reproducibility and robustness of &quot;Cognitive causes of &apos;like me&apos; race and gender biases in human language production&quot;</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">FD249A02B9C1D79F420CBECAC89E5B9A</idno>
+					<idno type="DOI">10.5281/zenodo.24526241</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-11-26T08:15+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The original study by <ref type="bibr" target="#b2">Brough et al. (2024)</ref> investigates how social biases may influence automatic word retrieval mechanisms during sentence production. Across several experimental studies, the authors observe significant 'like me' effects, whereby speakers preferentially mention people who share their own race and gender first and faster than out-group members. Psycholinguistic manipulations show that the effect does not vary across grammatical constructions. We conducted a computational reproduction using the authors' original raw data and R scripts and performed multiple robustness checks (alternative model specifications, alternative exclusion criteria, etc.). We conclude that the findings reported in Brough et al. (2024) are computationally reproducible using the authors' original scripts with some minor adjustments and additions. We also found them to be robust to our modifications. However, the reported effects supporting the paper's main claims are very small, which the article does not make sufficiently clear and no correction for multiple testing appears to have been applied. Moreover, the reported analyses for Studies 2 and 3 differ considerably from the preregistered ones and the key multi-study analysis does not appear to have been preregistered. To facilitate future repetitive research and cumulative endeavours, we formulate a number of recommendations including clearly distinguishing confirmatory from exploratory analyses, transparently reporting deviations from preregistered analysis plans, and consistently reporting effect sizes in interpretable units.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1">Background</head><p>In "Cognitive causes of 'like me' race and gender biases in human language production", <ref type="bibr" target="#b2">Brough et al. (2024)</ref> describe how speakers are more likely to mention individuals who resemble their social group first. They demonstrate that the names of individuals who are more similar to the participants are more accessible to the participants and conclude that this 'like me' effect is due to "automatized mechanisms by which humans retrieve words from memory to produce sentences" <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1706))</ref>.</p><p>The original article examines the influence of both gender and race across four independent studies. In Studies 1-3, participants had to learn the names of eight persons shown on photographs, who were either Black or white, and male or female. They then had to describe events in which two persons, differing in either gender or race, engaged in symmetrical interactions. The studies aimed to measure "the degree to which participants framed their descriptions in ways that highlighted their own social group, by beginning their sentences with the name of the person who matched them in gender or in race" <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1707))</ref>. Based on the results from experiments testing both English L1 and L2 speakers as well as Chinese L1 speakers, <ref type="bibr" target="#b2">Brough et al. (2024</ref><ref type="bibr">Brough et al. ( : 1710) )</ref> claim that this social bias "not only holds consistently across different linguistic constructions and different languages, but that [it] also holds similarly across different social groups".</p><p>Although the overall 'like me' effect was small, with mean values of around 55% <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1711))</ref>, the authors conclude that the observed social bias is important. They suggest that the effect is independent of language, linguistic construction, and social group, although <ref type="bibr" target="#b2">Brough et al. (2024</ref><ref type="bibr">Brough et al. ( : 1711) )</ref> acknowledge that the first conclusion is based on just two languages (English and Chinese). According to the authors, "the fact that the like me effect was invariant across constructions suggests that it is driven by accessibility and incrementality, rather than by evaluation" <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1711))</ref>. They claim that "a core conclusion from the present studies is that the incremental and accessibility-driven language system that allows speakers to produce language that is fluent also leads them to produce language that is biased" <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1711))</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.1">Motivation for the present study</head><p>Although recently published, the original study can be said to have been influential as it has already been cited in an article on 'Revisiting the policy implications of implicit social cognition' <ref type="bibr" target="#b1">(Axt et al. 2025)</ref>, which concludes with a hope that more studies will examine the large phenomenon of implicit biases in the future. Moreover, it has been cited in recent AI-related publications, e.g., on how interactions with counter-stereotypical AI systems can be used to shift our stereotypical representations <ref type="bibr" target="#b6">(Hermann et al. 2025)</ref> and on social perceptions of faces in vision-language models <ref type="bibr" target="#b4">(Hausladen et al. 2025)</ref>.</p><p>In a recent Bachelor thesis, <ref type="bibr" target="#b3">Halpern (2026)</ref> attempted to replicate the 'like me' bias finding using animated characters in addition to still image stimuli as in the original study. The study failed to replicate a significant overall 'like me' effect, but reported a significant gender effect. Male participants were more likely to produce a 'like me' bias than female participants. Moreover, men were more likely to produce a 'like me' bias in the animated condition, whereas there was no difference between women and men in the mixed condition. A major limitation of this replication is its small and WEIRD<ref type="foot" target="#foot_0">foot_0</ref>  <ref type="bibr" target="#b0">(Andringa and Godfroid 2020;</ref><ref type="bibr" target="#b5">Henrich et al. 2010)</ref> sample, which consisted of only 32 psychology students from Florida State University <ref type="bibr" target="#b3">(Halpern 2026)</ref>.</p><p>To the best of our knowledge, the five studies presented in <ref type="bibr" target="#b2">Brough et al. (2024)</ref> have not yet been reproduced although this is feasible because the authors uploaded their data, stimuli, and R scripts on the OSF under <ref type="url" target="https://osf.io/87vew/">https://osf.io/87vew/</ref>. In addition, we were able to consult the preregistrations, as well as the peer review reports, which the journal, Nature Human Behaviour, published alongside the article. We began working on the computational reproduction part of our analyses as part of the Replications Games organised by the Institute for Replication at the University of Münster on 28 November 2025.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.2">Reproduced Study, Hypothesis, and Findings</head><p>We set out to computationally reproduce all the descriptive and inferential statistics, statistical models, and plots reported in the original publication.</p><p>Our robustness checks test the robustness of the findings used to support hypothesis that speakers preferentially mention people who share their own race and gender first and faster than out-group members.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2">Methods</head><p>The present study started as an exact computational reproduction, which we conducted in R, the programming language also used by the original authors, based on the authors' original raw data and -as far as possible (see Section 3) -original preprocessing and analysis scripts.</p><p>Examining the preregistrations of the original studies (see Section 3.1), we noticed that the reported models in Studies 2 and 3 differ considerably from the models that were preregistered. We therefore decided to perform robustness checks by fitting the preregistered models to the original data provided by the authors. In addition, we decided to test the claim made in the discussion of the results of Study 4 that the observed 'like me' gender effects may be smaller in Chinese due to the inclusion of two potentially gender-neutral Chinese names in the experiment <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1713) )</ref> by rerunning the authors' analysis with a subset of the data that excludes these two names. We compare the results of the reanalyses with the published results and report whether our results are consistent with the claims made in the article.</p><p>We document all of our reproduction and robustness checks efforts in Quarto documents for full transparency, as well as to allow other researchers to examine our results and conduct their own robustness checks.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1">Original and Reproduction Study Features</head><p>We used the same functions and R packages as the original authors to ensure maximal comparability. However, the original study does not report the versions of R or of the R packages used, which prevents a direct version-to-version comparison. To facilitate future reproducibility efforts, we provide a full list of the R version, package versions, and system information in our supplementary materials. No substantive differences in the analysis procedures were introduced; any minor adjustments or reconstructions of missing scripts are described above.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2">Involvement of Original Authors</head><p>We did not contact the authors as part of this reproduction. The corresponding author of the original study was sent an earlier version of our reproduction report in March 2026 by the Institute for Replication, giving the authors the opportunity to make any comments on the report prior to its publication. At the time of submission (November 2026), we had not received a response.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3">Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1">Preregistrations</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.1">Discrepancies Between Pre-analysis Plan and Article</head><p>The first challenge in comparing the preregistered analyses with the analyses reported in the article consisted in matching the preregistrations with the relevant study and results. We begin this section by reporting on our understanding of these matches before proceeding with a study-by-study comparison of pre-analysis plans and reported analyses.</p><p>The article provides links to the following preregistrations for three experimental studies:</p><p>• Study 1: <ref type="url" target="https://osf.io/bfhrn">https://osf.io/bfhrn</ref> (06 June 2019)</p><p>• Study 2: <ref type="url" target="https://osf.io/t928m">https://osf.io/t928m</ref> (10 February 2020) • Study 3 (passives): <ref type="url" target="https://osf.io/drb6f/overview">https://osf.io/drb6f/overview</ref> (11 October 2021) Study 4 (Chinese Study) was not preregistered and is reported as such in the paper <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1712))</ref>. In addition, a secondary analysis of the memory naming task (that was part of Studies 1-3) was preregistered a few years later: <ref type="url" target="https://aspredicted.org/jf9cn.pdf">https://aspredicted.org/jf9cn.pdf</ref> (17 November 2023).</p><p>The preregistrations for the Rating Studies are distributed across three documents:</p><p>• Agency Study, transitive condition: "Does mention order influence perceptions of agency in conjoined phrases?" registered on 10 December 2020 at <ref type="url" target="https://osf.io/zp5d4/overview">https://osf.io/zp5d4/  overview</ref>.</p><p>• Agency Study, conjoined condition: "Does mention order influence perceptions of agency?" registered on 23 November 2020 at <ref type="url" target="https://osf.io/rh9sd/overview">https://osf.io/rh9sd/overview</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>• Agency Study, passive condition and Empathy Study: "Intuitions analysis for</head><p>Like Me study" (Study 1: judgements of agency in passive constructions; Study 2: judgements of empathy in conjoined, transitive, and passive sentences), registered on 21 November 2023 at <ref type="url" target="https://aspredicted.org/7698v.pdf">https://aspredicted.org/7698v.pdf</ref>.</p><p>Although every preregistration document was available to us, the distribution of the preregistered studies and conditions did not correspond to the organisation of the Rating Studies in the paper, making it challenging for us to reconstruct the mapping between the preregistered analyses and the reported results. As far as we can tell, the second hypothesis mentioned in the preregistration for the transitive condition ("Based off the previous experiment, we also predict that participants will be more likely to rate the first-mentioned name as agentive if it is a man's name rather an a woman's name.") was not tested or at least not reported. We also noted that the interaction between the gender of the first-mentioned name and participant gender was not tested in the available analysis scripts, nor is this interaction effect reported in the article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.1.1">Pre-analysis Plan of Study 1</head><p>For Study 1, we found that the analysis code matches the descriptions of the analysis plan in the preregistration (<ref type="url" target="https://osf.io/bfhrn">https://osf.io/bfhrn</ref>). The authors created two subsets for each of the gender and race trials, computing four separate generalised linear mixed-effect models (GLMMs) with syntax as a fixed predictor. Although the exact syntax of these models is not provided in the preregistration, the code for the GLMMs reflects the description:</p><formula xml:id="formula_0">OverallLikeMe ~1 + syntax + (1+syntax|subject) + (<label>1+syntax|event</label></formula><formula xml:id="formula_1">)</formula><p>This model was applied to the overall data, separately to the gender and the race trials, and to all possible gender and race subsets (white man, white woman, Black man, Black woman). The preregistered inference criteria reads: "We will use the standard p &lt; .05 criteria for determining if the regressions suggest that the results are significantly different from those expected if the null hypothesis were correct." Given that a total of seven GLMMs were conducted on the same dataset or subsets of the data, we were surprised that no mention was made of any p-value corrections.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.1.2">Pre-analysis Plan of Study 2</head><p>For Study 2, the analysis code differs from the preregistration (<ref type="url" target="https://osf.io/t928m">https://osf.io/t928m</ref>) in several ways. The provided code replicates the same models from Study 1 for the new data collected with improved stimuli in Study 2. A generalised linear mixed-effects model was fitted to the overall data, separately to the race and the gender trials, and to the gender and race subsets. The Methods section for Study 2 <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1712) )</ref> explains that the same regression models as in Study 1 were used. The preregistration, however, describes a more complex modelling strategy. Several preregistered analyses, including valence effects, questionnairebased regressions, interaction tests, and secondary control analyses, were not implemented in the available code. For the primary analysis, the authors preregistered an iterative approach to model building, looking at predictors of using the dominant group (man or white person) first. They start by including participant race and gender (a), then trial type (b), and finally syntax (c) as predictors of first mention of the dominant group:</p><p>Man First/White First ~Participant Gender * Participant Race + (1 | Subject) + (1 + Participant Gender + Participant Race | Event) Man First/White First ~Participant Gender * Participant Race * [Gender Trial Type or Race Trial Type] + (1 + [Gender Trial Type or Race Trial Type] | Subject) + (1 + Participant Gender + Participant Race | Event) Man First/White First ~Participant Gender * Participant Race * [Gender Trial Type or Race Trial Type] * Syntax + (1 + [Gender Trial Type or Race Trial Type] + Syntax | Subject) + (1 + Participant Gender + Participant Race | Event) None of these models, however, are provided in the analysis code and they are not mentioned in the paper. Concerning the 'like me' analysis, the preregistered analysis plan specified mixed-effects logistic regression models including participant gender, participant race, trial type, syntax, and their interactions in a similar iterative approach: Like Me Gender/Race ~Participant Gender * Participant Race + (1 | Subject) + (1 + Participant Gender + Participant Race | Event) Like Me Gender/Race ~Participant Gender * Participant Race * [Gender Trial Type or Race Trial Type] + (1 + [Gender Trial Type or Race Trial Type] | Subject) + (1 + Participant Gender + Participant Race | Event) Like Me Gender/Race ~Participant Gender * Participant Race * [Gender Trial Type or Race Trial Type] * Syntax + (1 + [Gender Trial Type or Race Trial Type] + Syntax | Subject) + (1 + Participant Gender + Participant Race | Event)</p><p>However, the analyses in the provided code only include syntax as the sole fixed effect, with participant demographics and trial type addressed only via data subsetting rather than factorial modeling:</p><formula xml:id="formula_2">OverallLikeMe ~1 + Syntax + (1 + Syntax | Subject) + (1 + Syntax | Event)</formula><p>For both of the described analyses, the authors preregistered additional models with valence condition as a fixed effect, along participant gender, participant race, trial type and syntax, as predictors of the man first, white first, Like Me Gender and Like Me Race biases. These models are neither provided in the analysis code, nor mentioned in the paper.</p><p>For the final analysis of Study 2, <ref type="bibr" target="#b2">Brough et al. (2024)</ref> preregistered regression models to analyse questionnaire data that contains participants' attitude towards homosexual and interracial relations, using them as predictors of demonstrating Like Me Race bias. As far as we could see, these models are not in the provided code either. As with Study 1, neither the preregistration nor the code or the paper seem to make any provisions to correct for multiple testing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.1.3">Pre-analysis Plan of Study 3</head><p>For Study 3, the preregistration (<ref type="url" target="https://osf.io/drb6f/">https://osf.io/drb6f/</ref>) differs considerably from the reported analysis. The authors preregistered valence as an independent variable with the levels intimate, casual and negative. As far as we can tell, this variable is not mentioned in the article. The authors also preregistered "exploratory models for each of the valence conditions" which we were unable to locate in the code or paper.</p><p>The primary hypotheses concern whether participants first mention the figure belonging to what the original authors describe in the preregistration as the "more socially dominant group", that is, the man or the white figure. For the 'man first' analysis, male participants were expected to mention the man before the woman more often than chance, whereas female participants were expected to be significantly less likely to do so. Following the same logic, the 'white first' analysis predicted that white participants would mention the white figure first more often than chance, whereas Black participants would be less likely to do so. Two regression models were preregistered to test these hypotheses:</p><formula xml:id="formula_3">Man First ~Participant Gender * Syntax + (1 + Syntax | Subject) + (1 + Participant Gender | Event) White First ~Participant Race * Syntax + (1 + Syntax | Subject) + (1 + Participant Race | Event)</formula><p>Similar to Study 2, these models are not reported in the article, nor are they, as far as we could tell, implemented in the analysis code.</p><p>Regarding the 'like me' effect, the original authors preregistered their hypothesis that participants would most likely first mention the figure that matches their gender (which, according to the authors, would indicate a 'like me' gender bias) or their race (demonstrating a 'like me' race bias). To test this, they specified two mixed-effects regression models with participant gender or participant race, respectively, as a fixed effect. These were designed to test whether the 'like me' effect depends on participant gender/race (that is, whether one gender/race shows a stronger 'like me' effect than the other) and, additionally, whether that effect is moderated by syntax (interaction of participant gender/race and syntax).</p><formula xml:id="formula_4">Like Me Gender ~Participant Gender * Syntax + (1 + Syntax | Subject) + (1 + Participant Gender | Event) Like Me Race ~Participant Race * Syntax + (1 + Syntax | Subject) + (1 + Participant Race | Event)</formula><p>However, these models were not reported in the article. Similar to Study 2, the analysis in the provided code includes syntax as the only fixed effect:</p><formula xml:id="formula_5">OverallLikeMe ~1 + syntax + (1+syntax|subject) + (1+syntax|event)</formula><p>Instead, the authors performed and reported subgroup analyses for the groups of Black women, Black men, white women, and white men.</p><p>The preregistration also includes preregistered analyses of questionnaire data, which we were not able to locate in the analysis code and which are not discussed in the published article.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.1.4">Pre-analysis Plan of the Rating Studies</head><p>Our recreation of the empathy analysis data on the basis of the preprocessing script (Data Preprocessing/EmpathyStudy/process_data.R) and the raw data (Data Preprocessing/EmpathyStudy/full confirmed that the dataset was derived from the original 128 participants, with 19 participants who failed 2 or more catch trials excluded. This differs from the preregistration (<ref type="url" target="https://aspredicted.org/7698v.pdf">https://aspredicted.org/7698v.pdf</ref>), which specified excluding participants who answered more than 2 catch trials incorrectly. No additional exclusion criteria appear to have been applied. This potentially differs from the preregistration, which stated that trials with response times more than 3 SD from the mean, participants whose self-reported gender did not match Prolific records, and participants who had reported not to have lived in the UK for the last five years would be excluded. While these additional exclusion criteria might not have been relevant or may have been applied earlier on in the process, we note that the preprocessing code of the Empathy Rating Study does not check for them.</p><p>By contrast, all of these preregistered exclusion criteria are applied in the processing scripts for the Rating Studies featuring transitive and conjoint constructions, except that, as with the Empathy Study, the exclusion criteria for failed catch trials implemented in the preprocessing scripts is also &gt; 2 rather than 2 or more failed catch trials as specified in the corresponding preregistrations (<ref type="url" target="https://osf.io/rh9sd/overview">https://osf.io/rh9sd/</ref> and <ref type="url" target="https://osf.io/zp5d4/">https://osf.io/zp5d4/</ref>). The processing script for the passive Rating Study does not include checks for any potential exclusion based on demographics.</p><p>The main claims of the paper are based on comparisons of models made with combined data from the three Rating Studies. As far as we can tell, these were not preregistered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1.1.5">Pre-analysis Plan of the Omnibus Studies</head><p>For the Multi-Study analyses, the preregistration does not appear to match the actual methodology for the analyses conducted across the first four Studies. The preregistration plan on AsPredicted (<ref type="url" target="https://aspredicted.org/jf9cn.pdf">https://aspredicted.org/jf9cn.pdf</ref>) describes a different experiment that is part of the paper, namely the study on participants' reaction times, where the authors measure whether the participants' response speed is predicted by whether the character matches the participant in either race or gender. The actual preregistration contains the following analyses: For each accurate 8AFC response with RT &lt; 10s, we predict logged RT in a mixed effects model by 1) Whether the character matches the participant's race _and_ gender (coded 1 in a dummy variable) or not (coded 0), i.e., lmer(log(rt) ~OverallLikeMe + (1+OverallLikeMe|id) 2) Whether the character matches the participant's race i.e., lmer(log(rt) ~like_me_race + (1+like_me_race|id) 3) Whether the character matches the participant's gender i.e., lmer(log(rt) ~like_me_gender + (1+like_me_gender|id)</p><p>3) Whether the character matches the participant's gender and race exactly (coded 1), matches only one feature (coded 0), or matches no features (coded -1) lmer(log(rt) ~like_me_graded + (1+like_me_gender|id)</p><p>Although these analyses are conducted in a different section of the paper, the main omnibus analyses reported in the paper (see <ref type="bibr" target="#b2">Brough et al. 2024</ref>: 1714 for model formula), which form the basis for the most important claims of the paper, appear not to have been preregistered.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2">Availability of Materials</head><p>The original data and code were made available on the OSF (<ref type="url" target="https://osf.io/87vew/overview">https://osf.io/87vew</ref>). The repository includes a large number of raw and analysis data files, as well as data processing and analysis scripts in R. Given that the original publication comprises fives studies, we first spent a considerable amount of time matching studies to subdirectories and files. The absence of a README file made navigating the multitude of replication packages challenging.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3">Computational Reproducibility</head><p>In the preprocessing scripts for Studies 1-3 (Process_Study1_Data.R, Process_Study2_Data.R, Process_Study3_Data.R; lines 3-6) the authors mention that, due to a technical issue involving an unbacked-up computer, the authors no longer have access to all the initial raw data. However, they provide full access to data files which have apparently only been manually corrected for minor spelling errors (e.g. 'Rth' instead of 'Ruth'). We therefore classified these files as "raw data provided" in the summary of our computational reproduction (Table <ref type="table" target="#tab_0">1</ref>). We were also able to successfully reproduce all of the plots presented in the paper (see OSF_Analyses_reproduction.qmd).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.1">Studies 1-3</head><p>We were able to computationally reproduce the results of Studies 1-3 with the code provided by the authors. The only noticeable difference was a slight change in the numbers of the 95% bootstrapped confidence intervals with a maximal difference of ±0.2, which we believe is due to the way random seeds were set in the R scripts. The function set.seed(), by default, in R only applies to the next operation that involves randomisation. The authors only set a seed at the top of the script, which only controlled the randomisation for the first function.</p><p>We successfully recreated the processed dataset necessary for the analysis of the memory naming task (studies1_2_3_memory.csv) based on the raw data using the script overall_memory_data_processing.R; however, we noted that this script -which is over 1000 lines long -appears to repeat many of the data processing steps completed in earlier data processing scripts. This is particularly true of the removal of trials and participants according to the exclusion criteria; the latter of which is achieved by filtering out hard-coded participant IDs, which were presumably identified via the visual analysis of the tables produced in the script. It also includes some interactive elements (where the user needs to change a variable multiple times to check various subsets of the data) and many repeated code chunks within the script, too, making it difficult to check for consistency. In spite of the presence of comments in the code, the logic of the various data wrangling steps is not obvious. As delivered, this preprocessing script is not reproducible.</p><p>The main result of the memory naming experiment could be reproduced ( = 0.02 (0.005), t(642) = 4.5, p &lt; 0.001). The mean reaction times reported on pp. 1709-1710 could all be reproduced. The bootstrapped confidence intervals differed slightly, but this is not surprising as no random seed was set in the overall_memory_analysis.R script.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.2">Study 4</head><p>Concerning Study 4, we were unable to fully reproduce two processed data files (study5_chinese.csv and data5_chinese.csv) from the raw data using the corresponding preprocessing script (Data Preprocessing/Chinese Study/Process_Chinese_Data.R). The script returned an error because the column TrialType does not exist. We noted that the raw data does include a column entitled trial_type which, however, only contains a single unique value: "survey_text". By contrast, the Trial_Type variable contained in the processed data file uploaded by the authors, data5_chinese.csv, has two levels, differentiating between "RaceTrial" and "GenderTrial". We were unable to reproduce this variable on the basis of the raw data, but all other variables were successfully reproduced. For Study 4, we therefore had to use the study5_chinese.csv and data5_chinese.csv processed data files provided by the authors to reproduce the statistical analyses based on these data.</p><p>Moreover, we were unable to reproduce the median time taken to complete inputting the "critical sentence", which according to the paper is 9.5 seconds in the English condition and 8.3 seconds in the Chinese condition <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1713))</ref>. It was not clear to us what exactly was meant by "critical sentence" and how these could be identified in the datasets. We also observed a minor difference in the final sample size for women in the English condition for Study 4. The paper refers to 28 women (2024: 1713), but after excluding those with slow RTs, the script Process_Chinese_Data.R outputs a table with condition, ppt_gender, list and n in which only 27 English women are listed.</p><p>We were able to reproduce the results of the 'like me' effect reported as part of Study 4. However, we were unable to locate the code necessary to reproduce some of the values reported in the paper and therefore had to write the code ourselves to check these numbers. This was the case for size of the overall 'like me' effect, reported as 𝛽 = 0.18 (0.04), z = 5.0, p &lt; 0.001, which we successfully reproduced, as well as the claim that "the size of the effect did not significantly differ depending on the language used" <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1710))</ref>, for which we reproduced the same statistics as in the original study apart from one value: we obtained a negative number for the z-value (z = -1.299) whereas, in the paper, a positive z-value (z = 1.3) is reported <ref type="bibr" target="#b2">(Brough et al. 2024</ref><ref type="bibr">(Brough et al. : 1710))</ref>. This sign error is likely a typographical error and does not change the claims made in the paper. As with Studies 1-3, we also observed minor differences in the values of the 95% bootstrapped confidence intervals.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.3">Rating studies</head><p>For the Empathy Rating Study, the preprocessing script (Data Preprocessing/EmpathyStudy/process_data.R filtered participants, but did not create the processed dataset used in subsequent analyses. Consequently, it was originally unclear to us whether the data used in the analysis script (Data Analysis/empathy_study_data.csv) matches the output of the preprocessing steps. However, we were eventually able to successfully recreate the dataframe used by the original authors, based on an modified version of their preprocessing script, the information provided in the preregistration (<ref type="url" target="https://aspredicted.org/7698v.pdf">https://aspredicted.org/7698v.pdf</ref>), and the raw data provided by the authors (Data Preprocessing/EmpathyStudy/full_empathy_data.csv).</p><p>The Agency Rating Study is based on two separate preregistered studies and data collections (one for transitive and one for conjoint constructions), both carried out on Prolific. We were able to successfully reproduce the combined processed dataset from the raw Prolific data using the preprocessing script provided (Data Preprossessing/Rating Study/process_rating_data.R).</p><p>On p. 1709, <ref type="bibr" target="#b2">Brough et al. (2024)</ref> write:</p><p>As Fig. <ref type="figure">2a</ref> shows, the sizes of the like me effects varied only minimally across the grammatical constructions that we had tested (𝜒 2 (2) = 0.65, P = 0.721). Rated agency and rated identification, by contrast, strongly varied based upon the grammatical constructions (both 𝜒 2 (2) &gt; 200, P &lt; 0.001) and clearly dissociated from one another.</p><p>We were unable to reproduce the first chi-square value. Our understanding of the code is that the "Test of grammar" section (from line 1022 of the authors' OSF_Analyses.R script) best corresponds to this analysis. This test also returns a non-significant p-value (0.4886), but a chi-square value of 2.4272. We were able to reproduce the second chi-square value in the quoted paragraph above as 201.99 for the rated agency (transitive and conjoint sentences) and 820.96 for the rated identification (referred to in the code/data as the Empathy Rating Study). Both correspond to p-values that are, indeed, &lt; 0.001.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.3.4">Multi-Study Analyses</head><p>For the Multi-Study analysis, which combines the data across Studies 1 through 3, the Methods section <ref type="bibr" target="#b2">(Brough et al. 2024</ref> describes what is being investigated in that part of the paper:</p><p>We analysed the effect of syntax across the first three studies using a regression of the form LikeMe ~1 + Grammatical Frame + (1|subject) + (1|event).</p><p>[…]</p><p>The main omnibus analyses used mixed-effects regressions of the form LikeMe ~1 + Participant Gender × Participant Race + (1|subject) + (1 + Participant Gender × Participant Race|event). Predictors were contrast coded, and separate models were fit to the race and gender trials. The analysis of trial type (using data from all four production studies) had the form LikeMe ~1 + Trial Type [Gender versus Race-focused] + (1 + Trial Type|subject) + (1 + Trial Type|event)" (2024: 1713f.).</p><p>These regression models can be found in the code provided by the authors in OSF_Analyses.r. They match the descriptions in the paper and we were able to successfully reproduce the results of these analyses.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4">Robustness Checks</head><p>We conducted a total of four robustness checks. In the following, we briefly report on the outcomes of the first three (for further details, see our full reproduction report in <ref type="bibr" target="#b7">Klünter et al. (2026)</ref> and supplementary materials), before focusing on our final robustness check concerning the memory naming task on which the main claims of the article are based.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.1">Reanalysis of the Study 2 with the Preregistered Models</head><p>For Study 2, we fitted the following models to the gender trial data and the race trial subsets separately, as preregistered (see Section 3.1): In both cases, the maximal random-effects structure specified in the preregistration failed to converge. In line with the preregistration, which specified that random effects accounting for the least variance and interactions preventing convergence would be iteratively removed, we simplified the random-effects structure by first removing the random slopes for participant gender and participant race at the event level, since the event-level slopes have near-zero variances:</p><formula xml:id="formula_6">Like Me Gender ~Participant Gender * Participant Race + (1 | Subject) + (1 + Participant Gender + Participant Race | Event) Like Me Race ~Participant Gender * Participant Race + (1 | Subject) + (1 + Participant Gender + Participant Race | Event)</formula><formula xml:id="formula_7">Like Me Gender/Race ~Participant Gender * Participant Race + (1 | Subject) + (1 | Event)</formula><p>Despite these adjustments and the use of the "bobyqa" optimizer, the function returned singularity warnings, indicating that the remaining random-effects structure was still unsupported by the data. Only after removing all random effects did the models converge with no singularity warning. However, we deem this simplification as highly problematic, as it eliminates the ability to account for individual variance within participants and systematic differences across verbs. Nonetheless, we interpret the converged models as the closest we could reach to the preregistered analyses. To facilitate the interpretation of the fixed effects and to allow comparison with the reported descriptive results, we computed estimated marginal means using the emmeans package. The model output for the race 'like me' effect Table <ref type="table" target="#tab_1">2</ref> indicates that this model explains virtually no variance in the data (Tjur's R 2 = 0.000). None of the fixed effects, i.e. participant gender, participant race, or their interaction, significantly predict the likelihood of showing a 'like me' effect on race trials. This suggests that, under the preregistered modelling framework, there is no detectable evidence for systematic variation in 'like me' biases on race trials across participant groups.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.2">Reanalysis of the Study 3 with the Preregistered Models</head><p>For Study 3 we performed a robustness check by computing the preregistered models using the original data. For the gender trials, the preregistered model yielded almost identical results to the model reported in the article. In both the preregistered and the reported model, participants chose the same-gender character first in 55.9% of trials. The intercept was significant, confirming an overall 'like me' effect in gender trials (i.e. both men and women were, on average, biased toward their own gender). Fixed effects (participant gender, syntax and their interaction) had no significant effects, in line with <ref type="bibr" target="#b2">Brough et al. (2024</ref><ref type="bibr">Brough et al. ( : 1709))</ref>'s statement that there was no significant difference between men and women concerning their 'like me' effect and no difference between active and passive sentences.</p><p>The analogous preregistered race model, fit to race trials, showed no clear evidence for a 'like me' effect. Again, the values computed by the preregistered model match closely the ones reported by the authors Table <ref type="table" target="#tab_2">3</ref>. Participant race and syntax were not significant, neither was their interaction, indicating no significant difference between white and Black participants and no difference between active and passive in race trials.</p><p>The maximal preregistered models only converged when using the "bobyqa" optimizer and produced boundary (singular) fit warnings, indicating that the random effects explain little to no variance. This may explain why the authors decided not to report the preregistered models. In sum, implementing the preregistered model as a robustness check of Study 3 had no effect on the magnitude or the statistical significance of the main point estimates. Race M = 51.2% [49.6 -52.9], = 0.06 (0.04), z = 1.6, p = 0.096 Marginal R2/ Conditional R2: 0.000/0.199 M = 51.2% [49.6 -52.8], = 0.06 (0.04), z = 1.7, p = 0.086 Marginal R2/ Conditional R2: 0.002/ NA M = 51.2% [49.6 -52.8], = 0.06 (0.04), z = 1.7, p = 0.085 Marginal R2/ Conditional R2: 0.002/ 0.167</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.3">Reanalysis of the Study 4 excluding two potentially problematic stimuli</head><p>In their discussion of Study 4, <ref type="bibr" target="#b2">Brough et al. (2024</ref><ref type="bibr">Brough et al. ( : 1713) )</ref> indicate -presumably in response to a comment from a reviewer<ref type="foot" target="#foot_1">foot_1</ref> -that the observed 'like me' gender effects may be smaller in Chinese due to the inclusion of two potentially gender-neutral Chinese names in the experiment (霍普 [Hope] and 贝斯 <ref type="bibr">[Beth]</ref>). We therefore decided to rerun the authors' original analysis for Study 4 with a subset of the data that excludes these two neutral names. We also noticed that the main claim made on the basis of these data relies on a GLMM in which the 'like me' effect is modelled as a numeric predictor ranging from -1 to 0. However, this variable only has three possible values that, somewhat counterintuitively, correspond to the following:</p><p>• -1 = highest me-likeness (i.e. both race and gender match participant demographic) • 0 (only race or gender matches participant demographic) • 1 = lowest me-likeness (neither race nor gender match participant demographic We believe that this variable would be better modelled as an ordinal categorical variable, hence we also reran the reported model with this predictor encoded as an ordered factor. Our results confirm that, when excluding neutral names, the 'like me' effect are larger than those reported in the paper. A 'like-me' effect in the Chinese condition is observed in 56.2% of trials ([53.8-59.0], = 0.23 (0.06), z = 4.1, p &lt; 0.001) including neutral names. When we excluded the neutral names as part of our robustness check, this proportion increased to 57.7% of trials ([54.8-61.2], = 0.290 (0.064), z = 4.544, p &lt; 0.001). For further details, see our full reproduction report in <ref type="bibr" target="#b7">Klünter et al. (2026)</ref> and supplementary materials.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.4.4">Reanalysis of the overall memory naming tasks 1-3</head><p>We noticed that the main claim made on the basis of this analysis relies on a GLMM in which the 'like me' effect is modelled as a numeric predictor ranging from -1 to 0. However, this variable only has three possible values that, somewhat counterintuitively, correspond to the following:</p><p>• -1 = highest me-likeness (i.e. both race and gender match participant demographic) • 0 (only race or gender matches participant demographic) • 1 = lowest me-likeness (neither race nor gender match participant demographic We believe that this variable would be better modelled as an ordinal categorical variable, hence we reran the reported model with the independent variable modelled as an ordered factor.</p><p>The coefficient of interest turns out to be robust to this manipulation. It is of a similar size to the reported coefficient and also statistically significant (see Table <ref type="table" target="#tab_3">4</ref> ). Note that, in both the model reported in the paper and this additional model, the LikeMeFeature predictor accounts for just 0.1% of the variance in participants' recall times. We were surprised that this important statistic was not reported in the paper.</p><p>In the original analysis of the overall memory naming task, the authors removed trials for which participants needed longer than 10 s to name the images (as preregistered). Below are the descriptive statistics of the response time variable for the trials that were included in this analysis (i.e. first guesses only, correct responses only, and excluding participants with strong biases). It turns out that 10,000 ms is much longer than most people needed to recall the names (Q1 = 1891 ms, median = 2627 ms, mean = 3663.3855765 ms, Q3 = 4039.675 ms).</p><p>At the same time, we noted that the overall_memory_analysis.R script produces a plot which illustrates the difference in response time across the four conditions. This plot, which is not included in the final version of the paper, shows that the differences in mean response times are very small, that the confidence intervals overlap, and that there is considerable variation across the entire dataset (see Figure <ref type="figure">1</ref>). In fact, not all of this variation is visible as the plot cuts the x-axis off at 4,500 ms, thereby removing 366 data points.</p><p>When we visualise all the data points entered into the reported model as boxplots, a rather different picture emerges (see Figure <ref type="figure">2</ref>). The pattern in median response time does not match the reported effect. Gender No-Match Race No-Match Gender No-Match Race Match Gender Match Race No-Match Gender Match Race Match 2000 4000 6000 8000 Time to choose name (ms) Figure 2: Our own visualisation showing response time across the four conditions</p><p>Bearing in mind the outliers visible in Fig. <ref type="figure">2</ref>, we reran the analysis with a more conservative cut-off point of 6 s than that of 10 s preregistered and applied by the authors (corresponding to 91% of the trials analysed by authors) to test the robustness of the reported effect. The differences in both observed and predicted mean reaction times across the three conditions are smaller than those reported, but remain nonetheless significant. We also reran the model on this subset of the data. The results remain broadly the same (see Table <ref type="table" target="#tab_4">5</ref>). </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.5">Dataset and Materials link</head><p>The data and code that we used as part of our reproduction are available at the following GitHub repository: <ref type="url" target="https://github.com/mariekluenter/like_me_study_reproduction">https://github.com/mariekluenter/like_me_study_reproduction</ref>.</p><p>This repository contains a copy of the original paper (paper_like_me.pdf), as well as the authors' original scripts and datasets for ease of access (R_scripts/scripts_and_data_original/). The folder (R_scripts/scripts_reproduction/) contains our modified scripts, based on the authors' originals. The folder structure and file names follow the same nomenclature as the original files with the suffix _reproduction.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4">Evaluation</head><p>Overall, the computational reproduction of <ref type="bibr" target="#b2">Brough et al. (2024)</ref> was largely successful. The authors shared raw data, data preprocessing code, processed data, and analysis code on the OSF, and we were able to reproduce nearly all of the reported statistics and all of the plots.</p><p>Where discrepancies arose, they were small and did not change any of the article's claims.</p><p>In particular, we reproduced the central result on which the main claims rest, the effect of demographic match on response times in the memory naming task, which also held up in our robustness checks (see Table <ref type="table" target="#tab_3">4</ref> and Table <ref type="table" target="#tab_4">5</ref>). However, we identified three potentially critical issues:</p><p>1. As far as we can tell, no correction for multiple testing was applied, neither in the preregistrations nor in the analyses, even though many models were fitted to the same data and subsets of the data. 2. For Studies 2 and 3, the preregistered analyses differ considerably from the reported ones, and the main omnibus analyses that underpin the paper's most important claims do not appear to have been preregistered at all. This is not in and itself problematic, but is not explicitly stated in the paper (unlike for Study 4). 3. The fact that the reported effects that support the paper's main claims are very small is not made sufficiently clear in the article.</p><p>The materials provided by the authors allowed us to reproduce the main results of Studies 1-4 and the Rating Studies, with only minor discrepancies that do not affect the article's claims. These include slightly different bootstrapped confidence intervals (likely due to how random seeds were set), a sign difference in one z-value, a chi-square statistic in the Rating Studies that we could not reproduce (but which was non-significant in both cases), and a few values and variables that we could not recover from the raw data.</p><p>The main obstacles to computational reproducibility were organisational rather than analytical. The repository has no README, some of the preprocessing scripts are repetitive, partly interactive and/or rely on hard-coded participant IDs. Part of the raw data for Studies 1-3 is no longer available, and software versions are not reported. Reproducing the results therefore required considerable effort in matching studies, scripts, and preregistrations and not all preprocessing decisions are transparent.</p><p>For Studies 2 and 3, the preregistered models were not implemented in the code or mentioned in the article. Combined with the lack of multiple-testing corrections, this makes it difficult for readers to distinguish confirmatory from exploratory analyses and increases the risk that some of the reported significant results may be false positives.</p><p>Our robustness checks largely supported the reported findings. When fitted to the original data, the preregistered models for Study 3 returned almost identical estimates to the reported ones. For Study 2, we found no evidence that the 'like me' effect varies with participant gender or race, although our models only converged after we removed all random effects. In the memory naming task, the effect remained significant when we modelled the predictor as an ordered factor and when we applied a stricter response-time cut-off, although the differences between conditions became smaller. However, we show that alternative plotting of the data entered into the model do not clearly reflect the reported pattern in median response times. We conclude that the reported effect is statistically detectable but very small, suggesting the article's framing of it as an important driver of biased language production deserves more cautious interpretation.</p><p>We did not collect new data and cannot assess generalisability. We note, however, that the claim that the effect is independent of language rests on only two languages, as <ref type="bibr">Brough et al. (2024</ref><ref type="bibr">Brough et al. ( : 1711) )</ref> acknowledge. The failed replication by <ref type="bibr" target="#b3">Halpern (2026)</ref>, although based on a very small and WEIRD sample, further suggests that the effect may not be as robust across settings as claimed. We suggest that more replication studies are necessary.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1">Limitations</head><p>We acknowledge that our study has several limitations. First, our reproduction is based solely on the data and code provided by the authors; we did not contact them to clarify ambiguities (e.g. the meaning of "critical sentence" or the origin of Trial_Type). Some of the discrepancies we report may therefore have simple explanations that we were unable to uncover.</p><p>Second, we were unable to fit the maximal preregistered random-effects structures: the models for Study 2 only converged after all random effects were removed, which we consider problematic, and the Study 3 models produced singular fits. Our robustness checks for these studies are therefore only approximations of the preregistered analyses.</p><p>Third, some of our robustness checks involved analytical decisions of our own (e.g. the 6 second cut-off, the ordered-factor coding), which are themselves open to criticism and we did not preregister our robustness checks.</p><p>Finally, as noted above, we did not collect new data and thus cannot assess the generalisability of the findings. We also did not examine the preregistered analyses that were missing from the code and article (e.g. concerning valence and the questionnaire data), as the necessary data and models were not available to us.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.2">Recommendations for Future Studies</head><p>Based on our experience, we would like to make the following recommendations.</p><p>For authors of similar studies:</p><p>• Include a README that clearly maps each study, preregistration, script, and data file to the corresponding results in the paper.</p><p>• Report R and package versions (e.g. using sessionInfo() or the renv package; <ref type="bibr" target="#b9">Ushey and Wickham (2023)</ref>) and set random seeds before every stochastic operation.</p><p>• Provide linear, annotated preprocessing scripts that run from raw data to analysis data without hard-coded participant IDs or manual, interactive steps, and keep a record of any manual corrections to raw data.</p><p>• Report all deviations from preregistrations (including changes to exclusion criteria, models, and variables), and clearly label which analyses were confirmatory and which were exploratory. Preregister the main omnibus analyses and state how multiple comparisons are handled.</p><p>• Report effect sizes that are central to the main claims in interpretable units (e.g. milliseconds or percentage points) with a measure of variability around these estimates, especially for very small effects.</p><p>For future replications of this research:</p><p>• Conduct independent replications with larger and more diverse samples than the one used by <ref type="bibr" target="#b3">Halpern (2026)</ref>, and with additional languages, to test the claim that the 'like me' effect is independent of language and social group.</p><p>• Use stimuli and names that have been previously tested for unambiguous gender neutrality or gender markedness in the target language.</p><p>• Preregister analyses together with a smallest effect size of interest.</p><p>Future studies could also attempt to test the effect in other tasks and in more naturalistic production settings to examine whether the incrementality-and-accessibility account holds beyond the memory naming paradigm.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3">Brief Evaluation</head><p>The computational reproducibility of <ref type="bibr" target="#b2">Brough et al. (2024)</ref> is high: all main results and plots could be reproduced from the shared materials, with only minor numerical discrepancies and a few unreproducible values that do not affect the article's claims. The main findings were also robust to our re-analyses, although the effect is very small, p-values were seemingly not corrected for multiple testing, and several preregistered analyses were not implemented or reported.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Social Impact &amp; Responsibility</head><p>As this research concerns race and gender differences in language production, we are mindful that such findings have historically been misused to justify discrimination. Whilst our reproduction confirms the statistical robustness of the original analyses, it does not speak to their real-world impact. Small average effects in highly controlled tasks do not mean that social biases in language are inconsequential, nor should they be cited as showing that such biases are inevitable or biologically hardwired. The relatively small original participant samples and therefore our reproduction are limited in generalisability. As such, the results may not extend across different or more diverse participants, cultures, languages, or real-world interactional settings. Our recommendations for transparent reporting aim to ensure that such findings are evaluated accurately and used responsibly.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 :Figure 2 :</head><label>12</label><figDesc>Figure 1: Visualisation showing response time across the four conditions (as coded in original analysis script</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 :</head><label>1</label><figDesc>Summary of our computational reproduction</figDesc><table><row><cell>Fully Partial No</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 :</head><label>2</label><figDesc>Study 2 Results of the preregistered 'Like me' model for race trials (convergenceadjusted)</figDesc><table><row><cell>Characteristic</cell><cell>OR</cell><cell>95% CI</cell><cell>p-value</cell></row><row><cell>Intercept</cell><cell>1.21</cell><cell>1.15, 1.27</cell><cell>&lt;0.001</cell></row><row><cell>Participant gender</cell><cell></cell><cell></cell><cell></cell></row><row><cell>ppt_genderwoman</cell><cell>0.99</cell><cell>0.94, 1.04</cell><cell>0.7</cell></row><row><cell>Participant race</cell><cell></cell><cell></cell><cell></cell></row><row><cell>ppt_racewhite</cell><cell>1.00</cell><cell>0.95, 1.05</cell><cell>&gt;0.9</cell></row><row><cell>Interaction gender:race</cell><cell></cell><cell></cell><cell></cell></row><row><cell>ppt_genderwoman * ppt_racewhite</cell><cell>0.98</cell><cell>0.93, 1.03</cell><cell>0.4</cell></row><row><cell cols="3">Abbreviations: CI = Confidence Interval, OR = Odds Ratio</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3 :</head><label>3</label><figDesc>Study 3: 'Like me' effect in Preregistered Gender and Race Models</figDesc><table><row><cell></cell><cell></cell><cell>'like me' effect</cell><cell></cell></row><row><cell></cell><cell></cell><cell>preregistered</cell><cell></cell></row><row><cell>Model</cell><cell></cell><cell>models</cell><cell>'like me' effect preregistered</cell></row><row><cell>Trial</cell><cell>'like me' effect</cell><cell>(robustness</cell><cell>models without random effect</cell></row><row><cell>Type</cell><cell>original study</cell><cell>check)</cell><cell>of event</cell></row><row><cell>Gender</cell><cell>M = 55.9% [53.9 -</cell><cell>M = 55.9% [53.8 -</cell><cell>M = 55.9% [53.8 -57.6] ,</cell></row><row><cell></cell><cell>57.7],</cell><cell>57.6],</cell><cell>= 0.28 (0.04), z = 6.3, p &lt; 0.001</cell></row><row><cell></cell><cell>= 0.28 (0.05), z =</cell><cell>= 0.28 (0.05), z =</cell><cell></cell></row><row><cell></cell><cell>5.2, p &lt; 0.001</cell><cell>5.3, p &lt; 0.001</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>Marginal R2/ Conditional R2:</cell></row><row><cell></cell><cell></cell><cell></cell><cell>0.001/ 0.195</cell></row><row><cell></cell><cell>Marginal R2/</cell><cell>Marginal R2/</cell><cell></cell></row><row><cell></cell><cell>Conditional R2:</cell><cell>Conditional R2:</cell><cell></cell></row><row><cell></cell><cell>0.000/0.199</cell><cell>0.001/ NA</cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_3"><head>Table 4 :</head><label>4</label><figDesc>Summary of our robustness reproduction model with ordered factor predictor variable</figDesc><table><row><cell>Characteristic</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_4"><head>Table 5 :</head><label>5</label><figDesc>Results of robustness check on naming memory task analysis</figDesc><table><row><cell>Claim in the original study</cell><cell>Computational</cell><cell></cell></row><row><cell>(as reported on pp. 1709-1710)</cell><cell>reproduction</cell><cell>Robustness check</cell></row><row><cell>Response times significantly increased as</cell><cell>𝛽 = 0.020656</cell><cell>𝛽 = 0.017077</cell></row><row><cell>demographic match decreased</cell><cell>(0.004641)</cell><cell>(0.003973)</cell></row><row><cell></cell><cell>t(642) = 4.451</cell><cell>t(613) = 4.298</cell></row><row><cell></cell><cell>p = 0.0000101</cell><cell>p = 0.00002</cell></row><row><cell>Participants were fastest to select names</cell><cell>2,724 ms</cell><cell>2,548 ms</cell></row><row><cell>when they matched the figures on both</cell><cell>[2,642-2,801]</cell><cell>[2,488-2,612]</cell></row><row><cell>gender and race</cell><cell></cell><cell></cell></row><row><cell>When participants matched the figures in</cell><cell>2,813-2,724 = 89 ms</cell><cell>2,639-2,548 = 91 ms</cell></row><row><cell>gender but differed in race (and, thus, the</cell><cell></cell><cell></cell></row><row><cell>forms of names were perfectly</cell><cell></cell><cell></cell></row><row><cell>counterbalanced), then responses were</cell><cell></cell><cell></cell></row><row><cell>about 90 ms slower</cell><cell></cell><cell></cell></row><row><cell>When participants matched in race but</cell><cell>2,794-2,724 = 70 ms</cell><cell>2,605-2,548 = 57 ms</cell></row><row><cell>differed in gender, then responses were</cell><cell></cell><cell></cell></row><row><cell>about 70 ms slower</cell><cell></cell><cell></cell></row><row><cell>Finally, when participants differed from the</cell><cell>2,856-2,794 = 62 ms</cell><cell>2,662-2,605 = 57 ms</cell></row><row><cell>figures in both gender and race, they were</cell><cell></cell><cell></cell></row><row><cell>an additional 50 ms slower to name them</cell><cell></cell><cell></cell></row><row><cell>Model performance metrics</cell><cell></cell><cell></cell></row><row><cell>N</cell><cell>22482</cell><cell>12311</cell></row><row><cell>Marginal R 2 / Conditional R 2</cell><cell>0.001 / 0.287</cell><cell>0.001 / 0.282</cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="1" xml:id="foot_0"><p>WEIRD = Western, Educated, Industrialized, Rich, Democratic</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_1"><p>The peer review files are available on https://media.springernature.com/original/springer-static/esm/art%</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_2"><p>3A10.1038%2Fs41562-024-01943-3/MediaObjects/41562_2024_1943_MOESM2_ESM.pdf (last access 24 October 2026).</p></note>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>We thank the organisers of the November 2025 Replication Games in Münster for their encouragement and feedback on this reproduction project. The structure of this article is based on a reproduction report template presented in <ref type="bibr" target="#b8">Röseler et al. (2025)</ref>.</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of interest</head><p>The author(s) declare no conflict of interest associated with the publication of this manuscript.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Contribution Statement</head><p>All authors contributed to the conceptualisation, data curation, formal analysis, and drafting of the full reproduction report <ref type="bibr" target="#b7">(Klünter et al. 2026)</ref>. The present manuscript was drafted on the basis of this report by MK and ELF. All authors contributed to reviewing and editing the manuscript. ELF administered and supervised the project.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AI disclosure</head><p>GR and LL used ChatGPT to help resolve R code error messages and DeepL Write to edit wording and sentence structure. RH used Claude Opus 5.5 to check grammar and refine their original writing. All outputs were critically reviewed, verified, and edited. The remaining two authors did not use any AI tools.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding statement</head><p>This study was partly funded by the German Science Foundation (DFG) via the the CRC 1252 "Prominence in Language".</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Sampling Bias and the Problem of Generalizability in Applied Linguistics</title>
+		<author>
+			<persName><forename type="first">Sible</forename><surname>Andringa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Aline</forename><surname>Godfroid</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/S0267190520000033</idno>
+		<ptr target="https://doi.org/10.1017/S0267190520000033" />
+	</analytic>
+	<monogr>
+		<title level="j">Annual Review of Applied Linguistics</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="page" from="134" to="142" />
+			<date type="published" when="2020-03">2020. March</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Andringa, Sible, and Aline Godfroid. 2020. &quot;Sampling Bias and the Problem of Generaliz- ability in Applied Linguistics.&quot; Annual Review of Applied Linguistics 40 (March): 134-42. https://doi.org/10.1017/S0267190520000033.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Revisiting the Policy Implications of Implicit Social Cognition</title>
+		<author>
+			<persName><forename type="first">Jordan</forename><surname>Axt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Valentina</forename><surname>Palacio Posada</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Eliane</forename><surname>Roy</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Jeffrey</forename><surname>To</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/sipr.70003</idno>
+		<ptr target="https://doi.org/10.1111/sipr.70003" />
+	</analytic>
+	<monogr>
+		<title level="j">Social Issues and Policy Review</title>
+		<imprint>
+			<biblScope unit="volume">19</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">70003</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Axt, Jordan, Valentina Palacio Posada, Eliane Roy, and Jeffrey To. 2025. &quot;Revisiting the Policy Implications of Implicit Social Cognition.&quot; Social Issues and Policy Review 19 (1): e70003. https://doi.org/10.1111/sipr.70003.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Cognitive Causes of &apos;Like Me&apos; Race and Gender Biases in Human Language Production</title>
+		<author>
+			<persName><forename type="first">Jessica</forename><surname>Brough</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lasana</forename><forename type="middle">T</forename><surname>Harris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Hui</forename><surname>Shi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Holly</forename><forename type="middle">P</forename><surname>Wu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Hugh</forename><surname>Branigan</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Rabagliati</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41562-024-01943-3</idno>
+		<ptr target="https://doi.org/10.1038/s41562-024-01943-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Human Behaviour</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1706" to="1715" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brough, Jessica, Lasana T. Harris, Shi Hui Wu, Holly P. Branigan, and Hugh Rabagliati. 2024. &quot;Cognitive Causes of &apos;Like Me&apos; Race and Gender Biases in Human Language Production.&quot; Nature Human Behaviour 8 (9): 1706-15. https://doi.org/10.1038/s41562-024-01943-3.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">Exploration of Animacy in the &quot;Like-Me&quot; Effect</title>
+		<author>
+			<persName><forename type="first">Rebekka</forename><surname>Halpern</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Elisabeth</forename><surname>Jeanne</surname></persName>
+		</author>
+		<idno type="DOI">10.33009/FSU_f151ee87-6323-450c-a8df-c6e26ae41025</idno>
+		<ptr target="https://doi.org/10.33009/FSU_f151ee87-6323-450" />
+		<imprint>
+			<date type="published" when="2026">2026</date>
+			<biblScope unit="page">41025</biblScope>
+		</imprint>
+		<respStmt>
+			<orgName>Florida State University</orgName>
+		</respStmt>
+	</monogr>
+	<note type="report_type">Bachelor thesis</note>
+	<note type="raw_reference">Halpern, Rebekka Jeanne Elisabeth. 2026. Exploration of Animacy in the &quot;Like-Me&quot; Effect. Bachelor thesis. Florida State University. https://doi.org/10.33009/FSU_f151ee87-6323- 450c-a8df-c6e26ae41025.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Social Perception of Faces in a Vision-Language Model</title>
+		<author>
+			<persName><forename type="first">Carina</forename><forename type="middle">I</forename><surname>Hausladen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Manuel</forename><surname>Knott</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Colin</forename><forename type="middle">F</forename><surname>Camerer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Pietro</forename><surname>Perona</surname></persName>
+		</author>
+		<idno type="DOI">10.1145/3715275.3732041</idno>
+		<ptr target="https://doi.org/10.1145/3715275.3732041" />
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency</title>
+		<meeting>the 2025 ACM Conference on Fairness, Accountability, and Transparency</meeting>
+		<imprint>
+			<date type="published" when="2025-06-23">2025. June 23</date>
+			<biblScope unit="page" from="639" to="659" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hausladen, Carina I, Manuel Knott, Colin F Camerer, and Pietro Perona. 2025. &quot;Social Perception of Faces in a Vision-Language Model.&quot; Proceedings of the 2025 ACM Conference on Fairness, Accountability, and Transparency, June 23, 639-59. https://doi.org/10.1145/ 3715275.3732041.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Most People Are Not WEIRD</title>
+		<author>
+			<persName><surname>Henrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Steven</forename><forename type="middle">J</forename><surname>Joseph</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Ara</forename><surname>Heine</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Norenzayan</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/466029a</idno>
+		<ptr target="https://doi.org/10.1038/466029a" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">466</biblScope>
+			<biblScope unit="issue">7302</biblScope>
+			<biblScope unit="page" from="29" to="29" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Henrich, Joseph, Steven J. Heine, and Ara Norenzayan. 2010. &quot;Most People Are Not WEIRD.&quot; Nature 466 (7302): 29-29. https://doi.org/10.1038/466029a.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Reducing Prejudice with Counter-Stereotypical AI</title>
+		<author>
+			<persName><forename type="first">Erik</forename><surname>Hermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Julian</forename><forename type="middle">De</forename><surname>Freitas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Stefano</forename><surname>Puntoni</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/arcp.1102</idno>
+		<ptr target="https://doi.org/10.1002/arcp.1102" />
+	</analytic>
+	<monogr>
+		<title level="j">Consumer Psychology Review</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="75" to="86" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hermann, Erik, Julian De Freitas, and Stefano Puntoni. 2025. &quot;Reducing Prejudice with Counter-Stereotypical AI.&quot; Consumer Psychology Review 8 (1): 75-86. https://doi.org/10. 1002/arcp.1102.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<monogr>
+		<title level="m" type="main">Cognitive causes of &apos;like me&apos; race and gender biases in human language production</title>
+		<author>
+			<persName><forename type="first">Marie</forename><surname>Klünter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Rose</forename><surname>Hörsting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Luca</forename><surname>Leppert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Gina</forename><surname>Reinhard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Elen</forename><surname>Le Foll</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">;</forename><surname>Brough</surname></persName>
+		</author>
+		<idno type="DOI">10.5281/zenodo.24470095</idno>
+		<ptr target="https://doi.org/10.5281/zenodo.24470095" />
+		<imprint>
+			<date type="published" when="2024">2026. 2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Klünter, Marie, Rose Hörsting, Luca Leppert, Gina Reinhard, and Elen Le Foll. 2026. A comment on &quot;Cognitive causes of &apos;like me&apos; race and gender biases in human language production&quot; (Brough et al. 2024). https://doi.org/10.5281/zenodo.24470095.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<monogr>
+		<author>
+			<persName><forename type="first">Lukas</forename><surname>Röseler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Lukas</forename><surname>Wallrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Helena</forename><surname>Hartmann</surname></persName>
+		</author>
+		<ptr target="https://forrt.org/replication-handbook/" />
+		<title level="m">Handbook for Reproduction and Replication Studies</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Röseler, Lukas, Lukas Wallrich, Helena Hartmann, et al. 2025. Handbook for Reproduction and Replication Studies. https://forrt.org/replication-handbook/.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Kevin</forename><surname>Ushey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Hadley</forename><surname>Wickham</surname></persName>
+		</author>
+		<ptr target="https://CRAN.R-project.org/package=renv" />
+	</analytic>
+	<monogr>
+		<title level="j">Renv: Project Environments</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ushey, Kevin, and Hadley Wickham. 2023. Renv: Project Environments. https://CRAN.R- project.org/package=renv.</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

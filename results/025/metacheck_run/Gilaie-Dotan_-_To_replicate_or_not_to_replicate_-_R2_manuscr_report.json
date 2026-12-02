@@ -1,0 +1,25 @@
+{
+  "status": "done",
+  "format": "html",
+  "engine": "plagiarism",
+  "report_file": "plagiarism_report_To-replicate-or-not-to-replicate--My-nine-failures.html",
+  "paper_id": "Gilaie-Dotan_-_To_replicate_or_not_to_replicate_-_R2_manuscr",
+  "title": "To replicate or not to replicate? My nine failures to publish a successful replication",
+  "modules": [
+    "plagiarism"
+  ],
+  "phrases": {
+    "total": 82,
+    "searched": 82,
+    "seed": 781358,
+    "cumulative": 81,
+    "runs": 1
+  },
+  "summary": [
+    {
+      "module": "plagiarism",
+      "traffic_light": "green",
+      "summary_text": "Text overlap 0.0% across 3 source(s); 0.0% from sources not in the reference list."
+    }
+  ]
+}

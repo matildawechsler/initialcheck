@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">10441</div>
+      <div>2026-11-09</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> Claude Code</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> claude-sonnet-5-5</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas Röseler</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="ANNOTATED_manuscript.html">Annotated manuscript (highlights + comments)</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li><li><a href="INDEX.md">Index / where-is-what</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_No-evidence-that-positive-outcomes-elicit-a-strong.html">ChetaMeck</a></td><td>ChetaMeck: 93 &#x27;references&#x27; (GROBID counts the duplicated included-studies list), &#x27;no COI statement&#x27; is a false positive; no retractions or PubPeer hits.</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Metacheck v0.4.3.23 (remote server): statcheck no errors; 5 exact p-values; 2 non-significant p-values to interpret (p = .20, p = .30); no power, marginal or ethics items.</td></tr><tr><td><a href="metacheck_run/plagiarism_report_No-evidence-that-positive-outcomes-elicit-a-strong.html">Plagiarism / text overlap</a></td><td>Plagiarism / text overlap (plagcheck): LOW. 0.7% across 6 sources, none relevant; online-only, 120 of 136 phrases searched.</td></tr><tr><td><a href="ReproAI check/REPROAI_REPORT.html">ReproAI reproducibility</a></td><td>See the report for details.</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">WITHIN_SCOPE_MINOR_REVISION_BEFORE_REVIEW.</span></p>
+<h2>Results</h2>
+<ul><li>Revision (v7) of a commentary/re-analysis of Mariano et al. (2025): standardized delta-TC gz = -.07 (p = .010) but RoBMA-PSMA BF01 = 4.93 (gz = -.002); valid-only subset (k = 30) BF01 = 7.13.</li><li>ReproAI (live R, RoBMA 4.0.0, JAGS 4.3.2): everything reproduces; 6 findings (P2 1, P3 5); 6 of 7 round-1 findings resolved.</li><li>Editor&#x27;s list: 6 met, 7 partly, 2 not met (see Editorial_Assessment.md section 1).</li><li>Checks: metacheck server v0.4.3.23, ChetaMeck, plagiarism 0.7% (green), 35/37 DOIs resolved.</li></ul>
+<h2>Open points from the editor&#x27;s first message</h2>
+<ul><li>AI statement: &#x27;GPT-5 and 6 (via OpenAI Codex)&#x27;: exact models/versions and text use needed.</li><li>Social Impact statement: add likely misreadings and vulnerable/clinical populations.</li><li>References: sentence case still missing (Buehner, Carter, Takahata, Yoshie, Viechtbauer); Pustejovsky entry; duplicate included-studies list.</li><li>Imputed-SD analysis: report as table (k, CI, tau, unstandardized result); df should be 18.0.</li><li>RoBMA: add sensitivity analysis or limitation; Zhao et al. should appear earlier.</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A: SEND BACK TO AUTHORS (changes before peer review)
+
+Subject: Replication Research: remaining changes before peer review
+
+Dear Robrecht van der Wel and colleagues,
+
+Thank you for submitting the revised version (v7) of your commentary and for
+the point-by-point reply. The revision resolves most of our points: recoding.csv
+is on the OSF, Figure 2 now matches the corrected data (we checked all 64
+values), the ampersand error is gone, the two-tailed CI for Zhao et al. is
+stated, and in a live run of your code (R 4.6.1, RoBMA 4.0.0) every number in
+the Results reproduced. A few requests are still only partly addressed, and the
+check turned up some small errors. Before we send the manuscript to peer
+review, please address the following:
+
+1. AI use statement. &quot;GPT-5 and 6 (via OpenAI Codex)&quot; is not precise enough.
+   Please give the exact model names/versions, the period of use, and state
+   whether AI was used for text (writing, editing, translation), or that it
+   was not. A separate heading is helpful.
+
+2. Social Impact and Responsibility statement. It no longer reads like an
+   abstract, thank you. Please add (a) the likely misreadings (e.g. &quot;no
+   evidence&quot; being read as evidence that valence does not affect agency,
+   whereas the null concerns temporal compression), and (b) implications for
+   vulnerable or clinical populations if outcome-valence effects on agency
+   are used in practice.
+
+3. References.
+   a) Sentence case is still missing in Buehner &amp; Humphreys (2009), Carter
+      et al. (2019), Takahata et al. (2012), Yoshie &amp; Haggard (2013),
+      Viechtbauer (2007, 2010); &quot;robust bayesian&quot; (Bartos et al., 2022)
+      needs a capital B.
+   b) Pustejovsky (2016) reads &quot;(p. 0.7.0) [Data set]&quot;: please give it as an
+      R package with the version (R package version 0.7.0), not a page.
+   c) You are right that the journal abbreviation in the corrigendum entry is
+      part of the corrigendum&#x27;s own title; thank you. The entry still breaks
+      across pages 15/16 and is hard to read. Please use e.g. Corrigendum to
+      &quot;Feeling in control ...&quot; [Neuroscience &amp; Biobehavioral Reviews, 179,
+      106443]. Neuroscience &amp; Biobehavioral Reviews, 190, 106917, and keep it
+      together.
+   d) The second list (&quot;Studies included in the meta-analysis&quot;) repeats 16
+      entries of the main list. Please merge them into one list (e.g.
+      asterisks for included studies) or move the included studies to a
+      supplementary table that maps each Figure 2 label (e.g. &quot;Barlas - Exp2
+      - Condition1 (2019)&quot;) to its article and effect. The Figure 2 labels
+      are also too small to read at page size.
+
+4. Full results for the imputed-SD analysis (point 7 of our first message).
+   Now only the standardized estimate is given. Please report, e.g. in a
+   table, for all effects / without imputed SDs / valid-only: k effects and
+   articles, unstandardized and standardized estimates with 95% CI, t(df), p,
+   heterogeneity, and the RoBMA BFs and estimates. The unstandardized
+   no-imputed result (-13.2 ms, p = .010, larger than with all effects) is
+   currently missing. Also, the no-imputed standardized model has df = 18.0,
+   not 17.8 (p. 7).
+
+5. Valid-only RoBMA. The result you report (BF01 = 7.13, BFpb = 1.34, BFfr =
+   5.01) is not produced by analyses.qmd / analyses.html on the OSF (the qmd is
+   unchanged since 16 Sep). We reproduced it by running the same call on the
+   valid subset (seed = 1), so the numbers are right, but please add the chunk
+   and re-render. The point estimate is +0.009 in our run, not -0.009
+   (CrI [-0.033, 0.176]); please check the sign.
+
+6. Footnote 2. The imputed SD (149.9 ms) belongs to Moreton et al.&#x27;s Exp1 and
+   Exp2; Exp4 has its own SD (158.4 ms). Please correct the footnote or
+   illustrate the point with an unimputed pair.
+
+7. Choice of bias-correction method. The added justification cites Carter et
+   al. (2019), but that paper argues that no single method dominates, which
+   speaks for reporting several. Please add a sensitivity analysis with at
+   least one other method (e.g. PET-PEESE or a selection model), or state
+   this as a limitation. Please also say that the standardized estimate
+   without correction is significant (gz = -.07, p = .010), so that the
+   conclusion visibly rests on the correction.
+
+8. Zhao et al. (2025). It still first appears in the Conclusion. Please
+   mention it in the Introduction and compare it with your findings where
+   you discuss the main result (or compare the meta-analyses systematically).
+
+9. Tanaka &amp; Kawabata data. Please cite the dataset you &quot;downloaded and
+   analysed&quot; (osf.io/byv5c) in the text and say that it is not redistributed
+   (licence). Please also say what &quot;study&quot; means in your three-level model:
+   random effects are nested in the sub-article label (&quot;Author&quot;, 34 labels),
+   not in the 21 articles. With article-level clustering we obtained the same
+   conclusions (all effects gz = -0.072, p = .022; RoBMA BF01 = 4.47), so a
+   sentence suffices.
+
+10. Wording. (a) &quot;Data integrity issues&quot; (heading and abstract) suggests
+   misconduct; &quot;eligibility and imputation issues&quot; describes what you show.
+   (b) Please calibrate the claims: BF01 = 4.9 is moderate evidence against an
+   effect, it rests on a model-averaged correction, and you question the
+   validity of TC yourselves; &quot;shows that there is likely no outcome valence
+   effect on SoA&quot; should read &quot;suggests&quot;, and the title could say &quot;temporal
+   compression&quot;. (c) Please define &quot;implicit&quot; measure, and use &quot;TC&quot; rather
+   than &quot;TB effect&quot; (p. 10).
+
+11. Typos. &quot;funded by research was funded by&quot; (p. 1); &quot;Robrecht van Wel&quot; in the
+   CRediT line; &quot;280.ms&quot;; &quot;Hedge&#x27;s&quot; (Hedges&#x27;); &quot;the outcome valence on TC&quot;;
+   &quot;Moretto&quot; and &quot;Moreton&quot; are easy to confuse.
+
+Optional: please also deposit the analysis package on Zenodo now, so that the
+data and code stay editable if the OSF project becomes read-only.
+
+We look forward to the revised version and your replies.
+
+Kind regards,
+[Name]
+Replication Research</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B: ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research: submission for handling (van der Wel et al., revision)
+
+Dear [AE name],
+
+would you be willing to handle the revised submission &quot;No evidence that
+positive outcomes elicit a stronger sense of agency once correcting for
+publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)&quot;
+(van der Wel, Azaad, Hemmer &amp; Michael)? The initial assessment and the
+authors&#x27; revision (PsyArXiv v7) are done; summary:
+
+- Content: re-analysis of Mariano et al.&#x27;s (2025) meta-analysis of
+  outcome-valence effects on temporal compression (64 effects, 21 articles).
+  Standardized estimate gz = -.07 (p = .010), but RoBMA-PSMA after bias
+  correction BF01 = 4.93, gz = -.002; after removing 34 effects without a
+  positive-vs-negative contrast, BF01 = 7.13. Second argument: imputed SDs
+  (Tanaka &amp; Kawabata SD 45 ms vs imputed 149.9 ms).
+- Reproducibility (own live R run): everything reproduces, including all
+  three RoBMA models and the 64 Figure 2 values. Open: the valid-only RoBMA is
+  not in the shipped script (P2); minor errors: sign of the estimate (+0.009),
+  df t(18.0), footnote 2 (Moreton Exp1/Exp2 are the imputed ones).
+- Editor&#x27;s first-round list: met = recoding.csv, Figure 2, ampersand, two-tailed
+  CI, OSF migration plan, definitions; partly = AI statement (versions), Social
+  Impact statement (no misreadings/vulnerable groups), included-studies
+  references (duplicated), full results of the imputed-SD analysis, RoBMA
+  justification (no sensitivity analysis); not met = sentence-case titles, Zhao
+  et al. still only in the Conclusion.
+- Points for review: dz is design-dependent and 15/64 effects share imputed
+  SDs; clustering is at sub-article level; claims (&quot;no evidence&quot;, &quot;shows&quot;) are
+  stronger than BF01 = 4.9 with a single correction method; &quot;data integrity&quot;
+  wording; Mariano et al. could be invited to respond.
+- Technical: plagiarism 0.7% (green); 35/37 DOIs resolved, none fabricated.
+- Not checked: Board plagiarism screening (Grammarly), Problematic Paper
+  Screener, PubPeer author screening, ReproCrowd bundle, Mariano et al.&#x27;s
+  extraction and SDs (63/64), corrigendum scripts, figure pixels, Zhao et al.
+  numbers.
+
+My recommendation: send back once for the short list in Option A (mostly
+reporting and reference fixes), then assign; alternatively assign now and let
+the AE carry the list. Full report: Editorial_Assessment.md, OUTCOMES.html.
+
+Best wishes,
+[Name]</pre></details>
+</body></html>

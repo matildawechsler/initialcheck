@@ -1,0 +1,265 @@
+{
+ "audit": "R2 Kaicher (claude independent)",
+ "date": "2026-11-02",
+ "counts": {
+  "P0": 0,
+  "P1": 1,
+  "P2": 4,
+  "P3": 8
+ },
+ "findings": [
+  {
+   "id": "ADV-001",
+   "severity": "P1",
+   "title": "Primary 'mixed ANOVA' is a between-subjects ANOVA on pseudo-replicated cells",
+   "evidence": "Every 'mixed ANOVA' (key analysis, pooled, Written-vs-Location) is glm(mean_correct ~ condition*block) + emmeans::joint_tests() on the 684 participant-by-block means with no participant term (final_analyses_revisions.R l.228-233; same code in the registered qmd). Error df = 684-36 = 648 instead of 72/576. I reproduced the same F with a plain aov on the cells. A proper RM-ANOVA (afex::aov_ez, participant error term; lmer agrees) gives Condition F(3,72)=1.19, p=.318, pes=.047 [0,.144]; Block F(8,576)=17.67; Condition x Block F(24,576)=0.567, p=.953 (GG p=.899). ICC of block means = .58; design effect 5.7; simulated type-I error of the author's Condition test under H0 = 72% (2000 sims); participant-level permutation p = .315.",
+   "impact": "The reported 'partial replication' (significant main effect of Condition, F(3,648)=6.774) and the statements that the two label conditions 'were significantly different' (t(648)=4.247) and that Auditory outperformed other groups rest on an invalid error term; the original's own df (3,71) differ visibly from F(3,648). The non-replication of the interaction is, if anything, clearer, but the main-effect result and Evaluation paragraph 1 are not supported. Cohen's d use the cell-level residual SD (0.185, includes between-participant variance) and its CIs (width .42) reflect 684 pseudo-independent cells; participant-level d for Auditory-Written is 0.58 [-0.08, 1.23].",
+   "fix": "Use a mixed model/RM-ANOVA with participant error term (or analyse participant means); recompute contrasts with df=72 and d on participant-level SD; rewrite the Results/Evaluation accordingly. Prereg text says 'mixed ANOVA' but prereg code implements glm: report this as a deviation of implementation from stated method."
+  },
+  {
+   "id": "ADV-002",
+   "severity": "P2",
+   "title": "Age moderation, median split and younger-only results inherit the pseudo-replication",
+   "evidence": "Participant-level: Condition x Age F(3,66)=1.60, p=.198 (manuscript F(3,594)=8.973); younger-only (n=40) RM-ANOVA Condition F(3,36)=2.01, p=.129, Aud-No Label Tukey p=.384, Aud-Written p=.088 (manuscript t(324)=3.98, 6.016). Younger/older Auditory means .786 (n=8) vs .683 (n=11).",
+   "impact": "Section 3.3 and the Limitations hypothesis (hearing loss in older adults) are not supported by participant-level data; cells are n=6-12.",
+   "fix": "Redo age analyses at participant level; label as exploratory with wide CIs or drop."
+  },
+  {
+   "id": "ADV-003",
+   "severity": "P2",
+   "title": "Shipped all_participants.csv / per-participant file for participant 58 is stale vs the author's own script",
+   "evidence": "Raw age = 7 (participant 58, No Label). The script's clean_data sets age 7 -> NA and regenerates participant 58's processed file with age NA, but the shipped all_participants.csv and the shipped per-participant processed file keep age 7 (144 cells differ; all other 175,104 cells identical after normalising line endings). From the shipped CSV: age range 7-78, mean 43.2, 75 participants with age, age-model df2 = 603 and 41 'younger' participants, vs manuscript df 594 and 40.",
+   "impact": "The manuscript names all_participants.csv as the dataset (3.5), yet its age statistics (22-78, df 594, n=40) are reproducible only after the script's recoding, not from the shipped file. A reader using the file gets different age results. Also the age 7 on an 18+ platform and one blank age are not mentioned in the Methods.",
+   "fix": "Re-export all_participants.csv from the final script, state the age-7 recode and the blank age in Methods."
+  },
+  {
+   "id": "ADV-004",
+   "severity": "P2",
+   "title": "Wrong values in prose",
+   "evidence": "(i) 'Auditory vs No Label contrast ... t(594) = 0.040': the actual t is 1.884 (Tukey p=.236); 0.040 equals the difference of marginal means (0.0404). (ii) Younger group 'n = 38' in 3.3 text vs n=40 (Fig. 5 caption, df 324, my count). (iii) 'partial Cohen's f of 0.87' should be 0.274 (0.87 would mean pes=.43).",
+   "impact": "Test statistics/sample sizes quoted incorrectly; (iii) is in the sample-size justification.",
+   "fix": "Correct the three values."
+  },
+  {
+   "id": "ADV-005",
+   "severity": "P3",
+   "title": "Hygiene typos and demographics",
+   "evidence": "Males 38 vs 39 (raw value 'M' is not covered by the case_when recode in clean_data -> NA; 2 blanks remain: 74 reported, not 73). Pooled pes in text 0.0022 vs 0.00246 (Table .002). Table 6 labels the pooled F as 't(8, 666)'. N column lists total N (75/76) for sub-analyses whose df imply 36-57. Original main-effect pes 0.08 in Table 3 vs F-implied 0.1185 while its CI [0.00,0.25] is computed from F.",
+   "impact": "No inferential impact.",
+   "fix": "Fix recode (add 'M'), typos and N column."
+  },
+  {
+   "id": "ADV-006",
+   "severity": "P2",
+   "title": "'No deviations from the preregistration' and registration timing",
+   "evidence": "(a) Prereg code uses adjust='tukey' for the two planned contrasts, final script 'sidak'; emmeans silently converts Tukey to Sidak for 2 custom contrasts (log shows the note), so numbers are identical - the claim is numerically defensible but the documentation differs. (b) Prereg says analysis is a 'mixed ANOVA'; implemented code is not (ADV-001). (c) Prereg: verification count '9 rather than 10'; manuscript: original had 14. (d) OSF rktc6 date_registered 2025-12-02T02:02:22Z (=2025-12-01 18:02 PST), registered_meta 'No, data collection has not begun'. First logged session 2025-12-01 18h17.33 and last 2025-12-02 12h42 in participant-local clocks with no timezone; if clocks are Pacific the first session is 15 min after registration, if Eastern it predates it by ~2.75 h. Not decidable from data. Pilot B (7 sessions, 2025-11-21) is in the registration but not mentioned in the manuscript; the described 21-person pilot is not shipped.",
+   "impact": "Preregistration faithfulness cannot be fully confirmed; the 15-minute margin is thin.",
+   "fix": "Report Prolific launch timestamp; list the deviations (a)-(c); disclose Pilot B."
+  },
+  {
+   "id": "ADV-007",
+   "severity": "P3",
+   "title": "CIs unadjusted while p-values/script are multiplicity-adjusted",
+   "evidence": "Table 6 CIs equal unadjusted Wald CIs (e.g. Aud-No [-0.29,0.69]; Tukey-adjusted: [-0.44,0.85]); age-split Written contrast d CI [-0.73,-0.12] excludes 0 but its Tukey (8-mean family) p=.117.",
+   "impact": "Inference inconsistent between CI and p.",
+   "fix": "State adjustment or use adjusted CIs."
+  },
+  {
+   "id": "ADV-008",
+   "severity": "P3",
+   "title": "Wrong df2 in effect size for block-numeric ANOVA",
+   "evidence": "final_analyses_revisions.R l.418 uses acc.av$df2 (648, factor model) instead of acc.av_exp$df2 (676). Interaction pes 1.17e-3 as printed in manuscript arises only from this; correct 1.13e-3 (other terms unchanged at printed precision).",
+   "impact": "Model-spec error, negligible effect.",
+   "fix": "Use acc.av_exp$df2."
+  },
+  {
+   "id": "ADV-009",
+   "severity": "P3",
+   "title": "GLMM z-values differ slightly; CI method",
+   "evidence": "Live run and my re-fit (3 optimizers, lme4 2.0.6, R 4.6.1) give block z=11.797 and intercept z=3.054 vs 11.769/3.052 in Table 5 (estimates/SE identical at printed precision). Profile-likelihood CIs (fixed effects) recomputed in 08_glmm_profile_ci_claude.R (9.7 min, snow-parallel); all five match the printed Table 5 CIs at 2 decimals:2.5 %     97.5 %\n(Intercept)             0.21364830 1.00013466\nconditionLabel_Written -0.92735721 0.06609515\nconditionLocation      -0.83916882 0.15479538\nconditionNo_Label      -0.69861177 0.29659970\nblock                   0.08349718 0.11691046\nelapsed min: 9.7 \nManuscript Table 5 CIs: Intercept [0.21,1.00]; No Label [-0.70,0.30]; Location [-0.84,0.15]; Written [-0.93,0.07]; Block [0.08,0.12]\n==== END 08_glmm_profile_ci_claude (status: OK) ====",
+   "impact": "Version drift or transcription; not decision-relevant.",
+   "fix": "Record sessionInfo/renv."
+  },
+  {
+   "id": "ADV-010",
+   "severity": "P3",
+   "title": "Script/package hygiene and version provenance",
+   "evidence": "README names final_analyses.R as the script to run, but manuscript CIs (two-sided 95%) come only from final_analyses_revisions.R; final_analyses.R yields one-sided CIs [x, 1.00] (confirmed in my live run). Both scripts load codebookr (unused, not installed here: script fails on a clean machine) and overwrite processed data in place; commented read.csv paths ('../data/...') are stale; eff_size edf=648/594/324 hard-coded; no sessionInfo/renv (manuscript R 4.5.2, here 4.6.1). Local package = OSF current (175/175 md5 identical; final_analyses.R v4 2026-05-03, revisions v2 2026-10-02, README v3). Headline tables from final_analyses.R and revisions are identical.",
+   "impact": "Low impact; reproducibility friction.",
+   "fix": "Fix README, drop unused library, pin versions."
+  },
+  {
+   "id": "ADV-011",
+   "severity": "P3",
+   "title": "Counterbalancing and assignment",
+   "evidence": "Realised counterbalance groups A/B/C/D: Auditory 8/4/5/2, Written 5/4/5/5, Location 5/4/6/4, No Label 9/10/0/0 (simulated chi2 p=.039). Label-category pairing (F7 = leebish vs grecious) 12 vs 7 in Auditory. Accuracy does not differ by group (F(3,72)=1.62, p=.19). Conditions are four separate Pavlovia studies, so 'randomly assigned' is not verifiable; 8 No Label sessions started within 2 minutes (21:19-21:21 local).",
+   "impact": "Imbalance is modest; randomisation claim unverified.",
+   "fix": "Describe actual assignment procedure."
+  },
+  {
+   "id": "ADV-012",
+   "severity": "P3",
+   "title": "Original-study values and power",
+   "evidence": "Recomputed from F: original interaction F(24,568)=1.66 gives p=.026 (Table 3 'p<.01'), pooled F(8,584)=2.99 p=.0027 ('p<.001'), r(50)=.34 p=.0137 ('p=.02'). I did not have the original PDF; either it or the transcription is inconsistent. G*Power N 24/28/32 reproduce only after rounding up to multiples of 4 (exact 21/25/29, rho .5 assumed); the design is powered .44 for a between-subject Condition effect at f=.264.",
+   "impact": "Context only.",
+   "fix": "Check against original; state rho."
+  },
+  {
+   "id": "ADV-013",
+   "severity": "P3",
+   "title": "Timing description not reconcilable with log",
+   "evidence": "Logged routines: feedback 1.20 s, cue 1.80 s (2.00 s Location), ITI 1.00 s; cue routine starts when feedback routine ends, i.e. ~1.2 s, not 300 ms, after feedback onset; frame rates 30-152 Hz (one 30 Hz, several >140 Hz sessions); two sessions lack end screen. ",
+   "impact": "Cannot verify 500/200/300 ms claims.",
+   "fix": "Clarify what 'feedback' routine contains."
+  }
+ ],
+ "claims_not_exact": [
+  {
+   "id": "C6",
+   "quantity": "Males",
+   "manuscript": "38",
+   "mine": "39 (raw 'M' lost by case_when recode)",
+   "verdict": "⚠"
+  },
+  {
+   "id": "C12",
+   "quantity": "Condition x Block F(24,648)",
+   "manuscript": "0.235, p=1.00, pes .009, CI [0.00,0.00]",
+   "mine": "0.235, p=1.0000, pes .00863, CI [0,0]",
+   "verdict": "✅ reproduces / ⚠ invalid model"
+  },
+  {
+   "id": "C13",
+   "quantity": "Main effect Condition F(3,648)",
+   "manuscript": "6.774, p<.001 (.0002), pes .03 [.01,.06]",
+   "mine": "6.774, p=.000168, pes .0303 [.01,.06]",
+   "verdict": "✅ reproduces / ⚠ invalid model"
+  },
+  {
+   "id": "C14",
+   "quantity": "Main effect Block F(8,648)",
+   "manuscript": "7.341, p<.0001, pes .08 [.04,.12]",
+   "mine": "7.341, pes .0831 [.04,.12]",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C15",
+   "quantity": "Planned: Auditory vs Written",
+   "manuscript": "t(648)=4.247, p<.0001, d=0.459 [0.25,0.67]",
+   "mine": "4.247, p<.0001, d=0.4593 [0.245,0.673]",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C17",
+   "quantity": "Pooled Condition x Block",
+   "manuscript": "F(8,666)=0.205, p=.990, pes 0.0022 (text), .002 (Table)",
+   "mine": "0.205, p=.9900, pes .002456",
+   "verdict": "≈ (pes text value off by 0.00026)"
+  },
+  {
+   "id": "C21",
+   "quantity": "Pairwise Aud-Loc / Aud-No / No-Written / No-Loc",
+   "manuscript": "t=3.408 d=.369[.16,.58]; 2.315 d=.250[.04,.46]; 1.932 d=.209[.00,.42]; 1.094 d=.118[-.09,.33]",
+   "mine": "identical (Tukey p: .0039/.0957/.2156/.6936)",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C22",
+   "quantity": "GLMM Table 5 Intercept/No/Loc/Written",
+   "manuscript": "0.606 (SE .199, z 3.052); -0.202 (.251,-0.804); -0.342 (.250,-1.366); -0.430 (.250,-1.720)",
+   "mine": "0.6064 (.1985, 3.054); -0.2016 (.2508,-0.804); -0.3421 (.2504,-1.366); -0.4304 (.2502,-1.720)",
+   "verdict": "≈"
+  },
+  {
+   "id": "C23",
+   "quantity": "GLMM Block",
+   "manuscript": "0.100, SE .009, z=11.769, CI [.08,.12]",
+   "mine": "0.10018, SE .00849, z=11.797 (3 optimizers identical), Wald CI [.0835,.1168]",
+   "verdict": "≈"
+  },
+  {
+   "id": "C25",
+   "quantity": "Table 6 emmeans contrasts (log-odds)",
+   "manuscript": "0.202,0.342,0.430,0.140,0.229,0.088 and CIs",
+   "mine": "identical point estimates and z; CIs equal the UNADJUSTED Wald CIs",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C27",
+   "quantity": "Block numeric: Condition / Block",
+   "manuscript": "F(3,676)=6.914 pes .03; F(1,676)=50.345 pes .07",
+   "mine": "identical",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C29",
+   "quantity": "Age model Cond x Age",
+   "manuscript": "F(3,594)=8.973, pes .04 [.01,.08]",
+   "mine": "8.973, pes .0434",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C30",
+   "quantity": "Aud vs No Label (age model)",
+   "manuscript": "t(594)=0.040, d=0.218 [0.01,0.45]",
+   "mine": "t=1.884 (Tukey p=.236); d=0.218 [-.446,.010] for No-Aud (mirror of printed CI); mean diff=0.0404",
+   "verdict": "⚠ typo"
+  },
+  {
+   "id": "C33",
+   "quantity": "Younger vs older, Written",
+   "manuscript": "t(594)=-2.726, d=-0.422 [-0.73,-0.12]",
+   "mine": "2.726 (older-younger), d=0.422 [0.117,0.727]; Tukey p=.117",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C34",
+   "quantity": "Younger-only n",
+   "manuscript": "n = 38 (text); n = 40 (Fig. 5 caption)",
+   "mine": "40 participants (8/11/9/12); df 324 = 360-36",
+   "verdict": "⚠"
+  },
+  {
+   "id": "C35",
+   "quantity": "Younger-only contrasts",
+   "manuscript": "t(324)=3.98 d=.606[.30,.91]; 6.016 d=.932[.62,1.24]; 3.901 d=.632[.31,.95]; F(24,324)=0.210 pes .02",
+   "mine": "identical",
+   "verdict": "✅ / ⚠"
+  },
+  {
+   "id": "C41",
+   "quantity": "Partial f from pes .07",
+   "manuscript": "0.87",
+   "mine": "0.2744 (0.87 would imply pes .43)",
+   "verdict": "⚠ typo"
+  },
+  {
+   "id": "C42",
+   "quantity": "Non-partial eta2 .066 -> f",
+   "manuscript": "0.264",
+   "mine": "0.2658",
+   "verdict": "≈"
+  },
+  {
+   "id": "C43",
+   "quantity": "G*Power N for 80/90/95%",
+   "manuscript": "24/28/32",
+   "mine": "analytic (rho=.5, eps=1, m=9, f=.264): 21/25/29; 24/28/32 only after rounding up to multiples of 4",
+   "verdict": "≈"
+  },
+  {
+   "id": "C45",
+   "quantity": "Original p-values / pes as quoted",
+   "manuscript": "F(24,568)=1.66 'p<.01'; F(8,584)=2.99 'p<.001'; r(50)=.34 'p=.02'; main-effect pes .08",
+   "mine": "from F: p=.026; p=.0027; p=.0137; pes .1185",
+   "verdict": "⚠ / ➖"
+  },
+  {
+   "id": "C46",
+   "quantity": "N column",
+   "manuscript": "75/76 on all rows",
+   "mine": "analysis N: 36,39 / 38,38 / 35 / 57 / 52-53 (from df)",
+   "verdict": "⚠"
+  }
+ ]
+}

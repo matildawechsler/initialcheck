@@ -1,0 +1,333 @@
+{
+ "references": [
+  {
+   "n": 1,
+   "as_written": "Agrawal, Platz, & Niparko (2008), Arch Intern Med 168(14), 1522-1530",
+   "doi": "10.1001/archinte.168.14.1522",
+   "match": "resolves; Crossref lists only first author; PubMed confirms Agrawal Y, Platz EA, Niparko JK, 168(14):1522-30",
+   "verdict": "minor formatting",
+   "corrected_apa7": "Agrawal, Y., Platz, E. A., & Niparko, J. K. (2008). Prevalence of hearing loss and differences by demographic characteristics among US adults: Data from the National Health and Nutrition Examination Survey, 1999-2004. Archives of Internal Medicine, 168(14), 1522-1530. https://doi.org/10.1001/archinte.168.14.1522",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/18663164/ ; https://api.crossref.org/works/10.1001/archinte.168.14.1522",
+   "claim_check": "Claim (hearing loss more prevalent in older adults) supported by abstract (prevalence rises with age)."
+  },
+  {
+   "n": 2,
+   "as_written": "Althaus & Mareschal (2014), PLoS ONE 9(7), e99670",
+   "doi": "10.1371/journal.pone.0099670",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (gaze to commonalities)."
+  },
+  {
+   "n": 3,
+   "as_written": "Barnhart, Rivera, & Robinson (2018), Frontiers in Psychology, 358(9)",
+   "doi": "10.3389/fpsyg.2018.00358",
+   "match": "DOI ok; volume/article number swapped (vol 9, article 358)",
+   "verdict": "wrong metadata (volume/article number)",
+   "corrected_apa7": "Barnhart, W. R., Rivera, S., & Robinson, C. W. (2018). Effects of linguistic labels on visual attention in children and young adults. Frontiers in Psychology, 9, Article 358. https://doi.org/10.3389/fpsyg.2018.00358",
+   "source": "https://api.crossref.org/works/10.3389/fpsyg.2018.00358",
+   "claim_check": "Claim OK (labels increase looking at diagnostic features in children and adults). Third author's middle initial W. missing."
+  },
+  {
+   "n": 4,
+   "as_written": "Boutonnet et al. (2013), JoCN 25(10), 1702-1710",
+   "doi": "10.1162/jocn_a_00415",
+   "match": "exact match (4 authors)",
+   "verdict": "OK",
+   "corrected_apa7": "as written (use en dash in pages)",
+   "source": "Crossref",
+   "claim_check": "Claim OK (ERPs, English cup/mug vs Spanish taza)."
+  },
+  {
+   "n": 5,
+   "as_written": "Boyce, Mathur, & Frank (2023), RSOS 10(11), 231240",
+   "doi": "10.1098/rsos.231240",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref; PMC10645069",
+   "claim_check": "Claim OK: full text reports lower replicability when original in-person and replication online."
+  },
+  {
+   "n": 6,
+   "as_written": "Brandt et al. (2014), JESP 50, 217-224",
+   "doi": "10.1016/j.jesp.2013.10.005",
+   "match": "DOI/title/vol/pages match; Crossref lists 10 authors; reference abbreviates with '...'",
+   "verdict": "minor formatting (APA7: list all authors up to 20; van 't Veer)",
+   "corrected_apa7": "Brandt, M. J., IJzerman, H., Dijksterhuis, A., Farach, F. J., Geller, J., Giner-Sorolla, R., Grange, J. A., Perugini, M., Spies, J. R., & van 't Veer, A. (2014). The replication recipe: What makes for a convincing replication? Journal of Experimental Social Psychology, 50, 217-224. https://doi.org/10.1016/j.jesp.2013.10.005",
+   "source": "Crossref",
+   "claim_check": "Cited only in Table 2 caption (Brandt et al., 2014) - OK."
+  },
+  {
+   "n": 7,
+   "as_written": "Brojde, Porter, & Colunga (2011), Psychon Bull Rev 18(4), 798-804",
+   "doi": "10.3758/s13423-011-0103-z",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim consistent with title/known finding (labels slow learning when contrast not shape-based); abstract not retrievable."
+  },
+  {
+   "n": 8,
+   "as_written": "Cuskley & Sulik (2024), PPS 19(6), 891-899",
+   "doi": "10.1177/17456916241242734",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref; PMC11539472",
+   "claim_check": "Claim OK: paper discusses attention checks (IMCs) as data-quality design element."
+  },
+  {
+   "n": 9,
+   "as_written": "Evans (2024), JOPD Data Paper Template",
+   "doi": "10.31234/osf.io/9ms7h",
+   "match": "resolves to OSF Preprints 9ms7h (Thomas Rhys Evans, 2024-04-29)",
+   "verdict": "minor formatting (add platform)",
+   "corrected_apa7": "Evans, T. R. (2024). Journal of Open Psychology Data - Data paper template [Preprint]. OSF Preprints. https://doi.org/10.31234/osf.io/9ms7h",
+   "source": "Crossref; https://api.osf.io/v2/preprints/9ms7h/",
+   "claim_check": "NOT CITED in the text (uncited reference)."
+  },
+  {
+   "n": 10,
+   "as_written": "Faul, Erdfelder, Buchner, & Lang (2009), BRM 41, 1149-1160 (no DOI)",
+   "doi": "none given; exists 10.3758/BRM.41.4.1149",
+   "match": "exact match for authors/title/year/pages; issue and DOI missing",
+   "verdict": "minor formatting (add issue and DOI)",
+   "corrected_apa7": "Faul, F., Erdfelder, E., Buchner, A., & Lang, A.-G. (2009). Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses. Behavior Research Methods, 41(4), 1149-1160. https://doi.org/10.3758/BRM.41.4.1149",
+   "source": "https://api.crossref.org/works/10.3758/BRM.41.4.1149",
+   "claim_check": "Acceptable citation for G*Power 3.1."
+  },
+  {
+   "n": 11,
+   "as_written": "Fotiadis & Protopapas (2014), Mem Cognit 42(1), 112-125",
+   "doi": "10.3758/s13421-013-0350-5",
+   "match": "exact match (online 2013, issue 2014)",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (probabilistic category learning)."
+  },
+  {
+   "n": 12,
+   "as_written": "Fotiadis & Protopapas (2023), QJEP 76(8), 1773-1789",
+   "doi": "10.1177/17470218221126659",
+   "match": "exact match (online 2022, issue 76(8) 2023)",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref; OpenAlex abstract",
+   "claim_check": "Claim OK (within-subject, hard-to-name categories)."
+  },
+  {
+   "n": 13,
+   "as_written": "Gauthier, James, Curby, & Tarr (2003), Cogn Neuropsychol 20, 507-523",
+   "doi": "10.1080/02643290244000275",
+   "match": "match; issue 3-6 missing",
+   "verdict": "minor formatting; UNCITED in text",
+   "corrected_apa7": "Gauthier, I., James, T. W., Curby, K. M., & Tarr, M. J. (2003). The influence of conceptual knowledge on visual discrimination. Cognitive Neuropsychology, 20(3-6), 507-523. https://doi.org/10.1080/02643290244000275",
+   "source": "Crossref",
+   "claim_check": "NOT CITED in the text (uncited reference)."
+  },
+  {
+   "n": 14,
+   "as_written": "Hoemann, Gendron, & Barrett (2022), Affective Science 3(1), 69-80",
+   "doi": "10.1007/s42761-021-00084-4",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (5 conceptual replications of Lupyan 2007 with emotion categories)."
+  },
+  {
+   "n": 15,
+   "as_written": "Lupyan, Rakison, & McClelland (2007), Psych Sci 18(12), 1077-1083",
+   "doi": "10.1111/j.1467-9280.2007.02028.x",
+   "match": "exact match; also matches Table 1",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Original study."
+  },
+  {
+   "n": 16,
+   "as_written": "Lupyan (2012), Frontiers in Cognition, 3, 54",
+   "doi": "10.3389/fpsyg.2012.00054",
+   "match": "DOI ok; journal is Frontiers in Psychology (no 'Frontiers in Cognition'); article number 54",
+   "verdict": "wrong metadata (journal)",
+   "corrected_apa7": "Lupyan, G. (2012). Linguistically modulated perception and cognition: The label-feedback hypothesis. Frontiers in Psychology, 3, Article 54. https://doi.org/10.3389/fpsyg.2012.00054",
+   "source": "Crossref",
+   "claim_check": "Claim OK (label-feedback hypothesis)."
+  },
+  {
+   "n": 17,
+   "as_written": "Lupyan & Casasanto (2015), Lang Cogn 7(2), 167-193",
+   "doi": "10.1017/langcog.2014.21",
+   "match": "exact match (online 2014, issue 2015)",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref; OpenAlex",
+   "claim_check": "Claim OK (nonsense labels facilitate alien categorization as much as words). 'successfully replicated the main effect of labels' is a loose characterization (new stimuli/extension); authors may soften."
+  },
+  {
+   "n": 18,
+   "as_written": "Mertens, Colunga, & Kim (2025), Proc CogSci 47(0), escholarship.org/uc/item/5m4272cf",
+   "doi": "no DOI in ref (OpenAlex lists 10.48448/qz5w-7560)",
+   "match": "exists: eScholarship 5m4272cf (CogSci 2025); title and authors Mertens, Colunga, Kim match; eScholarship page returned 403 to fetch, details from OpenAlex; initials of Kim and page range not verified",
+   "verdict": "OK (minor: initials/pages unverified)",
+   "corrected_apa7": "as written (optionally add DOI)",
+   "source": "https://api.openalex.org/works/W7154584437 ; https://escholarship.org/uc/item/5m4272cf",
+   "claim_check": "Claim OK (abstract: behavioral results replicate label advantage)."
+  },
+  {
+   "n": 19,
+   "as_written": "Mervis (1987), Child-basic object categories and early lexical development (no source)",
+   "doi": "none (book chapter)",
+   "match": "chapter exists (OpenAlex W1685985598; chapter in Neisser (Ed.), Concepts and conceptual development, Cambridge UP, 1987); reference incomplete; page range not verified by 2 sources",
+   "verdict": "wrong/incomplete metadata (container missing); pages unverified",
+   "corrected_apa7": "Mervis, C. B. (1987). Child-basic object categories and early lexical development. In U. Neisser (Ed.), Concepts and conceptual development: Ecological and intellectual factors in categorization (pp. [verify]). Cambridge University Press.",
+   "source": "https://api.openalex.org/works/W1685985598 ; https://api.openalex.org/works/W1500839707",
+   "claim_check": "Claim plausible."
+  },
+  {
+   "n": 20,
+   "as_written": "Mervis & Crisafi (1982), Child Dev 53(1), 258-266",
+   "doi": "10.2307/1129660",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (subordinate categories acquired last)."
+  },
+  {
+   "n": 21,
+   "as_written": "Mervis, Johnson, & Mervis (1994), Cogn Dev 9(2), 211-234",
+   "doi": "10.1016/0885-2014(94)90004-3",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK."
+  },
+  {
+   "n": 22,
+   "as_written": "Miller et al. (2018), Cognition 171, 172-179",
+   "doi": "10.1016/j.cognition.2017.10.010",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (tactile)."
+  },
+  {
+   "n": 23,
+   "as_written": "Murphy (2010), What are categories and concepts? In The Making of Human Concepts ... (p. 0)",
+   "doi": "10.1093/acprof:oso/9780199549221.003.02",
+   "match": "DOI ok; page range wrong ('p. 0'); correct pp. 11-28",
+   "verdict": "wrong metadata (pages)",
+   "corrected_apa7": "Murphy, G. L. (2010). What are categories and concepts? In D. Mareschal, P. C. Quinn, & S. E. G. Lea (Eds.), The making of human concepts (pp. 11-28). Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199549221.003.02",
+   "source": "Crossref",
+   "claim_check": "Claim OK."
+  },
+  {
+   "n": 24,
+   "as_written": "Posit team (2025), RStudio",
+   "doi": "none",
+   "match": "software, vendor page (posit.co redirects 301)",
+   "verdict": "minor formatting",
+   "corrected_apa7": "Posit Team. (2025). RStudio: Integrated development environment for R [Computer software]. Posit Software, PBC. http://www.posit.co/",
+   "source": "https://posit.co",
+   "claim_check": "In-text 'Posit Team' vs list 'Posit team'; version not given."
+  },
+  {
+   "n": 25,
+   "as_written": "Rosch et al. (1976), Cogn Psychol 8(3), 382-439",
+   "doi": "10.1016/0010-0285(76)90013-X",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK."
+  },
+  {
+   "n": 26,
+   "as_written": "R Core Team (2025), R: A language and environment ...",
+   "doi": "none",
+   "match": "software; R 4.5.2 exists on CRAN",
+   "verdict": "minor formatting (underscores are markdown artifacts; add trailing slash)",
+   "corrected_apa7": "R Core Team. (2025). R: A language and environment for statistical computing. R Foundation for Statistical Computing. https://www.R-project.org/",
+   "source": "https://cran.r-project.org/src/base/R-4/",
+   "claim_check": "OK."
+  },
+  {
+   "n": 27,
+   "as_written": "Roeseler, Hein, & Oppong Boakye (2025), StaRT Reports, 10.17605/OSF.IO/BRXTD",
+   "doi": "10.17605/OSF.IO/BRXTD (resolves to https://osf.io/brxtd/)",
+   "match": "DOI resolves to OSF project 'Standardized Reproduction and Replication Templates (StaRT)' (created 2023-04, DataCite year 2022); contributors Roeseler, Hein, Oppong Boakye; title 'StaRT Reports' and year 2025 do not match",
+   "verdict": "wrong metadata (title/year); UNCITED in text",
+   "corrected_apa7": "Roeseler, L., Hein, M., & Oppong Boakye, P. (2022). Standardized Reproduction and Replication Templates (StaRT) [Project]. OSF. https://doi.org/10.17605/OSF.IO/BRXTD",
+   "source": "https://api.datacite.org/dois/10.17605/osf.io/brxtd ; https://api.osf.io/v2/nodes/brxtd/",
+   "claim_check": "NOT CITED in the text."
+  },
+  {
+   "n": 28,
+   "as_written": "Tanaka, Curran, & Sheinberg (2005), Psych Sci 16(2), 145-151",
+   "doi": "10.1111/j.0956-7976.2005.00795.x",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (subordinate-level training/expertise)."
+  },
+  {
+   "n": 29,
+   "as_written": "Tolins & Colunga (2013), Proc CogSci 35 (no pages/URL); editor 'Wachsmuch'",
+   "doi": "none",
+   "match": "exists (OpenAlex W175048022, eScholarship 1pz3k3n9, CogSci vol 35); OpenAlex lists only Tolins as author; Colunga as co-author consistent with their 2015 Lang Cogn paper presented at CogSci 2013; pages unverified; editor typo",
+   "verdict": "wrong metadata (editor name typo 'Wachsmuch'); pages/URL missing",
+   "corrected_apa7": "Tolins, J., & Colunga, E. (2013). Exploring the role of verbal category labels in flexible cognition. In M. Knauff, M. Pauen, N. Sebanz, & I. Wachsmuth (Eds.), Proceedings of the 35th Annual Conference of the Cognitive Science Society (pp. [verify]). Cognitive Science Society. https://escholarship.org/uc/item/1pz3k3n9",
+   "source": "https://api.openalex.org/works/W175048022",
+   "claim_check": "Claim OK (labels, alien categorization, flexibility)."
+  },
+  {
+   "n": 30,
+   "as_written": "Vanek, Soskuthy, & Majid (2021), Cognition 206, 104485",
+   "doi": "10.1016/j.cognition.2020.104485",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim OK (olfactory)."
+  },
+  {
+   "n": 31,
+   "as_written": "Waxman (1990), Cogn Dev 5(2), 123-150",
+   "doi": "10.1016/0885-2014(90)90023-M",
+   "match": "exact match",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "check claim: ages '3-4 year-old' and 'novel nouns made subordinate categorization more difficult' could not be verified (abstract unavailable); plausible given title."
+  },
+  {
+   "n": 32,
+   "as_written": "Waxman, Shipley, & Shepperson (1991), Child Dev 62(1), 127-138",
+   "doi": "10.1111/j.1467-8624.1991.tb01519.x",
+   "match": "exact match (Wiley DOI alias of 10.2307/1130709)",
+   "verdict": "OK",
+   "corrected_apa7": "as written",
+   "source": "Crossref",
+   "claim_check": "Claim plausible."
+  }
+ ],
+ "osf_zenodo": {
+  "10.17605/OSF.IO/XJFPU": "resolves to OSF project 'Lupyan et al. (2007) Replication' (Caroline Kaicher, 2025) - OK",
+  "osf.io/rktc6": "OSF registration 'Lupyan et al. (2007) Replication', registered 2025-12-02, public, OSF-Standard Pre-Data Collection Registration - OK (confirm registration precedes data collection 12/2025)",
+  "10.5281/zenodo.21807707": "resolves to Zenodo 'R2 Reproducibility Certificate (AI) for: Reproduction and Replication of an Adversarial Stylometry Experiment' (Roeseler 2026) - WRONG MANUSCRIPT",
+  "10.5281/zenodo.21807854": "resolves to Zenodo 'R2 Review Report for: Reproduction and Replication of an Adversarial Stylometry Experiment' (Le Foll, Mueller, Brennan, Padua, Roeseler 2026) - WRONG MANUSCRIPT",
+  "header/footer": "Doc header/footer title 'Reproduction and Replication of an Adversarial Stylometry Experiment', DOI 10.17879/replicationresearch-2026-9615 - appears to belong to another paper; check",
+  "view_only link": "Sections 3.6/3.7 give an OSF view_only link - replace with public link"
+ },
+ "intext": "Reference lists in Google Doc and manuscript_text.txt are identical (32 entries). All in-text citations have a list entry. Reference-list entries NOT cited in text: Evans 2024, Gauthier et al. 2003, Roeseler et al. 2025 (StaRT). Minor: 'Brojde et al., (2011)' stray comma; 'Posit Team' vs 'Posit team'; 'Lupyan, Rakison, & McClelland (2007)' in text vs APA7 'Lupyan et al. (2007)'; Lupyan 2012 (single author) should precede Lupyan et al. 2007 alphabetically; R Core Team is listed after Rosch (should precede)."
+}

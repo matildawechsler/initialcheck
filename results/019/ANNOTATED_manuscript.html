@@ -1,0 +1,2261 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotated manuscript - No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)</title>
+<style>
+:root {
+  --bg:#ffffff; --panel:#f6f6f8; --panel2:#eaeaf0; --line:#dcdce4;
+  --text:#1a1a22; --muted:#6b6b7b; --accent:#009dd0; --link:#1a56db;
+  --green:#2e7d32; --yellow:#c9a227; --red:#c0392b; --orange:#e67e22;
+  --blue:#2980b9; --grey:#7f8c8d;
+}
+[data-theme="dark"] {
+  --bg:#1e1e2e; --panel:#27273a; --panel2:#31314a; --line:#3b3b58;
+  --text:#e6e6ee; --muted:#9a9ab5; --accent:#009dd0; --link:#7aa2f7;
+  --green:#2e7d32; --yellow:#c9a227; --red:#c0392b; --orange:#e67e22;
+  --blue:#2980b9; --grey:#7f8c8d;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Segoe UI',system-ui,sans-serif; margin:0; padding:0;
+       background:var(--bg); color:var(--text); line-height:1.5; }
+header { background:var(--panel); padding:18px 32px; border-bottom:1px solid var(--line);
+         display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.header-left { display:flex; align-items:center; gap:16px; }
+.header-left .logo { height:48px; width:auto; }
+header h1 { margin:0 0 4px; font-size:1.2rem; }
+header .sub { color:var(--muted); margin:0; font-size:.85rem; }
+.theme-toggle { background:var(--panel2); color:var(--text); border:1px solid var(--line);
+                width:38px; height:38px; padding:0; border-radius:8px; cursor:pointer; }
+.banner { background:var(--panel); border-left:4px solid var(--accent); margin:16px 32px;
+          padding:12px 16px; border-radius:6px; font-size:.9rem; }
+.layout { display:flex; gap:24px; align-items:flex-start; max-width:1500px;
+          margin:0 auto; padding:0 32px; }
+.content { flex:1 1 auto; min-width:0; max-width:820px; }
+.sidebar { flex:0 0 360px; position:sticky; top:16px; max-height:calc(100vh - 32px);
+           overflow-y:auto; padding-right:4px; }
+@media (max-width: 1100px) {
+  .layout { flex-direction:column; }
+  .sidebar { position:static; max-height:none; width:100%; overflow:visible; }
+}
+
+/* --- manuscript --- */
+.manuscript { font-family:Georgia,'Times New Roman',serif; font-size:1.05rem; }
+.manuscript p { margin:.85rem 0; text-align:justify; }
+.manuscript h3.sec { font-family:'Segoe UI',system-ui,sans-serif; font-size:1.05rem;
+       margin:1.6rem 0 .6rem; padding:.4rem .6rem; background:var(--panel);
+       border-left:4px solid var(--accent); border-radius:4px; }
+.manuscript .cite { color:var(--muted); font-size:.9em; }
+.manuscript .figure { margin:1.2rem 0; padding:.8rem; background:var(--panel);
+       border:1px solid var(--line); border-radius:6px; }
+.manuscript .figure .cap { font-family:'Segoe UI',system-ui,sans-serif;
+       font-size:.8rem; color:var(--muted); margin-bottom:.5rem; }
+.manuscript .figure table { width:100%; border-collapse:collapse; font-size:.85rem;
+       font-family:'Segoe UI',system-ui,sans-serif; }
+.manuscript .figure table td, .manuscript .figure table th { border:1px solid var(--line);
+       padding:3px 6px; vertical-align:top; }
+.manuscript .figdesc { font-size:.85rem; color:var(--muted); font-family:'Segoe UI',system-ui,sans-serif; }
+.manuscript .figimg { color:var(--muted); font-style:italic; padding:1rem 0; }
+.manuscript .note { font-size:.85rem; color:var(--muted); border-top:1px solid var(--line);
+       padding:.5rem 0; font-family:'Segoe UI',system-ui,sans-serif; }
+details.refs { margin-top:2rem; }
+details.refs summary { cursor:pointer; font-weight:600; color:var(--accent); }
+details.refs p { font-size:.9rem; }
+
+/* --- highlights --- */
+mark { padding:0 .1em; border-radius:2px; }
+mark.h-red { background:#ffcdd2; }
+mark.h-orange { background:#ffe0b2; }
+mark.h-yellow { background:#fff3cd; }
+mark.h-green { background:#c8e6c9; }
+mark.h-blue { background:#bbdefb; }
+mark.h-grey { background:#e0e0e0; }
+
+/* --- sidebar cards --- */
+.panel-src { font-size:.85rem; text-transform:uppercase; letter-spacing:.5px;
+       color:var(--muted); border-bottom:1px solid var(--line); padding-bottom:.3rem;
+       margin:1.2rem 0 .5rem; }
+.panel-src .cnt { background:var(--panel2); color:var(--muted); border-radius:10px;
+       padding:1px 8px; font-size:.75em; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+       padding:10px 12px; margin:.6rem 0; border-left:4px solid var(--grey); }
+.card.red { border-left-color:var(--red); }
+.card.orange { border-left-color:var(--orange); }
+.card.yellow { border-left-color:var(--yellow); }
+.card.green { border-left-color:var(--green); }
+.card.blue { border-left-color:var(--blue); }
+.card.grey { border-left-color:var(--grey); }
+.card-head { display:flex; align-items:center; gap:8px; margin-bottom:4px; }
+.badge { font-size:.72rem; padding:2px 8px; border-radius:10px; color:#fff; font-weight:700; }
+.badge.red { background:var(--red); } .badge.orange { background:var(--orange); }
+.badge.yellow { background:var(--yellow); } .badge.green { background:var(--green); }
+.badge.blue { background:var(--blue); } .badge.grey { background:var(--grey); }
+.card-id { font-size:.75rem; color:var(--muted); }
+.card .jump { margin-left:auto; font-size:.8rem; color:var(--link); text-decoration:none; }
+.card .jump:hover { text-decoration:underline; }
+.card .jump.off { color:var(--muted); font-size:.72rem; font-style:italic; }
+.card h4 { margin:.1rem 0 .3rem; font-size:.95rem; }
+.card-body { font-size:.85rem; color:var(--text); }
+.card-body strong { color:var(--text); }
+.summary-bar { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:1rem; }
+.summary-bar .s { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+       padding:6px 12px; font-size:.8rem; }
+.summary-bar .s b { display:block; font-size:1.1rem; color:var(--accent); }
+</style></head><body>
+<header>
+  <div class="header-left">
+    <img src="logo.png" alt="R2" class="logo" onerror="this.style.display='none'">
+    <div>
+      <h1>Annotated manuscript</h1>
+      <p class="sub">No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025) &middot; 10441 &middot; 2026-11-09</p>
+    </div>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+</header>
+<div class="banner">Everything is read-only. Highlights are placed automatically
+from the findings; click a highlight or a card to jump between them.
+<b>5/27</b> findings have at least one highlight in the text.</div>
+<div class="layout">
+  <div class="content manuscript" id="manuscript">
+<p>argue that TC effects should be standardized before being combined, because values in milliseconds are not necessarily comparable across different paradigms. Analysis of standardized effects found <mark class="h-statistical-reporting-issues" data-find="statistical-reporting-issues">no evidence</mark> of an outcome valence effect on TC once correcting for publication bias. Second, we identified data integrity issues, identifying several studies that were included but either (1) did not manipulate outcome valence at all, or (2) compared only a positive or negative condition with a neutral condition. After excluding these ineligible studies, even Mariano et al.&#x27;s original analysis of unstandardized effects failed to support their headline finding.</p><h3 class="sec" id="sec-publication-bias-a-commentary-on-and-re-analysis-of-mariano-et-al-2025">publication bias: a commentary on, and <mark class="h-ai-use-statement" data-find="ai-use-statement">re-analysis</mark> of, Mariano et al. (2025)</h3><p>We tend to have a feeling or sense that we are in control of our actions and their outcomes. A commonly used measure of this sense of agency (SoA) comes from people&#x27;s estimates of the time that passed between their action and its effects <span class="cite">(Haggard et al., 2002)</span>.</p><p>The typical finding is that, when people voluntarily generate an action, they underestimate the time between their action and outcome compared with when they generate the same action involuntarily (e.g., their movement is induced by TMS; <span class="cite">Haggard et al., 2002)</span>. This phenomenon, described as intentional binding (IB) or temporal compression (TC), has been used to investigate the conditions that modulate SoA <span class="cite">(Moore &amp; Obhi, 2012</span> for a review).</p><p>One proposed moderator is outcome valence, such that SoA, and therefore TC, is amplified when an action generates a positive effect such as a reward, but attenuated for negative outcomes such as punishments <span class="cite">(Takahata et al., 2012;</span><span class="cite">Yoshie &amp; Haggard, 2013</span><span class="cite">, 2017)</span>. Recently, <span class="cite">Mariano et al. (2025)</span> conducted a meta-analytic review of the literature investigating outcome valence effects on TC. The study comprised three meta-analyses: one on TC for negative outcomes, one on TC for positive outcomes, and one on the difference in TC between positive and negative outcomes. The third meta-analysis was central to Mariano et al.&#x27;s titular claim: that people feel a stronger SoA (as indexed by larger TC), or greater control, over positive rather than negative outcomes.</p><p>In this commentary, we detail two issues that call into question the credibility of Mariano et al.&#x27;s headline finding. First, Mariano et al. failed to standardize effects to ensure comparability across studies employing different designs. Our <mark class="h-ai-use-statement" data-find="ai-use-statement">re-analysis</mark> based on standardized effects revealed evidence for the null hypothesis after adjusting for publication bias. Second, the authors included several studies in their meta-analysis that either (1) did not manipulate outcome valence at all, or (2) contained only positive or only negative outcomes (i.e., no comparison between them). Removing these studies made the unstandardized effect (as reported in <span class="cite">Mariano et al.)</span> no longer significant.</p><h3 class="sec" id="sec-re-analysis"><mark class="h-ai-use-statement" data-find="ai-use-statement">Re-analysis</mark></h3><p>Our analysis code and raw output are available at <span class="cite">https://osf.io/ubc3e</span>. Data are available from Mariano et al.&#x27;s OSF repository at <span class="cite">https://osf.io/t87md/files/cnk3r</span> <span class="cite">foot_0</span> .</p><h3 class="sec" id="sec-artificial-intelligence-use">Artificial intelligence use</h3><p>We used  to partially generate plot code and to debug analysis code.</p><h3 class="sec" id="sec-standardized-effects">Standardized effects</h3><p>Meta-analyses are typically conducted on standardized effects (e.g., Cohen&#x27;s d) to enable comparisons across studies using different designs and measures. While meta-analyses can use unstandardized effects when all studies report outcomes on the same scale (e.g., weight in kilograms), this does not hold for Mariano et al.&#x27;s study. That all of the TC effects are in the same unit (milliseconds) does not mean they are on the same scale with respect to SoA, which is the underlying construct of interest. In other words, TC values from one experimental setup might not imply the same SoA as another. For example, the variability of both perceived and produced intervals increases with interval duration (e.g., <span class="cite">Ivry &amp; Hazeltine, 1995)</span>, and this alone may affect TC if intervals differ across studies.</p><p>To illustrate, we compare two positive-outcome TCs in Mariano et al.&#x27;s dataset from <span class="cite">Moreton et al. (2017)</span>. In experiment 2 of Moreton et al.&#x27;s study, the stimuli were human faces with positive expressions, yielding a TC of 14.8ms. In experiment 4, stimuli were sounds with positive connotations, yielding a TC of <mark class="h-statistical-reporting-issues" data-find="statistical-reporting-issues">280.ms</mark>. Because these experiments did not vary in any other dimension that Mariano et al. coded (e.g., how predictable they were), it seems implausible that the sound stimuli genuinely elicited around 18 times more agency than the face stimuli. This disparity was more likely due to differences in the stimulus modality across experiments 2 .</p><p>To obtain a standardized estimate of the overall effect of outcome valence on TC, we fit a three-level random effects model as in Mariano et al., modelling random effects at both the effect and study levels (Figure <span class="cite">1</span> for funnel plot). We used the metafor package in R <span class="cite">(Viechtbauer, 2010)</span>, then ran coefficient tests with the clubSandwich package <span class="cite">(Pustejovsky, 2016)</span>. We computed Cohen&#x27;s dz by dividing each study&#x27;s TC by its SD. We applied a small sample bias correction to obtain Hedge&#x27;s gz and computed its variance as in <span class="cite">Viechtbauer (2007)</span>. This analysis yielded a small but significant delta TC, gz = -.07, t(24.6) = -2.8, p = .010.</p><h3 class="sec" id="sec-figure-1">Figure 1</h3><p>Funnel plot of standardized delta TCs 2 These effects were given the same, imputed, SD by Mariano et al. in their dataset, so in this case, we do not know how the standardized effect sizes would have compared if we had computed them based on the true SDs.</p><p>To obtain an estimate adjusting for publication bias, we conducted a Robust Bayesian Meta-analysis (RoBMA) using the RoBMA (v. 4.0.0) package for R <span class="cite">(Bartoš et al., 2022)</span>. We adjusted for publication bias with the package&#x27;s default method: publication selection modelaveraging (PSMA; <span class="cite">Bartoš et al., 2023)</span>. Individual methods of adjusting for publication bias do not consistently outperform one another <span class="cite">(Carter et al., 2019)</span>. PSMA involves averaging across estimates from several selection models and has been shown to produce adjusted metaanalytic estimates closer to &quot;gold standard&quot; estimates from registered replication reports <span class="cite">(Bartoš et al., 2023)</span>. This analysis produced moderate evidence against the effect (BF01 = 4.93), a much smaller overall estimate of gz = -.002 (95% CrI [-0.082, 0.070]), moderate evidence in favour of publication bias (BFpb = 6.42), and moderate evidence against heterogeneity (BFfr = 7.19).</p><h3 class="sec" id="sec-data-integrity-issues">Data integrity issues</h3><p>Our re-analysis also raised two major data integrity issues. First, the authors imputed missing SDs for studies, citing <span class="cite">Furukawa et al. (2006)</span> as supporting this procedure. A re-analysis without effects with imputed SDs still produced a significant overall outcome valence on TC (gz = -.09, t(17.8) = -2.6, p = .018). But RoBMA-PSMA again produced moderate evidence against the effect (BF01 = 3.11), a much smaller overall estimate of gz = -0.012, 95% CrI [-0.117, 0.046], moderate evidence in favour of publication bias (BFpb = 3.77), and moderate evidence against heterogeneity (BFfr = 3.29).</p><p>The second issue concerns how Mariano et al. coded and included studies. Their abstract states that TC was larger for positive than negative outcomes, implying their delta TC meta-analysis was conducted on the difference in TC between these outcome valences.</p><p>But a closer look at the included studies reveals that over half of the 64 effects (from 21 articles) included are not comparisons between positive and negative conditions. Seven effects (from four articles) came from studies that did not manipulate outcome valence at all, but manipulated whether the outcomes were self-related <span class="cite">(Chiarella et al., 2020;</span><span class="cite">Hari et al., 2023;</span><span class="cite">Makwana &amp; Srinivasan, 2019;</span><span class="cite">Muth et al., 2024)</span>. Four effects (from one article) came from designs without a negative outcome <span class="cite">(Bu et al., 2022)</span>, and 23 effects (from six articles) came from designs without a positive outcome comparison; negative outcomes were compared to either less negative or neutral outcomes <span class="cite">(Beck et al., 2017;</span><span class="cite">Borhani et al., 2017;</span><span class="cite">Caspar et al., 2018</span><span class="cite">Caspar et al., , 2021;;</span><span class="cite">Hayashida et al., 2024;</span><span class="cite">Moretto et al., 2011)</span>.</p><p>After removing these effects, even the unstandardized analysis reported in Mariano et al. no longer produced a significant effect (p = .20). We did not find a significant overall effect in standardized effects, either (p = .30). RoBMA-PSMA yielded moderate evidence against the effect (BF01 = 7.13), a very small overall estimate of gz = -0.009, 95% CrI [-0.033, 0.176], weak evidence in favour of publication bias (BFpb = 1.34), and moderate evidence against heterogeneity (BFfr = 5.01).</p><h3 class="sec" id="sec-discussion">Discussion</h3><p>Our reanalysis suggests that, once standardizing effects and accounting for publication bias, there is no difference in the magnitude of TC for negative versus positive outcomes. Further, once excluding ostensibly ineligible studies from Mariano et al.&#x27;s dataset, the outcome valence effect was no longer significant even for unstandardized effects.</p><p>Incidentally, standardizing effects revealed another issue with <span class="cite">Mariano et al.&#x27;s conclusions. Mariano et al. descriptively</span> analyzed studies that produced the largest reverse valence effects (i.e., larger TCs for negative versus positive outcomes) to argue that outcome type (e.g., economic versus emotional) might moderate the effect of valence on TC. First, this approach conflicts with the fact that the authors did not find that outcome type significantly moderated the valence effect on TC, and our re-analysis also found no significant heterogeneity between effects. These between-study differences are therefore better explained by sampling error. Second, the relative differences between the discussed studies change substantially when effects are standardized (<mark class="h-analytic-codetransparency" data-find="analytic-codetransparency">Figure </mark><mark class="h-analytic-codetransparency" data-find="analytic-codetransparency"><span class="cite">2</span></mark>). For example, Mariano et al. base some conclusions on the fact that <span class="cite">Moretto et al. (2011)</span> produced the two largest reverse effects in their dataset. Not only were these effects relatively small when standardized (gs &lt; .2), but several other studies produced larger reverse effects.</p><p>Critically, our standardized effect analysis found evidence against heterogeneity in the delta TC meta-analysis. This means that differences in effect sizes between studies are better explained by sampling variance than methodological factors. Therefore, Mariano et al.&#x27;s discussion, which offers a post hoc account that &quot;moral, physical, and social salience&quot; (p. 36) might reverse the outcome valence effect, should be taken with caution, given the lack of evidence for systematic heterogeneity in effect sizes.</p><p>We note two additional concerns that future analyses should address. First, while <span class="cite">Mariano et al. combined</span> publications using the Libet clock and interval estimation paradigms, these have been shown to produce TCs of different magnitudes (e.g. <span class="cite">Siebertz &amp; Jansen, 2025)</span>. While standardizing effects puts them on the same scale, it does not account for true differences in effects (i.e., differences in SoA) between different designs. Task type should therefore be entered as a covariate in moderator analyses to account for the possibility that it is confounded with moderators of interest (e.g. outcome type).</p><p>Second, there are differences across studies used in Mariano et al. in how TC is computed. In most of the included studies, authors first calculate the difference between the actual and reported interval durations for each experimental condition. They then compare the resulting values between an active, free-choice condition and some baseline comparison condition (ideally, a passive condition that matches the task on all other dimensions) to arrive at TC. The critical comparison with respect to the <mark class="h-statistical-reporting-issues" data-find="statistical-reporting-issues">TB effect</mark> as a proxy for SoA is the difference between acting (in an active condition) and not acting (in a passive comparison condition). Thus, the inferences one can draw from a given TC effect depend as much on the chosen comparison condition.</p><p>To drive home this point, it should be noted that the included study by <span class="cite">Chiarella et al. (2020)</span>, for example, only included active conditions, in which participants always pressed a key that caused one of three possible shapes to appear after some time interval. Participants then estimated the interval and reported whether the shape belonged to them, a close friend, or a stranger (with the associations being created during an initial training). In this case, differences in TC for one&#x27;s own versus others&#x27; shapes might be explained by differences in how the shapes are encoded in memory, which may then result in differences in TC (as just one possible explanation). Because the study did not include a passive baseline condition (i.e., a no-action condition), it is impossible to discern the extent to which changes in TC related to SoA. This example highlights the importance of choosing an appropriate experimental and baseline condition.</p><h3 class="sec" id="sec-conclusion">Conclusion</h3><p>In short, our re-analysis of <span class="cite">Mariano et al.&#x27;</span>s data shows that there is likely no outcome valence effect on SoA. Interestingly, the question of outcome valence effects on agency was also addressed in a recent meta-analysis by <span class="cite">Zhao et al. (2025)</span>, who analyzed standardized effects and found that TC was larger for positive outcomes. However, although <span class="cite">Zhao et al.</span> report a significant one-sided comparison (β = 0.38, p = .028) between TCs for positive and negative outcomes, the two-tailed 95% CI for the estimate crosses zero [-0.01, 0.78]. While the authors did not find evidence of publication bias, their publication bias analysis was conducted on TC effects rather than delta TC effects. This does not account for the kind of publication bias where authors do not report studies in which positive outcomes do not yield greater TC than negative outcomes, even if TC in both conditions is significant. It is clear that further research -perhaps in the form of high-powered registered replications -is needed before conclusions about outcome valence effects on SoA can be drawn with confidence.</p><div class="figure"><div class="cap">Furukawa</div><div class="figdesc">et al. validated imputation using two meta-analyses in which the outcome measure (the Hamilton Rating Scale for Depression) was the same for all studies. In such scenarios, SDs may be sufficiently homogeneous across studies to be interchangeable. In Mariano et al.&#x27;s meta-analysis, however, means and SDs differ dramatically between studies, likely because of differences in experimental setup. For example, SDs for Moretto et al. (2011) are well above 400ms, whereas other studies report SDs around 100-150ms. To illustrate the problem, we downloaded and analysed the raw data for Tanaka and Kawabata (Experiment 1, free choice; 2021), for which Mariano et al. imputed an SD of 149ms. Recalculation from raw data revealed that the SD for delta TC was actually 45ms.</div></div><div class="note">These data are corrected data published in a corrigendum by the authors(Mariano et al.,  </div><div class="note">2026).</div><details class="refs"><summary>References</summary><p><mark class="h-funding-transparency" data-find="funding-transparency">John Michael</mark>&#x27;s work was funded by research was funded by the Department of Philosophy &quot;Piero Martinetti&quot; of the University of Milan under the Project &quot;Departments of Excellence 2023-2027&quot; awarded by the Ministry of University and Research (MUR). Pernille Hemmer&#x27;s work was supported by the National Science Foundation under award number NRT-FW-HTF 2021628. CRediT: <mark class="h-author-contributions-credit" data-find="author-contributions-credit">Robrecht van Wel</mark>: Conceptualization, Writing -original draft, Writing -review &amp; editing; Shaheed Azaad: Conceptualization, Formal Analysis, Visualization, Writingoriginal draft, Writing -review &amp; editing; Pernille Hemmer: Conceptualization, Writingoriginal draft, Writing -review</p><p>
+				
+					2023-2027
+					Departments of Excellence
+				
+				
+					NRT-FW-HTF 2021628
+				
+			</p><p> <span class="cite">Hayashida (2024</span>) ΔTC = -35.3 Muth -Exp1 (2024) ΔTC = -17.6 Muth -Exp2 (2024) ΔTC = 10.3 Muth -Exp3 (2024) ΔTC = -2.0 Muth -Exp4 (2024) ΔTC = -3.5 g = 0.12 Moretto (2011) g = -0.02 Moretto (2011) g = 0.03 Moretto (2011) g = 0.15 Moretto (2011) g = -0. <span class="cite">39 Takahata (2012)</span>g = -0.60 <span class="cite">Yoshie -Exp1 (2013)</span> g = -0.47 <span class="cite">Yoshie -Exp2 (2013)</span> g = 0.31 <span class="cite">Barlas (2017)</span> g = -0.21 <span class="cite">Barlas (2017)</span> g = -0.07 <span class="cite">Barlas (2017)</span> g = -0.05 <span class="cite">Barlas (2017)</span> g = -0.10 Beck -Condition1 (2017) g = -0.15 <span class="cite">Beck -Condition1 (2017)</span> g = -0.19 <span class="cite">Beck -Condition2 (2017)</span> g = 0.01 <span class="cite">Beck -Condition2 (2017)</span> g = -0.13 <span class="cite">Borhani -Condition1 (2017)</span> g = -0.29 <span class="cite">Borhani -Condition1 (2017)</span> g = 0.25 <span class="cite">Borhani -Condition2 (2017)</span> g = 0.19 <span class="cite">Borhani -Condition2 (2017)</span> g = 0.02 <span class="cite">Moreton -Exp1 (2017)</span> g = -0.02 <span class="cite">Moreton -Exp2 (2017)</span> g = -0. <span class="cite">28 Moreton -Exp4 (2017</span> </p><div class="figure"><div class="cap">Ranked byΔTC (unstandardised)   Ranked b</div><div class="figdesc">Ranked byΔTC (unstandardised)   Ranked by g (standardised)ΔTC: raw difference in temporal compression | g: Hedges&#x27; g (bias-corrected standardised mean difference)</div></div><p>
+
+
+	
+		Ranked standardised and unstandardised delta TC. Lines show rank changes when moving from unstandardised to standardised effects. Orange and blue points indicate whether positive (versus negative) outcomes produced larger or smaller temporal compression, respectively. Moretto
+		
+			Moretto
+		
+		ΔTC = -61.0
+	
+	
+		ΔTC =
+		
+			Moretto
+		
+		
+			58
+			0
+			2011. 2011. 2011. 2011. 2012
+		
+	
+	ΔTC = 14.0 Moretto
+	Ranked standardised and unstandardised delta TC. Lines show rank changes when moving from unstandardised to standardised effects. Orange and blue points indicate whether positive (versus negative) outcomes produced larger or smaller temporal compression, respectively. Moretto (2011) ΔTC = 58.0 Moretto (2011) ΔTC = -11.0 Moretto (2011) ΔTC = 14.0 Moretto (2011) ΔTC = 79.0 Takahata (2012) ΔTC = -61.0
+
+
+
+	
+		
+		ΔTC = -65
+	
+	
+		Yoshie -Exp
+		
+			1
+			7
+			2013
+		
+	
+	Yoshie -Exp1 (2013) ΔTC = -65.7
+
+
+
+	
+		ΔTC = -76.6 Barlas
+		ΔTC = -21.1
+	
+	
+		Yoshie -Exp
+		
+			2
+			1
+			2013. 2017. 2017
+		
+	
+	ΔTC
+	Yoshie -Exp2 (2013) ΔTC = -76.6 Barlas (2017) ΔTC = 30.1 Barlas (2017) ΔTC = -21.1
+
+
+
+	
+		ΔTC = -6.5 Barlas
+		
+			Barlas
+		
+	
+	
+		ΔTC
+		
+			4
+			2017. 2017
+		
+	
+	Barlas (2017) ΔTC = -6.5 Barlas (2017) ΔTC = -4.4
+
+
+
+	
+		
+		ΔTC = -15.6
+	
+	
+		Beck -Condition
+		
+			1
+			2017
+		
+	
+	Beck -Condition1 (2017) ΔTC = -15.6
+
+
+
+	
+		
+		ΔTC = -23
+	
+	
+		Beck -Condition
+		
+			1
+			9
+			2017
+		
+	
+	Beck -Condition1 (2017) ΔTC = -23.9
+
+
+
+	
+		
+		ΔTC = -30
+	
+	
+		Beck -Condition
+		
+			2
+			0
+			2017
+		
+	
+	Beck -Condition2 (2017) ΔTC = -30.0
+
+
+
+	
+		
+	
+	
+		Beck -Condition
+		
+			2
+			9
+			2017
+		
+	
+	ΔTC
+	Beck -Condition2 (2017) ΔTC = 0.9
+
+
+
+	
+		
+	
+	
+		Borhani -Condition
+		
+			1
+			8
+			2017
+		
+	
+	ΔTC
+	Borhani -Condition1 (2017) ΔTC = -16.8
+
+
+
+	
+		
+		ΔTC = -39
+	
+	
+		Borhani -Condition
+		
+			1
+			0
+			2017
+		
+	
+	Borhani -Condition1 (2017) ΔTC = -39.0
+
+
+
+	
+		ΔTC = 37.5 Borhani -Condition2
+		ΔTC = -3.1
+	
+	
+		Borhani -Condition
+		
+			2
+			4
+			2017. 2017. 2017. 2017
+		
+	
+	ΔTC Moreton -Exp ΔTC = 3.0 Moreton -Exp2
+	Borhani -Condition2 (2017) ΔTC = 37.5 Borhani -Condition2 (2017) ΔTC = 25.4 Moreton -Exp1 (2017) ΔTC = 3.0 Moreton -Exp2 (2017) ΔTC = -3.1
+
+
+
+	
+		ΔTC = -45
+		ΔTC = -56.3
+	
+	
+		Moreton -Exp
+		
+			4
+			7
+			2017. 2017
+		
+	
+	Yoshie
+	Moreton -Exp4 (2017) ΔTC = -45.7 Yoshie (2017) ΔTC = -56.3
+
+
+
+	
+		ΔTC = -1
+		
+			Yoshie
+		
+		
+			2017
+		
+	
+	Yoshie (2017) ΔTC = -1.2
+
+
+
+	
+		
+		ΔTC = -3
+	
+	
+		Barlas -Exp
+		
+			1
+			3
+			2018
+		
+	
+	Barlas -Exp1 (2018) ΔTC = -3.3
+
+
+
+	
+		ΔTC = -9
+	
+	
+		Barlas -Exp
+		
+			1
+			2
+			2018
+		
+	
+	Barlas -Exp1 (2018) ΔTC = -9.2
+
+
+
+	
+		
+		ΔTC = -11.2
+	
+	
+		Caspar -Exp
+		
+			1
+			2018
+		
+	
+	Caspar -Exp1 (2018) ΔTC = -11.2
+
+
+
+	
+		
+		ΔTC = -28.0
+	
+	
+		Caspar -Exp
+		
+			1
+			2018
+		
+	
+	Caspar -Exp1 (2018) ΔTC = -28.0
+
+
+
+	
+		
+		ΔTC = -3.4
+	
+	
+		Caspar -Exp
+		
+			1
+			2018
+		
+	
+	Caspar -Exp1 (2018) ΔTC = -3.4
+
+
+
+	
+		
+		ΔTC = -21.2
+	
+	
+		Caspar -Exp
+		
+			1
+			2018
+		
+	
+	Caspar -Exp1 (2018) ΔTC = -21.2
+
+
+
+	
+		
+		ΔTC = -31.2
+	
+	
+		Caspar -Exp
+		
+			2
+			2018
+		
+	
+	Caspar -Exp2 (2018) ΔTC = -31.2
+
+
+
+	
+		
+		ΔTC = -17.4
+	
+	
+		Caspar -Exp
+		
+			2
+			2018
+		
+	
+	Caspar -Exp2 (2018) ΔTC = -17.4
+
+
+
+	
+		
+		ΔTC = -23
+	
+	
+		Caspar -Exp
+		
+			2
+			2018
+		
+	
+	Caspar -Exp2 (2018) ΔTC = -23.
+
+
+
+	
+		
+		ΔTC = -13.0
+	
+	
+		Barlas -Exp2 -Condition
+		
+			1
+			2019
+		
+	
+	Barlas -Exp2 -Condition1 (2019) ΔTC = -13.0
+
+
+
+	
+		
+		ΔTC = -12
+	
+	
+		Barlas -Exp2 -Condition
+		
+			1
+			2019
+		
+	
+	Barlas -Exp2 -Condition1 (2019) ΔTC = -12.
+
+
+
+	
+		
+		ΔTC = -10.0
+	
+	
+		Barlas -Exp2 -Condition
+		
+			1
+			2019
+		
+	
+	Barlas -Exp2 -Condition1 (2019) ΔTC = -10.0
+
+
+
+	
+		
+		ΔTC = -7.0
+	
+	
+		Barlas -Exp2 -Condition
+		
+			2
+			2019
+		
+	
+	Barlas -Exp2 -Condition2 (2019) ΔTC = -7.0
+
+
+
+	
+		
+		ΔTC = -10.0
+	
+	
+		Barlas -Exp2 -Condition
+		
+			2
+			2019
+		
+	
+	Barlas -Exp2 -Condition2 (2019) ΔTC = -10.0
+
+
+
+	
+		ΔTC = 8.0 Makwana
+		ΔTC = -2.6
+	
+	
+		ΔTC = -50.5 Chiarella
+		
+			2019. 2019. 2020. 2021
+			2
+		
+	
+	Barlas -Exp2 -Condition2 (2019) ΔTC = 8.0 Makwana (2019) ΔTC = -50.5 Chiarella (2020) ΔTC = -78.5 Caspar (2021) ΔTC = -2.6
+
+
+
+	
+		
+		
+			Caspar
+		
+	
+	
+		ΔTC
+		
+			41
+			3
+			2021
+		
+	
+	Caspar (2021) ΔTC = -41.3
+
+
+
+	
+		
+	
+	
+		Tanaka -Exp
+		
+			1
+			8
+			2021
+		
+	
+	ΔTC
+	Tanaka -Exp1 (2021) ΔTC = 8.8
+
+
+
+	
+		
+		ΔTC = -15
+	
+	
+		Tanaka -Exp
+		
+			1
+			1
+			2021
+		
+	
+	Tanaka -Exp1 (2021) ΔTC = -15.1
+
+
+
+	
+		
+	
+	
+		Tanaka -Exp
+		
+			2
+			8
+			2021
+		
+	
+	ΔTC
+	Tanaka -Exp2 (2021) ΔTC = 12.8
+
+
+
+	
+		ΔTC = 13.6 Reis -Exp2
+		ΔTC = 1.9
+	
+	
+		Tanaka -Exp
+		
+			2
+			2021. 2022. 2022. 2022
+		
+	
+	ΔTC = 29.0 Reis -Exp2
+	Tanaka -Exp2 (2021) ΔTC = 13.6 Reis -Exp2 (2022) ΔTC = 29.0 Reis -Exp2 (2022) ΔTC = 30.0 Bu -Exp1 (2022) ΔTC = 1.9
+
+
+
+	
+		
+		ΔTC = -28.2
+	
+	
+		Bu -Exp
+		
+			1
+			2022
+		
+	
+	Bu -Exp1 (2022) ΔTC = -28.2
+
+
+
+	
+		
+	
+	
+		Bu -Exp
+		
+			2
+			1
+			2022
+		
+	
+	ΔTC
+	Bu -Exp2 (2022) ΔTC = 7.1
+
+
+
+	
+		
+		ΔTC = -0.5
+	
+	
+		Bu -Exp
+		
+			2
+			2022
+		
+	
+	Bu -Exp2 (2022) ΔTC = -0.5
+
+
+
+	
+		ΔTC = -44
+		
+			Hari
+		
+		
+			2023
+		
+	
+	baseline
+	Hari (baseline) (2023) ΔTC = -44.4
+
+
+
+	
+		
+	
+	
+		Huang -Condition
+		
+			1
+			4
+			2023
+		
+	
+	ΔTC
+	Huang -Condition1 (2023) ΔTC = 22.4
+
+
+
+	
+		
+	
+	
+		Huang -Condition
+		
+			1
+			6
+			2023
+		
+	
+	ΔTC
+	Huang -Condition1 (2023) ΔTC = 5.6
+
+
+
+	
+		
+	
+	
+		Huang -Condition
+		
+			2
+			9
+			2023
+		
+	
+	ΔTC
+	Huang -Condition2 (2023) ΔTC = 11.9
+
+
+
+	
+		ΔTC = 4.8 Hayashida
+	
+	
+		Huang -Condition
+		
+			2
+			0
+			2023. 2024
+		
+	
+	ΔTC
+	Huang -Condition2 (2023) ΔTC = 4.8 Hayashida (2024) ΔTC = 5.0
+
+
+
+	
+		Adjusting for publication bias in JASP and R: Selection models, PET-PEESE, and robust bayesian meta-analysis
+		
+			FBartoš
+		
+		
+			MMaier
+		
+		
+			DSQuintana
+		
+		
+			E.-JWagenmakers
+		
+		10.1177/25152459221109259
+		
+	
+	
+		Advances in Methods and Practices in Psychological Science
+		
+			5
+			3
+			25152459221109259
+			2022
+		
+	
+	Bartoš, F., Maier, M., Quintana, D. S., &amp; Wagenmakers, E.-J. (2022). Adjusting for publication bias in JASP and R: Selection models, PET-PEESE, and robust bayesian meta-analysis. Advances in Methods and Practices in Psychological Science, 5(3), 25152459221109259. https://doi.org/10.1177/25152459221109259
+
+
+
+	
+		Robust Bayesian meta-analysis: Model-averaging across complementary publication bias adjustment methods
+		
+			FBartoš
+		
+		
+			MMaier
+		
+		
+			EWagenmakers
+		
+		
+			HDoucouliagos
+		
+		
+			TDStanley
+		
+		10.1002/jrsm.1594
+		
+	
+	
+		Research Synthesis Methods
+		
+			14
+			1
+			
+			2023
+		
+	
+	Bartoš, F., Maier, M., Wagenmakers, E., Doucouliagos, H., &amp; Stanley, T. D. (2023). Robust Bayesian meta-analysis: Model-averaging across complementary publication bias adjustment methods. Research Synthesis Methods, 14(1), 99-116. https://doi.org/10.1002/jrsm.1594
+
+
+
+	
+		Having control over the external world increases the implicit sense of agency
+		
+			BBeck
+		
+		
+			SDi Costa
+		
+		
+			PHaggard
+		
+		10.1016/j.cognition.2017.02.002
+		
+	
+	
+		Cognition
+		
+			162
+			
+			2017
+		
+	
+	Beck, B., Di Costa, S., &amp; Haggard, P. (2017). Having control over the external world increases the implicit sense of agency. Cognition, 162, 54-60. https://doi.org/10.1016/j.cognition.2017.02.002
+
+
+
+	
+		Choosing, doing, and controlling: Implicit sense of agency over somatosensory events
+		
+			KBorhani
+		
+		
+			BBeck
+		
+		
+			PHaggard
+		
+		10.1177/0956797617697693
+		
+	
+	
+		Psychological Science
+		
+			28
+			7
+			
+			2017
+		
+	
+	Borhani, K., Beck, B., &amp; Haggard, P. (2017). Choosing, doing, and controlling: Implicit sense of agency over somatosensory events. Psychological Science, 28(7), 882-893. https://doi.org/10.1177/0956797617697693
+
+
+
+	
+		Influence of voluntary action, nature of outcomes on sense of agency under different predictability
+		
+			YBu
+		
+		
+			LLi
+		
+		
+			XLv
+		
+		
+			HGuo
+		
+		
+			CAn
+		
+		
+			LWang
+		
+		10.3724/SP.J.1041.2022.00789
+		
+	
+	
+		Acta Psychologica Sinica
+		
+			54
+			7
+			
+			2022
+		
+	
+	Bu, Y., Li, L., Lv, X., Guo, H., An, C., &amp; Wang, L. (2022). Influence of voluntary action, nature of outcomes on sense of agency under different predictability. Acta Psychologica Sinica, 54(7), 789-798. https://doi.org/10.3724/SP.J.1041.2022.00789
+
+
+
+	
+		Causal Binding of Actions to Their Effects
+		
+			MJBuehner
+		
+		
+			GRHumphreys
+		
+		10.1111/j.1467-9280.2009.02435.x
+		
+	
+	
+		Psychological Science
+		
+			20
+			10
+			
+			2009
+		
+	
+	Buehner, M. J., &amp; Humphreys, G. R. (2009). Causal Binding of Actions to Their Effects. Psychological Science, 20(10), 1221-1228. https://doi.org/10.1111/j.1467- 9280.2009.02435.x
+
+
+
+	
+		Correcting for Bias in Psychology: A Comparison of Meta-Analytic Methods
+		
+			ECCarter
+		
+		
+			FDSchönbrodt
+		
+		
+			WMGervais
+		
+		
+			JHilgard
+		
+		10.1177/2515245919847196
+		
+	
+	
+		Advances in Methods and Practices in Psychological Science
+		
+			2
+			2
+			
+			2019
+		
+	
+	Carter, E. C., Schönbrodt, F. D., Gervais, W. M., &amp; Hilgard, J. (2019). Correcting for Bias in Psychology: A Comparison of Meta-Analytic Methods. Advances in Methods and Practices in Psychological Science, 2(2), 115-144. https://doi.org/10.1177/2515245919847196
+
+
+
+	
+		The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion
+		
+			EACaspar
+		
+		
+			FBeyer
+		
+		
+			ACleeremans
+		
+		
+			PHaggard
+		
+		10.1371/journal.pone.0258884
+		
+	
+	
+		PLOS ONE
+		
+			16
+			10
+			258884
+			2021
+		
+	
+	Caspar, E. A., Beyer, F., Cleeremans, A., &amp; Haggard, P. (2021). The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion. PLOS ONE, 16(10), e0258884. https://doi.org/10.1371/journal.pone.0258884
+
+
+
+	
+		Only giving orders? An experimental study of the sense of agency when giving or receiving commands
+		
+			EACaspar
+		
+		
+			ACleeremans
+		
+		
+			PHaggard
+		
+		10.1371/journal.pone.0204027
+		
+	
+	
+		PLOS ONE
+		
+			13
+			9
+			204027
+			2018
+		
+	
+	Caspar, E. A., Cleeremans, A., &amp; Haggard, P. (2018). Only giving orders? An experimental study of the sense of agency when giving or receiving commands. PLOS ONE, 13(9), e0204027. https://doi.org/10.1371/journal.pone.0204027
+
+
+
+	
+		Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task
+		
+			SGChiarella
+		
+		
+			MMakwana
+		
+		
+			LSimione
+		
+		
+			MHartkamp
+		
+		
+			LCalabrese
+		
+		
+			ARaffone
+		
+		
+			NSrinivasan
+		
+		10.1007/s12671-020-01457-9
+		
+	
+	
+		Mindfulness
+		
+			11
+			10
+			
+			2020
+		
+	
+	Chiarella, S. G., Makwana, M., Simione, L., Hartkamp, M., Calabrese, L., Raffone, A., &amp; Srinivasan, N. (2020). Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task. Mindfulness, 11(10), 2411-2422. https://doi.org/10.1007/s12671-020-01457-9
+
+
+
+	
+		Imputing missing standard deviations in meta-analyses can provide accurate results
+		
+			TAFurukawa
+		
+		
+			CBarbui
+		
+		
+			ACipriani
+		
+		
+			PBrambilla
+		
+		
+			NWatanabe
+		
+		10.1016/j.jclinepi.2005.06.006
+		
+	
+	
+		Journal of Clinical Epidemiology
+		
+			59
+			1
+			
+			2006
+		
+	
+	Furukawa, T. A., Barbui, C., Cipriani, A., Brambilla, P., &amp; Watanabe, N. (2006). Imputing missing standard deviations in meta-analyses can provide accurate results. Journal of Clinical Epidemiology, 59(1), 7-10. https://doi.org/10.1016/j.jclinepi.2005.06.006
+
+
+
+	
+		Voluntary action and conscious awareness
+		
+			PHaggard
+		
+		
+			SClark
+		
+		
+			JKalogeras
+		
+		10.1038/nn827
+		
+	
+	
+		Nature Neuroscience
+		
+			5
+			4
+			
+			2002
+		
+	
+	Haggard, P., Clark, S., &amp; Kalogeras, J. (2002). Voluntary action and conscious awareness. Nature Neuroscience, 5(4), 382-385. https://doi.org/10.1038/nn827
+
+
+
+	
+		Effect of left temporoparietal transcranial direct current stimulation on selfbias effect and retrospective intentional binding paradigm: A randomised, doubleblind, controlled study
+		
+			VHari
+		
+		
+			ABose
+		
+		
+			VHThimmashetty
+		
+		
+			RParlikar
+		
+		
+			VSSreeraj
+		
+		
+			GVenkatasubramanian
+		
+		10.1016/j.neuropsychologia.2023.108683
+		
+	
+	
+		Neuropsychologia
+		
+			190
+			108683
+			2023
+		
+	
+	Hari, V., Bose, A., Thimmashetty, V. H., Parlikar, R., Sreeraj, V. S., &amp; Venkatasubramanian, G. (2023). Effect of left temporoparietal transcranial direct current stimulation on self- bias effect and retrospective intentional binding paradigm: A randomised, double- blind, controlled study. Neuropsychologia, 190, 108683. https://doi.org/10.1016/j.neuropsychologia.2023.108683
+
+
+
+	
+		I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes
+		
+			KHayashida
+		
+		
+			YNishi
+		
+		
+			TMatsukawa
+		
+		
+			YNagase
+		
+		
+			SMorioka
+		
+		10.1016/j.concog.2023.103622
+		
+	
+	
+		Consciousness and Cognition
+		
+			117
+			103622
+			2024
+		
+	
+	Hayashida, K., Nishi, Y., Matsukawa, T., Nagase, Y., &amp; Morioka, S. (2024). I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes. Consciousness and Cognition, 117, 103622. https://doi.org/10.1016/j.concog.2023.103622
+
+
+
+	
+		Perception and production of temporal intervals across a range of durations: Evidence for a common timing mechanism
+		
+			RBIvry
+		
+		
+			REHazeltine
+		
+		10.1037/0096-1523.21.1.3
+		
+	
+	
+		Journal of Experimental Psychology: Human Perception and Performance
+		
+			21
+			1
+			
+			1995
+		
+	
+	Ivry, R. B., &amp; Hazeltine, R. E. (1995). Perception and production of temporal intervals across a range of durations: Evidence for a common timing mechanism. Journal of Experimental Psychology: Human Perception and Performance, 21(1), 3-18. https://doi.org/10.1037/0096-1523.21.1.3
+
+
+
+	
+		Self-associated stimuli produce stronger intentional binding
+		
+			MMakwana
+		
+		
+			NSrinivasan
+		
+		10.1037/xhp0000687
+		
+	
+	
+		Journal of Experimental Psychology: Human Perception and Performance
+		
+			45
+			11
+			
+			2019
+		
+	
+	Makwana, M., &amp; Srinivasan, N. (2019). Self-associated stimuli produce stronger intentional binding. Journal of Experimental Psychology: Human Perception and Performance, 45(11), 1436-1442. https://doi.org/10.1037/xhp0000687
+
+
+
+	
+		Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency
+		
+			MMariano
+		
+		
+			FDevoto
+		
+		
+			LZapparoli
+		
+		10.1016/j.neubiorev.2025.106443
+		
+	
+	
+		Neuroscience &amp; Biobehavioral Reviews
+		
+			179
+			106443
+			2025
+		
+	
+	Mariano, M., Devoto, F., &amp; Zapparoli, L. (2025). Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency. Neuroscience &amp; Biobehavioral Reviews, 179, 106443. https://doi.org/10.1016/j.neubiorev.2025.106443
+
+
+
+	
+		Corrigendum &quot;Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency
+		
+			MMariano
+		
+		
+			FDevoto
+		
+		
+			LZapparoli
+		
+		10.1016/j.neubiorev.2026.106917
+		
+	
+	
+		Neuroscience &amp; Biobehavioral Reviews
+		
+			179
+			106917
+			2026. 2025
+		
+	
+	Neurosci. Biobehav. Rev.
+	Mariano, M., Devoto, F., &amp; Zapparoli, L. (2026). Corrigendum &quot;Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency&quot; Neurosci. Biobehav. Rev., 179 (2025) 106443. Neuroscience &amp; Biobehavioral Reviews, 190, 106917. https://doi.org/10.1016/j.neubiorev.2026.106917
+
+
+
+	
+		Intentional binding and the sense of agency: A review
+		
+			JWMoore
+		
+		
+			SSObhi
+		
+		10.1016/j.concog.2011.12.002
+		
+	
+	
+		Consciousness and Cognition
+		
+			21
+			1
+			
+			2012
+		
+	
+	Moore, J. W., &amp; Obhi, S. S. (2012). Intentional binding and the sense of agency: A review. Consciousness and Cognition, 21(1), 546-561. https://doi.org/10.1016/j.concog.2011.12.002
+
+
+
+	
+		How much does emotional valence of action outcomes affect temporal binding?
+		
+			JMoreton
+		
+		
+			MJCallan
+		
+		
+			GHughes
+		
+		10.1016/j.concog.2016.12.008
+		
+	
+	
+		Consciousness and Cognition
+		
+			49
+			
+			2017
+		
+	
+	Moreton, J., Callan, M. J., &amp; Hughes, G. (2017). How much does emotional valence of action outcomes affect temporal binding? Consciousness and Cognition, 49, 25-34. https://doi.org/10.1016/j.concog.2016.12.008
+
+
+
+	
+		Experience of agency and sense of responsibility
+		
+			GMoretto
+		
+		
+			EWalsh
+		
+		
+			PHaggard
+		
+		10.1016/j.concog.2011.08.014
+		
+	
+	
+		Consciousness and Cognition
+		
+			20
+			4
+			
+			2011
+		
+	
+	Moretto, G., Walsh, E., &amp; Haggard, P. (2011). Experience of agency and sense of responsibility. Consciousness and Cognition, 20(4), 1847-1854. https://doi.org/10.1016/j.concog.2011.08.014
+
+
+
+	
+		You do you: Susceptibility of temporal binding to self-relevance
+		
+			FVMuth
+		
+		
+			SEbert
+		
+		
+			WKunde
+		
+		10.1007/s00426-023-01906-9
+		
+	
+	
+		Psychological Research
+		
+			88
+			3
+			
+			2024
+		
+	
+	Muth, F. V., Ebert, S., &amp; Kunde, W. (2024). You do you: Susceptibility of temporal binding to self-relevance. Psychological Research, 88(3), 1007-1022. https://doi.org/10.1007/s00426-023-01906-9
+
+
+
+	
+		clubSandwich: Cluster-Robust (Sandwich) Variance Estimators with Small-Sample Corrections
+		
+			JEPustejovsky
+		
+		10.32614/CRAN.package.clubSandwich
+		
+		
+			2016
+		
+	
+	0.7.0 Data set
+	Pustejovsky, J. E. (2016). clubSandwich: Cluster-Robust (Sandwich) Variance Estimators with Small-Sample Corrections (p. 0.7.0) [Data set]. https://doi.org/10.32614/CRAN.package.clubSandwich
+
+
+
+	
+		Is the temporal binding effect in the Libet clock-task based in spatial working memory? A correlational and a dual-task approach
+		
+			MSiebertz
+		
+		
+			PJansen
+		
+		10.1016/j.concog.2025.103909
+		
+	
+	
+		Consciousness and Cognition
+		
+			134
+			103909
+			2025
+		
+	
+	Siebertz, M., &amp; Jansen, P. (2025). Is the temporal binding effect in the Libet clock-task based in spatial working memory? A correlational and a dual-task approach. Consciousness and Cognition, 134, 103909. https://doi.org/10.1016/j.concog.2025.103909
+
+
+
+	
+		It&#x27;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary Gains and Losses
+		
+			KTakahata
+		
+		
+			HTakahashi
+		
+		
+			TMaeda
+		
+		
+			SUmeda
+		
+		
+			TSuhara
+		
+		
+			MMimura
+		
+		
+			MKato
+		
+		10.1371/journal.pone.0053421
+		
+	
+	
+		PLoS ONE
+		
+			7
+			12
+			53421
+			2012
+		
+	
+	Takahata, K., Takahashi, H., Maeda, T., Umeda, S., Suhara, T., Mimura, M., &amp; Kato, M. (2012). It&#x27;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary Gains and Losses. PLoS ONE, 7(12), e53421. https://doi.org/10.1371/journal.pone.0053421
+
+
+
+	
+		Sense of agency is modulated by interactions between action choice, outcome valence, and predictability
+		
+			TTanaka
+		
+		
+			HKawabata
+		
+		10.1007/s12144-018-0121-3
+		
+	
+	
+		Current Psychology
+		
+			40
+			4
+			
+			2021
+		
+	
+	Tanaka, T., &amp; Kawabata, H. (2021). Sense of agency is modulated by interactions between action choice, outcome valence, and predictability. Current Psychology, 40(4), 1795- 1806. https://doi.org/10.1007/s12144-018-0121-3
+
+
+
+	
+		Approximate Confidence Intervals for Standardized Effect Sizes in the Two-Independent and Two-Dependent Samples Design
+		
+			WViechtbauer
+		
+		10.3102/1076998606298034
+		
+	
+	
+		Journal of Educational and Behavioral Statistics
+		
+			32
+			1
+			
+			2007
+		
+	
+	Viechtbauer, W. (2007). Approximate Confidence Intervals for Standardized Effect Sizes in the Two-Independent and Two-Dependent Samples Design. Journal of Educational and Behavioral Statistics, 32(1), 39-60. https://doi.org/10.3102/1076998606298034
+
+
+
+	
+		Conducting Meta-Analyses in R with the metafor Package
+		
+			WViechtbauer
+		
+		10.18637/jss.v036.i03
+		
+	
+	
+		Journal of Statistical Software
+		
+			36
+			3
+			2010
+		
+	
+	Viechtbauer, W. (2010). Conducting Meta-Analyses in R with the metafor Package. Journal of Statistical Software, 36(3). https://doi.org/10.18637/jss.v036.i03
+
+
+
+	
+		Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions
+		
+			MYoshie
+		
+		
+			PHaggard
+		
+		10.1016/j.cub.2013.08.034
+		
+	
+	
+		Current Biology
+		
+			23
+			20
+			
+			2013
+		
+	
+	Yoshie, M., &amp; Haggard, P. (2013). Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions. Current Biology, 23(20), 2028-2032. https://doi.org/10.1016/j.cub.2013.08.034
+
+
+
+	
+		Effects of emotional valence on sense of agency require a predictive model
+		
+			MYoshie
+		
+		
+			PHaggard
+		
+		10.1038/s41598-017-08803-3
+		
+	
+	
+		Scientific Reports
+		
+			7
+			1
+			8733
+			2017
+		
+	
+	Yoshie, M., &amp; Haggard, P. (2017). Effects of emotional valence on sense of agency require a predictive model. Scientific Reports, 7(1), 8733. https://doi.org/10.1038/s41598-017- 08803-3
+
+
+
+	
+		Cognitive mechanisms underlying sense of agency: Meta-analytic reviews of behavioral and neuroimaging studies
+		
+			KZhao
+		
+		
+			JDang
+		
+		
+			JGu
+		
+		
+			XFu
+		
+		
+			PHaggard
+		
+		10.1037/bul0000497Studiesincludedinthemeta-analysis
+		
+	
+	
+		Psychological Bulletin
+		
+			151
+			11
+			
+			2025
+		
+	
+	Zhao, K., Dang, J., Gu, J., Fu, X., &amp; Haggard, P. (2025). Cognitive mechanisms underlying sense of agency: Meta-analytic reviews of behavioral and neuroimaging studies. Psychological Bulletin, 151(11), 1307-1335. https://doi.org/10.1037/bul0000497 Studies included in the meta-analysis
+
+
+
+	
+		When robots tell you what to do: Sense of agency in human-and robotguided actions
+		
+			ZBarlas
+		
+		10.1016/j.concog.2019.102819
+		
+	
+	
+		Consciousness and Cognition
+		
+			75
+			102819
+			2019
+		
+	
+	Barlas, Z. (2019). When robots tell you what to do: Sense of agency in human-and robot- guided actions. Consciousness and Cognition, 75, 102819. https://doi.org/10.1016/j.concog.2019.102819
+
+
+
+	
+		The effects of freedom of choice in action selection on perceived mental effort and the sense of agency
+		
+			ZBarlas
+		
+		
+			WEHockley
+		
+		
+			SSObhi
+		
+		10.1016/j.actpsy.2017.09.004
+		
+	
+	
+		Acta Psychologica
+		
+			180
+			
+			2017
+		
+	
+	Barlas, Z., Hockley, W. E., &amp; Obhi, S. S. (2017). The effects of freedom of choice in action selection on perceived mental effort and the sense of agency. Acta Psychologica, 180, 122-129. https://doi.org/10.1016/j.actpsy.2017.09.004
+
+
+
+	
+		Effects of free choice and outcome valence on the sense of agency: Evidence from measures of intentional binding and feelings of control
+		
+			ZBarlas
+		
+		
+			WEHockley
+		
+		
+			SSObhi
+		
+		10.1007/s00221-017-5112-3
+		
+	
+	
+		Experimental Brain Research
+		
+			236
+			1
+			
+			2018
+		
+	
+	Barlas, Z., Hockley, W. E., &amp; Obhi, S. S. (2018). Effects of free choice and outcome valence on the sense of agency: Evidence from measures of intentional binding and feelings of control. Experimental Brain Research, 236(1), 129-139. https://doi.org/10.1007/s00221-017-5112-3
+
+
+
+	
+		Having control over the external world increases the implicit sense of agency
+		
+			BBeck
+		
+		
+			SDi Costa
+		
+		
+			PHaggard
+		
+		10.1016/j.cognition.2017.02.002
+		
+	
+	
+		Cognition
+		
+			162
+			
+			2017
+		
+	
+	Beck, B., Di Costa, S., &amp; Haggard, P. (2017). Having control over the external world increases the implicit sense of agency. Cognition, 162, 54-60. https://doi.org/10.1016/j.cognition.2017.02.002
+
+
+
+	
+		Choosing, doing, and controlling: Implicit sense of agency over somatosensory events
+		
+			KBorhani
+		
+		
+			BBeck
+		
+		
+			PHaggard
+		
+		10.1177/0956797617697693
+		
+	
+	
+		Psychological Science
+		
+			28
+			7
+			
+			2017
+		
+	
+	Borhani, K., Beck, B., &amp; Haggard, P. (2017). Choosing, doing, and controlling: Implicit sense of agency over somatosensory events. Psychological Science, 28(7), 882-893. https://doi.org/10.1177/0956797617697693
+
+
+
+	
+		Influence of voluntary action, nature of outcomes on sense of agency under different predictability
+		
+			YBu
+		
+		
+			LLi
+		
+		
+			XLv
+		
+		
+			HGuo
+		
+		
+			CAn
+		
+		
+			LWang
+		
+		10.3724/SP.J.1041.2022.00789
+		
+	
+	
+		Acta Psychologica Sinica
+		
+			54
+			7
+			
+			2022
+		
+	
+	Bu, Y., Li, L., Lv, X., Guo, H., An, C., &amp; Wang, L. (2022). Influence of voluntary action, nature of outcomes on sense of agency under different predictability. Acta Psychologica Sinica, 54(7), 789-798. https://doi.org/10.3724/SP.J.1041.2022.00789
+
+
+
+	
+		The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion
+		
+			EACaspar
+		
+		
+			FBeyer
+		
+		
+			ACleeremans
+		
+		
+			PHaggard
+		
+		10.1371/journal.pone.0258884
+		
+	
+	
+		PLOS ONE
+		
+			16
+			10
+			258884
+			2021
+		
+	
+	Caspar, E. A., Beyer, F., Cleeremans, A., &amp; Haggard, P. (2021). The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion. PLOS ONE, 16(10), e0258884. https://doi.org/10.1371/journal.pone.0258884
+
+
+
+	
+		Only giving orders? An experimental study of the sense of agency when giving or receiving commands
+		
+			EACaspar
+		
+		
+			ACleeremans
+		
+		
+			PHaggard
+		
+		10.1371/journal.pone.0204027
+		
+	
+	
+		PLOS ONE
+		
+			13
+			9
+			204027
+			2018
+		
+	
+	Caspar, E. A., Cleeremans, A., &amp; Haggard, P. (2018). Only giving orders? An experimental study of the sense of agency when giving or receiving commands. PLOS ONE, 13(9), e0204027. https://doi.org/10.1371/journal.pone.0204027
+
+
+
+	
+		Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task
+		
+			SGChiarella
+		
+		
+			MMakwana
+		
+		
+			LSimione
+		
+		
+			MHartkamp
+		
+		
+			LCalabrese
+		
+		
+			ARaffone
+		
+		
+			NSrinivasan
+		
+		10.1007/s12671-020-01457-9
+		
+	
+	
+		Mindfulness
+		
+			11
+			10
+			
+			2020
+		
+	
+	Chiarella, S. G., Makwana, M., Simione, L., Hartkamp, M., Calabrese, L., Raffone, A., &amp; Srinivasan, N. (2020). Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task. Mindfulness, 11(10), 2411-2422. https://doi.org/10.1007/s12671-020-01457-9
+
+
+
+	
+		Effect of left temporoparietal transcranial direct current stimulation on selfbias effect and retrospective intentional binding paradigm: A randomised, doubleblind, controlled study
+		
+			VHari
+		
+		
+			ABose
+		
+		
+			VHThimmashetty
+		
+		
+			RParlikar
+		
+		
+			VSSreeraj
+		
+		
+			GVenkatasubramanian
+		
+		10.1016/j.neuropsychologia.2023.108683
+		
+	
+	
+		Neuropsychologia
+		
+			190
+			108683
+			2023
+		
+	
+	Hari, V., Bose, A., Thimmashetty, V. H., Parlikar, R., Sreeraj, V. S., &amp; Venkatasubramanian, G. (2023). Effect of left temporoparietal transcranial direct current stimulation on self- bias effect and retrospective intentional binding paradigm: A randomised, double- blind, controlled study. Neuropsychologia, 190, 108683. https://doi.org/10.1016/j.neuropsychologia.2023.108683
+
+
+
+	
+		I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes
+		
+			KHayashida
+		
+		
+			YNishi
+		
+		
+			TMatsukawa
+		
+		
+			YNagase
+		
+		
+			SMorioka
+		
+		10.1016/j.concog.2023.103622
+		
+	
+	
+		Consciousness and Cognition
+		
+			117
+			103622
+			2024
+		
+	
+	Hayashida, K., Nishi, Y., Matsukawa, T., Nagase, Y., &amp; Morioka, S. (2024). I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes. Consciousness and Cognition, 117, 103622. https://doi.org/10.1016/j.concog.2023.103622
+
+
+
+	
+		Effect of predictability of emotional valence on temporal binding
+		
+			XHuang
+		
+		
+			CZhang
+		
+		
+			HWan
+		
+		
+			LZhang
+		
+		10.3724/SP.J.1041.2023.00036
+		
+	
+	
+		Acta Psychologica Sinica
+		
+			55
+			1
+			36
+			2023
+		
+	
+	Huang, X., Zhang, C., Wan, H., &amp; Zhang, L. (2023). Effect of predictability of emotional valence on temporal binding. Acta Psychologica Sinica, 55(1), 36. https://doi.org/10.3724/SP.J.1041.2023.00036
+
+
+
+	
+		Self-associated stimuli produce stronger intentional binding
+		
+			MMakwana
+		
+		
+			NSrinivasan
+		
+		10.1037/xhp0000687
+		
+	
+	
+		Journal of Experimental Psychology: Human Perception and Performance
+		
+			45
+			11
+			
+			2019
+		
+	
+	Makwana, M., &amp; Srinivasan, N. (2019). Self-associated stimuli produce stronger intentional binding. Journal of Experimental Psychology: Human Perception and Performance, 45(11), 1436-1442. https://doi.org/10.1037/xhp0000687
+
+
+
+	
+		How much does emotional valence of action outcomes affect temporal binding?
+		
+			JMoreton
+		
+		
+			MJCallan
+		
+		
+			GHughes
+		
+		10.1016/j.concog.2016.12.008
+		
+	
+	
+		Consciousness and Cognition
+		
+			49
+			
+			2017
+		
+	
+	Moreton, J., Callan, M. J., &amp; Hughes, G. (2017). How much does emotional valence of action outcomes affect temporal binding? Consciousness and Cognition, 49, 25-34. https://doi.org/10.1016/j.concog.2016.12.008
+
+
+
+	
+		Experience of agency and sense of responsibility
+		
+			GMoretto
+		
+		
+			EWalsh
+		
+		
+			PHaggard
+		
+		10.1016/j.concog.2011.08.014
+		
+	
+	
+		Consciousness and Cognition
+		
+			20
+			4
+			
+			2011
+		
+	
+	Moretto, G., Walsh, E., &amp; Haggard, P. (2011). Experience of agency and sense of responsibility. Consciousness and Cognition, 20(4), 1847-1854. https://doi.org/10.1016/j.concog.2011.08.014
+
+
+
+	
+		You do you: Susceptibility of temporal binding to self-relevance
+		
+			FVMuth
+		
+		
+			SEbert
+		
+		
+			WKunde
+		
+		10.1007/s00426-023-01906-9
+		
+	
+	
+		Psychological Research
+		
+			88
+			3
+			
+			2024
+		
+	
+	Muth, F. V., Ebert, S., &amp; Kunde, W. (2024). You do you: Susceptibility of temporal binding to self-relevance. Psychological Research, 88(3), 1007-1022. https://doi.org/10.1007/s00426-023-01906-9
+
+
+
+	
+		To follow or not to follow: Influence of valence and consensus on the sense of agency
+		
+			MReis
+		
+		
+			LWeller
+		
+		
+			FVMuth
+		
+		10.1016/j.concog.2022.103347
+		
+	
+	
+		Consciousness and Cognition
+		
+			102
+			103347
+			2022
+		
+	
+	Reis, M., Weller, L., &amp; Muth, F. V. (2022). To follow or not to follow: Influence of valence and consensus on the sense of agency. Consciousness and Cognition, 102, 103347. https://doi.org/10.1016/j.concog.2022.103347
+
+
+
+	
+		
+			KTakahata
+		
+		
+			HTakahashi
+		
+		
+			TMaeda
+		
+		
+			SUmeda
+		
+		
+			TSuhara
+		
+		
+			MMimura
+		
+		
+			MKato
+		
+		10.1371/journal.pone.0053421
+		
+		It&#x27;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary
+		
+			2012
+		
+	
+	Takahata, K., Takahashi, H., Maeda, T., Umeda, S., Suhara, T., Mimura, M., &amp; Kato, M. (2012). It&#x27;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary https://doi.org/10.1371/journal.pone.0053421
+
+
+
+	
+		Sense of agency is modulated by interactions between action choice, outcome valence, and predictability
+		
+			TTanaka
+		
+		
+			HKawabata
+		
+		10.1007/s12144-018-0121-3
+		
+	
+	
+		Current Psychology
+		
+			40
+			4
+			
+			2021
+		
+	
+	Tanaka, T., &amp; Kawabata, H. (2021). Sense of agency is modulated by interactions between action choice, outcome valence, and predictability. Current Psychology, 40(4), 1795- 1806. https://doi.org/10.1007/s12144-018-0121-3
+
+
+
+	
+		Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions
+		
+			MYoshie
+		
+		
+			PHaggard
+		
+		10.1016/j.cub.2013.08.034
+		
+	
+	
+		Current Biology
+		
+			23
+			20
+			
+			2013
+		
+	
+	Yoshie, M., &amp; Haggard, P. (2013). Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions. Current Biology, 23(20), 2028-2032. https://doi.org/10.1016/j.cub.2013.08.034
+
+
+
+	
+		Effects of emotional valence on sense of agency require a predictive model
+		
+			MYoshie
+		
+		
+			PHaggard
+		
+		10.1038/s41598-017-08803-3
+		
+	
+	
+		Scientific Reports
+		
+			7
+			1
+			8733
+			2017
+		
+	
+	Yoshie, M., &amp; Haggard, P. (2017). Effects of emotional valence on sense of agency require a predictive model. Scientific Reports, 7(1), 8733. https://doi.org/10.1038/s41598-017- 08803-3
+
+
+				</p></details>
+  </div>
+  <div class="sidebar" id="sidebar">
+    <div class="summary-bar">
+      <div class="s"><b>10</b>highlight(s)</div>
+      <div class="s"><b>27</b>finding(s)</div>
+      <div class="s"><b>5</b>anchored</div>
+    </div>
+<h3 class="panel-src">Editorial form / desk check <span class="cnt">25</span></h3><article class="card yellow" id="card-ai-use-statement"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">ai-use-statement</span><a href="#mark-ai-use-statement" class="jump" title="3 highlight(s)">3&times;</a></div><h4>AI Use Statement</h4><div class="card-body">PARTLY (requested by the editor, added in v7 under &#x27;Re-analysis&#x27;). &#x27;We used GPT-5 and 6 (via OpenAI Codex) to partially generate plot code and to debug analysis code.&#x27; Model/version strings are ambiguous (&#x27;GPT-5 and 6&#x27;), no exact identifiers or dates, unclear whether AI was used for writing/editing; no own heading. Please give exact model names and versions and state use for text (or none).</div></article><article class="card yellow" id="card-analysis-plan"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">analysis-plan</span><span class="jump off">no anchor</span></div><h4>Analysis Plan</h4><div class="card-body">Not preregistered (N/A). Methods are described, but: the &#x27;valid-only&#x27; RoBMA reported on p. 8 is not in the shipped script (ReproAI ADV-001); the full imputed-SD exclusion results are only partly reported (no k, CI, tau, nor the unstandardized -13.2 ms, p = .010); only RoBMA-PSMA is used for bias correction, no sensitivity analysis (editor&#x27;s point 8 only partly addressed).</div></article><article class="card yellow" id="card-analytic-codetransparency"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">analytic-codetransparency</span><a href="#mark-analytic-codetransparency" class="jump" title="2 highlight(s)">2&times;</a></div><h4>Analytic CodeTransparency</h4><div class="card-body">Mostly met: recoding.csv now present (editor&#x27;s point 6 resolved), Figure 2 values now match. But analyses.qmd (dated 2026-09-16) lacks the valid-only RoBMA chunk behind BF01 = 7.13; analyses.html lacks it too. Add and re-render.</div></article><article class="card green" id="card-author-contributions-credit"><div class="card-head"><span class="badge green">MET</span><span class="card-id">author-contributions-credit</span><a href="#mark-author-contributions-credit" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Author Contributions (CRediT)</h4><div class="card-body">Met. CRediT for all four authors. Name inconsistency: &#x27;Robrecht van Wel&#x27; in the CRediT line vs &#x27;van der Wel&#x27;. No ORCIDs.</div></article><article class="card green" id="card-conflicts-of-interest"><div class="card-head"><span class="badge green">MET</span><span class="card-id">conflicts-of-interest</span><span class="jump off">no anchor</span></div><h4>Conflicts of Interest</h4><div class="card-body">Met. &#x27;The authors declare no conflicts of interest.&#x27; (ChetaMeck &#x27;no COI statement&#x27; is a false positive.)</div></article><article class="card green" id="card-data-repository-standards"><div class="card-head"><span class="badge green">MET</span><span class="card-id">data-repository-standards</span><span class="jump off">no anchor</span></div><h4>Data Repository Standards</h4><div class="card-body">OSF project ubc3e public, last modified 2026-10-16 (before v7, 2026-10-25). Authors will migrate to Zenodo if OSF goes read-only; suggest depositing on Zenodo now.</div></article><article class="card green" id="card-data-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">data-transparency</span><span class="jump off">no anchor</span></div><h4>Data Transparency</h4><div class="card-body">Met. Data = Mariano et al.&#x27;s public corrected TC_Delta.xlsx (osf.io/t87md; byte-identical to the file we used). Please cite the Tanaka &amp; Kawabata dataset in the text.</div></article><article class="card green" id="card-effect-size-reporting"><div class="card-head"><span class="badge green">MET</span><span class="card-id">effect-size-reporting</span><span class="jump off">no anchor</span></div><h4>Effect Size Reporting</h4><div class="card-body">Met. gz with variance (Viechtbauer 2007), RoBMA estimates with CrIs, BFs. Standardized no-imputed and valid-only results lack CIs and the unstandardized no-imputed estimate; a results table is requested.</div></article><article class="card green" id="card-ethical-approval"><div class="card-head"><span class="badge green">MET</span><span class="card-id">ethical-approval</span><span class="jump off">no anchor</span></div><h4>Ethical Approval</h4><div class="card-body">N/A. Re-analysis of published meta-analytic data; no new human-subjects data.</div></article><article class="card green" id="card-funding-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">funding-transparency</span><a href="#mark-funding-transparency" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Funding Transparency</h4><div class="card-body">Met, with a typo: &#x27;John Michael&#x27;s work was funded by research was funded by the Department...&#x27; (p. 1).</div></article><article class="card green" id="card-materials-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">materials-transparency</span><span class="jump off">no anchor</span></div><h4>Materials Transparency</h4><div class="card-body">Met. Analysis materials (qmd, R, renv.lock, README, recoding.csv) are on OSF ubc3e. Tanaka &amp; Kawabata data (Exp1_analysed_data.xlsx) not redistributed for licence reasons; linked in README (HTTP 200) but not cited in the manuscript.</div></article><article class="card green" id="card-open-access-availability-preprint"><div class="card-head"><span class="badge green">MET</span><span class="card-id">open-access-availability-preprint</span><span class="jump off">no anchor</span></div><h4>Open Access Availability (Preprint)</h4><div class="card-body">Met. PsyArXiv v7 (osf.io/preprints/psyarxiv/wkcgf_v7, 2026-10-25) is the revised version; matches the uploaded PDF.</div></article><article class="card green" id="card-osf-repository-links"><div class="card-head"><span class="badge green">MET</span><span class="card-id">osf-repository-links</span><span class="jump off">no anchor</span></div><h4>OSF / Repository Links</h4><div class="card-body">Met. Public; contains analyses.zip (with recoding.csv) and readme.</div></article><article class="card grey" id="card-peer-review-transparency"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">peer-review-transparency</span><span class="jump off">no anchor</span></div><h4>Peer Review Transparency</h4><div class="card-body">Not assessed at this stage.</div></article><article class="card green" id="card-plagiarism-check"><div class="card-head"><span class="badge green">MET</span><span class="card-id">plagiarism-check</span><span class="jump off">no anchor</span></div><h4>Plagiarism Check</h4><div class="card-body">Met. 0.7% overlap across 6 sources, none relevant (unrelated CT paper). Online-only; no local PDF folder. Board&#x27;s own screening not run.</div></article><article class="card yellow" id="card-references"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">references</span><span class="jump off">no anchor</span></div><h4>References</h4><div class="card-body">PARTLY. Fixed: &#x27;&amp;amp;&#x27; in Mariano 2025. Still open: (a) sentence case not applied to Buehner &amp; Humphreys 2009, Carter 2019, Takahata 2012, Yoshie &amp; Haggard 2013, Viechtbauer 2007/2010; &#x27;robust bayesian&#x27; (Bartos 2022); (b) Pustejovsky 2016 reads &#x27;(p. 0.7.0) [Data set]&#x27; (version in page slot; should be [R package]); (c) corrigendum entry still splits across pp. 15/16 (journal abbreviation is part of the Crossref title, so the authors are right on that point); (d) second list &#x27;Studies included in the meta-analysis&#x27; duplicates 16 entries of the main list, Figure 2 labels not linked to entries. 35 of 37 DOIs resolved and match Crossref; no fabricated entries.</div></article><article class="card green" id="card-retractions"><div class="card-head"><span class="badge green">MET</span><span class="card-id">retractions</span><span class="jump off">no anchor</span></div><h4>Retractions</h4><div class="card-body">None found (ChetaMeck/Retraction Watch).</div></article><article class="card grey" id="card-run-through-problematic-paper-screener"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">run-through-problematic-paper-screener</span><span class="jump off">no anchor</span></div><h4>Run through Problematic Paper Screener</h4><div class="card-body">NOT DONE (no access).</div></article><article class="card grey" id="card-screen-authors-on-pubpeer"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">screen-authors-on-pubpeer</span><span class="jump off">no anchor</span></div><h4>Screen authors on Pubpeer</h4><div class="card-body">NOT DONE. (Reference-level PubPeer check in ChetaMeck: none.)</div></article><article class="card yellow" id="card-social-impact-responsibility"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">social-impact-responsibility</span><span class="jump off">no anchor</span></div><h4>Social Impact &amp; Responsibility</h4><div class="card-body">PARTLY. v7 statement no longer reads like an abstract and names a real-world link (responsibility attribution) and a limit (validity of implicit SoA measures). Still missing: likely misreadings (&#x27;no evidence&#x27; read as no valence effect on agency; null concerns TC), implications for vulnerable/clinical populations, who might misuse the result. Editor&#x27;s call.</div></article><article class="card yellow" id="card-statistical-reporting-issues"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">statistical-reporting-issues</span><a href="#mark-statistical-reporting-issues" class="jump" title="3 highlight(s)">3&times;</a></div><h4>Statistical Reporting Issues</h4><div class="card-body">metacheck/statcheck: no errors (metafor t-tests not parsed). Manual: t(17.8) should be t(18.0) (no-imputed standardized); valid-only RoBMA gz = -0.009 should be +0.009; footnote 2 names Moreton Exp2/Exp4 but Exp1/Exp2 carry the imputed SD; &#x27;280.ms&#x27;, &#x27;Hedge&#x27;s&#x27;, &#x27;TB effect&#x27; typos. Claim calibration: &#x27;no evidence&#x27; / &#x27;shows there is likely no effect&#x27; vs BF01 = 4.9 and TC validity caveat.</div></article><article class="card green" id="card-study-protocol"><div class="card-head"><span class="badge green">MET</span><span class="card-id">study-protocol</span><span class="jump off">no anchor</span></div><h4>Study Protocol</h4><div class="card-body">N/A. Methods of the re-analysis are described (three-level model, gz, RoBMA-PSMA); see Analysis Plan.</div></article><article class="card green" id="card-study-registration"><div class="card-head"><span class="badge green">MET</span><span class="card-id">study-registration</span><span class="jump off">no anchor</span></div><h4>Study Registration</h4><div class="card-body">N/A. Commentary and re-analysis; nothing preregistered.</div></article><article class="card yellow" id="card-supplementary-materials"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">supplementary-materials</span><span class="jump off">no anchor</span></div><h4>Supplementary Materials</h4><div class="card-body">Included-studies reference list is in the main manuscript and duplicates the main list; consider a supplementary table (label, article, effect id) for Figure 2 and one merged list with asterisks.</div></article><article class="card green" id="card-url-integrity"><div class="card-head"><span class="badge green">MET</span><span class="card-id">url-integrity</span><span class="jump off">no anchor</span></div><h4>URL Integrity</h4><div class="card-body">Met. osf.io/ubc3e, osf.io/t87md/files/cnk3r, osf.io/preprints/psyarxiv/wkcgf_v7, osf.io/byv5c/files/gd672, zenodo.org/records/18229852 all HTTP 200.</div></article><h3 class="panel-src">Editorial summary <span class="cnt">2</span></h3><article class="card grey" id="card-open-points-from-the-editor-s-first-message"><div class="card-head"><span class="badge grey">INFO</span><span class="card-id">open-points-from-the-editor-s-first-message</span><span class="jump off">no anchor</span></div><h4>Open points from the editor&#x27;s first message</h4><div class="card-body">AI statement: &#x27;GPT-5 and 6 (via OpenAI Codex)&#x27;: exact models/versions and text use needed.<br>Social Impact statement: add likely misreadings and vulnerable/clinical populations.<br>References: sentence case still missing (Buehner, Carter, Takahata, Yoshie, Viechtbauer); Pustejovsky entry; duplicate included-studies list.<br>Imputed-SD analysis: report as table (k, CI, tau, unstandardized result); df should be 18.0.<br>RoBMA: add sensitivity analysis or limitation; Zhao et al. should appear earlier.</div></article><article class="card grey" id="card-results"><div class="card-head"><span class="badge grey">INFO</span><span class="card-id">results</span><span class="jump off">no anchor</span></div><h4>Results</h4><div class="card-body">Revision (v7) of a commentary/re-analysis of Mariano et al. (2025): standardized delta-TC gz = -.07 (p = .010) but RoBMA-PSMA BF01 = 4.93 (gz = -.002); valid-only subset (k = 30) BF01 = 7.13.<br>ReproAI (live R, RoBMA 4.0.0, JAGS 4.3.2): everything reproduces; 6 findings (P2 1, P3 5); 6 of 7 round-1 findings resolved.<br>Editor&#x27;s list: 6 met, 7 partly, 2 not met (see Editorial_Assessment.md section 1).<br>Checks: metacheck server v0.4.3.23, ChetaMeck, plagiarism 0.7% (green), 35/37 DOIs resolved.</div></article>
+  </div>
+</div>
+<script>
+function toggleTheme() {
+  var d = document.documentElement;
+  d.setAttribute('data-theme', d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+}
+// clicking a card scrolls to its first highlight (if any)
+document.querySelectorAll('.card .jump').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    var fid = this.closest('.card').id.replace('card-','');
+    var m = document.querySelector('mark[data-find="'+fid+'"]');
+    if (m) { m.scrollIntoView({behavior:'smooth', block:'center'});
+               m.style.outline='2px solid '+getComputedStyle(document.documentElement).getPropertyValue('--accent');
+               setTimeout(function(){m.style.outline='';},1500); }
+  });
+});
+// clicking a highlight scrolls to its card
+document.querySelectorAll('mark[data-find]').forEach(function(m) {
+  m.style.cursor='pointer';
+  m.addEventListener('click', function() {
+    var c = document.getElementById('card-'+this.getAttribute('data-find'));
+    if (c) { c.scrollIntoView({behavior:'smooth', block:'center'}); c.style.outline='2px solid #009dd0'; setTimeout(function(){c.style.outline='';},1500); }
+  });
+});
+</script>
+</body></html>

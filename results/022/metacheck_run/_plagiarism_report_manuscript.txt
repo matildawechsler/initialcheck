@@ -1,0 +1,2269 @@
+Plagiarism Check - manuscript
+Plagiarism Check
+manuscript · 2026-11-13 09:06
+Not affiliated with metacheck or any commercial plagiarism
+service. Overall:
+Low overlap
+— Text overlap 0.3% across 4 source(s); 0.3% from sources not in the reference list.
+0.3%
+text overlap (all sources)
+0.3%
+overlap with sources not in reference list
+4
+sources compared in full
+120 / 167
+phrases searched online / available
+437
+quoted words excluded
+How this check works
+No commercial database or licence is used. (1) Distinctive 9-word phrases from the manuscript were searched as exact phrases in the full text of open scholarly sources (Europe PMC open access, OpenAlex). (2) The open full text of the best candidates, plus any local files you added, was compared with the whole manuscript using 6-word shingles; matches of 8+ consecutive words are reported. Quoted passages and (Author, year) citations are excluded; the reference list is not scored.
+Limits:
+paywalled publisher content, theses, books and most websites are not searched, and paraphrase without shared word runs is not detected. High overlap with a source that is properly cited or with the authors' own earlier version is often legitimate (methods text of a direct replication, for instance). The score is a pointer for a human to inspect, not a verdict.
+Search coverage
+Only the searched phrases can find
+online
+sources; the literature folder and local files are always compared with the whole text. A phrase is a 9-word excerpt (one per sentence at most three per sentence), searched as an exact word sequence. Re-run with
+skip phrases from earlier runs
+to check different passages; every run is logged (phrase_log.json).
+Searchable phrases in this manuscript
+167
+Searched in this run
+120 (72% of all; seed 138902)
+Used in earlier runs
+0
+Cumulative over all runs
+119 of 167 (71%), 1 run(s) logged
+Words covered by searched phrases (this run)
+1080 of 4018 (27%)
+Words covered cumulatively
+1080 of 4018 (27%)
+Skip phrases from earlier runs
+no
+Sources
+[1]
+Culture and body image: subcultural variations in coping strategies and their associations with psychological distress among European Canadians and East Asian Canadians.
+Europe PMC
+Wojcik LR, Masuda T. · 2025
+0.3%
+of the manuscript (9 words) matches this source.
+1 matching passage(s)
+Manuscript (9 words):
+none of the predictors showed a statistically significant effect
+Source:
+none of the predictors showed a statistically significant effect
+[2]
+Investigating the Relationship Between Situational Awareness and Cognitive Load in a Mixed Reality Learning Environment for Construction Education
+OpenAlex
+Mariam Tomori, Omobolanle Ruth Ogunseiju · 2025
+0.3%
+of the manuscript (9 words) matches this source.
+1 matching passage(s)
+Manuscript (9 words):
+none of the predictors showed a statistically significant effect
+Source:
+none of the
+predictors showed a statistically significant effect
+[3]
+Culture and body image: subcultural variations in coping strategies and their associations with psychological distress among European Canadians and East Asian Canadians
+OpenAlex
+Leah Rose Wojcik, Takahiko Masuda · 2025
+0.0%
+of the manuscript (0 words) matches this source.
+No passage of 8+ identical words.
+[4]
+MOTIVES OF HIGH SCHOOL STUDENTS TO STUDY ABROAD AND THEIR MIGRATION INTENTIONS
+OpenAlex
+Meruert K. Shnarbekova, S.T. Imanbaeva · 2026
+0.0%
+of the manuscript (0 words) matches this source.
+No passage of 8+ identical words.
+Manuscript with matches highlighted
+Abstract
+Wabnegger and colleagues proposed that the variables belief in conspiracy theories and alternative medicine are associated with maladaptive emotion regulation, although only the conspiracy belief part was tested in their recent paper (
+Wabnegger
+et
+al
+.,
+2024
+) , whereas the alternative medicine part was hypothesized in their preregistration (
+Wabnegger
+,
+2022
+) .
+This article presents a reanalysis of their experience-sampling study, examining the robustness of these hypothesized associations with emotion granularity.
+Across 24 analyses, only two (8%) yielded statistically significant effects consistent with the original hypotheses: Conspiracy belief only showed a statistically significant effect in the reproduced analysis, while beliefs in alternative medicine yielded inconsistent effects.
+These findings challenge the robustness of the original findings.
+Small effect sizes and missing data preclude definitive conclusions about null effects.
+The reanalysis highlights the importance of transparent preregistration and analytical robustness checks when interpreting both confirmatory and exploratory findings and planning future replications.
+In a recent article, entitled "
+Believing
+in
+conspiracy
+theories
+:
+The
+role
+of
+emotional
+granularity
+and
+maladaptive
+emotion
+regulation
+strategies
+", Wabnegger and colleagues (
+2024
+) have described and tested the association between an inclination to believe in conspiracy theories and emotion granularity in a comprehensive experience-sampling study.
+The focus of their study was to identify predictors for emotion granularity, where they tested sets of preregistered predictors across several models.
+In this work, I aim to complement their approach by proposing additional analytical strategies designed to more directly test their preregistered confirmatory hypothesis, as outlined in the preregistration by Wabnegger (
+2022
+) . Wabnegger et al. (
+2024
+) described emotional granularity, also known as emotion differentiation, as the capacity of human beings to discern subtle differences between similar emotional states (
+Barrett
+et
+al
+.,
+2001
+) .
+This ability is argued to be critical for effective emotion regulation (
+Kalokerinos
+et
+al
+.,
+2019
+) .
+To select the appropriate regulation strategy, individuals should ideally identify the specific emotion they are experiencing.
+Low differentiation hinders successful emotion regulation, whereas high differentiation may enable individuals to better manage their daily emotional experiences (
+Kashdan
+et
+al
+.,
+2015
+) .
+The authors theorized that individuals who endorse conspiracy theories often exhibit blackand-white thinking.
+This rigid cognitive style oversimplifies complex issues (
+Iannello
+et
+al
+.,
+2022
+) and, consequently, individuals may struggle to appreciate the nuances of emotional experiences.
+Given that the belief in conspiracies (or conspiracy ideation) is driven by negative emotions and linked to emotional dysregulation, Wabnegger et al. (
+2024
+) hypothesized an association between emotional granularity and belief in conspiracy theories in a way that stronger belief is associated with lower emotion granularity.
+To test this hypothesis, the authors conducted an experience-sampling study, where participants first answered socio-demographic questions and filled out several questionnaires with rating scales.
+The relevant variables for the confirmatory hypotheses were preregistered, reported in the original article (depicted in Table S1 , https://osf.io/ekzfp/ ) and included the Generic conspiracy belief scale (
+GCB
+;
+relevant
+for
+the
+hypothesis
+;
+Brotherton
+et
+al
+.,
+2013
+) , and several control variables, including a multiple choice vocabulary intelligence test (
+as
+a
+measure
+for
+verbal
+ability
+;
+Lehrl
+et
+al
+.,
+1995
+) , the Brief symptom inventory (
+including
+anxiety
+and
+depression
+scales
+;
+Spitzer
+et
+al
+.,
+2011
+) , and Perception of own feelings (
+including
+scales
+for
+clarity
+of
+own
+feelings
+and
+emotional
+self
+-
+awareness
+;
+Lischetzke
+et
+al
+.,
+2001
+) .
+Among these scales was also a self-reported granularity measure (
+Kang
+&
+Shaver
+,
+2004
+;
+see
+below
+).
+In the article, the authors also describe that they gathered data on the Holistic Complementary and Alternative Health Questionnaire (
+Hyland
+et
+al
+.,
+2003
+) , which was not used due to its relatively low reliability.
+However, as this scale had a prominent part in the preregistration, it will be discussed further below.
+For the experience-sampling desing, the authors followed Ottenstein and Lischetzke (
+2020
+) by providing participants with a smartphone app.
+Using this app, participants got prompted two times per day for a week (i.e., 14 times in total) to describe their current emotional states using affective adjectives.
+Two raters would later rate the specificity of emotions (where, e.g., "isolated"
+would
+be
+a
+more
+specific
+word
+than
+"bad"
+for
+an
+emotional
+state
+).
+In
+line
+with
+Barrett
+et
+al
+. (
+2001
+) ,
+the
+authors
+focused
+on
+negative
+emotions
+.
+The
+authors
+used
+two
+emotion
+granularity
+measures
+.
+First
+,
+they
+created
+a
+performance
+-
+based
+index
+(
+interrater
+reliability
+:
+Cohen's
+κ
+= .
+65
+)
+based
+on
+the
+raters
+'
+categorization
+of
+participants
+'
+described
+negative
+emotion
+adjectives
+as
+a
+proxy
+for
+emotion
+granularity
+,
+where
+higher
+scores
+indicated
+higher
+granularity
+(
+for
+details
+,
+see
+Wabnegger
+et
+al
+.,
+2024
+) .
+Second
+,
+they
+obtained
+self
+-
+reported
+ratings
+of
+emotion
+granularity
+based
+on
+the
+Range
+and
+Differentiation
+of
+Emotional
+Experience
+Scale
+(
+7
+items
+,
+example
+item
+: "Each emotion has a very distinct and unique meaning to me"; 1 = "strongly disagree, 4 = "strongly agree", McDonald's ω = .86) When testing the self-reported emotion granularity ratings in a linear model with the predictors clarity of own feelings, emotional self-awareness, participant age, participant gender, anxiety, depression, and GCB, only the former three predictors showed an effect, but not the hypothesized last predictor, b = 0.110, SE = 0.077, β = 0.095, t (151) = 1.44, p = .152.
+When testing performance-based emotion granularity in a multilevel model (participants as cluster variable) with the same predictors, depression showed an effect, as well as the hypothesized predictor conspiracy belief, b = -0.193, SE = 0.095, β = -0.129, t (89.49) = -2.04, p = .044.
+As the hypothesized effect was found in the performance-based measure only, the authors discussed that performance-based granularity may be the more accurate measure as it captures actual abilities in emotion regulation (
+Wabnegger
+et
+al
+.,
+2024
+) foot_0 : "
+Emotional
+granularity
+is
+considered
+a
+skill
+that
+varies
+between
+individuals
+,
+as
+it
+reflects
+the
+ability
+to
+differentiate
+between
+complex
+emotional
+experiences
+(
+Kashdan
+et
+al
+.,
+2015
+) .
+Self
+-
+report
+measures
+,
+on
+the
+other
+hand
+,
+are
+more
+likely
+to
+reflect
+a
+person's
+beliefs
+about
+themselves
+rather
+than
+an
+accurate
+representation
+of
+their
+current
+emotional
+experiences
+(
+Robinson
+&
+Clore
+,
+2002
+) ."
+The corresponding first author preregistered the main hypothesis on the Open Science Framework (
+Wabnegger
+,
+2022
+) , which reads as follows:
+"
+The
+endorsement
+of
+conspiracy
+theories
+and
+alternative
+medicine
+will
+be
+associated
+with
+dysfunctional
+emotion
+regulation
+and
+diminished
+emotion
+differentiation
+."
+Notably, "
+dysfunctional
+emotion
+regulation
+and
+diminished
+emotion
+differentiation
+" correspond with "emotion granularity",
+in
+line
+with
+the
+authors
+'
+theorizing
+.
+This
+hypothesis
+implies
+a
+negative
+association
+between
+"endorsement of conspiracy theories"
+and
+emotion
+granularity
+.
+Additionally
+,
+the
+preregistered
+hypothesis
+contains
+the
+variable
+of
+"endorsement … of alternative medicine",
+for
+which
+a
+negative
+association
+with
+emotion
+granularity
+is
+implied
+in
+the
+wording
+.
+Hence
+,
+the
+formulation
+of
+the
+preregistered
+hypothesis
+suggests
+that
+both
+predictor
+variables
+-
+endorsement
+of
+conspiracy
+theories
+and
+alternative
+medicine
+-
+should
+presumably
+be
+tested
+for
+their
+effects
+on
+emotional
+granularity
+.
+In
+the
+original
+article
+,
+the
+authors
+(
+Wabnegger
+et
+al
+.,
+2024
+)
+state
+the
+following
+hypothesis
+: "[W]e hypothesized that individuals with lower emotional granularity (i.e., considering emotions as either good or bad) would be more likely to endorse conspiracist ideation."
+As stated above and transparently described in the paper, the authors directly tested this hypothesis in two confirmatory models using a linear regression for self-reported granularity and a multilevel model for performance-based granularity.
+Importantly, and in line with the hypothesis, in the second model performance-based granularity and conspiracy belief were negatively associated.
+Furthermore, the authors report in their supplemental materials that there was no statistically significant zero-order correlation for performance-based emotion granularity and conspiracy belief, r = -.159, p = .070, N = 130.
+Of note, the hypothesis of the original article (
+Wabnegger
+et
+al
+.,
+2024
+) did not refer to endorsement of alternative medicine, despite being present in the preregistration.
+Moreover, a theoretical description of the relevance of alternative medicine in their model was notably absent in both the theory section and the discussion section.
+But in their methods section, the authors did mention that they gathered data on the "
+Holistic
+Complementary
+and
+Alternative
+Health
+Questionnaire
+" (
+HCAHQ
+;
+Hyland
+et
+al
+.,
+2003
+) consisting of two subscales.
+Those are the "holistic health"
+subscale
+,
+as
+well
+as
+the
+"complementary and alternative medicine"
+subscale
+.
+As
+the
+reliability
+measure
+of
+the
+total
+scale
+was
+"rather low" (
+McDonald's
+ω
+= .
+70
+)
+compared
+to
+other
+scales
+used
+(
+McDonald's
+ω
+> .
+80
+),
+the
+authors
+excluded
+this
+scale
+from
+the
+later
+analysis
+.
+However
+,
+I
+would
+consider
+the
+exclusion
+of
+this
+scale
+problematic
+for
+two
+apparent
+reasons
+:
+i
+)
+the
+established
+HCAHQ
+was
+presumably
+included
+in
+the
+preregistration
+for
+initial
+theoretical
+reasons
+,
+implying
+an
+intrinsic
+interest
+of
+at
+least
+one
+of
+the
+authors
+to
+identify
+what
+kind
+effect
+could
+be
+found
+when
+conducting
+the
+analysis
+with
+this
+predictor
+;
+ii
+)
+a
+reliability
+of
+McDonald's
+ω
+= .
+70
+is
+actually
+considered
+at
+the
+lower
+bound
+of
+"good" reliability (
+similar
+to
+the
+obtained
+Cronbach's
+α
+= .
+70
+;
+see
+Kline
+,
+1999
+;
+Cortina
+et
+al
+.,
+2020
+) .
+Quite on the contrary, a recent study suggests that many authors actually try to achieve reliability scores of .70 to make their scales seem to be more convincing for a publication (
+Hussey
+et
+al
+.,
+2025
+) .
+Even reliability scores that are closer to .60 can be considered acceptable at times (
+Kline
+,
+1999
+) .
+Hence, this means that an exclusion of this scale does not seem to be well justified.
+Here, I propose a set of reanalyses, which take interindividual differences in the endorsement of alternative medicine into account.
+The authors described that they conducted multilevel models in the GAMLj package (
+version
+3
+;
+Galluci
+,
+2019
+) in jamovi (
+version
+2
+.
+3
+;
+The
+jamovi
+project
+,
+2022
+).
+They reasonably looked for the most parsimonious model to report.
+For performance-based granularity as a DV -a measure that was obtained at multiple time points -they eventually stressed that "[
+t
+]
+he
+best
+model
+resulted
+in
+a
+random
+intercept
+for
+subjects
+with
+random
+slopes
+for
+anxiety
+and
+emotional
+self
+-
+awareness
+", which was formalized as follows:
+"performance-based granularity" ~1 + "sex" + "age" + "anxiety" + "depression" + "emotional self-awareness" + "clarity of own feelings" + "generic conspiracy beliefs" + (1 + "anxiety" + "emotional self-awareness" | "subject")
+A similar linear regression model, but without random effects or intercepts, was used for the second dependent variable of self-reported emotion granularity, as this was based on measures gathered at one time point.
+For this reanalysis approach, I decided to test four alternative models for the dependent variables performance-based emotional granularity and self-reported emotional granularity.
+These would account for the endorsement of alternative medicine, which was missing in the original paper, but stressed in the preregistration.
+These four analyses are analytically close to the original confirmatory models tested by the original authors, but extended them in sensible ways in line with the preregistration.
+• Model 1: I add the full HCAHQ to the best fitting model by the original authors (and reduce complexity by excluding random effects when singular fit issues occur in the multilevel model).
+• Model 2: I add the CAM subscale to the best fitting model by the original authors (and reduce complexity by excluding random effects when singular fit issues occur in the multilevel model).
+• Model 3: I perform an analysis for a reduced, parsimonious model with the full HCAHQ scale, conspiracy belief and with the control variables gender and age.
+• Model 4: I perform an analysis for a more parsimonious model with CAM subscale, conspiracy belief and with the control variables gender and age
+Before performing these models, three points need to be addressed.
+First, the original study preregistered a sample size of "at least 100 participants" (
+Wabnegger
+,
+2022
+) and achieved a sample size of N = 165 (
+Wabnegger
+et
+al
+.,
+2024
+) .
+And the confirmatory model for self-reported emotional granularity used N = 159 participants.
+For experience-sampling designs, complex power analyses, tailored to the specifics of the multilevel design, may be preferred, but sample sizes larger than 100 have been proposed to achieve sufficient statistical power (
+Breevart
+et
+al
+.,
+2020
+;
+Bolger
+&
+Laurenceau
+,
+2013
+) .
+Likewise important is a sufficient number of measures.
+Second, before conducting the analyses steps, I checked the data of the main dependent variable performance-based granularity, which was supposed to consist of 14 potential measures of each participant.
+Descriptive information on that matter was not reported by Wabnegger et al. (
+2024
+) .
+In general, multilevel models can handle some missing data when there are plenty of repeated measures.
+However, in this case, missing data was the rule rather than the exception: only one participant (0.6%) reported his or her emotions on all 14 occasions, 22 participants (13.8%) did so between 7 and 13 times, 43 participants (16.9%) did so four to six times, 64 participants (40.1%) did so one to three times, and 30 participants (18.8%) did not report any emotions at all.
+On average, participants reported 3.24 emotions, which amounts to 23% of the potential cases.
+Hence, all statistical results from the multilevel models should be interpreted with extra caution.
+Third, I built the complementary and alternative medicine (CAM) subscale, which was not reported in the original article.
+It consists of six items (example: "
+It
+is
+worthwhile
+trying
+complementary
+medicine
+before
+going
+to
+the
+doctor
+."; Pearson correlation range: 0.20 ≤ r ≤ 0.54), which showed good reliability (McDonald's ω = .79; see Figure 1 for inter-item correlations of relevant scales).
+Contrary, the second subscale for "holistic health"
+showed
+a
+much
+lower
+correlation
+range
+(
+example
+: "Positive thinking can help you fight off a minor illness."; -0.02 ≤ r ≤ 0.29) and bad reliability (McDonald's ω = .48), which justified its exclusion from further analyses.
+I calculated the mean score for the full scale foot_2 and the first subscale and proceeded by performing the reanalysis.
+Results
+Upon checking the original data sets, I first successfully reproduced Wabnegger et al.s (
+2024
+) original multilevel model (distribution assumption: Gaussian; optimizer: bobyqa; degrees of freedom: Satterthwaite) for the dependent variable performance-based emotion granularity, as this was part of their Jamovi file, marginal R² = .073, conditional R² = .456, AIC = 1317.79, BIC = 1385.82.
+As described above, GCB showed an effect in the anticipated direction, b = -0.193, SE = 0.095, t (89.48) = -2.04, p = .044 (see full reproduced Model in Table S2 ; and Jamovi files on https://osf.io/ekzfp/ ).
+For the new Model 1, I added the full HCAHQ scale and this model showed convergence issues, resulting in missing model fit indices.
+After rerunning this model without random effects for emotional self-awareness and anxiety, marginal R² = .102, conditional R² = .474, AIC = 1324.52, BIC = 1375.55,
+none of the predictors showed a statistically significant effect
+, as can be seen in Table 1 .
+Notably, this was also true for both conspiracy belief, b = -0.160, SE = 0.109, t(129.381) = -1.50, p = 0.137, and endorsement of alternative medicine, b = -0.072, SE = 0.121, t(123.596)= -0.59, p = 0.556.
+For Model 2, I exchanged HCAHQ with the CAM subscale.
+Upon convergence issues of this model, I excluded random effects for emotional self-awareness and anxiety.
+Results of the updated model, marginal R² = .103, conditional R² = .474, AIC = 1325.02, BIC = 1376.05, are shown in Table 2 , but again, neither conspiracy belief, nor alternative medicine showed an effect, p ≥ .167.
+Results for the more parsimonious Models 3 and 4 (see Table S3 and S4) looked similar: none of the preregistered hypothesized effects could be confirmed, ps ≥ .348.
+Some minor effects were found for age and gender, but they did not seem to be particularly robust in regard to the other models.
+As for the multilevel model, I reproduced the confirmatory analysis for self-reported emotion granularity as reported in Wabnegger et al. (
+2024
+) , adjusted R² = .363, AIC = 312.01, BIC = 342.76.
+Conspiracy belief did not show an effect in this model, b = 0.110, SE = 0.077, β = 0.10, t(150)= 1.44, p = 0.152.
+For Model 1 (Table 3 ), I added the full HCAHQ to the original model, adjusted R² = .385, AIC = 307.49, BIC = 341.32, which changed the model fit, ΔR² = .024, p = .014.
+Conspiracy belief still did not yield a meaningful effect, b = 0.038, SE = 0.081, β = 0.03, t(150) = 0.48, p = .635, but the added predictor HCAHQ showed a positive effect, b = 0.215, SE = 0.086, β = 0.17, t(150) = 2.50, p = .014.
+Hence, the belief in alternative medicine was associated with higher self-reported emotion granularity, which is contrary to the preregistered hypothesis.
+For Model 2 (Table 4 ), I added the CAM subscale, which showed a better reliability than the full scale and addresses the preregistered hypothesis seemingly better.
+But this model did not fit better than the original, adjusted R² = .372, AIC = 310.84, BIC = 344.67, and consequently, neither the CAM subscale, nor conspiracy belief showed an effect, ps ≥ .085.
+In the more parsimonious Models 3 and 4, which included only gender and age as control variables, I did not find any support for any of the hypothesized effects, ps ≥ .259 (see Table S5 and S6 ).
+Discussion Understanding why some people are better in regulating their emotions -which are an integral part of our daily lives -than others is an interesting and worthwhile endeavor in psychological research.
+In this regard, Wabnegger and colleagues (
+2024
+) aimed at testing several predictors in a comprehensive experience-sampling study.
+The original study had multiple strengths, including the relatively large preregistered sample size for an experience-sampling design, multiple theoretically well-reasoned control variables and predictors that seem to be highly relevant to explain differences in emotion regulation, and -particularly -the use of Open Science practices, including shared, reproducible data and analyses and a preregistration of the design and hypotheses.
+As previous research has shown (
+van
+den
+Akker
+et
+al
+.,
+2023
+) , a preregistration can make discrepancies and changes with regard to hypotheses or analyses strategies visible.
+For other researchers, this visibility is a good thing as it allows for correcting and potentially improving previous analyses strategies.
+As a recent large-scale study has shown (
+Aczel
+et
+al
+.,
+2026
+) , reanalyzing data can reveal other outcomes that are not necessarily in line with the previous finding -but which are nonetheless important to demonstrate the range of possible justifiable analytic decisions.
+In this case, the original study focused solely on one aspect of the preregistration, namely a data exploration of a potentially negative association between belief in conspiracies and emotion granularity.
+The authors found an effect with performance-based emotion granularity, but not self-reported emotion granularity.
+They carefully concluded that "
+individuals
+[
+with
+a
+reduced
+ability
+to
+differentiate
+between
+negative
+emotions
+]
+may
+become
+more
+susceptible
+to
+adopting
+conspiracy
+beliefs
+". 3 They also wrote that self-report measures may be inferior to performance-based measures, as they reflect actual behavior and, hence, may be more accurate.
+However, when re-analyzing these predictors in these extended analyses, belief in conspiracies did not show an effect in any of the models that I tested.
+Furthermore, the belief in alternative medicine showed a positive effect in three models, where two pointed in the opposite direction than hypothesized.
+Together with the reproduced analyses from Wabnegger et al. (
+2024
+) , only 2 out of 24 analyses showed a statistically significant effect in line with the hypotheses (see Figure 2 ), which is equivalent to 8% of all performed models.
+Of note, these effects emerged for the DV performance-based granularity alone, which was based on limited data from the participants.
+With this in mind and based on the improved statistical models, I come to a different conclusion than the original authors: it cannot be concluded that maladaptive emotion regulation strategies are substantially associated with belief in conspiracy theories or belief in alternative medicine.
+However, as also mentioned in the original publication, I cannot conclude either that there is really no association, as the small effect sizes imply that larger samples may be required to spot such effects.
+Taking the significant standardized effect of alternative medicine from Model 1 as a threshold for meaningful effects, β = 0.171 (equivalent to f² = .051), one would need to replicate this study with a sample of at least N = 213 participants (
+based
+on
+an
+a
+priori
+power
+analysis
+for
+linear
+models
+with
+one
+tested
+predictor
+among
+nine
+predictors
+,
+α
+error
+rate
+= .
+05
+and
+a
+suggested
+power
+of
+1
+-
+β
+=
+0
+.
+90
+;
+Faul
+et
+al
+.,
+2007
+) to gain more confidence in these effects if they indeed show.
+Naturally, one would also have to assure that a much larger proportion of the performance-based measure is filled out to really draw substantial conclusions.
+Furthermore, equivalence testing may be applied to make qualified statements on potential null effects (
+Lakens
+et
+al
+.
+2018
+) .
+Given the results of this reanalysis, I want to reiterate common suggestions for the reporting and discussion of future research.
+First, using the preregistration actively as a guide (
+Nosek
+et
+al
+.,
+2018
+) in a paper is valuable for readers to later distinguish confirmatory from exploratory analyses: the former should be based on a solid theoretical foundation, whereas the latter may spark follow-up research to gain more confidence.
+However, keeping a preregistration deliberately vague or omitting central information about it in the paper can actually be damaging to science, as it could fuel the impression that preregistration can be used as means to mere virtue signaling (
+Brohmer
+et
+al
+.,
+2026
+) .
+Second, one should actively consider effect sizes, which illuminate whether results at hand need to be interpreted with care in case effect sizes -even if statistically significant -may be too small to allow conclusions.
+This can also be beneficial in discussions about future research with an emphasis on which sample sizes may actually be required in future replication attempts (
+as
+I
+did
+in
+the
+previous
+paragraph
+;
+see
+also
+Funder
+&
+Ozer
+,
+2019
+) .
+Third, when precise analyses strategies were not possible to be preregistered for confirmatory analyses, it may be beneficial to highlight multiple possible, reasonable paths of analyzing data (
+see
+Steegen
+et
+al
+.,
+2016
+) .
+That way, one can show to what degree identified effects may or may not be robust.
+Note: Effects can be found in the tables in the supplemental materials and Jamovi file; * two p-values are reported for the alternative medicine full and subscale, respectively.
+Upon reanalyzing the data by Wabnegger et al. (
+2024
+) in line with their preregistration (
+Wabnegger
+,
+2022
+) , I did not find evidence for their previously reported association between conspiracy beliefs and performance-based or self-reported emotion granularity in the large majority of the tested models.
+Furthermore, I did not find robust evidence for an association between belief in alternative medicine and emotion granularity in the same models.
+Hence, these findings extend the original results of Wabnegger et al. (
+2024
+) by demonstrating that if different predictors and paths of analysis are considered, the original effect of conspiracy belief vanishes.
+But further research with much larger samples would be required to verify, if this null effect is robust, or if a small effect, as it was found in the original study, is indeed present.
+Figure 1.
+Inter-item correlations of the conspiracy belief scale and endorsement of alternative medicine scale.
+Note: A: GCB full scale; B: HCAHQ full scale; C: CAM subscale; D: holistic health subscale (not analyzed further)
+Figure 2.
+Summary of reasonable hypothesis tests.
+Fixed effects of Model 1 with performance-based granularity
+Fixed effects of Model 2 with performance-based granularity
+Model 2 with self-reported granularity
+The authors also discussed further exploratory findings, such the effect of anxiety on emotion granularity, as well as effects from models with conspiracy belief as dependent variable and indices from the Heidelberg Form for Emotion Regulation Strategies scale(
+Izadpanah
+et
+al
+.,
+2019
+).
+However, as they were not part of the confirmatory analysis involving emotion granularity, I do not focus on them here.
+It must be noted thatWabnegger et al.s (
+2024
+) dataset contains 12 HCAHQ items, but the scale was created with only 11 items.
+Upon checking the original article (
+Hyland
+et
+al
+.,
+2003
+) , it turned out that the 11-item scale, excluding item 9, was recommended.
+Hence, I stick to the 11-item solution.
+According to the introduction, the authors were interested in an association between conspiracy belief and emotion granularity, rather than causal effects.
+Hence, they also discuss the role of conspiracy belief as a potential consequence of maladaptive emotion regulation, rather than as a cause of it (which is implied from the way they tested it in their models).
+Manuscript with all searched phrases highlighted
+this run
+earlier runs
+Everything not highlighted was not searched online.
+Abstract
+Wabnegger and
+colleagues proposed that the variables belief in conspiracy theories
+and
+alternative medicine are associated with maladaptive emotion regulation, although
+only the conspiracy belief part was tested in their recent paper (
+Wabnegger
+et
+al
+.,
+2024
+) , whereas the alternative medicine part was hypothesized in their preregistration (
+Wabnegger
+,
+2022
+) .
+This
+article presents a reanalysis of their experience-sampling study, examining the robustness of these hypothesized associations with emotion
+granularity.
+Across 24 analyses, only two (8%)
+yielded statistically significant effects consistent with the original hypotheses
+: Conspiracy belief only showed a statistically significant effect in the
+reproduced analysis, while beliefs in alternative medicine yielded inconsistent
+effects.
+These findings challenge the robustness of the original findings.
+Small effect sizes and missing data preclude definitive conclusions
+about null effects.
+The
+reanalysis highlights the importance of transparent preregistration and analytical
+robustness checks when interpreting both confirmatory and exploratory findings and planning future replications.
+In a recent article, entitled "
+Believing
+in
+conspiracy
+theories
+:
+The
+role
+of
+emotional
+granularity
+and
+maladaptive
+emotion
+regulation
+strategies
+", Wabnegger and colleagues (
+2024
+) have described and tested the association between an
+inclination to believe in conspiracy theories and emotion granularity
+in a comprehensive experience-sampling study.
+The focus of
+their study was to identify predictors for emotion granularity
+, where
+they tested sets of preregistered predictors across several models
+.
+In this work, I aim to complement their approach by proposing additional analytical strategies designed to
+more directly test their preregistered confirmatory hypothesis, as outlined
+in the preregistration by Wabnegger (
+2022
+) . Wabnegger et al. (
+2024
+) described emotional granularity, also known as emotion differentiation, as the capacity of
+human beings to discern subtle differences between similar emotional
+states (
+Barrett
+et
+al
+.,
+2001
+) .
+This ability is argued to be critical for effective emotion regulation (
+Kalokerinos
+et
+al
+.,
+2019
+) .
+To
+select the appropriate regulation strategy, individuals should ideally identify
+the specific emotion they are experiencing.
+Low differentiation hinders successful emotion regulation, whereas high differentiation
+may enable individuals to better manage their daily emotional experiences (
+Kashdan
+et
+al
+.,
+2015
+) .
+The authors theorized that
+individuals who endorse conspiracy theories often exhibit blackand-white
+thinking.
+This rigid cognitive style oversimplifies complex issues (
+Iannello
+et
+al
+.,
+2022
+)
+and, consequently, individuals may struggle to appreciate the nuances
+of emotional experiences.
+Given that the belief in conspiracies (or conspiracy ideation) is driven by negative emotions and linked to emotional dysregulation, Wabnegger et al. (
+2024
+) hypothesized an
+association between emotional granularity and belief in conspiracy theories
+in a way
+that stronger belief is associated with lower emotion granularity
+.
+To test this hypothesis, the authors conducted an
+experience-sampling study, where participants first answered socio-demographic
+questions and filled out several questionnaires with rating scales.
+The
+relevant variables for the confirmatory hypotheses were preregistered, reported
+in the original article (depicted in Table S1 , https://osf.
+io/ekzfp/ ) and included the Generic conspiracy belief scale
+(
+GCB
+;
+relevant
+for
+the
+hypothesis
+;
+Brotherton
+et
+al
+.,
+2013
+) , and several control variables, including a multiple choice vocabulary intelligence test (
+as
+a
+measure
+for
+verbal
+ability
+;
+Lehrl
+et
+al
+.,
+1995
+) , the Brief symptom inventory (
+including
+anxiety
+and
+depression
+scales
+;
+Spitzer
+et
+al
+.,
+2011
+) , and Perception of own feelings (
+including
+scales
+for
+clarity
+of
+own
+feelings
+and
+emotional
+self
+-
+awareness
+;
+Lischetzke
+et
+al
+.,
+2001
+) .
+Among these scales was also a self-reported granularity
+measure (
+Kang
+&
+Shaver
+,
+2004
+;
+see
+below
+).
+In the article, the authors also describe that they
+gathered data on the Holistic Complementary and Alternative Health
+Questionnaire (
+Hyland
+et
+al
+.,
+2003
+) , which was not used due to its relatively low reliability.
+However, as this scale had a prominent part in the preregistration, it will be discussed further below.
+For the
+experience-sampling desing, the authors followed Ottenstein and Lischetzke
+(
+2020
+) by providing participants with a smartphone app.
+Using this app, participants got prompted two times per day for a week (i.e., 14 times in
+total) to describe their current emotional states using affective
+adjectives.
+Two raters would later rate the specificity of emotions (where, e.g., "isolated"
+would
+be
+a
+more
+specific
+word
+than
+"bad"
+for
+an
+emotional
+state
+).
+In
+line
+with
+Barrett
+et
+al
+. (
+2001
+) ,
+the
+authors
+focused
+on
+negative
+emotions
+.
+The
+authors
+used
+two
+emotion
+granularity
+measures
+.
+First
+,
+they
+created
+a
+performance
+-
+based
+index
+(
+interrater
+reliability
+:
+Cohen's
+κ
+= .
+65
+)
+based
+on
+the
+raters
+'
+categorization
+of
+participants
+'
+described
+negative
+emotion
+adjectives
+as
+a
+proxy
+for
+emotion
+granularity
+,
+where
+higher
+scores
+indicated
+higher
+granularity
+(
+for
+details
+,
+see
+Wabnegger
+et
+al
+.,
+2024
+) .
+Second
+,
+they
+obtained
+self
+-
+reported
+ratings
+of
+emotion
+granularity
+based
+on
+the
+Range
+and
+Differentiation
+of
+Emotional
+Experience
+Scale
+(
+7
+items
+,
+example
+item
+: "Each emotion has a very distinct and unique meaning to me"; 1 = "strongly disagree, 4 = "strongly agree", McDonald's ω = .86) When testing the
+self-reported emotion granularity ratings in a linear model
+with the predictors clarity of own
+feelings, emotional self-awareness, participant age, participant gender, anxiety, depression, and GCB, only the former three predictors showed
+an effect, but not the hypothesized last predictor, b = 0.110, SE = 0.077, β = 0.095, t (151) = 1.44, p = .152.
+When testing performance-based emotion granularity in a multilevel model (
+participants as cluster variable) with the same predictors, depression
+showed an effect, as well as the hypothesized predictor conspiracy belief, b = -0.193, SE = 0.095, β = -0.129, t (89.49) = -2.04, p = .044.
+As the
+hypothesized effect was found in the performance-based measure only, the authors discussed that performance-based granularity may
+be the more
+accurate measure as it captures actual abilities in emotion
+regulation (
+Wabnegger
+et
+al
+.,
+2024
+) foot_0 : "
+Emotional
+granularity
+is
+considered
+a
+skill
+that
+varies
+between
+individuals
+,
+as
+it
+reflects
+the
+ability
+to
+differentiate
+between
+complex
+emotional
+experiences
+(
+Kashdan
+et
+al
+.,
+2015
+) .
+Self
+-
+report
+measures
+,
+on
+the
+other
+hand
+,
+are
+more
+likely
+to
+reflect
+a
+person's
+beliefs
+about
+themselves
+rather
+than
+an
+accurate
+representation
+of
+their
+current
+emotional
+experiences
+(
+Robinson
+&
+Clore
+,
+2002
+) ."
+The corresponding first author preregistered the main hypothesis on the Open Science Framework (
+Wabnegger
+,
+2022
+) , which reads as follows:
+"
+The
+endorsement
+of
+conspiracy
+theories
+and
+alternative
+medicine
+will
+be
+associated
+with
+dysfunctional
+emotion
+regulation
+and
+diminished
+emotion
+differentiation
+."
+Notably, "
+dysfunctional
+emotion
+regulation
+and
+diminished
+emotion
+differentiation
+" correspond with "emotion granularity",
+in
+line
+with
+the
+authors
+'
+theorizing
+.
+This
+hypothesis
+implies
+a
+negative
+association
+between
+"endorsement of conspiracy theories"
+and
+emotion
+granularity
+.
+Additionally
+,
+the
+preregistered
+hypothesis
+contains
+the
+variable
+of
+"endorsement … of alternative medicine",
+for
+which
+a
+negative
+association
+with
+emotion
+granularity
+is
+implied
+in
+the
+wording
+.
+Hence
+,
+the
+formulation
+of
+the
+preregistered
+hypothesis
+suggests
+that
+both
+predictor
+variables
+-
+endorsement
+of
+conspiracy
+theories
+and
+alternative
+medicine
+-
+should
+presumably
+be
+tested
+for
+their
+effects
+on
+emotional
+granularity
+.
+In
+the
+original
+article
+,
+the
+authors
+(
+Wabnegger
+et
+al
+.,
+2024
+)
+state
+the
+following
+hypothesis
+: "[W]e hypothesized that
+individuals with lower emotional granularity (i.e., considering emotions
+as either good or bad) would be more likely to endorse conspiracist ideation."
+As stated above and
+transparently described in the paper, the authors directly tested
+this hypothesis in two confirmatory models using a linear regression for self-reported
+granularity and a multilevel model for performance-based granularity
+.
+Importantly, and in line with the hypothesis, in
+the second model performance-based granularity and conspiracy belief
+were negatively associated.
+Furthermore, the authors report in their supplemental materials that
+there was no
+statistically significant zero-order correlation for performance-based emotion
+granularity and conspiracy belief, r = -.159, p = .070, N = 130.
+Of note, the hypothesis of the original article (
+Wabnegger
+et
+al
+.,
+2024
+) did not refer to endorsement of alternative medicine, despite being present in the preregistration.
+Moreover, a theoretical description of the relevance of alternative
+medicine in their
+model was notably absent in both the theory section
+and the discussion section.
+But in their methods section, the authors did mention that they gathered data on the "
+Holistic
+Complementary
+and
+Alternative
+Health
+Questionnaire
+" (
+HCAHQ
+;
+Hyland
+et
+al
+.,
+2003
+) consisting of two subscales.
+Those are the "holistic health"
+subscale
+,
+as
+well
+as
+the
+"complementary and alternative medicine"
+subscale
+.
+As
+the
+reliability
+measure
+of
+the
+total
+scale
+was
+"rather low" (
+McDonald's
+ω
+= .
+70
+)
+compared
+to
+other
+scales
+used
+(
+McDonald's
+ω
+> .
+80
+),
+the
+authors
+excluded
+this
+scale
+from
+the
+later
+analysis
+.
+However
+,
+I
+would
+consider
+the
+exclusion
+of
+this
+scale
+problematic
+for
+two
+apparent
+reasons
+:
+i
+)
+the
+established
+HCAHQ
+was
+presumably
+included
+in
+the
+preregistration
+for
+initial
+theoretical
+reasons
+,
+implying
+an
+intrinsic
+interest
+of
+at
+least
+one
+of
+the
+authors
+to
+identify
+what
+kind
+effect
+could
+be
+found
+when
+conducting
+the
+analysis
+with
+this
+predictor
+;
+ii
+)
+a
+reliability
+of
+McDonald's
+ω
+= .
+70
+is
+actually
+considered
+at
+the
+lower
+bound
+of
+"good" reliability (
+similar
+to
+the
+obtained
+Cronbach's
+α
+= .
+70
+;
+see
+Kline
+,
+1999
+;
+Cortina
+et
+al
+.,
+2020
+) .
+Quite on the
+contrary, a recent study suggests that many authors actually
+try to achieve reliability scores of .70 to make their scales seem to be more convincing for a publication (
+Hussey
+et
+al
+.,
+2025
+) .
+Even reliability scores that are closer to .60 can be considered acceptable at times (
+Kline
+,
+1999
+) .
+Hence, this means that an exclusion of this scale does not seem to be well justified.
+Here, I propose a set of reanalyses, which
+take interindividual differences in the endorsement of alternative medicine
+into account.
+The authors described that they conducted multilevel models in
+the GAMLj package (
+version
+3
+;
+Galluci
+,
+2019
+) in jamovi (
+version
+2
+.
+3
+;
+The
+jamovi
+project
+,
+2022
+).
+They reasonably looked for the most parsimonious model to report.
+For performance-based granularity as a DV -a measure that was obtained at multiple time points -they eventually stressed that "[
+t
+]
+he
+best
+model
+resulted
+in
+a
+random
+intercept
+for
+subjects
+with
+random
+slopes
+for
+anxiety
+and
+emotional
+self
+-
+awareness
+", which was formalized as follows:
+"performance-based granularity" ~1 + "sex" + "age" + "
+anxiety" + "depression" + "emotional self-awareness" + "clarity of own feelings
+" + "generic conspiracy beliefs" + (1 + "anxiety" + "emotional self-awareness" | "subject")
+A similar linear regression model, but without random effects
+or intercepts, was used for the second dependent variable of self-reported emotion granularity, as this
+was based on measures gathered at one time point
+.
+For this
+reanalysis approach, I decided to test four alternative models
+for the
+dependent variables performance-based emotional granularity and self-reported
+emotional granularity.
+These would account for the endorsement of alternative medicine, which was missing in the original paper, but stressed in the preregistration.
+These
+four analyses are analytically close to the original confirmatory models tested by the original authors, but extended them
+in sensible ways in line with the preregistration.
+• Model 1: I add the full HCAHQ to the best fitting model by the
+original authors (and reduce complexity by excluding random effects when singular fit issues occur in the multilevel model
+).
+• Model 2: I add the CAM subscale to the best fitting model by the
+original authors (and reduce complexity by excluding random effects
+when singular fit issues occur in the multilevel model).
+• Model 3: I perform an analysis for a
+reduced, parsimonious model with the full HCAHQ scale, conspiracy
+belief and with the control variables gender and age.
+• Model 4: I perform an analysis for a more parsimonious model with CAM
+subscale, conspiracy belief and with the control variables gender
+and age
+Before performing these models, three points need to be addressed.
+First, the original study preregistered a sample size of
+"at least 100 participants" (
+Wabnegger
+,
+2022
+) and achieved a sample size of N = 165 (
+Wabnegger
+et
+al
+.,
+2024
+) .
+And the confirmatory model for self-reported emotional granularity used N = 159 participants.
+For experience-sampling designs, complex power analyses, tailored to
+the specifics of the
+multilevel design, may be preferred, but sample sizes larger
+than 100 have been proposed to achieve sufficient statistical power (
+Breevart
+et
+al
+.,
+2020
+;
+Bolger
+&
+Laurenceau
+,
+2013
+) .
+Likewise important is a sufficient number of measures.
+Second, before conducting the analyses steps, I checked the
+data of the main dependent variable performance-based granularity
+, which was supposed to consist of 14 potential measures of each participant.
+Descriptive information on that matter was not reported by Wabnegger et al. (
+2024
+) .
+In general, multilevel models can handle some missing data
+when there are plenty of repeated measures.
+However, in this case, missing data was the rule rather than the exception: only one participant (0.6%) reported his or her emotions on all 14 occasions, 22 participants (13.8%) did so between 7 and 13 times, 43 participants (16.9%) did so four to six times, 64 participants (40.1%) did so one to three times, and 30 participants (18.8%) did not report any emotions at all.
+On average, participants reported 3.24 emotions, which amounts to 23% of the potential cases.
+Hence, all statistical results from the multilevel models should
+be interpreted with extra caution.
+Third, I built the complementary and alternative medicine (CAM
+) subscale, which was not reported in the original article.
+It consists of six items (example: "
+It
+is
+worthwhile
+trying
+complementary
+medicine
+before
+going
+to
+the
+doctor
+."; Pearson correlation range: 0.20 ≤ r ≤ 0.54), which showed good reliability (McDonald's ω = .79; see Figure 1 for inter-item correlations of relevant scales).
+Contrary, the second subscale for "holistic health"
+showed
+a
+much
+lower
+correlation
+range
+(
+example
+: "Positive thinking can help you fight off a minor illness."; -0.02 ≤ r ≤ 0.29) and bad reliability (McDonald's ω = .48), which justified its exclusion from further analyses.
+I
+calculated the mean score for the full scale foot
+_2 and
+the first subscale and proceeded by performing the reanalysis
+.
+Results
+Upon checking the original data sets, I first successfully
+reproduced Wabnegger et al.s (
+2024
+)
+original multilevel model (distribution assumption: Gaussian; optimizer: bobyqa; degrees
+of freedom: Satterthwaite) for the dependent variable performance-based emotion granularity, as this was part of their Jamovi file, marginal R² = .073, conditional R² = .456, AIC = 1317.79, BIC = 1385.82.
+As described above, GCB showed an effect in the anticipated direction, b = -0.193, SE = 0.095, t (89.48) = -2.04, p = .044 (see
+full reproduced Model in Table S2 ; and Jamovi files
+on https://osf.io/ekzfp/ ).
+For the new Model 1, I added the
+full HCAHQ scale and this model showed convergence issues
+, resulting in missing model fit indices.
+After rerunning this model without random effects for emotional self-awareness and anxiety, marginal R² = .102, conditional R² = .474, AIC = 1324.52, BIC = 1375.55,
+none of the predictors showed a statistically significant effect
+, as can be seen in Table 1 .
+Notably, this was also true for both conspiracy belief, b = -0.160, SE = 0.109, t(129.381) = -1.50, p = 0.137, and endorsement of alternative medicine, b = -0.072, SE = 0.121, t(123.596)= -0.59, p = 0.556.
+For Model 2, I exchanged HCAHQ with the CAM subscale.
+Upon convergence issues of this
+model, I excluded random effects for emotional self-awareness
+and anxiety.
+Results of the updated model, marginal R² = .103, conditional R² = .474, AIC = 1325.02, BIC = 1376.05, are shown in Table 2 , but again, neither conspiracy belief, nor alternative medicine showed an effect, p ≥ .167.
+Results for the more parsimonious Models 3 and 4 (see Table S3 and
+S4) looked similar: none of the preregistered hypothesized effects
+could be confirmed, ps ≥ .348.
+Some minor effects were found for age and gender, but they did not seem to be particularly robust in regard to the other models.
+As for the multilevel model, I
+reproduced the confirmatory analysis for self-reported emotion granularity
+as reported in Wabnegger et al. (
+2024
+) , adjusted R² = .363, AIC = 312.01, BIC = 342.76.
+Conspiracy belief did not show an effect in this model, b = 0.110, SE = 0.077, β = 0.10, t(150)= 1.44, p = 0.152.
+For Model 1 (Table 3 ), I
+added the full HCAHQ to the original model, adjusted
+R² = .385, AIC = 307.49, BIC = 341.32, which changed the model fit, ΔR² = .024, p = .014.
+Conspiracy belief still did not yield a meaningful effect, b = 0.038, SE = 0.081, β = 0.03, t(150) = 0.48, p = .635,
+but the added predictor HCAHQ showed a positive effect
+, b = 0.215, SE = 0.086, β = 0.17, t(150) = 2.50, p = .014.
+Hence, the belief in
+alternative medicine was associated with higher self-reported emotion
+granularity, which is contrary to the preregistered hypothesis.
+For Model 2 (Table 4 ), I
+added the CAM subscale, which showed a better reliability
+than the full scale and addresses the preregistered hypothesis seemingly better.
+But this model did not fit better than the original, adjusted R² = .372, AIC = 310.84, BIC = 344.67, and
+consequently, neither the CAM subscale, nor conspiracy belief showed
+an effect, ps ≥ .085.
+In the more parsimonious Models 3 and 4, which included only gender and age as control variables, I did not find any support for any of the hypothesized effects, ps ≥ .259 (see Table S5 and S6 ).
+Discussion Understanding why some people are better in regulating
+their emotions -which are an integral part of our daily lives -than others
+is an interesting and worthwhile endeavor in psychological research
+.
+In this regard, Wabnegger and colleagues (
+2024
+) aimed at
+testing several predictors in a comprehensive experience-sampling study
+.
+The original study had
+multiple strengths, including the relatively large preregistered sample size
+for an experience-sampling design, multiple theoretically well-reasoned control variables and predictors that seem to be highly relevant to explain differences in emotion regulation, and -particularly -the use of
+Open Science practices, including shared, reproducible data and analyses
+and a preregistration of the design and hypotheses.
+As previous research has shown (
+van
+den
+Akker
+et
+al
+.,
+2023
+) , a preregistration can make discrepancies and
+changes with regard to hypotheses or analyses strategies visible
+.
+For other researchers, this visibility is a good thing as it
+allows for correcting and potentially improving previous analyses strategies
+.
+As a recent large-scale study has shown (
+Aczel
+et
+al
+.,
+2026
+) , reanalyzing data can reveal other outcomes that are not necessarily in line with the previous finding -but which are nonetheless important to demonstrate the range of possible justifiable analytic decisions.
+In this
+case, the original study focused solely on one aspect
+of the
+preregistration, namely a data exploration of a potentially negative
+association between belief in conspiracies and emotion granularity.
+The authors found an effect with performance-based emotion granularity, but not self-reported emotion granularity.
+They carefully concluded that "
+individuals
+[
+with
+a
+reduced
+ability
+to
+differentiate
+between
+negative
+emotions
+]
+may
+become
+more
+susceptible
+to
+adopting
+conspiracy
+beliefs
+". 3 They also wrote that
+self-report measures may be inferior to performance-based measures, as they reflect actual behavior and, hence, may
+be more accurate.
+However, when re-analyzing these predictors in these extended analyses, belief in conspiracies did not show an effect in any of the models that I tested.
+Furthermore, the belief in
+alternative medicine showed a positive effect in three models
+, where two pointed in the opposite direction than hypothesized.
+Together with the reproduced analyses from Wabnegger et al. (
+2024
+) , only 2 out of 24
+analyses showed a statistically significant effect in line with
+the hypotheses (see Figure 2 ), which is equivalent to 8% of all performed models.
+Of note, these
+effects emerged for the DV performance-based granularity alone
+, which was based on limited data from the participants.
+With this in mind and based on the improved statistical models, I come to a different conclusion than the original authors: it cannot be
+concluded that maladaptive emotion regulation strategies are substantially associated
+with
+belief in conspiracy theories or belief in alternative medicine
+.
+However, as also
+mentioned in the original publication, I cannot conclude either
+that there is really no association, as the small effect sizes imply that
+larger samples may be required to spot such effects
+.
+Taking the significant standardized effect of alternative medicine from
+Model 1 as a threshold for meaningful effects, β = 0.171 (equivalent to f² = .051), one would need to replicate this study with a sample of at least N = 213 participants (
+based
+on
+an
+a
+priori
+power
+analysis
+for
+linear
+models
+with
+one
+tested
+predictor
+among
+nine
+predictors
+,
+α
+error
+rate
+= .
+05
+and
+a
+suggested
+power
+of
+1
+-
+β
+=
+0
+.
+90
+;
+Faul
+et
+al
+.,
+2007
+) to gain more confidence in these effects if they indeed show.
+Naturally, one would also have to assure that a much larger proportion of the performance-based measure is filled out to really draw substantial conclusions.
+Furthermore, equivalence testing may be
+applied to make qualified statements on potential null effects
+(
+Lakens
+et
+al
+.
+2018
+) .
+Given the
+results of this reanalysis, I want to reiterate common suggestions for the reporting and discussion of future research
+.
+First, using the preregistration actively as a guide (
+Nosek
+et
+al
+.,
+2018
+) in a paper is valuable for readers to later distinguish confirmatory from exploratory analyses: the former should be based on a
+solid theoretical foundation, whereas the latter may spark follow
+-up research to gain more confidence.
+However, keeping a preregistration deliberately vague or omitting central
+information about it in the paper can actually be damaging to science, as it could fuel the impression that preregistration can be used as means to mere virtue signaling (
+Brohmer
+et
+al
+.,
+2026
+) .
+Second, one
+should actively consider effect sizes, which illuminate whether results
+at hand need to be interpreted with
+care in case effect sizes -even if statistically significant
+-may be too small to allow conclusions.
+This can also be
+beneficial in discussions about future research with an emphasis
+on which sample sizes may actually be required in future replication attempts (
+as
+I
+did
+in
+the
+previous
+paragraph
+;
+see
+also
+Funder
+&
+Ozer
+,
+2019
+) .
+Third, when precise analyses strategies were not possible to
+be preregistered for confirmatory analyses, it may be
+beneficial to highlight multiple possible, reasonable paths of analyzing
+data (
+see
+Steegen
+et
+al
+.,
+2016
+) .
+That way, one can show to what degree identified effects may or may not be robust.
+Note: Effects can be found in the tables in the supplemental materials and Jamovi file; * two p-values are
+reported for the alternative medicine full and subscale, respectively
+.
+Upon reanalyzing the data by Wabnegger et al. (
+2024
+) in line with their preregistration (
+Wabnegger
+,
+2022
+) , I did not find evidence for their
+previously reported association between conspiracy beliefs and performance-based or self-reported emotion granularity in the large majority
+of the tested models.
+Furthermore, I did not find robust evidence for an association between belief in alternative medicine and emotion granularity in the same models.
+Hence, these findings extend the original results of Wabnegger
+et al. (
+2024
+) by demonstrating that if different predictors and paths of
+analysis are considered, the original effect of conspiracy belief
+vanishes.
+But further research with much larger samples would be required to verify, if this
+null effect is robust, or if a small effect
+, as it
+was found in the original study, is indeed present
+.
+Figure 1.
+Inter-item correlations of the conspiracy belief scale and endorsement of alternative medicine scale.
+Note: A: GCB full scale; B: HCAHQ full scale; C: CAM subscale; D: holistic health subscale (not analyzed
+further)
+Figure 2.
+Summary of reasonable hypothesis tests.
+Fixed effects of Model 1 with performance-based granularity
+Fixed effects of Model 2 with performance-based granularity
+Model 2 with self-reported granularity
+The
+authors also discussed further exploratory findings, such the effect
+of anxiety on emotion granularity, as well as
+effects from models with conspiracy belief as dependent variable
+and indices from the Heidelberg Form for Emotion Regulation Strategies scale(
+Izadpanah
+et
+al
+.,
+2019
+).
+However, as they were
+not part of the confirmatory analysis involving emotion granularity
+, I do not focus on them here.
+It must be noted thatWabnegger et al.s (
+2024
+) dataset contains 12 HCAHQ items, but the scale was created with only 11 items.
+Upon checking the original article (
+Hyland
+et
+al
+.,
+2003
+) , it turned out that the 11-item scale, excluding item 9, was recommended.
+Hence, I stick to the 11-item solution.
+According to the introduction, the authors were interested in an association between conspiracy belief and emotion granularity, rather than causal effects.
+Hence, they also discuss the role of
+conspiracy belief as a potential consequence of maladaptive emotion
+regulation, rather than as a cause of it (which is implied from the way they tested it in their models).

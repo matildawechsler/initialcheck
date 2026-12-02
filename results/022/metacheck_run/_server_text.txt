@@ -1,0 +1,218 @@
+MetaCheck Report
+The PDF was converted by GROBID. GROBID's conversion is less complete than bibr's, so some checks may find less.
+MetaCheck Report
+(no title found in the PDF)
+⚠️ possible problems detected;
+🔍 something to check;
+✅️ no problems detected;
+ℹ️ informational only;
+⬜ not applicable;
+☠️ check failed
+Table of Contents
+Summary
+Method Modules
+✅️ Power Analysis Check
+Results Modules
+✅️ StatCheck
+⚠️ Exact P-Values
+🔍 Non-Significant P Value Check
+✅️ Effect Sizes in t-tests and F-tests
+MetaCheck
+version 0.4.3.28
+Report Created: 2026-11-13
+Metacheck
+is a tool that screens scientific manuscripts and aims to identify potential issues for improvement. Our goal is to guide researchers towards best practices, especially with respect to practices that researchers easily forget, or might not have learned about yet. Metacheck is developed to help researchers correctly and completely report statistical results, will point to possibly relevant information about citations, and provides feedback about data and code sharing.
+Metacheck combines existing and new checks in a module-based tool. It is open source, and anyone can contribute modules. It mainly relies on text search or retrieving information from external sources through API’s or web-scraping, but the power modules can optionally use large language models. The use of LLM’s is always optional and opt-in. The development of Metacheck is guided by our
+values statement
+.
+In light with our values, our modules are validated on sets of open-access papers. In each validated module, there will be a sentence explaining the prevalence of false positives (incorrect detection/classification) and false negatives (incorrect omission). For example, if a hypothetical module detects the inappropriate practice of “woozling”, the sentence might read:
+In a sample of 250 papers from the
+Journal of X
+, there were 350 instances of woozling. This module correctly detected 340 of them, and incorrectly identified 7. Therefore 3% of true instances are missed, and 2% of detections are false positives.
+There is an inherent tradeoff between false positives and false negatives. Many of our modules are designed like “smoke detectors”, where they are more likely to detect a practice that needs attention, but also more likely to incorrectly flag something. Therefore, you need to check the output of each module, keeping the validated error rates in mind.
+Metacheck is under continuous development. It can be surprisingly difficult to automatically retrieve information from papers, and there is a large amount of edge-cases where our tool might not yet work accurately. By using our tool, and providing us with feedback about what we can’t get right yet, you will help to improve the tool for all other users. Issues can be submitted
+on Github
+, and suggestions for improvement or feedback can be sent to
+metacheck@scienceverse.org
+.
+Summary
+✅️
+Power Analysis Check
+We detected 1 potential power analysis.
+⬜
+Marginal Significance
+No effects were described with terms related to ‘marginally significant’.
+⬜
+Ethics Approval Check
+No papers appeared to involve live data collection requiring an ethics approval statement.
+✅️
+StatCheck
+We detected no errors in t-tests or F-tests.
+⚠️
+Exact P-Values
+We found 4 imprecise
+p
+values out of 14 detected
+p
+values.
+🔍
+Non-Significant P Value Check
+We found 10 non-significant p values that should be checked for appropriate interpretation.
+✅️
+Effect Sizes in t-tests and F-tests
+All detected t-tests and F-tests had an effect size reported in the same sentence.
+Method Modules
+✅️ Power Analysis Check
+We detected 1 potential power analysis.
+View detailed feedback
+We used the LLM model ‘vllm/qwen3-8-27b-fp8’ to check the contents of 2 paragraphs that contained words suggesting they might contain power analyses.
+All essential information could be detected.
+Tip
+Learn More
+Power analyses need to contain the following information to be interpretable: the type of power analysis, the statistical test, the software used, sample size, critical alpha criterion, power level, effect size, and an effect size metric. In addition, it is recommended to make sure the power analysis is reproducible (by sharing the code, or a screenshot, of the power analysis), and to provide good arguments for why the study was designed to detect an effect of this size.
+For an a-priori power analysis, where the sample size is determined, reporting all information would look like:
+An a priori power analysis for an independent samples t-test, conducted using the pwr.t.test function from pwr (Champely, 2020), indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a desired power level of 80% required at least 64 participants in each group.
+For a sensitivity power analysis, this sentence would look like:
+A sensitivity power analysis for an independent samples t-test, conducted using the pwr.t.test function from pwr (Champely, 2020), indicated that with 64 participants in each group, and an alpha level of 0.05, a desired power level of 80% was reached for an effect size of d = 0.5.
+Note
+How It Works
+This module uses regular expressions to identify sentences that contain a statistical power analysis. If specified by the user, it also uses a large language model (LLM) to extract information reported in power analyses, including the statistical test, sample size, alpha level, desired level of power, and magnitude and type of effect size.
+The Power Analysis Check module uses regular expressions to identify sentences that contain a statistical power analysis. Without the use of an LLM, the module uses regular expressions to classify the power analysis as a-priori, sensitivity or post-hoc. With the use of an LLM, it checks if the power analysis is reported with all required information.
+The regular expressions can miss power analyses, or fail to classify them correctly. The type of power analysis is often difficult to classify, which can easily be solved by explicitly specifying the type of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that ‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to identify information in the paper, and will not have access to information in paragraphs in the paper other than those that contain the word ‘power’. This package was validated by the Metacheck team on articles in Psychological Science.
+This module was developed by Lisa DeBruine, Daniel Lakens and Cristian Mesquida
+Read more in the
+metacheck manual
+.
+Validation: In a sample of 128 papers with 246 instances of power statements, 203 were correctly detected (true positives), 22 were missed (false negatives) and 21 were incorrectly detected (false positives). Overall, among all instances flagged as power statements, 90.6% were correct (positive predictive value).
+Results Modules
+✅️ StatCheck
+We detected no errors in t-tests or F-tests.
+Note
+How It Works
+Check consistency of p-values and test statistics
+The Statcheck module runs Statcheck. Statcheck searches for regular expressions that match a predefined pattern, and identifies APA reported statistical tests. More information on the package can be found at
+https://github.com/cran/statcheck
+. The module only returns Statcheck results for t-tests and F-tests, as these are the only tests which have been validated, see
+https://osf.io/preprints/psyarxiv/tcxaj_v1/
+.
+Statcheck was developed by Michèle Nuijten and Sascha Epskamp.
+Statcheck considers p = 0.000 an error, as you should report p < 0.001. Furthermore, p < 0.03 is an error if the p-value was 0.031, and one should simply report exact p-values (p = 0.031). Statcheck might miss one-sided tests, and falsely assume the p-value is incorrect. For more information, see
+StatCheck
+.
+This module only checks statistical results reported in the running text of the manuscript. It cannot (yet) process statistics reported only in tables.
+This module was developed by Daniel Lakens and Lisa DeBruine
+Read more in the
+metacheck manual
+.
+Validation: In a sample of 685 tests with 34 instances of inconsistent reporting, Statcheck correctly detected 34 of them, and incorrectly identified 26. Therefore 0% of true instances were missed, and 43% of detections were false positives. See
+https://osf.io/preprints/psyarxiv/tcxaj_v1/
+for more details of the validation.
+⚠️ Exact P-Values
+We found 4 imprecise
+p
+values out of 14 detected
+p
+values.
+View detailed feedback
+Reporting
+p
+values imprecisely (e.g.,
+p
+< .05) reduces transparency, reproducibility, and re-use (e.g., in
+p
+value meta-analyses). Best practice is to report exact p-values with three decimal places (e.g.,
+p
+= .032) unless
+p
+values are smaller than 0.001, in which case you can use
+p
+< .001.
+This module sometimes flags false positives when sentences discuss how p-value thresholds were set. It can also miss an imprecise p-value that is reported against a threshold (e.g., “decreased at the
+p
+< .05 significance threshold”).
+Tip
+Learn More
+The APA manual states: Report exact
+p
+values (e.g.,
+p
+= .031) to two or three decimal places. However, report
+p
+values less than .001 as
+p
+< .001. However, 2 decimals is too imprecise for many use-cases (e.g., a
+p
+value meta-analysis), so report
+p
+values with three digits.
+American Psychological Association (2020).
+Publication manual of the American Psychological Association
+, 7 edition. American Psychological Association.
+Note
+How It Works
+List any p-values reported with insufficient precision (e.g., p < .05 or p = n.s.) or reported as exactly zero (e.g., p = .000).
+This module uses regular expressions to identify p-values. It will flag any values reported as p > ? or p < numbers greater than .001. It will also flag p-values reported as exactly zero (e.g., p = .000, p = 0.00), which are mathematically impossible — p-values are never exactly zero and should instead be reported as p < .001.
+A p-value that is not the result of a test is not flagged: a table note (“* p < .05, ** p < .01”), a figure legend (“Asterisks indicate significant differences (p < .05)”, “Values in bold are significant at p < .05”) or a stated threshold (“p < .05 was considered significant”, “thresholded at p < .001”). GROBID often puts such notes into the running text, so each p-value is judged by the words in its own clause (the text up to a “;” or a full stop), and never left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p < .05”). The column
+not_a_test
+of the table says why a p-value was left out (“marker”, “threshold” or “legend”). Notes in other forms, such as a marker after the p-value (“p < .05 (*)“), are still flagged.
+This module sometimes flags false positives when sentences discuss how p-value thresholds were set. It can also miss an imprecise p-value that is reported against a threshold (“decreased at the p < .05 significance threshold”).
+This module only checks p-values reported in the running text of the manuscript. It cannot (yet) process p-values reported only in tables (as opposed to a table’s footnote text, which the module does see and tries to exclude — see above).
+This module was developed by Lisa DeBruine and Daniel Lakens
+Read more in the
+metacheck manual
+.
+Validation: In a sample of 225 papers containing 405 instances of non-exact p-values, the module correctly detected 269 cases (true positives) and incorrectly identified 78 (false positives). It missed 136 instances of imprecisely reported p-values (false negatives) and correctly identified 4557 cases of precisely reported p-values (true negative). Additionally, 78% of positive detections were correct (positive predictive value).
+🔍 Non-Significant P Value Check
+We found 10 non-significant p values that should be checked for appropriate interpretation.
+View detailed feedback
+Meta-scientific research has shown nonsignificant p values are commonly misinterpreted. It is incorrect to infer that there is ‘no effect’, ‘no difference’, or that groups are ‘the same’ after p > 0.05.
+It is possible that there is a true non-zero effect, but that the study did not detect it. Make sure your inference acknowledges that it is possible that there is a non-zero effect. It is correct to include the effect is ‘not significantly’ different, although this just restates that p > 0.05.
+Metacheck does not yet analyze automatically whether sentences which include non-significant p-values are correct, but we recommend manually checking the sentences below for possible misinterpreted non-significant p values.
+Tip
+Learn More
+For metascientific articles demonstrating the rate of misinterpretations of non-significant results is high, see:
+Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M, Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support for the Null Hypothesis in Psychology: An Empirical Investigation.”
+Advances in Methods and Practices in Psychological Science
+,
+1
+(3), 357–366.
+doi:10.1177/2515245918773742
+.
+Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance misinterpreted as an effect’s absence in psychology: Prevalence and temporal analyses.”
+Royal Society Open Science
+,
+12
+(3), 242167.
+doi:10.1098/rsos.242167
+.
+For educational material on preventing the misinterpretation of p values, see
+Improving Your Statistical Inferences
+.
+Note
+How It Works
+This module checks for imprecisely reported p values. If p > .05 is detected, it warns for misinterpretations.
+The nonsignificant p-value check searches for regular expressions that match a predefined pattern. The module identifies all p-values in a manuscript and selects those that are not reported to be smaller than or equal to 0.05. It returns all sentences containing non-significant p-values.
+In the future, the Metacheck team aims to incorporate a machine learning classifier to only return sentences likely to contain misinterpretations. If you want to help to improve the module, reach out to the Metacheck development team.
+This module only checks p-values reported in the running text of the manuscript. It cannot (yet) process p-values reported only in tables.
+This module was developed by Daniel Lakens
+Read more in the
+metacheck manual
+.
+Validation: In a sample of 194 papers with 1602 instances of non-significant p-values, this module correctly detected 1486 of them, and incorrectly identified 153. Additionally, 91% of detections were true instances (positive predictive value). That is, when this module flags non-significant p-values in a paper, it correctly identifies an issue 91% of the time.
+✅️ Effect Sizes in t-tests and F-tests
+All detected t-tests and F-tests had an effect size reported in the same sentence.
+View detailed feedback
+All detected t-tests and F-tests had an effect size reported in the same sentence.
+For t-tests with a reported d, coherence checks yielded 8 indeterminate cases.
+Tip
+All detected and assessed stats
+Note
+How It Works
+The Effect Size module checks if effect sizes are correctly reported in t-tests and F-tests.
+The Effect Size check searches for regular expressions that match typical ways in which effect sizes are reported. It subsequently checks different ways in which Cohen’s d, g, ηp2, and ωp2 can be computed against the reported value. If effects are missing, or might be incorrect, you the module provides a warning. The module was validated on APA reported statistical tests, and might miss effect sizes that were reported in other reporting styles. It was validated by the Metacheck team on papers published in Psychological Science.
+This module only checks statistical results reported in the running text of the manuscript. It cannot (yet) process statistics reported only in tables.
+This module was developed by Daniel Lakens and Lisa DeBruine
+Read more in the
+metacheck manual
+.
+Validation: In a sample of 161 papers with 1469 tests, this module correctly detected 1106 reported effect sizes (true positives) and correctly identified 295 cases where no effect size was present (true negatives). However, it missed 23 that were reported (false negatives), and incorrectly identified 45 effect sizes when none were reported (false positives). Among all instances detected by the module, 96% were true cases (positive predictive value). In a validation against 221 reported Cohen’s d effect sizes, it correctly indicated coherence in 218 cases (99%). In a validation against 485 partial eta-squared effect sizes, it correctly indicated coherence in 480 (99%)

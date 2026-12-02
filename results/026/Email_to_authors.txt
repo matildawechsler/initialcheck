@@ -1,0 +1,115 @@
+AUTHOR EMAIL — Klünter et al. (R2), submission to Replication Research
+"Testing the reproducibility and robustness of 'Cognitive causes of 'like me' race and gender biases in human language production'"
+===========================================================================
+
+Two versions are provided, depending on the editorial decision:
+
+    OPTION A — send back to the author (changes BEFORE peer review)
+    OPTION B — assign to an associate editor (email with findings + assessment so far)
+
+Choose the one you need and delete the other before sending.
+
+===========================================================================
+OPTION A — SEND BACK TO AUTHOR (changes before peer review)
+===========================================================================
+
+Subject: Replication Research — your submission: requested changes before peer review
+
+Dear Dr. Le Foll,
+
+Thank you for submitting your manuscript, "Testing the reproducibility and robustness of 'Cognitive causes of 'like me' race and gender biases in human language production'", to Replication Research. We were pleased to receive it. This is exactly the kind of transparent, well-executed computational reproduction we hope to publish, and we were particularly glad to confirm that the headline memory-naming-task result reproduces exactly from your shared data and code.
+
+We have completed our initial editorial checks (metacheck + ChetaMeck, a text-overlap check, a live reproducibility run, and a review against our submission guidelines). The manuscript is clearly within our remit. Before we send it out for peer review, we would ask you to address the following points, most of which concern compliance with our submission-preparation guidelines:
+
+1. Transparency statement (21-word solution). Our guidelines require authors to include the statement "We report how we determined our sample size, all data exclusions (if any), all manipulations, and all measures in the study." or a derivative thereof. This is not currently in the manuscript. Please add it.
+
+2. File-drawer statement. For empirical submissions, we ask authors to include a statement declaring that they have reported all studies they carried out on this topic. Please add a short file-drawer statement.
+
+3. Formal CRediT statement. The manuscript's "Contribution Statement" uses CRediT role terms but is a single grouped sentence. Please convert it to a formal CRediT (Contributor Role Taxonomy) statement listing each author's specific role(s). (You may keep a further narrative contribution statement as a complement.)
+
+4. Cover letter — preprint DOI, reporting guidelines, badges. The cover letter cites 10.5281/zenodo.24470095 as "our preprint", but this is the full reproduction report; the manuscript preprint is at 10.5281/zenodo.24526241. Please cite the manuscript preprint DOI in the cover letter (and clarify the reproduction-report DOI separately). In addition, the cover letter should reference the reporting guideline(s) used (e.g. the FORRT / Röseler et al. reproduction template, which the manuscript says its structure is based on), and should list the badge(s) you are applying for. You currently mention "open data and open code"; you may also qualify for Open Materials, Code works and Reproductions (same data) badges (the Preregistered badge does not apply, as the reproduction was not preregistered).
+
+5. Optional — results-blind peer review. For reproduction studies we allow authors to request results-blind peer review informally in the cover letter. If you would like this, please add the request.
+
+6. Reproducibility instructions. Our guidelines require simple instructions on how to reproduce all results reported in the manuscript, with a link in the manuscript. Please add an explicit link in the manuscript to reproduction instructions (e.g. the repository README or a dedicated instructions page), in addition to the existing links to the GitHub repository and the full reproduction report.
+
+7. Ethics statement. The manuscript analyses existing (published) data and states it "did not collect new data", but does not state the ethics status. Please add a brief statement that no new data were collected and that this is a secondary analysis of the original authors' (institutionally approved) data, or that ethics approval was not required for this re-analysis.
+
+8. Connection to the original authors. Please add a short, explicit statement on whether and how the authors are connected to the authors of the original work (e.g. "we have no relationship with the authors of the original study" or similar), in addition to the existing description of not having contacted them.
+
+9. Table 5 (memory robustness check) — N. The table reports N = 12311 for the 6-second robustness check, but the reproduction output (overall_memory_analysis_reproduction.qmd and its rendered HTML) and a clean re-run both give N = 20674, i.e. about 92% of the 22482 original trials and consistent with the "91%" you state in the text. The beta/SE/t/df/p/R2 are identical, so this is a reporting error rather than a problem with the reproduction — but the N is a verifiable quantity and should be corrected. (Note: 12311 would be about 55% of the original, which is not consistent with the stated 91%.)
+
+10. Minor precision (optional). In Section 3.3.1 the reproduced memory result is given as "t(642) = 4.5, p < 0.001", while Table 5 gives t(642) = 4.451 and p = 0.0000101; and Table 5's robustness p is given as "p = 0.00002" (one significant figure). Please align the precision so the body text and table agree.
+
+11. Stale model objects (optional but recommended). The fitted-model objects in R2_Article/Rdata (e.g. model_gender_original_study3.rds) load to a different fit than the values reported in Table 3 and in your own rendered HTML. The manuscript uses the current values, so this is not an error in the paper, but we recommend re-saving (or removing) the .rds artifacts so the shipped files match the reported statistics.
+
+Please do not hesitate to contact us with any questions. We look forward to receiving the revised version.
+
+With best wishes,
+The Editors
+Replication Research
+
+===========================================================================
+OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+===========================================================================
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial assessment so you can proceed with full context.
+
+1. Manuscript and scope
+   - Title: "Testing the reproducibility and robustness of 'Cognitive causes of 'like me' race and gender biases in human language production'".
+   - Authors: Marie Klünter, Rose Hörsting, Luca Leppert, Gina Reinhard & Elen Le Foll.
+   - Article type: Computational reproduction + robustness checks (empirical; same data as the original).
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. A transparent, well-executed computational reproduction of Brough et al. (2024), Nature Human Behaviour 8(9):1706-1715, with openly available data and code. No overlapping authorship with the original team; the reproduction expands the original analyses with robustness checks (so it is not a mere numerical reproduction).
+
+2. Summary of what the manuscript does
+   - Re-runs the original raw data and R scripts of Brough et al. (2024) to test whether the reported "like me" race/gender bias effects are computationally reproducible, then probes robustness (preregistered models for Studies 2 and 3, excluding two gender-neutral Chinese names in Study 4, ordered-factor coding of the me-likeness predictor, a stricter 6-s response-time cut-off).
+   - No new data were collected; the analysis uses the original authors' shared data.
+   - Conclusion: the original findings are computationally reproducible from the shared OSF materials, but the reported effects are very small, no multiple-testing correction appears to have been applied, the reported analyses for Studies 2 and 3 differ considerably from the preregistered ones, and the key multi-study omnibus analyses were not preregistered.
+
+3. Reproducibility check (ReproAI)
+   - Verdict: REPRODUCIBLE. Live R run (R 4.6.1) from the shipped reproduction data: headline memory-naming-task model reproduces exactly (N = 22482, beta = 0.020656 (0.004641), t(642) = 4.451, p = 1.008e-05, R2 0.001/0.287); the 6-s robustness check reproduces (beta = 0.017077 (0.003973), t(613) = 4.298); the Study 3 preregistered models reproduce Table 3.
+   - Findings: KLU-001 (P2) Table 5 robustness N = 12311 vs shipped/actual N = 20674 (reporting error, not a reproduction failure); KLU-002 (P3) stale .rds model objects in R2_Article/Rdata; KLU-003 (P3) two Zenodo DOIs (reproduction report vs manuscript preprint).
+
+4. Submission-guideline compliance (key points)
+   - The reproduction was NOT preregistered; the manuscript discloses this explicitly in the Limitations (good). The original study's preregistrations are linked in the manuscript.
+   - Data, materials and code are openly available and linked in the manuscript (OSF + GitHub + Zenodo).
+   - Missing / to add: the 21-word transparency statement (or a derivative), a file-drawer statement, and a formal CRediT statement (the current "Contribution Statement" is a single grouped sentence).
+   - Cover letter: cites 10.5281/zenodo.24470095 (the full reproduction report) as "our preprint" instead of the manuscript preprint 10.5281/zenodo.24526241; mentions only the "open data and open code" badges; does not reference the reporting guideline(s); and does not include the (optional, reproductions-only) results-blind peer-review request.
+   - No explicit link to reproducibility instructions in the manuscript (only the GitHub repo and the reproduction report are linked).
+   - No explicit ethics statement (no new data collected; the authors should state this).
+   - No explicit statement of (no) connection to the original authors.
+   - Social Impact & Responsibility section present; COI and funding statements present; AI-use disclosure present.
+
+5. Checks run
+   - metacheck (remote server) + ChetaMeck + plagiarism/text-overlap.
+   - References: all 10 verified against CrossRef / DOI resolution.
+   - URLs: all 19 in the main text verified live (HTTP 200); the 7 original-study preregistration links resolve.
+   - Plagiarism / text-overlap: 0.0% across 1 source (green).
+   - Statistics: reproduce exactly (memory task, robustness, Study 3 prereg models). ChetaMeck stat_check/stat_p_exact/stat_effect_size flags are rounding artefacts or false positives (e.g. the flagged "p < .05" is a quotation of the original preregistration's inference criterion); ref_consistency/ref_accuracy flags are GROBID parsing artifacts.
+
+6. Preregistration-vs-reported comparison (original study)
+   - The reproduction itself was NOT preregistered (the authors disclose this explicitly).
+   - The ORIGINAL study was partly preregistered (Studies 1-3 + 3 rating-study registrations + memory secondary analysis; Study 4 not preregistered).
+   - Study 1: analysis code matches the preregistration. Studies 2 and 3: the reported analyses differ considerably from the preregistered ones (the preregistered model-building strategy, valence and questionnaire models, and the "man first"/"white first" models were not implemented in the code and not reported in the paper).
+   - Rating studies: some preregistered exclusion criteria are not applied in the Empathy and passive scripts; the "failed catch trials" criterion is "> 2" vs the preregistered "2 or more". The main combined-data models appear not to have been preregistered.
+   - Omnibus analyses: the main multi-study models underpinning the paper's key claims were, as far as the authors could tell, not preregistered.
+
+7. Points to pass on to reviewers
+   - The substantive questions for review are the authors' three critical findings about the original paper: (1) no correction for multiple testing appears to have been applied; (2) the reported analyses for Studies 2 and 3 differ considerably from the preregistered ones, and the key multi-study omnibus analyses were not preregistered; (3) the reported effects supporting the original paper's main claims are very small (the me-likeness predictor accounts for ~0.1% of variance) and this is not made sufficiently clear in the original article.
+   - The reproduction's own robustness checks largely support the original findings, but the authors note that alternative plotting of the data does not clearly reflect the reported median response-time pattern, and that the effect is statistically detectable but very small.
+   - The authors request that the original corresponding author (Jessica Brough) be invited to review (an earlier version of the reproduction report was sent to Dr. Brough in March 2026 by the Institute for Replication; no response was received), and suggest Ana Rita Sa Leite, Isabel Fraga Carou or Montserrat Comesaña as independent reviewers.
+
+8. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run: 0.0% overlap, green. The Editorial Board's own Grammarly screening, the Problematic Paper Screener, and PubPeer author screening were not run.
+   - The ReproAI audit was a focused screen of the primary claims, not a full claim-by-claim audit; the original Study 1/2/4 models were not independently re-fit, and the raw-to-clean mapping for all five studies was not exhaustively traced.
+   - Original-study preregistration dates vs data-collection timestamps were not exhaustively compared (the Study 3 passive preregistration, registered 2021-10-11, matches the manuscript).
+
+Overall, this is a transparent, well-executed computational reproduction that is clearly within scope. There are no desk-level blockers; the points to raise with the authors are compliance items (transparency/file-drawer/CRediT statements, cover letter DOIs/badges/reporting guidelines, an ethics statement, a reproducibility-instructions link) plus one minor reporting error in Table 5. We recommend proceeding to review.
+
+Best regards,
+[Editorial office]
+Replication Research

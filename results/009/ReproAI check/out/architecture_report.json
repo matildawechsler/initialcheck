@@ -1,0 +1,46 @@
+{
+  "audit": "ReproAI reproducibility check - Kaicher, Markman & Gwilliams (2026) Lupyan-2007 replication",
+  "audit_date": "2026-10-30",
+  "package": "R2 Kaicher",
+  "manifesto": "Are Redundant Labels Helpful during Category Learning? A replication of Lupyan, Rakison, & McClelland (2007)",
+  "source_links": {
+    "preregistration": "https://osf.io/rktc6/overview",
+    "osf_project_data": "https://osf.io/xjfpu",
+    "doi": "https://doi.org/10.17605/OSF.IO/XJFPU",
+    "github": "https://github.com/psych251/lupyan2007"
+  },
+  "input_layout": {
+    "analysis": "final_analyses.R, final_analyses_revisions.R, get_original_CIs.R (R/tidyverse + emmeans + effectsize)",
+    "data_raw": "data/Full Sample/raw data/*-anon.csv (76 PsychoPy CSVs)",
+    "data_processed": "data/Full Sample/processed data/*_processed-anon.csv (76), data/Full Sample/all_participants.csv (10944 rows), verification_scores.csv (57 rows)"
+  },
+  "environment": {
+    "r": "R 4.6.1 (ucrt)",
+    "packages_installed": "tidyverse, emmeans, lme4, lmerTest, effectsize, patchwork, jsonlite, car, afex, broom",
+    "author_stated_r": "R 4.5.2 (per README.txt)"
+  },
+  "data_integrity": {
+    "participants": 76,
+    "per_condition": 19,
+    "blocks": 9,
+    "trials_per_block": 16,
+    "total_trials_clean": 10944,
+    "summary_cells_participant_x_block": 684,
+    "same_button_exclusions": 0,
+    "gender": {"F": 35, "M": 38},
+    "age_range": [22, 78],
+    "age_mean": 43.7,
+    "verification_rows": 57,
+    "raw_to_clean_provenance": "byte-identical on join key (participant, condition, block, alien_stim, correct, trial)"
+  },
+  "execution": {
+    "mode": "live execution (R 4.6.1) of author pipeline + raw->clean provenance trace",
+    "edits_from_shipped": "unused codebookr library load dropped; plotting/ggsave blocks skipped (not load-bearing for any number)",
+    "console_log": "exec_check/_R_run_console.log"
+  },
+  "not_verified": [
+    "Original-study (Lupyan et al., 2007) background numbers not independently recomputed",
+    "Figure pixel content not regenerated (validated via underlying statistics only)",
+    "Preregistration fidelity judged against shipped code + OSF prereg, not re-verified line-by-line beyond noted deviations"
+  ]
+}

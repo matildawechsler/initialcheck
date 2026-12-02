@@ -1,0 +1,168 @@
+AUTHOR EMAIL: van der Wel, Azaad, Hemmer & Michael (revision, PsyArXiv v7)
+"No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)"
+===========================================================================
+
+Two versions are provided, depending on the editorial decision:
+
+    OPTION A: send back to the authors (changes BEFORE peer review)
+    OPTION B: assign to an associate editor (findings + assessment so far)
+
+Choose the one you need and delete the other before sending.
+
+===========================================================================
+OPTION A: SEND BACK TO AUTHORS (changes before peer review)
+===========================================================================
+
+Subject: Replication Research: remaining changes before peer review
+
+Dear Robrecht van der Wel and colleagues,
+
+Thank you for submitting the revised version (v7) of your commentary and for
+the point-by-point reply. The revision resolves most of our points: recoding.csv
+is on the OSF, Figure 2 now matches the corrected data (we checked all 64
+values), the ampersand error is gone, the two-tailed CI for Zhao et al. is
+stated, and in a live run of your code (R 4.6.1, RoBMA 4.0.0) every number in
+the Results reproduced. A few requests are still only partly addressed, and the
+check turned up some small errors. Before we send the manuscript to peer
+review, please address the following:
+
+1. AI use statement. "GPT-5 and 6 (via OpenAI Codex)" is not precise enough.
+   Please give the exact model names/versions, the period of use, and state
+   whether AI was used for text (writing, editing, translation), or that it
+   was not. A separate heading is helpful.
+
+2. Social Impact and Responsibility statement. It no longer reads like an
+   abstract, thank you. Please add (a) the likely misreadings (e.g. "no
+   evidence" being read as evidence that valence does not affect agency,
+   whereas the null concerns temporal compression), and (b) implications for
+   vulnerable or clinical populations if outcome-valence effects on agency
+   are used in practice.
+
+3. References.
+   a) Sentence case is still missing in Buehner & Humphreys (2009), Carter
+      et al. (2019), Takahata et al. (2012), Yoshie & Haggard (2013),
+      Viechtbauer (2007, 2010); "robust bayesian" (Bartos et al., 2022)
+      needs a capital B.
+   b) Pustejovsky (2016) reads "(p. 0.7.0) [Data set]": please give it as an
+      R package with the version (R package version 0.7.0), not a page.
+   c) You are right that the journal abbreviation in the corrigendum entry is
+      part of the corrigendum's own title; thank you. The entry still breaks
+      across pages 15/16 and is hard to read. Please use e.g. Corrigendum to
+      "Feeling in control ..." [Neuroscience & Biobehavioral Reviews, 179,
+      106443]. Neuroscience & Biobehavioral Reviews, 190, 106917, and keep it
+      together.
+   d) The second list ("Studies included in the meta-analysis") repeats 16
+      entries of the main list. Please merge them into one list (e.g.
+      asterisks for included studies) or move the included studies to a
+      supplementary table that maps each Figure 2 label (e.g. "Barlas - Exp2
+      - Condition1 (2019)") to its article and effect. The Figure 2 labels
+      are also too small to read at page size.
+
+4. Full results for the imputed-SD analysis (point 7 of our first message).
+   Now only the standardized estimate is given. Please report, e.g. in a
+   table, for all effects / without imputed SDs / valid-only: k effects and
+   articles, unstandardized and standardized estimates with 95% CI, t(df), p,
+   heterogeneity, and the RoBMA BFs and estimates. The unstandardized
+   no-imputed result (-13.2 ms, p = .010, larger than with all effects) is
+   currently missing. Also, the no-imputed standardized model has df = 18.0,
+   not 17.8 (p. 7).
+
+5. Valid-only RoBMA. The result you report (BF01 = 7.13, BFpb = 1.34, BFfr =
+   5.01) is not produced by analyses.qmd / analyses.html on the OSF (the qmd is
+   unchanged since 16 Sep). We reproduced it by running the same call on the
+   valid subset (seed = 1), so the numbers are right, but please add the chunk
+   and re-render. The point estimate is +0.009 in our run, not -0.009
+   (CrI [-0.033, 0.176]); please check the sign.
+
+6. Footnote 2. The imputed SD (149.9 ms) belongs to Moreton et al.'s Exp1 and
+   Exp2; Exp4 has its own SD (158.4 ms). Please correct the footnote or
+   illustrate the point with an unimputed pair.
+
+7. Choice of bias-correction method. The added justification cites Carter et
+   al. (2019), but that paper argues that no single method dominates, which
+   speaks for reporting several. Please add a sensitivity analysis with at
+   least one other method (e.g. PET-PEESE or a selection model), or state
+   this as a limitation. Please also say that the standardized estimate
+   without correction is significant (gz = -.07, p = .010), so that the
+   conclusion visibly rests on the correction.
+
+8. Zhao et al. (2025). It still first appears in the Conclusion. Please
+   mention it in the Introduction and compare it with your findings where
+   you discuss the main result (or compare the meta-analyses systematically).
+
+9. Tanaka & Kawabata data. Please cite the dataset you "downloaded and
+   analysed" (osf.io/byv5c) in the text and say that it is not redistributed
+   (licence). Please also say what "study" means in your three-level model:
+   random effects are nested in the sub-article label ("Author", 34 labels),
+   not in the 21 articles. With article-level clustering we obtained the same
+   conclusions (all effects gz = -0.072, p = .022; RoBMA BF01 = 4.47), so a
+   sentence suffices.
+
+10. Wording. (a) "Data integrity issues" (heading and abstract) suggests
+   misconduct; "eligibility and imputation issues" describes what you show.
+   (b) Please calibrate the claims: BF01 = 4.9 is moderate evidence against an
+   effect, it rests on a model-averaged correction, and you question the
+   validity of TC yourselves; "shows that there is likely no outcome valence
+   effect on SoA" should read "suggests", and the title could say "temporal
+   compression". (c) Please define "implicit" measure, and use "TC" rather
+   than "TB effect" (p. 10).
+
+11. Typos. "funded by research was funded by" (p. 1); "Robrecht van Wel" in the
+   CRediT line; "280.ms"; "Hedge's" (Hedges'); "the outcome valence on TC";
+   "Moretto" and "Moreton" are easy to confuse.
+
+Optional: please also deposit the analysis package on Zenodo now, so that the
+data and code stay editable if the OSF project becomes read-only.
+
+We look forward to the revised version and your replies.
+
+Kind regards,
+[Name]
+Replication Research
+
+===========================================================================
+OPTION B: ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+===========================================================================
+
+Subject: Replication Research: submission for handling (van der Wel et al., revision)
+
+Dear [AE name],
+
+would you be willing to handle the revised submission "No evidence that
+positive outcomes elicit a stronger sense of agency once correcting for
+publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)"
+(van der Wel, Azaad, Hemmer & Michael)? The initial assessment and the
+authors' revision (PsyArXiv v7) are done; summary:
+
+- Content: re-analysis of Mariano et al.'s (2025) meta-analysis of
+  outcome-valence effects on temporal compression (64 effects, 21 articles).
+  Standardized estimate gz = -.07 (p = .010), but RoBMA-PSMA after bias
+  correction BF01 = 4.93, gz = -.002; after removing 34 effects without a
+  positive-vs-negative contrast, BF01 = 7.13. Second argument: imputed SDs
+  (Tanaka & Kawabata SD 45 ms vs imputed 149.9 ms).
+- Reproducibility (own live R run): everything reproduces, including all
+  three RoBMA models and the 64 Figure 2 values. Open: the valid-only RoBMA is
+  not in the shipped script (P2); minor errors: sign of the estimate (+0.009),
+  df t(18.0), footnote 2 (Moreton Exp1/Exp2 are the imputed ones).
+- Editor's first-round list: met = recoding.csv, Figure 2, ampersand, two-tailed
+  CI, OSF migration plan, definitions; partly = AI statement (versions), Social
+  Impact statement (no misreadings/vulnerable groups), included-studies
+  references (duplicated), full results of the imputed-SD analysis, RoBMA
+  justification (no sensitivity analysis); not met = sentence-case titles, Zhao
+  et al. still only in the Conclusion.
+- Points for review: dz is design-dependent and 15/64 effects share imputed
+  SDs; clustering is at sub-article level; claims ("no evidence", "shows") are
+  stronger than BF01 = 4.9 with a single correction method; "data integrity"
+  wording; Mariano et al. could be invited to respond.
+- Technical: plagiarism 0.7% (green); 35/37 DOIs resolved, none fabricated.
+- Not checked: Board plagiarism screening (Grammarly), Problematic Paper
+  Screener, PubPeer author screening, ReproCrowd bundle, Mariano et al.'s
+  extraction and SDs (63/64), corrigendum scripts, figure pixels, Zhao et al.
+  numbers.
+
+My recommendation: send back once for the short list in Option A (mostly
+reporting and reference fixes), then assign; alternatively assign now and let
+the AE carry the list. Full report: Editorial_Assessment.md, OUTCOMES.html.
+
+Best wishes,
+[Name]

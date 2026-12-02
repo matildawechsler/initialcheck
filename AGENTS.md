@@ -72,6 +72,10 @@ given the manuscript + data/code at an external path or URL.
    into `results/<submission-id>/`:
    - `metacheck_run/` (metacheck + ChetaMeck + plagiarism HTML/JSON/XML)
    - `ReproAI check/` (REPROAI_REPORT.html + JSON artifacts)
+   - **Before using the authors' data/code** (Step 2b) verify the **license and
+     any data-use terms** — especially anything that forbids automated/AI
+     processing or redistribution. If a restriction blocks a check, record it as
+     NOT CHECKED / "would require permission" and say why in the assessment.
 4. **Fill the form** (Step 5): put `findings.json` in the result folder, then run
    `fill_form.py` to produce `Initial Checks _ R2 (FILLED).docx`.
 5. **Write** `Editorial_Assessment.md` and `Email_to_authors.txt` (Step 6).

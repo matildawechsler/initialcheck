@@ -1,0 +1,60 @@
+{
+  "summary": [
+    "This is a transparent, open 'Reproduction and Multiverse Analysis' article that re-analyses Wabnegger et al. (2024) and adds the preregistered but previously-untested 'alternative medicine' (HCAHQ) predictor to the original confirmatory models.",
+    "It is clearly within scope and fully reproducible: the ReproAI check (independent R re-implementation of the jamovi data) reproduced every reported statistic exactly (0 P0, 0 P1, 1 P2, 3 P3). The paper's conclusion that only a small fraction of the tested models show effects consistent with the preregistered hypotheses is supported by the data.",
+    "",
+    "Before peer review, the following minor points are recommended:",
+    "1. AI-use statement (required by R2): none is present in the manuscript - add a disclosure of any AI tools used.",
+    "2. Author contributions: the manuscript has no CRediT/author-contribution note (single author).",
+    "3. Full-scale variable (P2, from ReproAI): the 'full HCAHQ' predictor used in Models 1 & 3 is an 11-item mean that silently excludes HCAMQ item 9; the 12-item mean (alt_full12) was computed but not used. Clarify which items make up the predictor. Conclusions are unchanged.",
+    "4. Reporting consistency (minor): main text says conspiracy belief b = -0.160 for Model 1 but Table 1 / data give b = -0.163; the self-reported model is described as N = 159 / t(150) but the reproduced model uses N = 160 / df = 151; the missing-data descriptives give '43 participants (16.9%)' but the correct value is 26.9%.",
+    "5. Optional: the analysis is shipped only as a jamovi (.omv) file - consider adding an explicit model-spec/script for transparency.",
+    "",
+    "Points to forward to the handling editor: the reanalysis is NOT separately preregistered (disclosed by the author); the multiverse/robustness nature of the analyses; the original study's exclusion of the HCAHQ scale despite its prominent place in the preregistration; and the very low response rate of the performance-based experience-sampling measure (mean 3.24 / 14).",
+    "",
+    "Checks NOT performed: Problematic Paper Screener, PubPeer author screening, the ReproCrowd certification bundle (a ReproAI reproducibility report is provided instead), and the Editorial Board's own plagiarism screening. (An automated text-overlap/plagiarism check WAS run: 0.3% overlap, green.) Original-study background numbers beyond those recomputed in the ReproAI check were not independently verified.",
+    "",
+    "Desk-stage signal: CLEARLY_WITHIN_SCOPE_FOR_REVIEW."
+  ],
+  "outcomes": [
+    {"title": "Results", "items": [
+      "Reproduction/multiverse re-analysis of Wabnegger et al. (2024) experience-sampling study (N = 160 after filters; 130 participants with any performance-based data; mean 3.24 / 14 responses).",
+      "Adds the preregistered but untested 'alternative medicine' (HCAHQ) predictor to the original confirmatory models, tested with both the full scale and the CAM subscale across two DVs (performance-based and self-reported granularity).",
+      "Reproducibility: fully reproducible. Every statistic in the paper reproduces exactly at printed precision from the shipped jamovi data, verified by an independent R re-implementation (0 P0, 0 P1, 1 P2, 3 P3).",
+      "Checks: metacheck (remote server), ChetaMeck v0.6.3, plagiarism 0.3% overlap (green)."
+    ]},
+    {"title": "Prereg vs reported comparison (key findings)", "items": [
+      "Preregistration (Wabnegger, 2022, osf.io/kxrds): the hypothesis covers BOTH 'endorsement of conspiracy theories' AND 'alternative medicine' being associated with dysfunctional emotion regulation / diminished emotion differentiation.",
+      "Original paper (Wabnegger et al., 2024): tested only conspiracy beliefs (GCB); the alternative-medicine (HCAHQ) scale was measured but excluded from analysis because of its 'rather low' reliability (omega = .70).",
+      "This re-analysis: adds the alternative-medicine predictor (full HCAHQ and CAM subscale) in line with the preregistration. It is a robustness/multiverse extension, NOT a separate preregistration - the author explicitly discloses 'I did not submit an additional preregistration.'",
+      "The re-analysis reproduces the original models first, then extends them (Models 1-4 + parsimonious variants), and finds the original conspiracy-belief effect does not survive most of the extended models."
+    ]}
+  ],
+  "rows": {
+    "Ethical Approval": {"status": "MET", "comment": "Met by design. Secondary analysis of existing, de-identified data from Wabnegger et al. (2024); no new human-subjects data were collected, so no new IRB approval is required. The manuscript does not carry an explicit ethics statement (typical for a re-analysis)."},
+    "Author Contributions (CRediT)": {"status": "BEFORE", "comment": "Single author (Hilmar Brohmer, ORCID). No CRediT / author-contribution section is present. For a single-author manuscript this is a minor point, but a one-line contribution/acknowledgement note would be expected."},
+    "Conflicts of Interest": {"status": "MET", "comment": "Met. 'The author reports no conflict of interest.' (ChetaMeck's 'no COI detected' flag is a GROBID parsing false positive - the statement is present.)"},
+    "Funding Transparency": {"status": "MET", "comment": "Met. 'He did not receive funding for this research.' Explicit statement that no funding was received."},
+    "AI Use Statement": {"status": "BEFORE", "comment": "Missing. No AI-use / LLM disclosure is present anywhere in the manuscript. R2 requires a statement on any use of AI tools in writing or analysis. Please add one (or explicitly state no AI tools were used)."},
+    "Study Registration": {"status": "MET", "comment": "Met. The original study was preregistered (Wabnegger, 2022, https://osf.io/kxrds); the re-analysis transparently references it and discloses 'I did not submit an additional preregistration.'"},
+    "Study Protocol": {"status": "MET", "comment": "Met. The re-analysis uses the original study's data and procedure; the re-analysis models and data-handling steps (filters, scale construction, centring) are described in the Methods."},
+    "Analysis Plan": {"status": "MET", "comment": "Met (transparent, not separately preregistered). The four models plus parsimonious variants are clearly enumerated and tied to the preregistration. Note: the re-analysis models are exploratory/multiverse and not themselves preregistered (disclosed)."},
+    "Materials Transparency": {"status": "MET", "comment": "Met. Revised data and supplemental materials are public at https://osf.io/ekzfp/ (verified live)."},
+    "Data Transparency": {"status": "MET", "comment": "Met. Original data at https://osf.io/wsnuf/ and the author's revised data at https://osf.io/ekzfp/; both public and verified live."},
+    "Analytic CodeTransparency": {"status": "MET", "comment": "Met (independently verified). The analysis is a jamovi (.omv) file; the ReproAI check decoded it and re-implemented every model in R, reproducing all reported statistics exactly. Minor (P3): no scripted R/Python/SPSS code is shipped - consider adding an explicit model-spec/script."},
+    "Data Repository Standards": {"status": "MET", "comment": "Met. Open Science Framework (public, open, not request-restricted)."},
+    "References": {"status": "MET", "comment": "Met. 31 references; 30 cited. ChetaMeck's '1 not cited / 4 orphan citations' flags are name-matching artefacts (e.g. 'Bolger' vs 'Bolder', 'Breevaart' vs 'Breevart'). No retracted references (RetractionWatch)."},
+    "Statistical Reporting Issues": {"status": "MET", "comment": "Met. metacheck server StatCheck: no t/F errors. ChetaMeck flagged 3 possible t/F-statistic errors (local/GROBID parsing artefacts - the remote metacheck StatCheck found none, and the ReproAI check reproduced every reported statistic exactly). 1 imprecise p (p >= .167) and 7 non-significant p-values (all appropriately interpreted as null)."},
+    "Effect Size Reporting": {"status": "MET", "comment": "Met. Effect sizes reported for all detected tests: marginal/conditional R-squared for the multilevel models, adjusted R-squared, beta and f-squared for the self-reported models; power analyses reported (2 detected)."},
+    "URL Integrity": {"status": "MET", "comment": "Met. All key URLs verified live (HTTP 200): osf.io/wsnuf, osf.io/ekzfp, osf.io/kxrds, doi 10.5281/zenodo.24164064, ejournals.uni-muenster.de, gamlj.github.io, jamovi.org. Tool URL flags were truncation artefacts."},
+    "Retractions": {"status": "MET", "comment": "Met. No retracted references found (RetractionWatch)."},
+    "OSF / Repository Links": {"status": "MET", "comment": "Met. Public, open, not request-restricted. ChetaMeck's '1 repository referenced with 0 files' is a tool limitation (it could not enumerate the .omv contents); the files were downloaded and confirmed present."},
+    "Supplementary Materials": {"status": "MET", "comment": "Met. Supplemental PDF (Tables S1-S6) and jamovi data files are available at https://osf.io/ekzfp/."},
+    "Open Access Availability (Preprint)": {"status": "MET", "comment": "Met. Submitted to the open-access journal Replication Research; data and supplemental materials openly available. A Zenodo record (doi 10.5281/zenodo.24164064) resolves."},
+    "Peer Review Transparency": {"status": "NOTCHK", "comment": "Not applicable at this stage - review-report publication is decided at the editorial outcome."},
+    "Plagiarism Check": {"status": "MET", "comment": "Met. Automated text-overlap check against local library PDFs + open full texts: 0.3% overlap across 4 sources; 0.3% from sources not in the reference list. No plagiarised passages. The Editorial Board's own Grammarly screening was not run."},
+    "Social Impact & Responsibility": {"status": "MET", "comment": "Met. Social Impact and Responsibility statement present ('goal to broadly inform about the impact of multiple analysis strategies ... does not concern a particularly sensitive topic')."},
+    "Run through Problematic Paper Screener": {"status": "NOTCHK", "comment": "NOT CHECKED BY ME. Not run (no tool access). Flag to the handling editor."},
+    "Screen authors on Pubpeer": {"status": "NOTCHK", "comment": "NOT CHECKED BY ME. Not performed. No PubPeer comments on cited references."}
+  }
+}

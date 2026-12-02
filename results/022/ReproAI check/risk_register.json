@@ -1,0 +1,42 @@
+{
+  "package": "R2 Brohmer",
+  "title": "No reliable evidence for conspiracy beliefs being associated with emotion granularity",
+  "audit_date": "2026-11-13",
+  "engine": "opencode (DeepSeek-V4-Flash)",
+  "rules": "REPRO_STANDARDS.md",
+  "findings": [
+    {
+      "id": "ADV-001",
+      "severity": "P2",
+      "category": "mapping / scale construction",
+      "title": "The 'full HCAHQ scale' variable used in the models excludes item 9 (11-item mean)",
+      "status": "open",
+      "detail": "alt_full (== HCAMQ_total, r=1.000) is the mean of 11 of the 12 HCAMQ items, excluding HCAMQ item 9. alt_full12 (true 12-item mean) was computed but not used in any model. Methods say 'I calculated the mean score for the full scale' (implies 12 items). Does not change conclusions (alt_full vs alt_full12: p=.0136 vs .0129 in Model 3)."
+    },
+    {
+      "id": "ADV-002",
+      "severity": "P3",
+      "category": "reproduction / convention",
+      "title": "Multilevel-model intercepts differ (GAMLj vs lme4 centering)",
+      "status": "open",
+      "detail": "Reported intercepts (1.814 Table 1; 1.693 Table S2) vs independent grand-mean-centred lme4 (1.4389 / 1.4824). All slopes, SE, df, t, p reproduce exactly. Representation difference, not an error; author notes GAMLj version difference in Table S2."
+    },
+    {
+      "id": "ADV-003",
+      "severity": "P3",
+      "category": "reporting",
+      "title": "Minor reporting inconsistencies in the manuscript",
+      "status": "open",
+      "detail": "(a) Text b=-0.160 vs Table/result b=-0.163 for Model 1 GCB; (b) self-reported model N=159 / t(150) vs actual N=160 / df=151; (c) missing-data % '43 (16.9%)' should be 26.9%."
+    },
+    {
+      "id": "ADV-004",
+      "severity": "P3",
+      "category": "transparency",
+      "title": "Analysis shipped only as a jamovi (.omv) file, no scripted code",
+      "status": "open",
+      "detail": "Revised data at osf.io/ekzfp are two .omv files + supplemental PDF; no R/Python/SPSS script. Reproduction required decoding the .omv and re-implementing models in R. Consider adding an explicit model-spec / script."
+    }
+  ],
+  "summary_counts": {"P0": 0, "P1": 0, "P2": 1, "P3": 3, "total": 4}
+}

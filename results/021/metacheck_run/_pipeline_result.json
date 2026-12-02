@@ -1,0 +1,368 @@
+{
+  "status": "done",
+  "steps": [
+    {
+      "name": "pdf",
+      "status": "done",
+      "message": "Input was already a PDF."
+    },
+    {
+      "name": "grobid",
+      "status": "running",
+      "message": "Converting PDF to XML via https://grobidOrg-grobid.hf.space..."
+    },
+    {
+      "name": "grobid",
+      "status": "done",
+      "message": "Produced manuscript.xml."
+    },
+    {
+      "name": "metacheck",
+      "status": "running",
+      "message": "Running ChetaMeck..."
+    },
+    {
+      "name": "metacheck",
+      "status": "done",
+      "message": "ChetaMeck: report generated (html)."
+    },
+    {
+      "name": "metacheck",
+      "status": "running",
+      "message": "Running Plagiarism Check..."
+    },
+    {
+      "name": "metacheck",
+      "status": "done",
+      "message": "Plagiarism Check: report generated (html)."
+    }
+  ],
+  "error": null,
+  "xml_path": "Initial Check Outputs\\metacheck_run\\manuscript.xml",
+  "report_path": "Initial Check Outputs\\metacheck_run\\chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+  "report_format": "html",
+  "report_json": {
+    "status": "done",
+    "format": "html",
+    "engine": "chetameck",
+    "report_file": "chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+    "paper_id": "manuscript",
+    "title": "Replication of Comparative Framing in the Workplac",
+    "modules": [
+      "funding_check",
+      "coi_check",
+      "power",
+      "stat_check",
+      "stat_p_exact",
+      "stat_p_nonsig",
+      "stat_effect_size",
+      "marginal",
+      "ref_consistency",
+      "ref_summary",
+      "all_urls",
+      "all_p_values",
+      "open_practices",
+      "ref_miscitation",
+      "prereg_check",
+      "ref_accuracy",
+      "repo_check",
+      "code_check",
+      "ref_replication",
+      "ref_retraction",
+      "ref_pubpeer"
+    ],
+    "summary": [
+      {
+        "module": "funding_check",
+        "traffic_light": "red",
+        "summary_text": "No funding statement was detected."
+      },
+      {
+        "module": "coi_check",
+        "traffic_light": "green",
+        "summary_text": "A conflict-of-interest statement was detected."
+      },
+      {
+        "module": "power",
+        "traffic_light": "na",
+        "summary_text": "No power analyses were detected."
+      },
+      {
+        "module": "stat_check",
+        "traffic_light": "red",
+        "summary_text": "5 possible errors in t-tests or F-tests"
+      },
+      {
+        "module": "stat_p_exact",
+        "traffic_light": "red",
+        "summary_text": "We found 1 imprecise *p* value out of 25 detected *p* values."
+      },
+      {
+        "module": "stat_p_nonsig",
+        "traffic_light": "yellow",
+        "summary_text": "We found 7 non-significant p values that should be checked for appropriate interpretation."
+      },
+      {
+        "module": "stat_effect_size",
+        "traffic_light": "red",
+        "summary_text": "No effect sizes were reported for the detected tests."
+      },
+      {
+        "module": "marginal",
+        "traffic_light": "green",
+        "summary_text": "You described 0 effects with terms related to 'marginally significant'."
+      },
+      {
+        "module": "ref_consistency",
+        "traffic_light": "red",
+        "summary_text": "42 references; 41 cited, 1 not cited, 18 orphan citations"
+      },
+      {
+        "module": "ref_summary",
+        "traffic_light": "info",
+        "summary_text": "42 references found."
+      },
+      {
+        "module": "all_urls",
+        "traffic_light": "info",
+        "summary_text": "We found 9 URLs in the main text."
+      },
+      {
+        "module": "all_p_values",
+        "traffic_light": "info",
+        "summary_text": "We found 25 p-values"
+      },
+      {
+        "module": "open_practices",
+        "traffic_light": "green",
+        "summary_text": "Data are openly available."
+      },
+      {
+        "module": "ref_miscitation",
+        "traffic_light": "green",
+        "summary_text": "No miscitation warnings."
+      },
+      {
+        "module": "prereg_check",
+        "traffic_light": "info",
+        "summary_text": "2 preregistrations found."
+      },
+      {
+        "module": "ref_accuracy",
+        "traffic_light": "yellow",
+        "summary_text": "Some references may contain inaccuracies."
+      },
+      {
+        "module": "repo_check",
+        "traffic_light": "green",
+        "summary_text": "3 repositories referenced with 0 files."
+      },
+      {
+        "module": "code_check",
+        "traffic_light": "na",
+        "summary_text": "No code files to review."
+      },
+      {
+        "module": "ref_replication",
+        "traffic_light": "info",
+        "summary_text": "1 cited original has a known replication."
+      },
+      {
+        "module": "ref_retraction",
+        "traffic_light": "na",
+        "summary_text": "No retracted references found."
+      },
+      {
+        "module": "ref_pubpeer",
+        "traffic_light": "na",
+        "summary_text": "No PubPeer comments found."
+      }
+    ]
+  },
+  "pdf_path": "Initial Check Outputs\\metacheck_run\\manuscript.pdf",
+  "outdir": "Initial Check Outputs\\metacheck_run",
+  "engine": "chetameck,plagiarism",
+  "engines": [
+    "chetameck",
+    "plagiarism"
+  ],
+  "reports": [
+    {
+      "engine": "chetameck",
+      "status": "done",
+      "report_json": {
+        "status": "done",
+        "format": "html",
+        "engine": "chetameck",
+        "report_file": "chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+        "paper_id": "manuscript",
+        "title": "Replication of Comparative Framing in the Workplac",
+        "modules": [
+          "funding_check",
+          "coi_check",
+          "power",
+          "stat_check",
+          "stat_p_exact",
+          "stat_p_nonsig",
+          "stat_effect_size",
+          "marginal",
+          "ref_consistency",
+          "ref_summary",
+          "all_urls",
+          "all_p_values",
+          "open_practices",
+          "ref_miscitation",
+          "prereg_check",
+          "ref_accuracy",
+          "repo_check",
+          "code_check",
+          "ref_replication",
+          "ref_retraction",
+          "ref_pubpeer"
+        ],
+        "summary": [
+          {
+            "module": "funding_check",
+            "traffic_light": "red",
+            "summary_text": "No funding statement was detected."
+          },
+          {
+            "module": "coi_check",
+            "traffic_light": "green",
+            "summary_text": "A conflict-of-interest statement was detected."
+          },
+          {
+            "module": "power",
+            "traffic_light": "na",
+            "summary_text": "No power analyses were detected."
+          },
+          {
+            "module": "stat_check",
+            "traffic_light": "red",
+            "summary_text": "5 possible errors in t-tests or F-tests"
+          },
+          {
+            "module": "stat_p_exact",
+            "traffic_light": "red",
+            "summary_text": "We found 1 imprecise *p* value out of 25 detected *p* values."
+          },
+          {
+            "module": "stat_p_nonsig",
+            "traffic_light": "yellow",
+            "summary_text": "We found 7 non-significant p values that should be checked for appropriate interpretation."
+          },
+          {
+            "module": "stat_effect_size",
+            "traffic_light": "red",
+            "summary_text": "No effect sizes were reported for the detected tests."
+          },
+          {
+            "module": "marginal",
+            "traffic_light": "green",
+            "summary_text": "You described 0 effects with terms related to 'marginally significant'."
+          },
+          {
+            "module": "ref_consistency",
+            "traffic_light": "red",
+            "summary_text": "42 references; 41 cited, 1 not cited, 18 orphan citations"
+          },
+          {
+            "module": "ref_summary",
+            "traffic_light": "info",
+            "summary_text": "42 references found."
+          },
+          {
+            "module": "all_urls",
+            "traffic_light": "info",
+            "summary_text": "We found 9 URLs in the main text."
+          },
+          {
+            "module": "all_p_values",
+            "traffic_light": "info",
+            "summary_text": "We found 25 p-values"
+          },
+          {
+            "module": "open_practices",
+            "traffic_light": "green",
+            "summary_text": "Data are openly available."
+          },
+          {
+            "module": "ref_miscitation",
+            "traffic_light": "green",
+            "summary_text": "No miscitation warnings."
+          },
+          {
+            "module": "prereg_check",
+            "traffic_light": "info",
+            "summary_text": "2 preregistrations found."
+          },
+          {
+            "module": "ref_accuracy",
+            "traffic_light": "yellow",
+            "summary_text": "Some references may contain inaccuracies."
+          },
+          {
+            "module": "repo_check",
+            "traffic_light": "green",
+            "summary_text": "3 repositories referenced with 0 files."
+          },
+          {
+            "module": "code_check",
+            "traffic_light": "na",
+            "summary_text": "No code files to review."
+          },
+          {
+            "module": "ref_replication",
+            "traffic_light": "info",
+            "summary_text": "1 cited original has a known replication."
+          },
+          {
+            "module": "ref_retraction",
+            "traffic_light": "na",
+            "summary_text": "No retracted references found."
+          },
+          {
+            "module": "ref_pubpeer",
+            "traffic_light": "na",
+            "summary_text": "No PubPeer comments found."
+          }
+        ]
+      },
+      "report_file": "chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+      "report_path": "Initial Check Outputs\\metacheck_run\\chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+      "report_format": "html"
+    },
+    {
+      "engine": "plagiarism",
+      "status": "done",
+      "report_json": {
+        "status": "done",
+        "format": "html",
+        "engine": "plagiarism",
+        "report_file": "plagiarism_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+        "paper_id": "manuscript",
+        "title": "Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?",
+        "modules": [
+          "plagiarism"
+        ],
+        "phrases": {
+          "total": 519,
+          "searched": 120,
+          "seed": 590642,
+          "cumulative": 118,
+          "runs": 1
+        },
+        "summary": [
+          {
+            "module": "plagiarism",
+            "traffic_light": "green",
+            "summary_text": "Text overlap 0.9% across 18 source(s); 0.9% from sources not in the reference list."
+          }
+        ]
+      },
+      "report_file": "plagiarism_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+      "report_path": "Initial Check Outputs\\metacheck_run\\plagiarism_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+      "report_format": "html"
+    }
+  ]
+}

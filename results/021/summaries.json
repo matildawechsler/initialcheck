@@ -1,0 +1,8 @@
+{
+ "metacheck_server_report.html": "Metacheck v0.4.2.2 (remote server): statcheck no errors; 2 imprecise p-values; 11 non-significant p-values to interpret; effect sizes reported; ethics statement present.",
+ "chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html": "ChetaMeck v0.6.3: 25 p-values (1 imprecise), 5 statcheck flags (mostly sentence-parsing artefacts), 42 references (41 cited; 18 'orphan' citations largely GROBID artefacts), 2 preregistrations found (one private), no code files, 'no funding statement' is a false positive ('No funding' is stated). GROBID mis-assigned the template DOI.",
+ "plagiarism_report_Replication-of-Comparative-Framing-in-the-Workplac.html": "Plagiarism / text-overlap (plagcheck v0.2.0): LOW. 0.9% across 18 sources (734 local PDFs + open full texts); 120 of 519 phrases searched. Master's thesis not available for comparison.",
+ "ReproAI_Volmer_NoData/REPROAI_REPORT.html": "ReproAI (claude): NOT ASSESSABLE, no data or code shared (P0). Internal-consistency audit of 276 appendix values: 249 match, 7 discrepant (item-difficulty formula, 'no trend' claim, statement counts). 1 P0, 2 P1, 6 P2, 1 P3.",
+ "References_Verification_claude.md": "All 42 references verified against Crossref/OpenAlex/publisher: none fabricated; 30 OK, 9 minor, 3 need correction (Dietze & Craig, Hegewisch, Vinnicombe & Tessaro).",
+ "Prereg_Comparison.md": "Preregistration vs reported study: registration osf.io/ajrnm is public but minimal; manuscript cites private 3xab8; undisclosed deviations; no deviations section."
+}

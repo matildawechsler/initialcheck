@@ -1,48 +1,100 @@
 """Build the browseable R2 initial-check site from the committed `results/`.
 
 Scans `results/<submission-id>/`, copies each checked submission into the output
-site tree, and generates an index page that lists every submission with a link to
-its `OUTCOMES.html` (served as `<submission-id>/index.html`). Runs with plain
-Python (stdlib only) so it works in CI.
+site tree, and generates:
+  * `index.html` — list of submissions with colour-coded desk-stage signals,
+    titles that link to the manuscript via its DOI, and a per-submission link.
+  * `<submission-id>/index.html` — an interactive page per submission with a
+    "JSON" download button, a rendered editorial assessment (downloadable .md),
+    and editable, checkbox-filterable email templates (saved locally only).
+
+Runs with plain Python (stdlib). The `markdown` package is used if available to
+render the editorial assessment; otherwise it is shown in a plain <pre> block.
 
 Usage:
     python _tools/build_site.py [--results <dir>] [--out <dir>]
         [--base ""] [--logo <path>]
-
-  --results  where the per-submission result folders live (default: repo results/)
-  --out      where the built site is written (default: repo _site/)
-  --base     base path prepended to links, e.g. "/initialcheck" or "" (default "")
-  --logo     path to the R2 logo (default: repo logo.png)
 """
 import argparse
 import html
+import json
 import re
 import shutil
 import sys
 from datetime import date
 from pathlib import Path
 
+try:
+    import markdown as _md
+    _MD_AVAILABLE = True
+except Exception:  # pragma: no cover
+    _MD_AVAILABLE = False
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
+# ---------------------------------------------------------------------------
+# Desk-stage signal normalisation
+# ---------------------------------------------------------------------------
+SIGNAL_LABELS = {
+    "CLEARLY_WITHIN_SCOPE_FOR_REVIEW": "Clearly within scope for review",
+    "WITHIN_SCOPE_MINOR_REVISION_BEFORE_REVIEW": "Within scope — minor revision before review",
+    "WITHIN_SCOPE_BUT_SEND_BACK_FOR_DATA_AND_CODE": "Within scope — send back for data and code",
+    "WITHIN_SCOPE_PENDING_DISCIPLINE_DECISION": "Within scope — pending discipline decision",
+    "BORDERLINE_SCOPE_OR_TRANSPARENCY": "Borderline scope or transparency",
+}
+SIGNAL_COLORS = {
+    "CLEARLY_WITHIN_SCOPE_FOR_REVIEW": "green",
+    "WITHIN_SCOPE_MINOR_REVISION_BEFORE_REVIEW": "green",
+    "WITHIN_SCOPE_BUT_SEND_BACK_FOR_DATA_AND_CODE": "amber",
+    "WITHIN_SCOPE_PENDING_DISCIPLINE_DECISION": "amber",
+    "BORDERLINE_SCOPE_OR_TRANSPARENCY": "red",
+}
 
-def extract_meta(outcomes_html: str) -> dict:
-    """Pull title / submission id / date out of a generated OUTCOMES.html."""
-    meta = {}
-    m = re.search(r'<p class="r2-subtitle">([^<]+)</p>', outcomes_html)
-    if m:
-        meta["title"] = html.unescape(m.group(1)).strip()
-    m = re.search(r'r2-meta-date">([^<]+)</div>\s*<div>([^<]+)</div>', outcomes_html)
-    if m:
-        meta["id"] = m.group(1).strip()
-        meta["date"] = m.group(2).strip()
-    if not meta.get("title"):
-        m = re.search(r"<title>Initial checks\s*-\s*([^<]+)</title>", outcomes_html)
-        if m:
-            meta["title"] = html.unescape(m.group(1)).strip()
-    return meta
+STATUS_COLORS = {
+    "MET": "green",
+    "BEFORE": "amber",
+    "PARTLY": "amber",
+    "PARTIAL": "amber",
+    "NOT": "red",
+    "NOT MET": "red",
+    "FAIL": "red",
+    "NOTCHK": "gray",
+    "NOT CHECKED": "gray",
+    "N/A": "gray",
+}
 
 
-def desk_signal(findings: dict) -> str:
+def signal_info(raw: str):
+    raw = (raw or "").strip().rstrip(".")
+    base, note = raw, ""
+    if "(" in raw:
+        base, note = raw.split("(", 1)
+        base = base.strip()
+        note = note.rstrip(")").strip()
+    key = base.upper().strip()
+    label = SIGNAL_LABELS.get(key, base)
+    color = SIGNAL_COLORS.get(key, "neutral")
+    return label, color, note
+
+
+def status_color(status: str) -> str:
+    s = (status or "").strip().upper()
+    return STATUS_COLORS.get(s, "neutral")
+
+
+def read_json(path: Path) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def url_enc(p: str) -> str:
+    from urllib.parse import quote
+    return quote(p, safe="/")
+
+
+def desk_signal_raw(findings: dict) -> str:
     for line in findings.get("summary", []):
         m = re.search(r"Desk-stage signal:\s*(.+)", str(line))
         if m:
@@ -50,71 +102,247 @@ def desk_signal(findings: dict) -> str:
     return ""
 
 
-def read_json(path: Path) -> dict:
-    try:
-        import json
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return {}
+def extract_title(outcomes_html: str) -> str:
+    m = re.search(r'<p class="r2-subtitle">([^<]+)</p>', outcomes_html)
+    if m:
+        return html.unescape(m.group(1)).strip()
+    m = re.search(r"<title>Initial checks\s*-\s*([^<]+)</title>", outcomes_html)
+    if m:
+        return html.unescape(m.group(1)).strip()
+    return ""
 
 
-def iter_submissions(results_dir: Path):
-    """Yield (id, path) for every folder that looks like a checked submission."""
-    if not results_dir.exists():
-        return
-    for p in sorted(results_dir.iterdir()):
-        if not p.is_dir():
-            continue
-        if p.name.startswith("."):
-            continue
-        # A submission folder must contain OUTCOMES.html or findings.json
-        if (p / "OUTCOMES.html").exists() or (p / "findings.json").exists():
-            yield p.name, p
+def extract_date(path: Path) -> str:
+    ea = path / "Editorial_Assessment.md"
+    if ea.exists():
+        t = ea.read_text(encoding="utf-8")
+        m = re.search(r"\*\*Assessment date:\*\*\s*(.+)", t)
+        if m:
+            return m.group(1).strip()
+    oc = path / "OUTCOMES.html"
+    if oc.exists():
+        m = re.search(r'r2-meta-date">([^<]+)</div>\s*<div>([^<]+)</div>', oc.read_text(encoding="utf-8"))
+        if m:
+            return m.group(2).strip()
+    return date.fromtimestamp(path.stat().st_mtime).isoformat()
 
 
-def build(results_dir: Path, out_dir: Path, base: str, logo: Path):
-    out_dir.mkdir(parents=True, exist_ok=True)
-    submissions = []
+def sort_key(s: dict) -> str:
+    m = re.search(r"(\d{4}-\d{2}-\d{2})", s.get("date", ""))
+    return m.group(1) if m else "0000-00-00"
 
-    for sid, path in iter_submissions(results_dir):
-        # Copy the folder into the site tree.
-        dest = out_dir / sid
-        if dest.exists():
-            shutil.rmtree(dest)
-        shutil.copytree(path, dest)
 
-        # Make sure the folder has an index.html (landing page).
-        index = dest / "index.html"
-        if not index.exists():
-            outcomes = dest / "OUTCOMES.html"
-            if outcomes.exists():
-                shutil.copyfile(outcomes, index)
-
-        meta = {"id": sid}
-        findings = read_json(path / "findings.json")
-        meta["signal"] = desk_signal(findings)
-        if (path / "OUTCOMES.html").exists():
-            m = extract_meta((path / "OUTCOMES.html").read_text(encoding="utf-8"))
-            meta.update({k: v for k, v in m.items() if v})
-        meta.setdefault("title", meta.get("id"))
-        meta.setdefault("date", date.fromtimestamp(
-            (path / "OUTCOMES.html").stat().st_mtime if (path / "OUTCOMES.html").exists()
-            else path.stat().st_mtime).isoformat())
-        submissions.append(meta)
-
-    if logo and logo.exists():
+# ---------------------------------------------------------------------------
+# Markdown rendering
+# ---------------------------------------------------------------------------
+def md_to_html(text: str) -> str:
+    if _MD_AVAILABLE:
         try:
-            shutil.copyfile(logo, out_dir / "logo.png")
+            return _md.markdown(
+                text, extensions=["tables", "fenced_code", "nl2br", "sane_lists"]
+            )
         except Exception:
             pass
+    return "<pre>" + html.escape(text) + "</pre>"
 
-    # Index page.
+
+# ---------------------------------------------------------------------------
+# Email parsing (Option A / Option B, numbered issues)
+# ---------------------------------------------------------------------------
+def parse_email(text: str):
+    chunks = re.split(r"\n={3,}\n", text)
+    preamble = chunks[0].strip()
+    options = []
+    pending = None
+    for chunk in chunks[1:]:
+        c = chunk.strip()
+        m = re.match(r"^OPTION\s+([AB])\s*[—\-–:]\s*(.+)$", c, re.IGNORECASE)
+        if m:
+            pending = (m.group(1).upper(), m.group(2).strip())
+        elif pending:
+            options.append({"letter": pending[0], "title": pending[1], "body": c})
+            pending = None
+    return preamble, options
+
+
+def split_issues(body: str):
+    lines = body.splitlines()
+    starts = [i for i, ln in enumerate(lines) if re.match(r"^\s*\d+\.\s", ln)]
+    if not starts:
+        return {"intro": body.strip(), "issues": [], "outro": ""}
+    intro = "\n".join(lines[:starts[0]]).strip()
+    issues = []
+    outro = ""
+    for j, s in enumerate(starts):
+        if j + 1 < len(starts):
+            end = starts[j + 1]
+        else:
+            end = len(lines)
+            for k in range(s, len(lines)):
+                if not lines[k].strip():
+                    end = k
+                    break
+            outro = "\n".join(lines[end:]).strip()
+        issues.append({"text": "\n".join(lines[s:end]).strip()})
+    return {"intro": intro, "issues": issues, "outro": outro}
+
+
+# ---------------------------------------------------------------------------
+# HTML helpers
+# ---------------------------------------------------------------------------
+def signal_badge(label: str, color: str):
+    return (f'<span class="signal signal-{html.escape(color)}">'
+            f'{html.escape(label)}</span>')
+
+
+def signal_cell(label: str, color: str, note: str = ""):
+    cell = f'<span class="signal signal-{html.escape(color)}">{html.escape(label)}</span>'
+    if note:
+        cell += f'<span class="signal-note">{html.escape(note)}</span>'
+    return cell
+
+
+def find_reports(path: Path):
+    reports = []
+    candidates = [
+        ("metacheck_run/metacheck_server_report.html", "Metacheck report"),
+        ("metacheck_run/metacheck_local_report.html", "Metacheck (local) report"),
+        ("ANNOTATED_manuscript.html", "Annotated manuscript"),
+        ("OUTCOMES.html", "Full outcomes summary"),
+    ]
+    for rel, label in candidates:
+        if (path / rel).exists():
+            reports.append((rel, label))
+    for sub in sorted(path.glob("metacheck_run/*.html")):
+        name = sub.name
+        if name.startswith("chetameck_report_") or name.startswith("plagiarism_report_") or name.startswith("metacheck_"):
+            if sub.name in ("metacheck_server_report.html", "metacheck_local_report.html"):
+                continue
+            label = name.split("_")[0].capitalize() + " report"
+            reports.append((f"metacheck_run/{name}", label))
+    for sub in sorted(path.glob("ReproAI*/REPROAI_REPORT*.html")):
+        reports.append((f"{sub.parent.name}/{sub.name}", "ReproAI reproducibility report"))
+    return reports
+
+
+# ---------------------------------------------------------------------------
+# Index page
+# ---------------------------------------------------------------------------
+CSS = """
+:root{--accent:#009dd0;--accent-dark:#00769c;--accent-soft:#e6f5fa;--ink:#1c2733;
+  --ink-soft:#4a5866;--muted:#75828f;--rule:#cfe8f2;--bg:#ffffff;--bg-alt:#f6f8fa;
+  --green:#1b7f4b;--green-soft:#e5f4ea;--amber:#a86a00;--amber-soft:#fdf3e0;
+  --red:#b3352b;--red-soft:#fbe9e7;--gray:#5b6570;--gray-soft:#eef1f3;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;--serif:"Carlito","Calibri",Georgia,serif;}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:var(--sans);max-width:1000px;margin:0 auto;padding:0 1rem 3rem;
+  color:var(--ink);line-height:1.55;background:var(--bg);font-size:16px;}
+.r2-header{display:flex;flex-direction:column;align-items:flex-start;padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);margin-bottom:.5rem;}
+.r2-logo{height:56px;width:auto;display:block;}
+.r2-brand{margin-top:1.1rem;}
+.r2-brand h1{font-family:var(--serif);font-size:1.55rem;line-height:1.2;margin:0 0 .3rem;
+  color:var(--ink);font-weight:700;}
+.r2-kicker{color:var(--accent-dark);font-size:.85rem;margin:0 0 .5rem;font-weight:600;}
+.r2-kicker a{color:var(--accent-dark);text-decoration:none;}
+.r2-kicker a:hover{text-decoration:underline;}
+.r2-id{color:var(--ink-soft);font-size:.9rem;margin:.2rem 0 0;}
+.r2-actions{display:flex;gap:.6rem;flex-wrap:wrap;padding:.7rem 0;margin-bottom:.5rem;
+  border-bottom:2px solid var(--accent);}
+.btn{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);
+  border:1px solid var(--accent);border-radius:.4rem;padding:.4rem .8rem;font-size:.85rem;
+  font-weight:700;text-decoration:none;cursor:pointer;}
+.btn:hover{background:var(--accent);color:#fff;}
+.btn.ghost{background:#fff;border:1px solid var(--rule);color:var(--ink-soft);}
+h2{font-family:var(--serif);font-size:1.25rem;color:var(--ink);border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;margin:2.2rem 0 .8rem;}
+h3{font-family:var(--serif);font-size:1.05rem;color:var(--accent-dark);margin:1.4rem 0 .5rem;}
+table{border-collapse:collapse;width:100%;margin:1rem 0;}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.92rem;}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent);}
+td:first-child{white-space:nowrap;}
+tr:nth-child(even) td{background:var(--bg-alt);}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600;}
+a:hover{color:var(--accent);text-decoration:underline;}
+.note{color:var(--muted);font-size:.9rem;}
+.signal{display:inline-block;padding:.18rem .6rem;border-radius:1rem;font-size:.8rem;
+  font-weight:700;white-space:nowrap;color:#fff;}
+.signal-green{background:var(--green);}
+.signal-amber{background:var(--amber);}
+.signal-red{background:var(--red);}
+.signal-gray{background:var(--gray);}
+.signal-neutral{background:var(--gray);}
+.signal-note{display:block;color:var(--muted);font-size:.78rem;margin-top:.2rem;white-space:normal;}
+.status{display:inline-block;padding:.12rem .5rem;border-radius:.3rem;font-size:.78rem;
+  font-weight:700;color:#fff;}
+.status-green{background:var(--green);}.status-amber{background:var(--amber);}
+.status-red{background:var(--red);}.status-gray{background:var(--gray);}
+.status-neutral{background:var(--gray);}
+.r2-title{font-family:var(--serif);font-size:1.3rem;line-height:1.3;color:var(--ink);
+  margin:1.5rem 0 .6rem;}
+.r2-title a{color:var(--ink);}
+.r2-title a:hover{color:var(--accent);text-decoration:underline;}
+.summary p{margin:.5rem 0;}
+.email-note{color:var(--muted);font-size:.85rem;margin:.2rem 0 .8rem;}
+.email-issues{display:flex;flex-direction:column;gap:.25rem;margin:.5rem 0 .8rem;}
+.email-issues label{font-size:.9rem;display:flex;align-items:center;gap:.5rem;}
+.email-issues input{width:1.05rem;height:1.05rem;}
+.email-editor{width:100%;min-height:220px;font-family:ui-monospace,Consolas,"Courier New",monospace;
+  font-size:.85rem;line-height:1.5;border:1px solid var(--rule);border-radius:.4rem;padding:.7rem;
+  resize:vertical;background:#fcfdfe;color:var(--ink);}
+.email-actions{display:flex;gap:.6rem;margin:.6rem 0 1.5rem;flex-wrap:wrap;}
+.doc-list{list-style:none;padding:0;margin:.5rem 0;}
+.doc-list li{margin:.35rem 0;}
+.doc-list a{font-size:.92rem;}
+pre{background:var(--bg-alt);border:1px solid var(--rule);border-radius:.4rem;padding:.8rem;
+  overflow:auto;font-size:.85rem;}
+.assessment h1,.assessment h2,.assessment h3{font-family:var(--serif);color:var(--ink);}
+.assessment h1{font-size:1.4rem;border-bottom:2px solid var(--accent);padding-bottom:.3rem;}
+.assessment h2{font-size:1.15rem;border-bottom:1px solid var(--rule);}
+.assessment table{font-size:.88rem;}
+.assessment blockquote{border-left:3px solid var(--accent);margin:0 0 0 .2rem;padding:0 .9rem;
+  color:var(--ink-soft);}
+"""
+
+JS_COMMON = """
+function collectEmails(){ return window.R2_SUB.emails || {}; }
+function currentText(letter){ var ta=document.getElementById('ta-'+letter); return ta?ta.value:''; }
+function saveEmail(letter){ try{ localStorage.setItem('r2-email-'+window.R2_SUB.id+'-'+letter, currentText(letter)); }catch(e){} }
+function restoreEmail(letter){ try{ var v=localStorage.getItem('r2-email-'+window.R2_SUB.id+'-'+letter); if(v!==null){ document.getElementById('ta-'+letter).value=v; } }catch(e){} }
+function rebuild(letter){
+  var em=collectEmails()[letter]; if(!em) return;
+  var boxes=Array.prototype.slice.call(document.querySelectorAll('input[data-letter="'+letter+'"]'));
+  var sel=boxes.filter(function(b){return b.checked;});
+  var parts=[em.intro];
+  sel.forEach(function(b){ parts.push(em.issues[parseInt(b.dataset.idx,10)].text); });
+  if(em.outro){ parts.push(em.outro); }
+  document.getElementById('ta-'+letter).value=parts.filter(function(p){return p&&p.trim();}).join('\\n\\n');
+  saveEmail(letter);
+}
+function copyEmail(letter){ var t=currentText(letter); if(navigator.clipboard){ navigator.clipboard.writeText(t); } else { var ta=document.getElementById('ta-'+letter); ta.select(); document.execCommand('copy'); } }
+function downloadEmail(letter){
+  var t=currentText(letter); var blob=new Blob([t],{type:'text/markdown;charset=utf-8'});
+  var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+  a.download='email-option-'+letter.toLowerCase()+'.md'; a.click();
+}
+function initEmails(){ Object.keys(collectEmails()).forEach(restoreEmail); }
+document.addEventListener('DOMContentLoaded', initEmails);
+"""
+
+
+def render_index(submissions, out_dir, base, logo):
     rows = []
-    for s in sorted(submissions, key=lambda x: str(x.get("date", "")), reverse=True):
-        sig = html.escape(s.get("signal") or "—")
+    for s in sorted(submissions, key=sort_key, reverse=True):
+        sid = html.escape(str(s["id"]))
+        title = html.escape(str(s.get("title", "")))
+        if s.get("doi"):
+            title = (f'<a href="https://doi.org/{html.escape(str(s["doi"]))}" '
+                     f'target="_blank" rel="noopener">{title}</a>')
+        label, color, note = signal_info(s.get("signal", ""))
+        sig = signal_cell(label, color, note)
         rows.append(
-            f'<tr><td><a href="{html.escape(s["id"])}/">{html.escape(str(s["id"]))}</a></td>'
-            f'<td>{html.escape(str(s.get("title", "")))}</td>'
+            f'<tr><td><a href="{sid}/">{sid}</a></td>'
+            f'<td class="title-cell">{title}</td>'
             f'<td>{html.escape(str(s.get("date", "")))}</td>'
             f'<td>{sig}</td></tr>')
 
@@ -129,41 +357,204 @@ def build(results_dir: Path, out_dir: Path, base: str, logo: Path):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R2 Initial Editorial Checks</title>
-<style>
-:root{{--accent:#009dd0;--accent-dark:#00769c;--accent-soft:#e6f5fa;--ink:#1c2733;
-  --ink-soft:#4a5866;--muted:#75828f;--rule:#cfe8f2;--bg:#ffffff;--bg-alt:#f6f8fa;
-  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;--serif:"Carlito","Calibri",Georgia,serif;}}
-*{{box-sizing:border-box}}html,body{{margin:0;padding:0}}
-body{{font-family:var(--sans);max-width:960px;margin:0 auto;padding:0 1rem 3rem;
-  color:var(--ink);line-height:1.55;background:var(--bg);font-size:16px;}}
-.r2-header{{display:flex;flex-direction:column;align-items:flex-start;padding:1.25rem 0 1rem;
-  border-bottom:3px solid var(--accent);margin-bottom:.5rem;}}
-.r2-logo{{height:56px;width:auto;display:block;}}
-.r2-brand{{margin-top:1.1rem;}}
-.r2-brand h1{{font-family:var(--serif);font-size:1.55rem;line-height:1.2;margin:0 0 .3rem;
-  color:var(--ink);font-weight:700;}}
-.r2-brand .r2-subtitle{{color:var(--ink-soft);font-size:1rem;margin:0;}}
-h2{{font-family:var(--serif);font-size:1.25rem;color:var(--ink);border-bottom:2px solid var(--accent);
-  padding-bottom:.35rem;margin:2.2rem 0 .8rem;}}
-table{{border-collapse:collapse;width:100%;margin:1rem 0;}}
-th,td{{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem;}}
-th{{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent);}}
-td:first-child{{white-space:nowrap;}}
-tr:nth-child(even) td{{background:var(--bg-alt);}}
-a{{color:var(--accent-dark);text-decoration:none;font-weight:600;}}
-a:hover{{color:var(--accent);text-decoration:underline;}}
-.note{{color:var(--muted);font-size:.9rem;}}
-</style></head><body>
+<style>{CSS}</style></head><body>
 <header class="r2-header">
-  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
-  <div class="r2-brand"><h1>Initial editorial checks</h1>
-    <p class="r2-subtitle">Replication Research &mdash; pre-review screening of submitted manuscripts</p></div>
+  <img src="{url_enc(logo)}" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-brand"><h1>Initial editorial checks</h1></div>
 </header>
 <h2>Submissions checked</h2>
 {table}
 </body></html>"""
-
     (out_dir / "index.html").write_text(page, encoding="utf-8")
+
+
+def issue_label(text: str) -> str:
+    first = text.splitlines()[0] if text else ""
+    first = re.sub(r"^\s*\d+\.\s*", "", first)
+    m = re.search(r"\.\s", first)
+    if m and m.start() > 5:
+        first = first[: m.start() + 1]
+    if len(first) > 70:
+        first = first[:70].rstrip() + "…"
+    return first
+
+
+def render_email_block(letter, opt, sid):
+    parsed = split_issues(opt["body"])
+    issues = parsed["issues"]
+    labels = []
+    for i, iss in enumerate(issues):
+        short = issue_label(iss["text"])
+        labels.append(
+            f'<label><input type="checkbox" data-letter="{letter}" data-idx="{i}" checked> '
+            f'<span>{html.escape(short)}</span></label>')
+    body_attr = html.escape(opt["body"])
+    title = html.escape(opt["title"])
+    return f"""
+<div class="email-block" id="email-opt-{letter}">
+  <h3>Option {letter} — {title}</h3>
+  <p class="email-note">Tick the issues you want to include, edit the text, then copy or download.
+     Changes are saved locally only.</p>
+  <div class="email-issues">{"".join(labels)}</div>
+  <textarea class="email-editor" id="ta-{letter}" spellcheck="false">{body_attr}</textarea>
+  <div class="email-actions">
+    <button class="btn" type="button" onclick="copyEmail('{letter}')">Copy</button>
+    <button class="btn ghost" type="button" onclick="downloadEmail('{letter}')">Download .md</button>
+  </div>
+</div>"""
+
+
+def render_submission(sid, path, base, out_dir):
+    findings = read_json(path / "findings.json")
+    oc = path / "OUTCOMES.html"
+    oc_text = oc.read_text(encoding="utf-8") if oc.exists() else ""
+    title = extract_title(oc_text) or str(sid)
+    date_str = extract_date(path)
+    doi = str(findings.get("doi", "")).strip()
+    signal_raw = desk_signal_raw(findings)
+    sig_label, sig_color, sig_note = signal_info(signal_raw)
+
+    # Title
+    if doi:
+        title_html = (f'<h2 class="r2-title"><a href="https://doi.org/{html.escape(doi)}" '
+                      f'target="_blank" rel="noopener">{html.escape(title)}</a></h2>')
+    else:
+        title_html = f'<h2 class="r2-title">{html.escape(title)}</h2>'
+
+    # Summary paragraphs (drop the signal line)
+    summary = [str(x) for x in findings.get("summary", [])]
+    summary = [x for x in summary if x.strip() and not re.match(r"Desk-stage signal:", x)]
+    summary_html = "".join(f"<p>{html.escape(x)}</p>" for x in summary) if summary else ""
+
+    # Findings table
+    rows = findings.get("rows", {})
+    if isinstance(rows, dict) and rows:
+        trs = []
+        for name, val in rows.items():
+            if not isinstance(val, dict):
+                continue
+            st = html.escape(str(val.get("status", "")))
+            cm = html.escape(str(val.get("comment", "")))
+            st_color = status_color(val.get("status", ""))
+            trs.append(
+                f'<tr><td>{html.escape(str(name))}</td>'
+                f'<td><span class="status status-{st_color}">{st}</span></td>'
+                f'<td>{cm}</td></tr>')
+        rows_html = (f'<table><thead><tr><th>Check</th><th>Status</th>'
+                     f'<th>Comment</th></tr></thead>'
+                     f'<tbody>{"".join(trs)}</tbody></table>')
+    else:
+        rows_html = ""
+
+    # Editorial assessment
+    ea = path / "Editorial_Assessment.md"
+    if ea.exists():
+        ea_html = f'<div class="assessment">{md_to_html(ea.read_text(encoding="utf-8"))}</div>'
+        ea_btns = ('<div class="email-actions"><a class="btn" href="Editorial_Assessment.md" '
+                   'download>Download .md</a></div>')
+    else:
+        ea_html, ea_btns = "", ""
+
+    # Emails
+    email_file = path / "Email_to_authors.txt"
+    email_html = ""
+    email_js = ""
+    if email_file.exists():
+        preamble, options = parse_email(email_file.read_text(encoding="utf-8"))
+        emails_js = {}
+        blocks = []
+        for opt in options:
+            letter = opt["letter"]
+            parsed = split_issues(opt["body"])
+            emails_js[letter] = {"intro": parsed["intro"], "issues": parsed["issues"],
+                                 "outro": parsed["outro"]}
+            blocks.append(render_email_block(letter, opt, sid))
+        email_html = "".join(blocks)
+        email_js = (f"<script>window.R2_SUB={{id:{json.dumps(sid)},emails:{json.dumps(emails_js)}}};</script>")
+
+    # Documents / reports
+    reports = find_reports(path)
+    doc_html = ""
+    if reports:
+        items = []
+        if (path / "manuscript.pdf").exists():
+            items.append('<li><a href="manuscript.pdf" target="_blank">Manuscript (PDF)</a></li>')
+        for rel, lbl in reports:
+            items.append(f'<li><a href="{url_enc(rel)}" target="_blank">{html.escape(lbl)}</a></li>')
+        doc_html = '<ul class="doc-list">' + "".join(items) + "</ul>"
+
+    page = f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(title)} — R2 initial check</title>
+<style>{CSS}</style></head><body>
+<header class="r2-header">
+  <img src="../logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-brand">
+    <p class="r2-kicker"><a href="../index.html">← All submissions</a></p>
+    <h1>Initial editorial check</h1>
+    <p class="r2-id">Submission <strong>{html.escape(sid)}</strong> · assessed {html.escape(date_str)}</p>
+  </div>
+</header>
+<div class="r2-actions">
+  <a class="btn" href="findings.json" download>JSON</a>
+  <a class="btn ghost" href="manuscript.pdf" target="_blank">Manuscript</a>
+  <a class="btn ghost" href="OUTCOMES.html" target="_blank">Summary</a>
+</div>
+{title_html}
+<p>{signal_badge(sig_label, sig_color)}</p>
+{"<p class='signal-note' style='color:var(--muted);margin:.2rem 0 1rem;'>"+html.escape(sig_note)+"</p>" if sig_note else ""}
+<section class="summary">
+  <h2>Summary</h2>
+  {summary_html}
+</section>
+{("<h2>Findings</h2>"+rows_html) if rows_html else ""}
+{("<h2>Editorial assessment</h2>"+ea_btns+ea_html) if ea_html else ""}
+{("<h2>Email templates</h2>"+email_html) if email_html else ""}
+{("<h2>Documents &amp; reports</h2>"+doc_html) if doc_html else ""}
+{email_js}
+<script>{JS_COMMON}</script>
+</body></html>"""
+    (out_dir / "index.html").write_text(page, encoding="utf-8")
+
+
+def iter_submissions(results_dir: Path):
+    if not results_dir.exists():
+        return
+    for p in sorted(results_dir.iterdir()):
+        if not p.is_dir() or p.name.startswith("."):
+            continue
+        if (p / "OUTCOMES.html").exists() or (p / "findings.json").exists():
+            yield p.name, p
+
+
+def build(results_dir: Path, out_dir: Path, base: str, logo: Path):
+    out_dir.mkdir(parents=True, exist_ok=True)
+    submissions = []
+    for sid, path in iter_submissions(results_dir):
+        dest = out_dir / sid
+        if dest.exists():
+            shutil.rmtree(dest)
+        shutil.copytree(path, dest)
+        render_submission(sid, path, base, dest)
+        meta = {"id": sid}
+        findings = read_json(path / "findings.json")
+        meta["signal"] = desk_signal_raw(findings)
+        meta["doi"] = findings.get("doi", "")
+        oc = path / "OUTCOMES.html"
+        if oc.exists():
+            meta["title"] = extract_title(oc.read_text(encoding="utf-8"))
+        meta.setdefault("title", str(sid))
+        meta["date"] = extract_date(path)
+        submissions.append(meta)
+
+    if logo and logo.exists():
+        try:
+            shutil.copyfile(logo, out_dir / "logo.png")
+        except Exception:
+            pass
+
+    render_index(submissions, out_dir, base, "logo.png")
     print(f"Built site in {out_dir} ({len(submissions)} submission(s)).")
 
 

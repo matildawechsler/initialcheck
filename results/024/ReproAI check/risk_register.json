@@ -1,0 +1,31 @@
+{
+  "package": "R2 Shinskey",
+  "audit_date": "2026-11-19",
+  "engine": "opencode/DeepSeek-V4-Flash",
+  "rules": "REPRO_STANDARDS.md",
+  "verdict": "NOT_INDEPENDENTLY_REPRODUCIBLE",
+  "summary": "No participant-level data (parental consent not obtained) and no analysis code (SPSS) are available; the study's central results cannot be independently recomputed. Internal statistical consistency, reference accuracy and replication classification were verified. Assessed against the tracked-changes DOCX (accepted/final state).",
+  "findings": [
+    {"id": "SHK-001", "severity": "P1", "title": "No participant-level data", "category": "data_availability", "status": "open", "detail": "Participant-level data not shared (parental consent for public data sharing not obtained). Results cannot be independently reproduced."},
+    {"id": "SHK-002", "severity": "P1", "title": "No analysis code", "category": "code_availability", "status": "open", "detail": "No analysis code (SPSS). Analytic reproducibility cannot be verified."},
+    {"id": "SHK-003", "severity": "P2", "title": "One-tailed correlation p-values", "category": "statistical_reporting", "status": "open", "detail": "All 12 Table 2 correlation p-values appear one-tailed (each ~half the two-tailed value, df=20), though the Table 2 note states 'two-tailed'. Not stated. Affects 'marginally significant' framing of r=.31, p=.080."},
+    {"id": "SHK-004", "severity": "P2", "title": "Retrospective and incomplete power analysis", "category": "statistical_reporting", "status": "open", "detail": "G*Power 3.1.9.2, N=21, 85% power for f=.35; no alpha level (metacheck: 'alpha_level' not detected) or effect-size metric; explicitly retrospective."},
+    {"id": "SHK-005", "severity": "P3", "title": "Broken preprint DOI (cover letter)", "category": "url_integrity", "status": "open", "detail": "10.5281/zenodo.24321381 returns HTTP 404; no matching Zenodo record found. Cited in the cover letter only (the manuscript body contains no preprint DOI)."},
+    {"id": "SHK-006", "severity": "P3", "title": "Reference DOI formatting", "category": "references", "status": "open", "detail": "8 references have a malformed DOI prefix (7 double-prefix https://doi.org/https://doi.org/...; Diamond 1985 has 'https://doi.org/DOI:'). All DOIs correct/resolve."},
+    {"id": "SHK-008", "severity": "P3", "title": "Misplaced/duplicated citation block", "category": "manuscript_quality", "status": "open", "detail": "Participants section opens with a stray citation block '(Bell, 1970; Bigelow et al., 1995; Jackson et al., 1978; Lamb, 1973; Lingle & Lingle, 1981; Paradise & Curcio, 1974; Slaughter & Boh, 2001)' immediately followed by 'Twenty-four 1-year-old infants were recruited...'; the same block already closes the preceding paragraph. Remove it."}
+  ],
+  "verified": [
+    "Wilcoxon Z=2.34 -> p=.019 (2-tailed), r=Z/sqrt(18)=.55",
+    "McNemar Object 11v11 -> chi2=0, p=1.000",
+    "McNemar Person 18v4 -> exact binomial p=.004, chi2(cc)=7.68, phi=.59",
+    "Fisher exact 2x2 [[13,1],[5,13]] -> two-sided p=0.000291 (<.001), OR=33.8",
+    "Sign test (S&B) 13v1 -> one-tailed p=0.00092 (<.001)",
+    "All 40 reference DOIs correct (CrossRef); 8 with a malformed DOI prefix"
+  ],
+  "not_verified": [
+    "All reported means/SDs (object M=11.41, person M=2.77, etc.)",
+    "Kolmogorov-Smirnov normality tests (Z=1.64/.009, Z=1.45/.030)",
+    "AQS correlation coefficients (r values in Table 2)",
+    "The original study's individual-level data and the direction comparison"
+  ]
+}

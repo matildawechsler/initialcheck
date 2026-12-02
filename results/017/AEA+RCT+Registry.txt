@@ -1,0 +1,237 @@
+AEA RC
+AEA RC  T Registr
+T Registr  y
+The American Economic Association's registry for randomized controlled trials
+The American Economic Association's registry for randomized controlled trials
+Sign in
+Create Account
+About
+Registration Guidelines
+Data
+FAQ
+SEARCH
+Advanced Search
+LAST REGISTERED ON DECEMBER 07, 2018
+VIEW TRIAL HISTORY 
+THE EFFECT OF GENDER-EQUITY PROGRAMS ON MATERNAL AND
+CHILD HEALTH IN UGANDA
+Pre-Trial
+Trial Information
+
+GENERAL INFORMATION
+Title
+The effect of gender-equity programs on maternal and child health in
+Uganda
+RCT ID
+AEARCTR-0000073
+Initial registration date
+September 18, 2013
+Initial registration date is when the trial was registered.
+It corresponds to when the registration was submitted to the Registry to be
+reviewed for publication.
+First published
+September 18, 2013, 3:03 PM EDT
+First published corresponds to when the trial was first made public on the
+Registry after being reviewed.
+Last updated
+December 07, 2018, 6:02 AM EST
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+1/7
+
+
+Last updated is the most recent time when changes to the trial's
+registration were published.
+LOCATIONS
+Country
+Uganda
+Region
+Southwest
+PRIMARY INVESTIGATOR
+Name
+Seema Jayachandran
+Affiliation
+Princeton University
+CONTACT PRIMARY INVESTIGATOR
+OTHER PRIMARY INVESTIGATOR(S)
+PI Name
+Martina Björkman Nyqvist
+PI Affiliation
+Stockholm School of Economics
+CONTACT INVESTIGATOR
+ADDITIONAL TRIAL INFORMATION
+Status
+On going
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+2/7
+
+
+Start date
+2012-08-01
+End date
+2020-12-30
+Keywords
+Health
+Additional Keywords
+gender, nutrition
+JEL code(s)
+Secondary IDs
+Abstract
+This study aims to understand how imbalances between mothers and
+fathers in knowledge and decision-making power affect maternal and child
+health.
+The study compares three approaches: increasing mothers’ empowerment,
+increasing fathers’ knowledge about the health needs of children, and
+increasing mothers’ knowledge about the health needs of children.
+Study villages in Southwest Uganda receive one of three treatments — a
+women´s nutrition education program, a men’s nutrition education
+program, or a joint women’s empowerment and nutrition education
+program — or are in the control group and received no intervention. The
+target population are parents of a child under age 2 or couples in which the
+woman is pregnant. The program consists of 20 classes, held bi-weekly,
+for a group of about 10 mothers or fathers. A baseline survey and
+anthropometric data were collected before the start of the program. An
+end-line survey will be collected one year after program implementation
+begins.
+External Link(s)
+REGISTRATION CITATION
+Citation
+Björkman Nyqvist, Martina and Seema Jayachandran. 2018. "The effect of
+gender-equity programs on maternal and child health in Uganda." AEA
+RCT Registry. December 07. https://doi.org/10.1257/rct.73-6.0
+Former Citation
+Björkman Nyqvist, Martina and Seema Jayachandran. 2018. "The effect of
+gender-equity programs on maternal and child health in Uganda." AEA
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+3/7
+
+
+Sponsors & Partners
+Experimental Details
+RCT Registry. December 07.
+https://www.socialscienceregistry.org/trials/73/history/38544
+
+There is information in this trial unavailable to the public. Use the button below to
+request access.
+REQUEST INFORMATION
+
+INTERVENTIONS
+Intervention(s)
+There are 3 treatment arms: Women’s Health & Nutrition, Men’s Health &
+Nutrition, and Women’s Health + Nutrition plus Women’s Empowerment. In
+each case, the treatment is a training course for a selected group of
+roughly 10 mothers or fathers within a village. Twenty bi-weekly lessons
+are delivered within the village by a trained facilitator. Participants either
+had a child under age 2 or were pregnant/had a pregnant spouse at the
+time of baseline data collection. Each Health and Nutrition session is
+approximately one hour in length, while each Women’s Empowerment
+session is approximately 45 minutes (1 hour and 45 minutes in total when
+combined with the Health and Nutrition lessons).
+Intervention (Hidden)
+Intervention Start Date
+2013-02-25
+Intervention End Date
+2013-11-30
+PRIMARY OUTCOMES
+Primary Outcomes (end points)
+height, weight, middle upper arm circumference, hemoglobin levels, self-
+reported health, health-care utilization, household consumption,
+health/nutrition knowledge, women's empowerment and decision-making
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+4/7
+
+
+Primary Outcomes (explanation)
+SECONDARY OUTCOMES
+Secondary Outcomes (end points)
+Secondary Outcomes (explanation)
+EXPERIMENTAL DESIGN
+Experimental Design
+The 412 villages in Southwest Uganda were randomly assigned to either
+receive one of three treatments — a women´s nutrition education program
+(105 villages), a men’s nutrition education program (105 villages), or a joint
+women’s empowerment and nutrition education program (98 villages)— or
+be in the control group and receive no intervention (104 villages). Baseline
+measurements of survey-based and anthropometric indicators were
+collected prior to intervention launch. Endline data collection will be
+conducted for all households after the intervention has been implemented
+for one year.
+Experimental Design Details
+Randomization Method
+Randomization done in office by a computer
+Randomization Unit
+village
+Was the treatment clustered?
+Yes
+EXPERIMENT CHARACTERISTICS
+Sample size: planned number of clusters
+412 villages
+Sample size: planned number of observations
+5694 individuals
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+5/7
+
+
+Post-Trial
+Supporting Documents and Materials
+IRB
+Analysis Plan
+Sample size (or number of clusters) by treatment arms
+Treatment: Women’s Health & Nutrition (105 villages), Men’s Health &
+Nutrition (105 villages), and Women’s Health & Nutrition+Women’s
+Empowerment (98 villages).
+Control: 104 villages
+Minimum detectable effect size for main outcomes (accounting for sample
+design and clustering)
+
+
+INSTITUTIONAL REVIEW BOARDS (IRBS)
+IRB Name
+Northwestern University Institutional Review Board
+IRB Approval Date
+2012-04-25
+IRB Approval Number
+STU00062565
+
+Post Trial Information
+
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+6/7
+
+
+© Copyright 2012-2026, MIT.
+Contact
+FAQ
+About
+Data Publication
+
+Reports, Papers & Other Materials
+STUDY WITHDRAWAL
+There is information in this trial unavailable to the public. Use the button
+below to request access.
+REQUEST INFORMATION
+INTERVENTION
+Is the intervention completed?
+No
+Data Collection Complete
+
+DATA PUBLICATION
+Is public data available?
+No
+PROGRAM FILES
+Program Files
+11/22/26, 2:34 AM
+AEA RCT Registry
+https://www.socialscienceregistry.org/trials/73/history/38544
+7/7

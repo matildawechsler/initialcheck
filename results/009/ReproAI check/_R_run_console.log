@@ -1,0 +1,184 @@
+﻿
+=====DUMP: pipeline provenance=====
+raw files: 76 
+excluded (same-button): 0 
+participants in clean all: 76 
+rows in clean all: 10944 
+shipped all_participants rows: 10944  participants: 76 
+clean-all rows == shipped rows: TRUE 
+identical after join-key sort: FALSE 
+summary rows (participant x block): 684 
+
+=====DUMP: demographics=====
+
+ F  M 
+35 38 
+Age range: 22 78 
+Mean age: 43.7 
+
+=====DUMP: confirmatory ANOVA=====
+ model term      df1 df2 F.ratio p.value
+ condition         3 648   6.774  0.0002
+ block             8 648   7.341 <0.0001
+ condition:block  24 648   0.235  1.0000
+
+
+F_to_eta2 (two.sided):
+Eta2 (partial) |       95% CI
+-----------------------------
+0.03           | [0.01, 0.06]
+0.08           | [0.04, 0.12]
+8.63e-03       | [0.00, 0.00]
+
+planned contrasts (sidak):
+Rscript.exe : NOTE: Results may be misleading due to involvement in interactions
+In Zeile:5 Zeichen:1
++ & $r "$wd\exec_check\run_and_dump.R" 2>&1 | Out-File "$wd\exec_check\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (NOTE: Results m...in interactions:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ contrast            estimate     SE  df t.ratio p.value
+ auditory_vs_written   0.0852 0.0201 648   4.247 <0.0001
+ location_vs_nolabel  -0.0219 0.0201 648  -1.094  0.4737
+
+Results are averaged over the levels of: block 
+P value adjustment: sidak method for 2 tests 
+
+contrast effect sizes (eff_size, edf=648):
+ contrast                       effect.size    SE  df lower.CL upper.CL
+ No_Label - Location                 0.1183 0.108 648 -0.09419   0.3307
+ No_Label - Label_Written            0.2089 0.108 648 -0.00372   0.4216
+ No_Label - Label_Auditory          -0.2503 0.108 648 -0.46314  -0.0375
+ Location - Label_Written            0.0907 0.108 648 -0.12175   0.3031
+ Location - Label_Auditory          -0.3686 0.109 648 -0.58192  -0.1553
+ Label_Written - Label_Auditory     -0.4593 0.109 648 -0.67312  -0.2454
+
+Results are averaged over the levels of: block 
+sigma used for effect sizes: 0.1854 
+Confidence level used: 0.95 
+
+=====DUMP: pooled ANOVA=====
+ model term      df1 df2 F.ratio p.value
+ condition         1 666   1.081  0.2988
+ block             8 666   7.284 <0.0001
+ condition:block   8 666   0.205  0.9900
+
+F_to_eta2:
+Eta2 (partial) |       95% CI
+-----------------------------
+1.62e-03       | [0.00, 0.01]
+0.08           | [0.04, 0.11]
+2.46e-03       | [0.00, 0.00]
+
+=====DUMP: Written vs Location ANOVA=====
+ model term      df1 df2 F.ratio p.value
+ condition         1 324   0.705  0.4016
+ block             8 324   3.366  0.0010
+ condition:block   8 324   0.276  0.9736
+
+F_to_eta2:
+Eta2 (partial) |       95% CI
+-----------------------------
+2.17e-03       | [0.00, 0.02]
+0.08           | [0.01, 0.12]
+6.77e-03       | [0.00, 0.00]
+
+=====DUMP: verification=====
+Joining with `by = join_by(participant, condition)`
+correlation r = 0.467547  p = 0.000245461 
+ model term df1 df2 F.ratio p.value
+ condition    2  54   1.105  0.3387
+
+F_to_eta2:
+Eta2 (partial) |       95% CI
+-----------------------------
+0.04           | [0.00, 0.16]
+
+=====DUMP: exploratory pairwise (tukey)=====
+ contrast                       estimate     SE  df t.ratio p.value
+ No_Label - Location              0.0219 0.0201 648   1.094  0.6936
+ No_Label - Label_Written         0.0387 0.0201 648   1.932  0.2156
+ No_Label - Label_Auditory       -0.0464 0.0201 648  -2.315  0.0957
+ Location - Label_Written         0.0168 0.0201 648   0.838  0.8361
+ Location - Label_Auditory       -0.0683 0.0201 648  -3.408  0.0039
+ Label_Written - Label_Auditory  -0.0852 0.0201 648  -4.247  0.0001
+
+Results are averaged over the levels of: block 
+P value adjustment: tukey method for comparing a family of 4 estimates 
+
+=====DUMP: logistic LME=====
+Generalized linear mixed model fit by maximum likelihood (Laplace
+  Approximation) [glmerMod]
+ Family: binomial  ( logit )
+Formula: correct ~ condition + block + (1 | participant) + (1 | alien_stim)
+   Data: df_lme
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+  12626.1   12677.2   -6306.0   12612.1     10937 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.0216 -0.9883  0.4300  0.6978  1.7047 
+
+Random effects:
+ Groups      Name        Variance Std.Dev.
+ participant (Intercept) 0.5559   0.7456  
+ alien_stim  (Intercept) 0.1018   0.3191  
+Number of obs: 10944, groups:  participant, 76; alien_stim, 16
+
+Fixed effects:
+                        Estimate Std. Error z value Pr(>|z|)    
+(Intercept)             0.606363   0.198547   3.054  0.00226 ** 
+conditionNo_Label      -0.201643   0.250798  -0.804  0.42139    
+conditionLocation      -0.342057   0.250366  -1.366  0.17187    
+conditionLabel_Written -0.430433   0.250215  -1.720  0.08539 .  
+block                   0.100176   0.008492  11.797  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) cndN_L cndtnL cndL_W
+condtnN_Lbl -0.631                     
+conditnLctn -0.632  0.501              
+cndtnLbl_Wr -0.632  0.501  0.502       
+block       -0.201 -0.002 -0.003 -0.004
+
+=====DUMP: block-as-numeric=====
+ model term      df1 df2 F.ratio p.value
+ condition         3 676   6.914  0.0001
+ block             1 676  50.345 <0.0001
+ condition:block   3 676   0.254  0.8586
+
+
+=====DUMP: age covariate=====
+ model term          df1 df2 F.ratio p.value
+ condition             3 594   7.306 <0.0001
+ block                 8 594   6.409 <0.0001
+ age                   1 594   0.275  0.6005
+ condition:block      24 594   0.216  1.0000
+ condition:age         3 594   8.973 <0.0001
+ block:age             8 594   0.260  0.9783
+ condition:block:age  24 594   0.268  0.9998
+
+median age: 42 
+
+=====DUMP: age-bin=====
+ model term              df1 df2 F.ratio p.value
+ condition                 3 594   6.641  0.0002
+ block                     8 594   6.532 <0.0001
+ age_bin                   1 594   0.135  0.7135
+ condition:block          24 594   0.220  1.0000
+ condition:age_bin         3 594   7.203 <0.0001
+ block:age_bin             8 594   0.270  0.9756
+ condition:block:age_bin  24 594   0.243  0.9999
+
+
+=====DUMP: younger half=====
+ model term      df1 df2 F.ratio p.value
+ condition         3 324  12.253 <0.0001
+ block             8 324   3.268  0.0013
+ condition:block  24 324   0.210  1.0000
+
+
+=====DUMP DONE=====

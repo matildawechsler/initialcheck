@@ -1,0 +1,23 @@
+{
+  "package": "R2 Klünther",
+  "audit_date": "2026-11-26",
+  "engine": "opencode/DeepSeek-V4-Flash",
+  "target": "Computational reproduction + robustness checks of Brough et al. (2024), Nature Human Behaviour 8(9):1706-1715",
+  "data_source": "https://github.com/mariekluenter/like_me_study_reproduction (cloned 2026-11-26, branch main) + original OSF https://osf.io/87vew/",
+  "mode": "live R execution + reimplementation (R 4.6.1)",
+  "structure": {
+    "R2_Article/": "Manuscript source (article_like_me_biases.qmd, references.bib) + fitted model objects (Rdata/*.rds) + images",
+    "R_scripts/scripts_and_data_original/": "Copy of the authors' original data and R scripts (from OSF), incl. Data_Analysis_original and Data_Preprocessing_original",
+    "R_scripts/scripts_reproduction/": "Reproduction scripts (Quarto .qmd + .html outputs) and reproduced data, e.g. Data_Analysis_reproduction (OSF_Analyses_reproduction.qmd, overall_memory_analysis_reproduction.qmd) and Data_Preprocessing_reproduction/reproduced_data",
+    "paper_like_me.pdf": "The original Brough et al. (2024) paper",
+    "Report_LikeMe.pdf / Report_LikeMe_v2.pdf": "The full reproduction report (v1/v2; v2 = DOI 10.5281/zenodo.24470095)"
+  },
+  "key_analysis_scripts": [
+    "R_scripts/scripts_reproduction/Data_Analysis_reproduction/overall_memory_analysis_reproduction.qmd (memory naming task - headline claim)",
+    "R_scripts/scripts_reproduction/Data_Analysis_reproduction/OSF_Analyses_reproduction.qmd (Studies 1-4 + rating studies; Study 3 prereg models)"
+  ],
+  "reproduction_data_file": "R_scripts/scripts_reproduction/Data_Preprocessing_reproduction/reproduced_data/studies1_2_3_memory_reproduction.csv (24862 rows, 21 cols)",
+  "r_version": "R 4.6.1 (2026-06-24 ucrt)",
+  "packages_used": ["lme4", "tidyverse", "emmeans", "lmerTest", "performance", "sjPlot", "cowplot", "here"],
+  "headline_result": "Original model lmer(log(rt) ~ LikeMeFeatureNumeric + (1+LikeMeFeatureNumeric|id)): N=22482, beta=0.020656 (0.004641), t=4.451, p=1.008e-05, Marginal R2=0.0008, Conditional R2=0.2873"
+}

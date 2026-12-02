@@ -1,0 +1,62 @@
+{
+  "audit": "ReproAI reproducibility check - Kaicher, Markman & Gwilliams (2026) Lupyan-2007 replication",
+  "audit_date": "2026-10-30",
+  "engine": "opencode (DeepSeek-V4-Flash) + R 4.6.1",
+  "package": "R2 Kaicher",
+  "findings": [
+    {
+      "id": "KCH-001",
+      "severity": "P2",
+      "title": "Manuscript's 'We did not deviate from the preregistration in any way' is inaccurate",
+      "evidence": "final_analyses.R: (a) planned-comparison adjust='sidak' (l.240) vs prereg Tukey; (b) ad-hoc cleaning age==7->NA and gender 'make'->'M' (clean_data(), l.63-73); (c) unregistered exploratory analyses (logistic LME, block-as-numeric, age covariate, age-bin median split) presented as results. Also verification-trial count: manuscript 9 (and 'vs 14' original) vs prereg '9 vs 10'.",
+      "impact": "Transparency/verifiability issue, not a numbers error. All reported statistics reproduce. The claim of full preregistration fidelity is not supportable.",
+      "fix": "Correct the §3.8 statement, list each deviation explicitly, and reconcile the verification-trial count with the prereg."
+    },
+    {
+      "id": "KCH-002",
+      "severity": "P2",
+      "title": "The 'mixed ANOVA' is an OLS glm on cell means, not a true mixed/repeated-measures model",
+      "evidence": "glm(mean_correct ~ condition * block) on participant x block cell means (684 rows) + emmeans::joint_tests(); no random effect for participant. Block (within-subjects) is not modelled with a participant error term; df=648 reflect 684 cells - parameters.",
+      "impact": "The manuscript labels this a 'mixed ANOVA with Condition between, Block within', which is not what the code computes. A misdescribed method; the numbers are internally consistent and reproducible.",
+      "fix": "Implement a genuine mixed/repeated-measures model (aov_ez or mixed-effects with random participant intercept) or describe the model accurately as a cell-means OLS with joint_tests()."
+    },
+    {
+      "id": "KCH-003",
+      "severity": "P3",
+      "title": "Table 6 mislabels pooled and written-vs-location F-tests as t-tests",
+      "evidence": "Table 6 rows 4-5 report the pooled and written-vs-location Condition x Block tests as 't(8, 666) = 0.205' and 't(8, 324) = 0.276'; these are F-tests (code uses joint_tests(); Results §3.2 reports F(8, 666) and F(8, 324)).",
+      "impact": "A reporting label error; the statistic and df are correct, the test-family label is wrong.",
+      "fix": "Change 't' to 'F' for these two rows in Table 6."
+    },
+    {
+      "id": "KCH-004",
+      "severity": "P3",
+      "title": "Power analysis: partial eta2 = 0.07 'roughly translates to a partial Cohen's f of 0.87'",
+      "evidence": "Cohen's f = sqrt(0.07/0.93) ~ 0.274, not 0.87 (which corresponds to eta2 ~ 0.43). The manuscript's own next sentence gives non-partial eta2 ~ 0.066 and Cohen's f ~ 0.264, contradicting the 0.87.",
+      "impact": "A mathematical error in the effect-size conversion; the quoted G*Power sample sizes are otherwise consistent with f = 0.264.",
+      "fix": "Correct '0.87' to the partial Cohen's f ~ 0.27 (or restate using the non-partial f ~ 0.264)."
+    },
+    {
+      "id": "KCH-005",
+      "severity": "P3",
+      "title": "Figure 5 caption n = 40 vs text n = 38 for the younger group",
+      "evidence": "Figure 5 caption 'younger group only (42 years or less, n = 40)' with per-condition counts 8+11+9+12=40, but §3.3 states younger group n = 38 and reports younger-only contrasts at df = 324 (i.e. 38 participants).",
+      "impact": "An internal inconsistency in the reported younger-group sample size; the df in the statistics (324) match n = 38, not 40.",
+      "fix": "Reconcile the younger-group N (38 vs 40) between the text, Figure 5 caption, and the per-condition counts."
+    },
+    {
+      "id": "KCH-006",
+      "severity": "P3",
+      "title": "No AI/LLM-use statement found",
+      "evidence": "No AI/LLM-use disclosure was found anywhere in the manuscript.",
+      "impact": "A compliance gap rather than a data issue; not required to evaluate the results.",
+      "fix": "Add the required AI-use statement (if the journal mandates one)."
+    }
+  ],
+  "reproducibility_summary": {
+    "author_code_live_execution": "OK - author R pipeline (raw->clean->summary->glm+joint_tests) ran end-to-end on R 4.6.1, all statistics reproduced exactly",
+    "raw_to_clean_provenance": "OK - clean_data() regenerates the shipped all_participants.csv byte-for-byte on the join key (participant, condition, block, alien_stim, correct, trial); 0 mismatches",
+    "printed_numbers_reproduced": "All at printed precision: Condition x Block F(24,648)=0.235 p=1.00; Condition F(3,648)=6.774; Block F(8,648)=7.341; all contrasts, pooled/written-vs-location ANOVAs, verification correlation r(55)=0.468 and F(2,54)=1.105, and all exploratory analyses",
+    "earlier_python_reimpl": "SUPERSEDED - Python Type II/III gave Condition ~8.66 / Block ~8.05, which is a standard-ANOVA vs emmeans::joint_tests() nuance; the live R run confirms the reported 6.774 / 7.341"
+  }
+}

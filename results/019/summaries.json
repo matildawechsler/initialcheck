@@ -1,0 +1,7 @@
+{
+ "metacheck_server_report.html": "Metacheck v0.4.3.23 (remote server): statcheck no errors; 5 exact p-values; 2 non-significant p-values to interpret (p = .20, p = .30); no power, marginal or ethics items.",
+ "chetameck_report_No-evidence-that-positive-outcomes-elicit-a-strong.html": "ChetaMeck: 93 'references' (GROBID counts the duplicated included-studies list), 'no COI statement' is a false positive; no retractions or PubPeer hits.",
+ "plagiarism_report_No-evidence-that-positive-outcomes-elicit-a-strong.html": "Plagiarism / text overlap (plagcheck): LOW. 0.7% across 6 sources, none relevant; online-only, 120 of 136 phrases searched.",
+ "ReproAI check/REPROAI_REPORT.html": "ReproAI (Claude, live R): the revised re-analysis reproduces (all RoBMA models, 64 Figure 2 values). 1 P2 (valid-only RoBMA not in shipped script), 5 P3 (sign, df, footnote 2, Tanaka data uncited, clustering level). 6 of 7 round-1 findings resolved.",
+ "Editorial_Assessment.md": "Section 1 checks the authors' point-by-point reply against v7: 6 met, 7 partly, 2 not met; plus new issues and NOT-checked list."
+}

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotated manuscript - To replicate or not to replicate? My nine failures to publish a successful replication</title>
+<style>
+:root {
+  --bg:#ffffff; --panel:#f6f6f8; --panel2:#eaeaf0; --line:#dcdce4;
+  --text:#1a1a22; --muted:#6b6b7b; --accent:#009dd0; --link:#1a56db;
+  --green:#2e7d32; --yellow:#c9a227; --red:#c0392b; --orange:#e67e22;
+  --blue:#2980b9; --grey:#7f8c8d;
+}
+[data-theme="dark"] {
+  --bg:#1e1e2e; --panel:#27273a; --panel2:#31314a; --line:#3b3b58;
+  --text:#e6e6ee; --muted:#9a9ab5; --accent:#009dd0; --link:#7aa2f7;
+  --green:#2e7d32; --yellow:#c9a227; --red:#c0392b; --orange:#e67e22;
+  --blue:#2980b9; --grey:#7f8c8d;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Segoe UI',system-ui,sans-serif; margin:0; padding:0;
+       background:var(--bg); color:var(--text); line-height:1.5; }
+header { background:var(--panel); padding:18px 32px; border-bottom:1px solid var(--line);
+         display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.header-left { display:flex; align-items:center; gap:16px; }
+.header-left .logo { height:48px; width:auto; }
+header h1 { margin:0 0 4px; font-size:1.2rem; }
+header .sub { color:var(--muted); margin:0; font-size:.85rem; }
+.theme-toggle { background:var(--panel2); color:var(--text); border:1px solid var(--line);
+                width:38px; height:38px; padding:0; border-radius:8px; cursor:pointer; }
+.banner { background:var(--panel); border-left:4px solid var(--accent); margin:16px 32px;
+          padding:12px 16px; border-radius:6px; font-size:.9rem; }
+.layout { display:flex; gap:24px; align-items:flex-start; max-width:1500px;
+          margin:0 auto; padding:0 32px; }
+.content { flex:1 1 auto; min-width:0; max-width:820px; }
+.sidebar { flex:0 0 360px; position:sticky; top:16px; max-height:calc(100vh - 32px);
+           overflow-y:auto; padding-right:4px; }
+@media (max-width: 1100px) {
+  .layout { flex-direction:column; }
+  .sidebar { position:static; max-height:none; width:100%; overflow:visible; }
+}
+
+/* --- manuscript --- */
+.manuscript { font-family:Georgia,'Times New Roman',serif; font-size:1.05rem; }
+.manuscript p { margin:.85rem 0; text-align:justify; }
+.manuscript h3.sec { font-family:'Segoe UI',system-ui,sans-serif; font-size:1.05rem;
+       margin:1.6rem 0 .6rem; padding:.4rem .6rem; background:var(--panel);
+       border-left:4px solid var(--accent); border-radius:4px; }
+.manuscript .cite { color:var(--muted); font-size:.9em; }
+.manuscript .figure { margin:1.2rem 0; padding:.8rem; background:var(--panel);
+       border:1px solid var(--line); border-radius:6px; }
+.manuscript .figure .cap { font-family:'Segoe UI',system-ui,sans-serif;
+       font-size:.8rem; color:var(--muted); margin-bottom:.5rem; }
+.manuscript .figure table { width:100%; border-collapse:collapse; font-size:.85rem;
+       font-family:'Segoe UI',system-ui,sans-serif; }
+.manuscript .figure table td, .manuscript .figure table th { border:1px solid var(--line);
+       padding:3px 6px; vertical-align:top; }
+.manuscript .figdesc { font-size:.85rem; color:var(--muted); font-family:'Segoe UI',system-ui,sans-serif; }
+.manuscript .figimg { color:var(--muted); font-style:italic; padding:1rem 0; }
+.manuscript .note { font-size:.85rem; color:var(--muted); border-top:1px solid var(--line);
+       padding:.5rem 0; font-family:'Segoe UI',system-ui,sans-serif; }
+details.refs { margin-top:2rem; }
+details.refs summary { cursor:pointer; font-weight:600; color:var(--accent); }
+details.refs p { font-size:.9rem; }
+
+/* --- highlights --- */
+mark { padding:0 .1em; border-radius:2px; }
+mark.h-red { background:#ffcdd2; }
+mark.h-orange { background:#ffe0b2; }
+mark.h-yellow { background:#fff3cd; }
+mark.h-green { background:#c8e6c9; }
+mark.h-blue { background:#bbdefb; }
+mark.h-grey { background:#e0e0e0; }
+
+/* --- sidebar cards --- */
+.panel-src { font-size:.85rem; text-transform:uppercase; letter-spacing:.5px;
+       color:var(--muted); border-bottom:1px solid var(--line); padding-bottom:.3rem;
+       margin:1.2rem 0 .5rem; }
+.panel-src .cnt { background:var(--panel2); color:var(--muted); border-radius:10px;
+       padding:1px 8px; font-size:.75em; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+       padding:10px 12px; margin:.6rem 0; border-left:4px solid var(--grey); }
+.card.red { border-left-color:var(--red); }
+.card.orange { border-left-color:var(--orange); }
+.card.yellow { border-left-color:var(--yellow); }
+.card.green { border-left-color:var(--green); }
+.card.blue { border-left-color:var(--blue); }
+.card.grey { border-left-color:var(--grey); }
+.card-head { display:flex; align-items:center; gap:8px; margin-bottom:4px; }
+.badge { font-size:.72rem; padding:2px 8px; border-radius:10px; color:#fff; font-weight:700; }
+.badge.red { background:var(--red); } .badge.orange { background:var(--orange); }
+.badge.yellow { background:var(--yellow); } .badge.green { background:var(--green); }
+.badge.blue { background:var(--blue); } .badge.grey { background:var(--grey); }
+.card-id { font-size:.75rem; color:var(--muted); }
+.card .jump { margin-left:auto; font-size:.8rem; color:var(--link); text-decoration:none; }
+.card .jump:hover { text-decoration:underline; }
+.card .jump.off { color:var(--muted); font-size:.72rem; font-style:italic; }
+.card h4 { margin:.1rem 0 .3rem; font-size:.95rem; }
+.card-body { font-size:.85rem; color:var(--text); }
+.card-body strong { color:var(--text); }
+.summary-bar { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:1rem; }
+.summary-bar .s { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+       padding:6px 12px; font-size:.8rem; }
+.summary-bar .s b { display:block; font-size:1.1rem; color:var(--accent); }
+</style></head><body>
+<header>
+  <div class="header-left">
+    <img src="logo.png" alt="R2" class="logo" onerror="this.style.display='none'">
+    <div>
+      <h1>Annotated manuscript</h1>
+      <p class="sub">To replicate or not to replicate? My nine failures to publish a successful replication &middot; 025 &middot; 2026-11-20</p>
+    </div>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+</header>
+<div class="banner">Everything is read-only. Highlights are placed automatically
+from the findings; click a highlight or a card to jump between them.
+<b>6/28</b> findings have at least one highlight in the text.</div>
+<div class="layout">
+  <div class="content manuscript" id="manuscript">
+<h3 class="sec" id="sec-main-text">Main text</h3><p>To be honest, I am utterly confused. How is it that we faced 9 failures to publish a successful replication explicitly following the disclosure practices proposed by <span class="cite">Simmons et al., 2011</span> when the field of experimental psychology promotes replication studies as part of its &quot;recovery plan&quot; to overcome the replication crisis ?</p><p>In 2022, my lab set out to test whether an effect we had published in PNAS <span class="cite">(Masarwa et al., 2022)</span> that larger images are better remembered during naturalistic encoding -would hold up online: different screens, different environments, no experimenter in the room, a more demographically varied sample than our lab studies ever reached. Our paradigm involved long stretches of passive viewing with no responses required, which made it hard to know whether online participants were even watching the screen. We built a method to confirm they were, and to exclude those who weren&#x27;t. After obtaining the data, we wrote the paper describing our replication and generalization online study and followed recommendations outlining procedures to overcome biases that are associated with the replication crisis (as sharing all the data and testing the effects before and after exclusion <span class="cite">(Ioannidis, 2005;</span><span class="cite">Simmons et al., 2011)</span>, see <mark class="h-supplementary-materials" data-find="supplementary-materials">Figure </mark><mark class="h-supplementary-materials" data-find="supplementary-materials"><span class="cite">1</span></mark>). The effect replicated robustly, even in our less optimal design. I assumed, naively, that doing things this way would make publication straightforward. It did not.</p><p>Our journey started in March 2023 and ended <mark class="h-manuscript-text-quality" data-find="manuscript-text-quality">more than 2.5 years</mark> later, in Dec 2025. We submitted our paper to 10 journals, 8 of which rejected our manuscript, and one that we withdrew from due to an excessive delay in editorial handling. From 4 journals we got editorial rejections without reviews, and 4 journals rejected our manuscript after review, where one of these even allowed us to revise but after receiving our extensive revision the journal decided the revision was not sufficient.</p><p>The main take-home message I drew from this process and these reviews, alongside very valuable feedback, was that replicating lab results in online settings does not carry publication merit, unless accompanied by some theoretical novelty (Box 1). I then came to realize that this was why our manuscript had been rejected from one journal after another. This was further echoed by several established cognitive experimental psychology colleagues of mine who shared these views. In their view, a study that does not provide theoretical novelty on its own would not be publication-worthy to the field, even if it were a replication following the recommended field practices (e.g., <span class="cite">Simmons et al., 2011)</span>.</p><p>At that point of our journey we reached a very positive turning point (and believe me, some of my grad students already thought it&#x27;d be best to just leave the paper as a preprint and abandon our goal to publish it in a peer-reviewed journal). We were very fortunate to submit to Visual Cognition. While here too we were informed that our manuscript lacked the theoretical depth to be a stand-alone manuscript, the editor and reviewers, instead of throwing us out the door (again), requested additional analyses that addressed a broader concern in the field -that accuracy in old-new recognition memory tasks may be biased, and that signal detection theory measures were needed to substantiate the effects we reported, as we indeed found. Thus, while choosing to minimize the replication aspects of our paper, we followed all the practices proposed in the reviews, also adopting a wonderful method we now often use <span class="cite">(Weidemann &amp; Kahana, 2016</span>) that allowed us to further substantiate our signal detection theory results. Our paper <span class="cite">(Kreichman et al., 2025)</span> was accepted after many additional analyses that improved it were performed. I am grateful that we were fortunate to receive this constructive feedback and that our paper is finally out.</p><p>However, while our replication and generalization study has finally found a home, my confusion about whether the field is genuinely addressing the replication crisis remains. This is especially puzzling when clear and straightforward recommendations <span class="cite">(Ioannidis, 2005;</span><span class="cite">Simmons et al., 2011)</span> are available and the field promotes on a declarative level that it welcomes replications. A replication to my understanding is repeating the same (or somewhat similar) methods and paradigm and observing an effect reported earlier. In the same manner, failing to observe the effect under these experimental conditions constitutes a failure to replicate.</p><p>While theoretical novelty is clearly important in any scientific field, placing it as a prerequisite for publishing a replication significantly limits the replication testing arena and to my understanding prevents the field from testing reproducibility of many earlier findings. Thus, there seems to be an existing ambiguity in the field about publishing replications that is to some degree unresolved (perhaps representing a gap between intentions or declarations vs practice and reality).</p><p>The situation we are currently in raises several critical questions that the field may want to reconsider:</p><p>• Does the field wholeheartedly support replications if they are not accompanied by theoretical or practical novelty? • Are transparent replications following recommended practices on their own not a substantiation of science and perhaps the most robust evidence for existing effects? • When is a replication study desirable?</p><p>• How can a researcher that did not preregister their study know if the replication is publicationworthy or not? In other words: shall a researcher aim to replicate earlier findings or not?</p><p>While the field has made substantial progress towards overcoming the replication crisis, for example by adopting open science practices such as sharing data and study preregistration, hurdles remain. The field should be attentive to the critical questions raised above, as conducting replications and reporting their outcomes are among the most direct tests of whether an effect is real, even in the absence of theoretical novelty. Therefore, I suggest that, in addition to the practices the field has already adopted, the field should pave the way for the publication of stand-alone replications of earlier findings that follow the practices presented in <span class="cite">Simmons et al. (2011)</span>. Several routes could achieve this: (i) editorial policies stating explicitly that theoretical novelty is not required for replications; (ii) dedicated article types for replications, with criteria applied to methodological rigor and transparency rather than novelty; (iii) review procedures that evaluate a replication on its design and reporting before its outcome is known, as in results-blind review; and (iv) predetermined criteria for deciding which findings are &quot;replication-worthy&quot;, such as findings that are influential or controversial, supported by few studies, or substantiated only in specific populations and settings. Such replications, whether they confirm or fail to confirm an effect, may lack theoretical novelty, yet their publication is an essential step in scientific knowledge building and progress. Without these changes, the field risks extensive loss of knowledge and valuable resources, counter to transparency in science.</p><h3 class="sec" id="sec-social-impact-responsibility"><mark class="h-ethical-approval" data-find="ethical-approval">Social Impact &amp; Responsibility</mark></h3><p>This perspective concerns publication norms in experimental psychology and involves no human participants or vulnerable populations. It may be most relevant to researchers who conduct replications, particularly early-career researchers, and to editors and reviewers. It should not be read as criticizing individual journals, editors or reviewers (journal names and reviewer identities are anonymized), nor as arguing that every replication should be published regardless of quality. It describes a single case from one lab and one field, based on a retrospective and selective account of reviewer feedback, which also raised methodological concerns. It cannot establish general trends in how replications are evaluated This paragraph, detailing the practices followed in our study <span class="cite">(Simmons et al., 2011)</span> was eventually omitted from the final published version <span class="cite">(Kreichman et al., 2025)</span> as part of minimizing the replication framing of the study.</p><p>Box 1. Selected concerns raised during the reviews we received during our attempts to publish our manuscript.</p><div class="figure"><div class="cap">Figure 1 .</div><div class="figdesc"><mark class="h-supplementary-materials" data-find="supplementary-materials">Figure 1</mark>. A replication motivation discussion paragraph appearing in all our 10 submissions but not in the final manuscript.This paragraph, detailing the practices followed in our study<span class="cite">(Simmons et al., 2011)</span> was eventually omitted from the final published version<span class="cite">(Kreichman et al., 2025)</span> as part of minimizing the replication framing of the study.</div></div><div class="figure"><div class="figimg">(figure image)</div></div><details class="refs"><summary>References</summary><p>Acknowledgements <mark class="h-funding-transparency" data-find="funding-transparency">S.G.-D. was supported by </mark><mark class="h-funding-transparency" data-find="funding-transparency">ISF</mark><mark class="h-funding-transparency" data-find="funding-transparency"> individual grant </mark><mark class="h-funding-transparency" data-find="funding-transparency">1462/23</mark><mark class="h-funding-transparency" data-find="funding-transparency">.</mark> I want to thank Ifat Levy for her encouragement and support in writing this perspective.</p><p>
+				
+					1462/23
+				
+			</p><p>Competing interests statement<mark class="h-conflicts-of-interest" data-find="conflicts-of-interest">The author declares no competing interests.</mark></p><p>AI-use statement <mark class="h-ai-use-statement" data-find="ai-use-statement">AI language tools were used for English editing only; the author takes full responsibility for the content.</mark></p><p>
+
+
+	
+		Why Most Published Research Findings Are False
+		
+			JP AIoannidis
+		
+		10.1371/journal.pmed.0020124
+		
+	
+	
+		PLoS Medicine
+		
+			2
+			8
+			124
+			2005
+		
+	
+	Ioannidis, J. P. A. (2005). Why Most Published Research Findings Are False. PLoS Medicine, 2(8), e124. https://doi.org/10.1371/journal.pmed.0020124
+
+
+
+	
+		Memory sensitivity improves with larger image size during naturalistic encoding
+		
+			OKreichman
+		
+		
+			SMasarwa
+		
+		
+			LBrook
+		
+		
+			SGilaie-Dotan
+		
+		10.1080/13506285.2025.2610180
+		
+	
+	
+		Visual Cognition
+		
+			33
+			6
+			
+			2025
+		
+	
+	Kreichman, O., Masarwa, S., Brook, L., &amp; Gilaie-Dotan, S. (2025). Memory sensitivity improves with larger image size during naturalistic encoding. Visual Cognition, 33(6), 353-370. https://doi.org/10.1080/13506285.2025.2610180
+
+
+
+	
+		Larger images are better remembered during naturalistic encoding
+		
+			SMasarwa
+		
+		
+			OKreichman
+		
+		
+			SGilaie-Dotan
+		
+		10.1073/pnas.2119614119
+		
+	
+	
+		Proceedings of the National Academy of Sciences
+		
+			119
+			4
+			2119614119
+			2022
+		
+	
+	Masarwa, S., Kreichman, O., &amp; Gilaie-Dotan, S. (2022). Larger images are better remembered during naturalistic encoding. Proceedings of the National Academy of Sciences, 119(4), e2119614119. https://doi.org/10.1073/pnas.2119614119
+
+
+
+	
+		False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant
+		
+			JPSimmons
+		
+		
+			LDNelson
+		
+		
+			USimonsohn
+		
+		10.1177/0956797611417632
+		
+	
+	
+		Psychological Science
+		
+			22
+			11
+			
+			2011
+		
+	
+	Simmons, J. P., Nelson, L. D., &amp; Simonsohn, U. (2011). False-positive psychology: Undisclosed flexibility in data collection and analysis allows presenting anything as significant. Psychological Science, 22(11), 1359-1366. https://doi.org/10.1177/0956797611417632
+
+
+
+	
+		Assessing recognition memory using confidence ratings and response times
+		
+			CTWeidemann
+		
+		
+			MJKahana
+		
+		10.1098/rsos.150670
+		
+	
+	
+		Royal Society Open Science
+		
+			3
+			4
+			150670
+			2016
+		
+	
+	Weidemann, C. T., &amp; Kahana, M. J. (2016). Assessing recognition memory using confidence ratings and response times. Royal Society Open Science, 3(4), 150670. https://doi.org/10.1098/rsos.150670
+
+
+				</p></details>
+  </div>
+  <div class="sidebar" id="sidebar">
+    <div class="summary-bar">
+      <div class="s"><b>12</b>highlight(s)</div>
+      <div class="s"><b>28</b>finding(s)</div>
+      <div class="s"><b>6</b>anchored</div>
+    </div>
+<h3 class="panel-src">Editorial form / desk check <span class="cnt">26</span></h3><article class="card green" id="card-ai-use-statement"><div class="card-head"><span class="badge green">MET</span><span class="card-id">ai-use-statement</span><a href="#mark-ai-use-statement" class="jump" title="1 highlight(s)">1&times;</a></div><h4>AI Use Statement</h4><div class="card-body">Present: &#x27;AI language tools were used for English editing only; the author takes full responsibility for the content.&#x27;</div></article><article class="card grey" id="card-analysis-plan"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">analysis-plan</span><span class="jump off">no anchor</span></div><h4>Analysis Plan</h4><div class="card-body">Not applicable. No analyses are reported (no statistics); it is a perspective.</div></article><article class="card grey" id="card-analytic-codetransparency"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">analytic-codetransparency</span><span class="jump off">no anchor</span></div><h4>Analytic CodeTransparency</h4><div class="card-body">Not applicable. No analysis code.</div></article><article class="card yellow" id="card-author-contributions-credit"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">author-contributions-credit</span><span class="jump off">no anchor</span></div><h4>Author Contributions (CRediT)</h4><div class="card-body">No CRediT / author-contribution statement is present in the manuscript. It is a single-author manuscript (Sharon Gilaie-Dotan). Recommend adding a brief CRediT statement (or an explicit single-author contribution note).</div></article><article class="card green" id="card-conflicts-of-interest"><div class="card-head"><span class="badge green">MET</span><span class="card-id">conflicts-of-interest</span><a href="#mark-conflicts-of-interest" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Conflicts of Interest</h4><div class="card-body">Present: &#x27;The author declares no competing interests.&#x27;</div></article><article class="card grey" id="card-data-repository-standards"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">data-repository-standards</span><span class="jump off">no anchor</span></div><h4>Data Repository Standards</h4><div class="card-body">Not applicable. No data/code repository. The only linked object is a preprint on OSF (osf.io/yrdc2_v2).</div></article><article class="card grey" id="card-data-transparency"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">data-transparency</span><span class="jump off">no anchor</span></div><h4>Data Transparency</h4><div class="card-body">Not applicable. No data are presented or analysed. The perspective discusses a prior published replication; no data accompany this submission. (ChetaMeck&#x27;s open_practices green flag &#x27;Data are openly available&#x27; is a false positive — the text discusses data-sharing practices but this manuscript contains no data.)</div></article><article class="card green" id="card-effect-size-reporting"><div class="card-head"><span class="badge green">MET</span><span class="card-id">effect-size-reporting</span><span class="jump off">no anchor</span></div><h4>Effect Size Reporting</h4><div class="card-body">Not applicable / none reported (no empirical results).</div></article><article class="card green" id="card-ethical-approval"><div class="card-head"><span class="badge green">MET</span><span class="card-id">ethical-approval</span><a href="#mark-ethical-approval" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Ethical Approval</h4><div class="card-body">Not applicable. The manuscript is a perspective/reflection involving no human participants or vulnerable populations; the author states this in the &#x27;Social Impact &amp; Responsibility&#x27; section. No ethics approval is required for this piece.</div></article><article class="card green" id="card-funding-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">funding-transparency</span><a href="#mark-funding-transparency" class="jump" title="5 highlight(s)">5&times;</a></div><h4>Funding Transparency</h4><div class="card-body">Present: &#x27;S.G.-D. was supported by ISF individual grant 1462/23.&#x27;</div></article><article class="card green" id="card-manuscript-text-quality"><div class="card-head"><span class="badge green">MET</span><span class="card-id">manuscript-text-quality</span><a href="#mark-manuscript-text-quality" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Manuscript Text Quality</h4><div class="card-body">The narrative is clear and internally consistent. Numbers reconcile: 10 journals total = 4 editorial rejections + 4 post-review rejections + 1 withdrawal + 1 acceptance (Visual Cognition) = &#x27;nine failures&#x27;; timeline March 2023 to Dec 2025 (2.75 years, &#x27;more than 2.5 years&#x27;). Abstract (&#x27;eight rejections and one withdrawal&#x27;) matches the main text. Minor stylistic point: the abstract&#x27;s &#x27;Nine submissions ... were unsuccessful&#x27; and the main text&#x27;s &#x27;We submitted our paper to 10 journals&#x27; could be tightened (not an inconsistency). Figure 1 (page 5) and Box 1 (page 6) content are embedded as images (screenshots), so not machine-readable; ensure they are legible and consider text versions for accessibility.</div></article><article class="card grey" id="card-materials-transparency"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">materials-transparency</span><span class="jump off">no anchor</span></div><h4>Materials Transparency</h4><div class="card-body">Not applicable. No experimental materials.</div></article><article class="card green" id="card-open-access-availability-preprint"><div class="card-head"><span class="badge green">MET</span><span class="card-id">open-access-availability-preprint</span><span class="jump off">no anchor</span></div><h4>Open Access Availability (Preprint)</h4><div class="card-body">Met. A preprint is available at https://doi.org/10.31234/osf.io/yrdc2_v2 (resolves to OSF). The journal Replication Research is open access (CC BY on acceptance).</div></article><article class="card green" id="card-osf-repository-links"><div class="card-head"><span class="badge green">MET</span><span class="card-id">osf-repository-links</span><span class="jump off">no anchor</span></div><h4>OSF / Repository Links</h4><div class="card-body">The preprint is hosted on OSF (osf.io/yrdc2_v2, DOI 10.31234/osf.io/yrdc2_v2) and resolves. No data/code repository (none expected for a perspective).</div></article><article class="card grey" id="card-peer-review-transparency"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">peer-review-transparency</span><span class="jump off">no anchor</span></div><h4>Peer Review Transparency</h4><div class="card-body">Not applicable at this stage — review-report publication is decided at the editorial outcome.</div></article><article class="card green" id="card-plagiarism-check"><div class="card-head"><span class="badge green">MET</span><span class="card-id">plagiarism-check</span><span class="jump off">no anchor</span></div><h4>Plagiarism Check</h4><div class="card-body">Met. Automated text-overlap check (plagcheck) against open full texts (Europe PMC + OpenAlex): 0.0% overlap across 3 source(s); 0.0% from sources not in the reference list; 82 phrases searched. Effectively no plagiarised passages (green). The Editorial Board&#x27;s own Grammarly screening was not run.</div></article><article class="card green" id="card-references"><div class="card-head"><span class="badge green">MET</span><span class="card-id">references</span><span class="jump off">no anchor</span></div><h4>References</h4><div class="card-body">Met. 5 references, all verified against CrossRef (correct authors, journal, volume/issue/pages): Ioannidis 2005 (PLoS Medicine 2(8):e124), Kreichman et al. 2025 (Visual Cognition 33(6):353-370), Masarwa et al. 2022 (PNAS 119(4):e2119614119), Simmons et al. 2011 (Psychological Science 22(11):1359-1366), Weidemann &amp; Kahana 2016 (Royal Society Open Science 3(4):150670). ChetaMeck&#x27;s ref_consistency &#x27;red&#x27; (5 refs / 5 cited / 4 orphan) and ref_accuracy &#x27;yellow&#x27; are GROBID parsing artifacts — no real reference problem found.</div></article><article class="card green" id="card-retractions"><div class="card-head"><span class="badge green">MET</span><span class="card-id">retractions</span><span class="jump off">no anchor</span></div><h4>Retractions</h4><div class="card-body">Met. No retracted references (ChetaMeck: no retraction warnings).</div></article><article class="card grey" id="card-run-through-problematic-paper-screener"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">run-through-problematic-paper-screener</span><span class="jump off">no anchor</span></div><h4>Run through Problematic Paper Screener</h4><div class="card-body">NOT CHECKED BY ME. Not run (no tool access). Flag to the handling editor.</div></article><article class="card grey" id="card-screen-authors-on-pubpeer"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">screen-authors-on-pubpeer</span><span class="jump off">no anchor</span></div><h4>Screen authors on Pubpeer</h4><div class="card-body">NOT CHECKED BY ME. Not performed. No PubPeer comments on cited references (ChetaMeck: no PubPeer comments found).</div></article><article class="card green" id="card-social-impact-responsibility"><div class="card-head"><span class="badge green">MET</span><span class="card-id">social-impact-responsibility</span><span class="jump off">no anchor</span></div><h4>Social Impact &amp; Responsibility</h4><div class="card-body">Met. A &#x27;Social Impact &amp; Responsibility&#x27; section is present, addressing relevance to replication researchers, early-career researchers, editors and reviewers, and explicitly disclaiming criticism of individual journals/reviewers and noting the single-case, retrospective, selective nature.</div></article><article class="card green" id="card-statistical-reporting-issues"><div class="card-head"><span class="badge green">MET</span><span class="card-id">statistical-reporting-issues</span><span class="jump off">no anchor</span></div><h4>Statistical Reporting Issues</h4><div class="card-body">None. No statistical tests or p-values are reported (the perspective presents no empirical results). ChetaMeck: no t/F tests, no p-values detected (na/green).</div></article><article class="card grey" id="card-study-protocol"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">study-protocol</span><span class="jump off">no anchor</span></div><h4>Study Protocol</h4><div class="card-body">Not applicable. No study protocol — the manuscript is a reflective perspective, not an empirical study.</div></article><article class="card grey" id="card-study-registration"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">study-registration</span><span class="jump off">no anchor</span></div><h4>Study Registration</h4><div class="card-body">Not applicable. This is a perspective on publication practices, not a registered empirical study; no study registration is relevant. The underlying replication study (Kreichman et al., 2025) is published elsewhere.</div></article><article class="card grey" id="card-supplementary-materials"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">supplementary-materials</span><a href="#mark-supplementary-materials" class="jump" title="3 highlight(s)">3&times;</a></div><h4>Supplementary Materials</h4><div class="card-body">None. Figure 1 and Box 1 are in the manuscript (embedded as images); no separate supplementary files.</div></article><article class="card green" id="card-url-integrity"><div class="card-head"><span class="badge green">MET</span><span class="card-id">url-integrity</span><span class="jump off">no anchor</span></div><h4>URL Integrity</h4><div class="card-body">Met. The preprint DOI in the cover letter (10.31234/osf.io/yrdc2_v2) resolves (HTTP 200 -&gt; osf.io/yrdc2_v2). The 5 reference DOIs all resolve to the correct articles (publisher 403 responses are bot-blocking, not dead links). No URLs in the main text.</div></article><h3 class="panel-src">Editorial summary <span class="cnt">2</span></h3><article class="card grey" id="card-prereg-vs-reported-comparison-key-findings"><div class="card-head"><span class="badge grey">INFO</span><span class="card-id">prereg-vs-reported-comparison-key-findings</span><span class="jump off">no anchor</span></div><h4>Prereg vs reported comparison (key findings)</h4><div class="card-body">Not applicable. This is a perspective on publication practices; it reports no study, so there is no preregistration to compare against. The author does not claim to have preregistered the replication described (the piece is about the publication journey, not a new empirical claim).</div></article><article class="card grey" id="card-results"><div class="card-head"><span class="badge grey">INFO</span><span class="card-id">results</span><span class="jump off">no anchor</span></div><h4>Results</h4><div class="card-body">Perspective/commentary (not an empirical study): no data, code, statistics or preregistration. The underlying replication is published elsewhere (Kreichman et al., 2025, Visual Cognition 33(6):353-370).<br>Narrative is internally consistent: 10 journals = 4 editorial rejections + 4 post-review rejections + 1 withdrawal + 1 acceptance = &#x27;nine failures&#x27;; March 2023 to Dec 2025 (2.75 yrs).<br>References: all 5 verified against CrossRef (correct authors/journal/vol/pages). Preprint DOI 10.31234/osf.io/yrdc2_v2 resolves (200).<br>Checks: metacheck (remote server) + ChetaMeck + plagiarism. No stats present to check. Plagiarism 0.0% (green). ChetaMeck ref_consistency &#x27;red&#x27; and ref_accuracy &#x27;yellow&#x27; are GROBID parsing artifacts (all references verified correct by hand).</div></article>
+  </div>
+</div>
+<script>
+function toggleTheme() {
+  var d = document.documentElement;
+  d.setAttribute('data-theme', d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+}
+// clicking a card scrolls to its first highlight (if any)
+document.querySelectorAll('.card .jump').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    var fid = this.closest('.card').id.replace('card-','');
+    var m = document.querySelector('mark[data-find="'+fid+'"]');
+    if (m) { m.scrollIntoView({behavior:'smooth', block:'center'});
+               m.style.outline='2px solid '+getComputedStyle(document.documentElement).getPropertyValue('--accent');
+               setTimeout(function(){m.style.outline='';},1500); }
+  });
+});
+// clicking a highlight scrolls to its card
+document.querySelectorAll('mark[data-find]').forEach(function(m) {
+  m.style.cursor='pointer';
+  m.addEventListener('click', function() {
+    var c = document.getElementById('card-'+this.getAttribute('data-find'));
+    if (c) { c.scrollIntoView({behavior:'smooth', block:'center'}); c.style.outline='2px solid #009dd0'; setTimeout(function(){c.style.outline='';},1500); }
+  });
+});
+</script>
+</body></html>

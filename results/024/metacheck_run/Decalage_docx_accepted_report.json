@@ -1,0 +1,25 @@
+{
+  "status": "done",
+  "format": "html",
+  "engine": "plagiarism",
+  "report_file": "plagiarism_report_Decalage-in-Search-for-Person-vs--Object.html",
+  "paper_id": "Decalage_docx_accepted",
+  "title": "Decalage in Search for Person vs. Object",
+  "modules": [
+    "plagiarism"
+  ],
+  "phrases": {
+    "total": 448,
+    "searched": 120,
+    "seed": 348478,
+    "cumulative": 119,
+    "runs": 1
+  },
+  "summary": [
+    {
+      "module": "plagiarism",
+      "traffic_light": "green",
+      "summary_text": "Text overlap 0.0% across 0 source(s); 0.0% from sources not in the reference list."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">Volmer et al.</div>
+      <div>2026-11-02</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> Claude Code</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> Claude Sonnet 5.5</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas Röseler</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_Replication-of-Comparative-Framing-in-the-Workplac.html">ChetaMeck</a></td><td>ChetaMeck v0.6.3: 25 p-values (1 imprecise), 5 statcheck flags (mostly sentence-parsing artefacts), 42 references (41 cited; 18 &#x27;orphan&#x27; citations largely GROBID artefacts), 2 preregistrations found (one private), no code files, &#x27;no funding statement&#x27; is a false positive (&#x27;No funding&#x27; is stated). GROBID mis-assigned the template DOI.</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Metacheck v0.4.2.2 (remote server): statcheck no errors; 2 imprecise p-values; 11 non-significant p-values to interpret; effect sizes reported; ethics statement present.</td></tr><tr><td><a href="metacheck_run/plagiarism_report_Replication-of-Comparative-Framing-in-the-Workplac.html">Plagiarism / text overlap</a></td><td>Plagiarism / text-overlap (plagcheck v0.2.0): LOW. 0.9% across 18 sources (734 local PDFs + open full texts); 120 of 519 phrases searched. Master&#x27;s thesis not available for comparison.</td></tr><tr><td><a href="ReproAI_Volmer_NoData/REPROAI_REPORT.html">ReproAI reproducibility</a></td><td>See the report for details.</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">WITHIN_SCOPE_BUT_SEND_BACK_FOR_DATA_AND_CODE.</span></p>
+<h2>Results</h2>
+<ul><li>Replication of Bruckmüller &amp; Braun (2020), German WiSoPanel, N = 505 (from 1250). Original focus effects on explanations/own interventions NOT replicated; exploratory sum-score DVs show a focus effect on support for interventions (F = 8.31, p = .004; F = 6.19, p = .013), while the registered relative-support DV is null (p = .453).</li><li>NO DATA OR CODE SHARED: reproducibility not assessable (P0). Internal audit of 276 appendix values: 249 match, 7 discrepant.</li><li>Preregistration: public registration osf.io/ajrnm (2023-02-12); the manuscript cites the private osf.io/3xab8.</li><li>References: 42 checked against Crossref/other sources; none fabricated; 3 need substantive correction, 9 minor.</li><li>Checks: metacheck server v0.4.2.2, ChetaMeck v0.6.3, plagiarism 0.9% overlap (green).</li></ul>
+<h2>Prereg vs reported comparison (key findings)</h2>
+<ul><li>Registration is thin: 3 hypotheses, N&gt;=100 (no power rationale), 3 exclusion rules, &#x27;same analysis as the original&#x27;. No materials/files.</li><li>Unregistered/undisclosed: parametric Type III ANOVA instead of robust trimmed-mean ANOVA; 6 of 8 exclusion categories (311 of 745 cases) incl. &#x27;fraud&#x27; (210), never defined; EFA and sum-score DVs; one-tailed claim in Table 1.</li><li>No &#x27;Deviations from the preregistration&#x27; section.</li><li>Wrong link in the text (private 3xab8); &#x27;materials are in the preregistration&#x27; is untrue.</li><li>Undocumented analyses in the Discussion (reanalysis of the original studies, quota share, reactance reading).</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A: SEND BACK TO AUTHORS (changes before peer review)
+
+Subject: Replication Research: requested changes before peer review
+
+Dear Dr. Volmer and colleagues,
+
+Thank you for submitting your manuscript, &quot;Replication of Comparative
+Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?&quot;, to
+Replication Research. We appreciate the effort of a close replication with a
+sizeable panel sample and the honest reporting that the original focus effects
+did not replicate.
+
+We have completed our initial editorial checks. The submission is within
+scope. Before we can send it to peer review, we ask you to address the
+following points:
+
+1. Data and code. We could not find any data or analysis code. Please deposit
+   the raw and processed data (anonymised), a codebook, the coded statements
+   (with both coders&#x27; codes), and the analysis scripts or syntax in a public
+   repository (e.g. OSF), and add the data/materials/code sections of the
+   template (3.4-3.7). Please also state which software and versions you used
+   (the text says RStudio 4.6.1, the appendix tables look like SPSS output).
+   Without these we cannot run our reproducibility check.
+
+2. Preregistration link and description. The Method section and Table 1 cite
+   osf.io/3xab8, which is private; the public registration is osf.io/ajrnm
+   (registered 12 Feb 2023). Please correct the links and state the actual
+   data-collection window. The registration contains no materials, so the
+   statement that &quot;all materials are available in the preregistration&quot; needs
+   correcting (please share the materials, including the English pretest and
+   coding instructions, publicly).
+
+3. Deviations from the preregistration. Please add a section listing all
+   deviations. From the registration (hypotheses, N &gt;= 100, three exclusion
+   rules, &quot;same analysis as the original study&quot;) we identified at least:
+   (a) parametric ANOVAs instead of the original robust trimmed-mean ANOVAs;
+   (b) six of eight exclusion categories that were not registered (&lt; 3 years
+   of experience, age/experience plausibility, duration = -1, &quot;fraud&quot;,
+   diverse gender, non-responses; 311 of 745 excluded cases), and a
+   definition of the &quot;fraud&quot; criterion; (c) the exploratory factor analysis
+   and the two new sum-score DVs; (d) the one-tailed testing mentioned in
+   Table 1, which was neither registered nor used for the F tests; (e) the
+   omission of the original metaphor hypothesis (registered, but please give
+   the reason in the text rather than &quot;results were homogeneous&quot;). Please also
+   report the sample-size rationale (the power field is empty).
+
+4. Exploratory vs confirmatory. The only significant focus effects (F = 8.31,
+   p = .004; F = 6.19, p = .013) come from exploratory sum-score DVs; the
+   registered relative-support DV is null (F(1, 501) = 0.56, p = .453).
+   Please label these effects as exploratory in the Abstract, Results and
+   Discussion, and report the simple effects by participant gender (the focus
+   effect appears to sit in men; Tables A.33/A.35).
+
+5. Undocumented claims. The Discussion mentions a reanalysis of the original
+   studies, &quot;one-fifth mentioned quotas&quot;, and a reactance reading of men&#x27;s
+   open answers without method, tables or numbers. Please document them
+   (or remove them).
+
+6. Statistical and reporting inconsistencies. (a) The &quot;item difficulty index&quot;
+   equals M/3 x 100, which is not a difficulty index (and gives -0.40 for
+   Gender Quotas); please rename/recompute; &quot;sum scores&quot; are item means.
+   (b) Section 4.2 says there is &quot;no trend in the predicted direction&quot;, but
+   Tables A.11 and A.31 show differences of +.065 and +.061 in the predicted
+   direction. (c) Codable statements: 939 in the text vs 938 in Table A.5;
+   Table A.6 valid Ns sum to 725; Table A.7 sums to 819 vs 821 in the text.
+   (d) Hypothesis numbering differs between the Method (original H1/H2/H3)
+   and the Results; &quot;Table 2&quot; is cited for the factor loadings (Table 3);
+   Table 2 has an extra unlabeled column; Table 1&#x27;s justification column
+   contains stray text; data collection is &quot;March 2023&quot; in one place and
+   &quot;2022/2023&quot; in another.
+
+7. Required sections. Please add an AI-use statement (also if none was used),
+   a Social Impact &amp; Responsibility section, the lay summary, and ORCIDs if
+   you wish. Please also correct &quot;Müler&quot; / &quot;Müller&quot; and state whether the
+   master&#x27;s thesis is publicly available.
+
+8. References. We verified all 42 references; none appears fabricated. Please
+   correct: (a) Dietze &amp; Craig (2021): Nature Human Behaviour, 5(3), 349-360
+   (3 is the issue, not an article number); (b) Hegewisch (2018): cite the
+   IWPR fact sheet &quot;The gender wage gap: 2017&quot; (Fact Sheet C473,
+   https://iwpr.org/wp-content/uploads/2018/09/C473.pdf) rather than the
+   AccessLex repository; (c) Vinnicombe &amp; Tessaro (2022): the Cranfield URL is
+   dead (current record:
+   https://dspace.lib.cranfield.ac.uk/items/2fc81f01-3606-488f-81eb-6b31d0c79164/full);
+   (d) restore hyphens lost in compound words (work-family, well-being,
+   non-normal, self-esteem, above-average, self-efficacy); (e) Raab, Unger &amp;
+   Unger are authors of the book, not editors; (f) cite the StaRT template
+   (Roeseler et al.) in the text and add it to the list or remove it from
+   the header. Details: References_Verification_claude.md (available on
+   request).
+
+We look forward to your revised version.
+
+Kind regards,
+[Name]
+Replication Research</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B: ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research: submission for handling (Volmer et al.)
+
+Dear [AE name],
+
+would you be willing to handle the submission &quot;Replication of Comparative
+Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?&quot;
+(Volmer, Göritz, Baranzew, Illies &amp; Müller)? The initial editorial checks are
+done; summary:
+
+- Study: close replication of Bruckmüller &amp; Braun (2020) on a German online
+  panel, N = 505 (from 1250). Original focus effects on explanations and own
+  intervention suggestions not replicated; exploratory sum-score DVs show an
+  effect on support for interventions (F = 8.31, p = .004; F = 6.19, p =
+  .013), whereas the registered relative-support DV is null (p = .453).
+- Preregistration: public registration osf.io/ajrnm (12 Feb 2023, before the
+  stated March 2023 data collection) but very thin; the manuscript cites the
+  private osf.io/3xab8. Undisclosed deviations: parametric ANOVA vs the
+  original robust ANOVA, 6 of 8 exclusion categories (311 cases, incl. an
+  undefined &quot;fraud&quot; criterion of 210), EFA and new DVs, a one-tailed claim.
+  No deviations section.
+- Data/code: none shared, so the reproducibility check could not be run
+  (internal audit of 276 appendix values: 249 match, 7 discrepant).
+- Technical: plagiarism check 0.9% overlap (thesis not compared); references
+  verified (none fabricated, 3 need correction); no AI-use statement; no
+  Social Impact section.
+- Not checked: Grammarly screening, Problematic Paper Screener, PubPeer,
+  ReproCrowd bundle, anything from raw data, original-study numbers.
+
+My recommendation: obtain data/code and a deviations section before review
+(the list of requested changes is in the send-back email above). Full report:
+Editorial_Assessment.md and OUTCOMES.html.
+
+Best wishes,
+[Name]</pre></details>
+</body></html>

@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - Decalage in Infants&#x27; Search for a Person Versus an Object in a Delayed Response Task</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">024 Shinskey Decalage</div>
+      <div>2026-11-19</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> opencode</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> DeepSeek-V4-Flash</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">Decalage in Infants&#x27; Search for a Person Versus an Object in a Delayed Response Task</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="ANNOTATED_manuscript.html">Annotated manuscript (highlights + comments)</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li><li><a href="INDEX.md">Index / where-is-what</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_Decalage-in-Search-for-Person-vs--Object.html">ChetaMeck</a></td><td>ChetaMeck: 70 references (40 cited / 30 not cited / 12 orphan — GROBID parsing artifact); funding/COI/data-availability flags are CORRECT here (these statements are only in the cover letter, not the manuscript); power analysis completeness yellow; marginal-significance red; no retractions/PubPeer; prereg_check none (not preregistered); ref_accuracy yellow (malformed DOI prefix).</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Remote metacheck (v0.4.4.25): ethics approval check green (live data + approval statement present, naming Royal Holloway, University of London); StatCheck found no t/F tests (non-parametric design); power-analysis check flagged (classified as post-hoc; no alpha level detected); marginal-significance flag (AQS Sociability r=.31, p=.080); exact p-values green; 5 non-significant p-values to review.</td></tr><tr><td><a href="metacheck_run/plagiarism_report_Decalage-in-Search-for-Person-vs--Object.html">Plagiarism / text overlap</a></td><td>Plagiarism / text-overlap check: 0.0% overlap across 0 source(s); 0.0% from sources not in the reference list; 120 phrases searched, 1 unverified candidate source (a generic phrase match). No plagiarised passages (green).</td></tr><tr><td><a href="ReproAI check/REPROAI_REPORT.html">ReproAI reproducibility</a></td><td>ReproAI reproducibility check (re-run on the tracked-changes DOCX, accepted/final state): NOT independently reproducible - no participant-level data (parental consent not obtained) and no analysis code (SPSS), so the central results cannot be recomputed. 0 P0 / 2 P1 / 2 P2 / 3 P3. Internal statistical consistency, reference accuracy and replication classification verified; Table 2 correlation p-values appear one-tailed (SHK-003); the manuscript now includes the Lay Summary and &#x27;Social Impact &amp; Responsibility&#x27; section, but opens with a stray/misplaced citation block (SHK-008).</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">BORDERLINE_SCOPE_OR_TRANSPARENCY.</span></p>
+<h2>Results</h2>
+<ul><li>Negative decalage: N=22 infants (M = 12.70 months, SD = .83) tolerated longer delays before failing for the object (M = 11.41 s, SD = 18.27, Mdn = 4.00) than the person (M = 2.77 s, SD = 4.80, Mdn = .00); Wilcoxon signed-rank Z = 2.34, p = .019 (2-tailed), r = .55.</li><li>Failure pattern differed: Object condition 11 no-search vs 11 wrong-location (McNemar chi-square = .00, p = 1.000); Person condition 18 no-search vs 4 wrong-location (chi-square = 7.68, p = .004, phi = .59).</li><li>AQS (Attachment Q-Set) correlations with search were all non-significant; the largest was Sociability with person search r = .31, p = .080 (described as &#x27;marginally significant&#x27;).</li><li>Direction comparison across studies: Slaughter &amp; Boh (2001) 13 person-advantage vs 1 object-advantage; present 5 person-advantage vs 13 object-advantage; Fisher&#x27;s exact p &lt; .001 (OR = 33.8, 95% CI [3.46, 330.3]).</li><li>Reproducibility: NOT independently verifiable. No participant-level data (parental consent not obtained), no analysis code (SPSS), not preregistered. Only internal statistical consistency, reference accuracy and the replication classification were verified.</li><li>Checks: metacheck (remote server; ethics approval check green — names Royal Holloway; power-analysis flagged as post-hoc with no alpha level; marginal-significance flagged; no t/F tests detected — nonparametric tests), ChetaMeck, plagiarism/text-overlap 0.0% (green).</li></ul>
+<h2>Prereg vs reported comparison (key findings)</h2>
+<ul><li>The study was NOT preregistered (data collected 2011-2012, before preregistration became established practice). The manuscript and cover letter disclose this clearly.</li><li>This is a conceptual replication of Slaughter &amp; Boh (2001), classified per LeBel et al. (2018); the replication-closeness table is provided (Table 1).</li><li>The power analysis (G*Power 3.1.9.2) is retrospective — the manuscript explicitly states it was not used to determine recruitment or the stopping point, and was conducted when the data were revisited for publication.</li><li>No preregistered hypotheses or analysis plan exist to compare against; the predictions are stated in the manuscript and are directional but the correlation tests appear to have been run one-tailed without stating so.</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A — SEND BACK TO AUTHOR (changes before peer review)
+
+Subject: Replication Research — your submission: requested changes before peer review
+
+Dear Dr Shinskey,
+
+Thank you for submitting your manuscript, &quot;Decalage in Infants&#x27; Search for a
+Person Versus an Object in a Delayed Response Task&quot;, to Replication Research.
+We were pleased to receive it and appreciate the care you have taken with the
+transparency of the submission, including the clear statement of the study&#x27;s
+provenance and the disclosure that the study was not preregistered.
+
+We have completed our initial editorial checks. The study is a well-reasoned
+conceptual replication of Slaughter and Boh (2001), and we value your honest
+treatment of the limitations. There are a number of points we would ask you to
+address before we send the manuscript out for peer review. Most are minor and
+administrative, but one (the correlation p-values) concerns the reporting of
+your results, and we would also like the editorial office to be clear on the
+availability of your data and code.
+
+Please consider the following:
+
+1. Add the declaration sections to the manuscript. The funding, conflict-of-
+   interest, data-availability, AI-use and author-contribution (CRediT)
+   statements are currently only in the cover letter. For our records they
+   should appear in the manuscript itself.
+
+2. Clarify the correlation p-values in Table 2. The p-values for the AQS
+   correlations appear to be one-tailed (e.g. Sociability r = .31 is reported
+   as p = .080; the two-tailed p is .160), even though the Table 2 note says
+   &quot;two-tailed&quot;. Please state whether the correlations were tested one- or
+   two-tailed, and report the two-tailed p-values (or clearly label them
+   one-tailed). Relatedly, the result is described in the Discussion as
+   &quot;marginally significant&quot; — if the two-tailed p is not below .05, it should
+   be described as non-significant.
+
+3. Complete the power-analysis reporting. The G*Power analysis is reported
+   without an alpha level or an effect-size metric. Please add these, and
+   make explicit (as you have done in the cover letter) that the analysis was
+   conducted retrospectively and was not used to determine the sample size.
+
+4. Fix the preprint DOI. The preprint you cite in the cover letter
+   (10.5281/zenodo.24321381) does not resolve (HTTP 404). Please
+   publish/correct the preprint or remove the reference to it.
+
+5. Fix the reference DOI formatting. Eight references have a malformed DOI
+   prefix (e.g. &quot;https://doi.org/https://doi.org/10.2307/1127033&quot;), and the
+   Diamond (1985) entry reads &quot;https://doi.org/DOI: 10.2307/1130099&quot;. Please
+   correct these.
+
+6. Remove a stray/misplaced citation block. The Participants section opens
+   with &quot;(Bell, 1970; Bigelow et al., 1995; Jackson et al., 1978; Lamb, 1973;
+   Lingle &amp; Lingle, 1981; Paradise &amp; Curcio, 1974; Slaughter &amp; Boh, 2001)&quot;
+   immediately followed by &quot;Twenty-four 1-year-old infants were recruited...&quot;.
+   The same citation block already closes the preceding paragraph. Please
+   remove it. Also, the demographics sentence reads &quot;The sample was73%
+   White-British&quot; (missing space) and &quot;At least one parent with a university
+   degree in 64% of families&quot; (ungrammatical).
+
+7. Prior reviews. The file &quot;Infancy reviews.pdf&quot; in the submission is empty
+   (0 bytes). If you intended to include the prior reviews for context, please
+   re-upload the file.
+
+8. Data and code availability. We note that the participant-level data cannot
+   be shared (parental consent was not obtained) and that no analysis code is
+   available. This is a genuine constraint and you have been transparent about
+   it. Please confirm in the manuscript&#x27;s data-availability statement that the
+   aggregated/summary data (e.g. per-condition means and the AQS theme scores)
+   cannot be shared either, so the editorial office can weigh this when
+   assigning reviewers.
+
+Please do not hesitate to contact us with any questions. We look forward to
+receiving the revised version.
+
+With best wishes,
+The Editors
+Replication Research</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment, including the results of our reproducibility check, so you can
+proceed with full context.
+
+1. Manuscript and scope
+   - Title: &quot;Decalage in Infants&#x27; Search for a Person Versus an Object in a
+     Delayed Response Task&quot;.
+   - Author: Dr Jeanne L Shinskey, Royal Holloway, University of London
+     (single author).
+   - Article type: Conceptual replication (LeBel et al. 2018 taxonomy) of
+     Slaughter &amp; Boh (2001), Infancy, 2(3), 405-413.
+   - Scope fit: BORDERLINE_SCOPE_OR_TRANSPARENCY. A genuine conceptual
+     replication, transparently reported, but with no participant-level data
+     and no analysis code, so the results cannot be independently verified.
+   - Version assessed: the tracked-changes DOCX (changes accepted/final) — the
+     authoritative latest version. It contains the Lay Summary, the &quot;Social
+     Impact &amp; Responsibility&quot; section, and names the institution.
+
+2. Summary of what the study does
+   - Tests whether Slaughter &amp; Boh&#x27;s (2001) &quot;positive decalage&quot; (longer search
+     persistence for a person over an object) generalises to an unfamiliar
+     woman vs. a person-sized (67x67x63 cm) teddy bear.
+   - N = 22 12-month-olds (M = 12.70 months, SD = .83). Found the OPPOSITE:
+     negative decalage. Infants tolerated longer delays before failing for the
+     object (M = 11.41 s, SD = 18.27) than the person (M = 2.77 s, SD = 4.80);
+     Wilcoxon Z = 2.34, p = .019 (2-tailed), r = .55.
+   - Failure pattern: Object 11 no-search vs 11 wrong-location (McNemar
+     chi-square = .00, p = 1.000); Person 18 no-search vs 4 wrong-location
+     (chi-square = 7.68, p = .004, phi = .59).
+   - AQS correlations all non-significant; largest r = .31 (Sociability with
+     person search, p = .080, described as &quot;marginally significant&quot;).
+   - Direction comparison: Slaughter &amp; Boh 13 person- vs 1 object-advantage;
+     present 5 person- vs 13 object-advantage; Fisher&#x27;s exact p &lt; .001.
+   - Concludes the person advantage is mother/attachment-specific, not a
+     general person-permanence advantage; search persistence reflects
+     motivation/familiarity, not pure representation strength.
+
+3. Reproducibility check (ReproAI, REPRO_STANDARDS.md)
+   - Verdict: NOT independently reproducible. No participant-level data
+     (parental consent not obtained) and no analysis code (SPSS); not
+     preregistered.
+   - 0 P0 / 2 P1 / 2 P2 / 3 P3.
+   - P1 SHK-001: no data -&gt; results cannot be independently reproduced.
+   - P1 SHK-002: no code -&gt; analytic reproducibility cannot be verified.
+   - P2 SHK-003: Table 2 correlation p-values appear one-tailed (e.g.
+     r = .31 reported as p = .080; two-tailed p = .160), despite the Table 2
+     note stating &quot;two-tailed&quot;.
+   - P2 SHK-004: power analysis retrospective (disclosed) and incomplete
+     (no alpha, no effect-size metric).
+   - P3 SHK-005: preprint DOI 10.5281/zenodo.24321381 broken (404) — cover
+     letter only.
+   - P3 SHK-006: 8 reference DOIs have a malformed DOI prefix.
+   - P3 SHK-008: misplaced/duplicated citation block at the start of the
+     Participants section (plus minor &quot;was73%&quot; copy-edit).
+   - Verified (static): internal consistency of the reported statistics
+     (Wilcoxon Z=2.34-&gt;p=.019, r=.55; McNemar person exact p=.004, phi=.59;
+     Fisher&#x27;s exact p&lt;.001; sign test p&lt;.001); all 40 reference DOIs correct
+     (CrossRef).
+
+4. Points to pass on to reviewers
+   - The results cannot be independently verified (no data, no code, not
+     preregistered). Reviewers should be told this up front.
+   - The Table 2 correlation p-values appear to be one-tailed; the &quot;marginally
+     significant&quot; framing of the Sociability result (r = .31, p = .080) should
+     be treated as non-significant if the test was two-tailed.
+   - The study was an undergraduate project from 2011-2012, retrospectively
+     framed as a conceptual replication; the power analysis is retrospective.
+   - Sample is small (N = 22) and the AQS subscales have low/uneven internal
+     consistency (Cronbach&#x27;s alphas added per the prior review), so the null
+     correlations should be read as low-power.
+
+5. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run: 0.0% overlap, green.
+     The Editorial Board&#x27;s own Grammarly screening, the Problematic Paper
+     Screener, and PubPeer author screening were not run.
+   - The data and code were not available, so no independent re-analysis of
+     the results was performed; only internal consistency was verified.
+   - The prior Infancy reviews could not be read (Infancy reviews.pdf is
+     0 bytes).
+   - The ReproCrowd certification bundle was not produced; the ReproAI report
+     is provided instead.
+
+Overall, this is a transparent, well-reasoned conceptual replication. The main
+consideration is the absence of verifiable data and code, which is central for
+a reproducibility-focused journal. The other points are addressable before
+review. We recommend either sending back to the author for the minor changes
+(Option A) or proceeding to review with the no-data/no-code limitation flagged
+for reviewers.
+
+Best regards,
+[Editorial office]
+Replication Research</pre></details>
+</body></html>

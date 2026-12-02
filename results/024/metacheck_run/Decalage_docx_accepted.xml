@@ -1,0 +1,1289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Decalage in Search for Person vs. Object</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author role="corresp">
+							<persName><forename type="first">Jeanne</forename><forename type="middle">L</forename><surname>Shinskey</surname></persName>
+							<email>jeanne.shinskey@rhul.ac.uk</email>
+							<affiliation key="aff0">
+								<orgName type="department" key="dep1">Department of Psychology Royal Holloway</orgName>
+								<orgName type="department" key="dep2">Department of Psychology</orgName>
+								<orgName type="institution">University of London</orgName>
+								<address>
+									<addrLine>Royal Holloway</addrLine>
+								</address>
+							</affiliation>
+							<affiliation key="aff1">
+								<orgName type="institution">University of London</orgName>
+								<address>
+									<postCode>TW20 OEX</postCode>
+									<settlement>Egham</settlement>
+									<region>Surrey</region>
+									<country key="GB">UK</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Decalage in Search for Person vs. Object</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">03657CFE823115BD42324B0CC5B88FB7</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.0" ident="GROBID" when="2026-11-19T12:15+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.0</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>person permanence</term>
+					<term>object permanence</term>
+					<term>delayed response task</term>
+					<term>representation</term>
+					<term>motivation</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Infants often seem to remember hidden people better than hidden objects, but most prior comparisons confounded person and object permanence with familiarity and size by hiding the infant's mother vs. a small unfamiliar object. The present study controlled for these factors by comparing search for an unfamiliar person vs. a large unfamiliar object in a delayed-response task. To assess whether responses to unfamiliar people were associated with search behavior, parents completed selected items adapted from the Attachment Q-Set. Twenty-two infants aged approximately 12 months watched a young woman or a very large teddy bear become hidden under one of two curtained tables before being allowed to search. After each successful search, the delay between hiding and search increased until infants failed to search the correct location.</p><p>The results showed that infants tolerated longer delays when searching for the object than the person, and that AQS-derived measures were unrelated to their search for either. This result contrasts with previous reports that infants searched more for their mother than an object. They suggest that the previously reported person-permanence advantage may depend on the familiarity or social significance of the person rather than reflecting a general advantage in representing people over objects.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Decalage in Infants' Search for a Person Versus an Object in a Delayed Response Task <ref type="bibr" target="#b25">Piaget (1954)</ref> proposed that infants represent the permanence of hidden people earlier than that of inanimate objects, an example of horizontal decalage -solving problems of comparable difficulty at different ages <ref type="bibr" target="#b23">(Piaget, 1941)</ref>. He argued that people are the most easily substantiated of all the infant's sensory experiences, which might enable infants to search for them as early as 8½ months, before they reliably search for hidden objects <ref type="bibr" target="#b25">(Piaget, 1954)</ref>.</p><p>However, evidence for a general person-permanence advantage remains inconclusive. Reviews <ref type="bibr" target="#b12">(Krøjgaard, 1998</ref><ref type="bibr" target="#b14">(Krøjgaard, , 2005) )</ref> have identified methodological confounds, including differences in familiarity, stimulus size, hiding methods, and search demands, that complicate interpretation of apparent person-object differences. Establishing whether positive decalage generalizes beyond familiar people therefore requires more closely matched comparisons. Distinguishing a general advantage in person permanence from an advantage restricted to familiar or socially significant individuals is important for understanding whether the development of representations of people follows a different trajectory than that of objects. It also helps establish whether apparent early advantages reflect differences in representational development or the influence of experience and social motivation on infants' behavior.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Person Permanence and the Claim of Positive Decalage</head><p>Early studies supported <ref type="bibr" target="#b25">Piaget's (1954)</ref> prediction of positive decalage -favouring person permanence. Infants aged 6.5-12 months on average showed more advanced search for a hidden person than a hidden object <ref type="bibr" target="#b2">(Bell, 1970;</ref><ref type="bibr">Pohly, 1980</ref><ref type="bibr">, as cited in Krøjgaard, 1998</ref><ref type="bibr" target="#b14">, 2005;</ref><ref type="bibr" target="#b15">Lamb, 1973;</ref><ref type="bibr" target="#b22">Paradise &amp; Curcio, 1974)</ref>. However, these early studies are difficult to interpret because person-object comparisons varied on several dimensions, particularly familiarity, attachment, and stimulus size (for reviews, see <ref type="bibr" target="#b12">Krøjgaard, 1998</ref><ref type="bibr" target="#b14">Krøjgaard, , 2005))</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Confounds that Make Existing Evidence Difficult to Interpret</head><p>Familiarity. In these studies, the hidden person was the infant's mother, whereas the object was unfamiliar <ref type="bibr" target="#b2">(Bell, 1970;</ref><ref type="bibr">Pohly, 1980</ref><ref type="bibr">, as cited in Krøjgaard, 1998</ref><ref type="bibr" target="#b14">, 2005;</ref><ref type="bibr" target="#b15">Lamb, 1973;</ref><ref type="bibr" target="#b22">Paradise &amp; Curcio, 1974)</ref>. Familiarity can influence infants' responses to both people and objects (e.g., <ref type="bibr" target="#b10">Hunter &amp; Ames, 1988)</ref>. For example, 3-month-olds look longer at a photograph of their mother than at one of a stranger <ref type="bibr" target="#b1">(Barrera &amp; Maurer, 1981</ref>) and 7-month-olds search more for a hidden object if they have been familiarized with it first <ref type="bibr" target="#b31">(Shinskey &amp; Munakata, 2005)</ref>. From a graded-representations perspective <ref type="bibr" target="#b21">(Munakata et al., 1997)</ref>, experience strengthens object representations, making familiar objects more likely than novel ones to be represented robustly enough to support search when hidden <ref type="bibr" target="#b31">(Shinskey &amp; Munakata, 2005)</ref>. Thus, greater search for a mother than for an unfamiliar object might reflect differences in familiarity and representational strength, rather than a general advantage in representing people. However, the mother also differs from an unfamiliar object in attachment significance, which may influence infants' motivation to search for her <ref type="bibr" target="#b12">(Krøjgaard, 1998</ref><ref type="bibr" target="#b14">(Krøjgaard, , 2005;;</ref><ref type="bibr" target="#b19">Lingle &amp; Lingle, 1981;</ref><ref type="bibr" target="#b35">Tardona &amp; Bradley-Johnson, 1984)</ref>.</p><p>Attachment. Comparisons involving the mother are confounded by attachment <ref type="bibr" target="#b12">(Krøjgaard, 1998</ref><ref type="bibr" target="#b14">(Krøjgaard, , 2005))</ref>, which develops substantially during the period when infants acquire object-search skills <ref type="bibr">(6-12 months;</ref><ref type="bibr" target="#b0">Ainsworth, 1969;</ref><ref type="bibr" target="#b4">Bowlby, 1969)</ref>. Early studies associated positive decalage with secure attachment, whereas insecurely attached and maternally deprived infants more often showed negative decalage <ref type="bibr" target="#b2">(Bell, 1970;</ref><ref type="bibr" target="#b15">Lamb, 1973)</ref>. Maternal care and stimulation were also positively correlated with object-and person-permanence performance <ref type="bibr" target="#b6">(Chazan, 1981;</ref><ref type="bibr">Pohly, 1980</ref><ref type="bibr">, as cited in Krøjgaard, 1998</ref><ref type="bibr" target="#b14">, 2005)</ref>. These findings leave open whether earlier advantages reflected representational differences or motivation to find the mother. Attachment may also affect search for objects, although findings on searching for attached versus unattached objects are mixed <ref type="bibr" target="#b19">(Lingle &amp; Lingle, 1981;</ref><ref type="bibr" target="#b35">Tardona &amp; Bradley-Johnson, 1984)</ref>. Comparisons are further complicated by stranger wariness, which increases from 4-11 months <ref type="bibr" target="#b28">(Scarr &amp; Salapatek, 1970;</ref><ref type="bibr" target="#b39">Waters et al., 1975)</ref>, whereas unfamiliar objects tend to elicit exploration <ref type="bibr" target="#b4">(Bronson, 1972)</ref>. By 9-10 months, infants are less likely to approach an unfamiliar person than an unfamiliar object <ref type="bibr">(Ricard &amp; Gouin Décarie, 1993)</ref>, and greater stranger fear is associated with more mature person-permanence performance, but not objectpermanence performance <ref type="bibr" target="#b22">(Paradise &amp; Curcio, 1974)</ref>. In attachment theory, the caregiver provides a secure base from which infants can explore and a source of reassurance when they encounter unfamiliar people or situations <ref type="bibr" target="#b0">(Ainsworth, 1969;</ref><ref type="bibr" target="#b4">Bowlby, 1969)</ref>. Infants' responses to unfamiliar people may thus depend not only on their wariness of strangers but also on the availability of their caregiver, complicating inferences about general differences in person and object permanence.</p><p>Size. In addition to confounds with attachment and motivational factors, many early comparisons of person and object permanence were also confounded by differences in stimulus size (for reviews, see <ref type="bibr" target="#b12">Krøjgaard, 1998</ref><ref type="bibr" target="#b14">Krøjgaard, , 2005))</ref>. Both the person and the occluder hiding them (e.g., tall screen) were typically much larger than the object and its occluder (e.g., small cloth; <ref type="bibr" target="#b2">Bell, 1970;</ref><ref type="bibr" target="#b3">Bigelow et al., 1995;</ref><ref type="bibr" target="#b11">Jackson et al., 1978;</ref><ref type="bibr" target="#b15">Lamb, 1973;</ref><ref type="bibr" target="#b20">Meins, 1997;</ref><ref type="bibr" target="#b22">Paradise &amp; Curcio, 1974)</ref>. Larger stimuli may attract more attention and receive stronger encoding. Several studies have tried to separate these confounds.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Evidence from Better-Controlled Studies</head><p>Subsequent research attempted to disentangle person-object differences from confounds involving familiarity, attachment, and stimulus size. When familiarity and hiding methods were better matched, evidence for a general person-permanence advantage weakened. <ref type="bibr" target="#b18">Levitt et al. (1984)</ref> failed to replicate the positive decalage found among securely attached infants, while <ref type="bibr" target="#b20">Meins (1997)</ref> found that securely attached infants searched more than insecurely attached infants regardless of stimulus type, suggesting an influence on general search motivation rather than person permanence specifically. <ref type="bibr" target="#b3">Bigelow et al. (1995)</ref> found that positive decalage was largely restricted to comparisons involving the mother rather than unfamiliar woman, although differences in stimulus size and hiding methods remained. <ref type="bibr" target="#b11">Jackson et al. (1978)</ref> likewise found that positive decalage disappeared when both occlusion and familiarity were controlled. Infants instead searched earlier for familiar than unfamiliar stimuli, whether people or objects. <ref type="bibr" target="#b19">Lingle and Lingle (1981)</ref> found no difference between familiar and unfamiliar objects under matched hiding procedures. <ref type="bibr">Legerstee (1994a)</ref> provided a more closely matched comparison, controlling familiarity, occlusion and, to some extent, stimulus size. However, she tested 4-month-olds and used body orientation and reaching towards the correct location rather than the multi-level objectpermanence scale <ref type="bibr" target="#b37">(Uzgiris &amp; Hunt, 1975)</ref> used in previous studies. Infants oriented more toward their mother than the other stimuli, but reached more toward objects than people. <ref type="bibr" target="#b17">Legerstee (1994b)</ref> extended this approach to 6-, 8-, and 10-month-olds, using latency to open the door of the correct hiding location as the dependent measure, and found a similar pattern. Thus, findings varied across age groups and measures, providing little evidence for a consistent personpermanence advantage and highlighting the importance of how performance is assessed.</p><p>Together, these findings raise the question of what infants' search behavior reveals about their representations of hidden people and objects. A graded representations account <ref type="bibr" target="#b21">(Munakata et al., 1997)</ref> proposes that experience strengthens representations, allowing familiar stimuli to be maintained and acted upon more successfully than unfamiliar ones <ref type="bibr" target="#b31">(Shinskey &amp; Munakata, 2005)</ref>. The advantage reported for searching for the mother may therefore reflect extensive experience with a familiar individual rather than a general advantage in representing people.</p><p>More broadly, dynamic systems accounts argue that search behavior emerges from the interaction of perception, memory, planning, and action within a particular task context <ref type="bibr" target="#b36">(Thelen et al., 2001)</ref>. Both perspectives highlight the need to consider how task demands influence infants' search performance. Delayed-response tasks provide one way to investigate infants' ability to maintain information about a hidden stimulus before acting on it.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Delayed-Response Studies and the Present Question</head><p>Unlike standard search tasks, delayed-response tasks require infants to wait before searching <ref type="bibr" target="#b7">(Diamond, 1985)</ref>. Because infants aged 9 months and older typically already search for completely hidden objects <ref type="bibr" target="#b25">(Piaget, 1954)</ref>, these tasks may be particularly useful for investigating differences in responses to hidden objects and hidden people. Building on <ref type="bibr">Legerstee's (1994a</ref><ref type="bibr" target="#b17">Legerstee's ( , 1994b</ref>) paradigm, <ref type="bibr" target="#b30">Schwartz and Reznick (1999)</ref> and <ref type="bibr" target="#b26">Reznick et al. (2004)</ref> introduced a delay before assessing infants' responses to an unfamiliar person hidden in one of two locations, measuring looking towards the correct location rather than manual search. <ref type="bibr" target="#b30">Schwartz and Reznick (1999)</ref> found that 9-month-olds looked toward the correct location above chance after delays of 10 s and 20 s. <ref type="bibr" target="#b26">Reznick et al. (2004)</ref> found above-chance performance in infants aged 5.5 months and older after shorter delays of 1-2 s. Although delayed-response tasks were designed to assess spatial working memory (e.g., <ref type="bibr" target="#b7">Diamond, 1985)</ref>, these studies suggest that infants can retain information about a hidden person's location by at least 5.5 months.</p><p>Slaughter and Boh (2001) used a similar delayed-response paradigm to directly compare person and object permanence in crawling 8-to 14-month-olds. They equated occlusion by using the same curtained tables for both conditions, and partially addressed size by hiding a mediumsized object (38 cm tall), although the person was familiar (mother) whereas the object was unfamiliar. On each trial, either the mother or object was hidden beneath one of two tables, with the other serving as a control location. Infants had 10 s to crawl to the correct table. Following each successful trial, the delay between hiding and search increased by several seconds until the infant failed to search the correct location, with the hiding location randomized across trials.</p><p>Infants tolerated substantially longer delays when searching for their mother (M = 28 s, SD = 28) than the object (M = 7 s, SD = 8). Slaughter and Boh conclude that their findings demonstrated positive decalage and that infants' representations of, and motivation to find, their mother were stronger than those of the object.</p><p>However, Slaughter and Boh (2001) introduced a further potential source of difficulty:</p><p>Infants were restrained by their mother during object trials but by an unfamiliar researcher during mother trials. This did not appear to affect motivation to search, as infants were equally likely to fail to search the correct location when restrained by the researcher on mother trials and by the mother on object trials. Nevertheless, the unfamiliar researcher and the mother's disappearance may have contributed to the high attrition rate: Only 17 infants (55%) provided complete data, whereas 8 (26%) became inconsolably fussy.</p><p>The present study is a conceptual replication of <ref type="bibr" target="#b32">Slaughter and Boh (2001)</ref> designed to test whether their positive decalage finding generalizes when the hidden person is unfamiliar rather than the infant's mother and the object is more closely matched to the person in size. Following the taxonomy proposed by <ref type="bibr">LeBel et al. (2018)</ref>, the study retains the central hypothesis, the person vs. object comparison, and the delayed search paradigm. However, it differs from the original in important respects. The person was an unfamiliar woman rather than the infant's mother, the object was substantially larger, and the dependent measure was quantified as the delay at which infants' first failure to search the correct location occurred rather than the maximum delay at which they succeeded in searching the correct location. The study is therefore best characterized as a conceptual replication, testing the generalizability of the original findings across changes in stimulus familiarity and size, rather than as a direct replication designed to reproduce the original effect under closely matched conditions. Table <ref type="table" target="#tab_0">1</ref> summarizes the methodological similarities and differences between the studies. Delayed search for an unfamiliar female assistant was compared with that for an unfamiliar object, using the same curtained tables and a very large teddy bear whose size more closely approximated that of the person. Parents' reports of infants' responses to unfamiliar people and places were also measured using selected Attachment Q-Set items (AQS; <ref type="bibr" target="#b38">Waters, 1995)</ref>, to examine whether individual differences in responses to unfamiliar people were related to search performance. If positive decalage reflects a general advantage in representing people, then infants should tolerate longer delays before failing to search the correct location for the unfamiliar woman than the unfamiliar teddy bear. Alternatively, from a graded-representations perspective <ref type="bibr" target="#b21">(Munakata et al., 1997)</ref>, the advantage previously observed for mothers may reflect their familiarity rather than a general advantage for people: Because both stimuli are unfamiliar, the familiarity advantage associated with the mother should be reduced, potentially resulting in more comparable search performance across conditions. Matching stimulus size may further reduce any apparent advantage for the person. Finally, if individual differences in responses to unfamiliar people influence search, AQS-derived scores should correlate with delay tolerated on person trials but not object trials. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Method Study Provenance and Sample-Size Determination</head><p>Data were collected in 2011-2012 as an undergraduate research project. The study was conceived as a follow-up to an earlier study of object permanence that had produced unexpected findings, prompting a further investigation of infants' representations of hidden people vs.</p><p>objects.</p><p>The original recruitment plan was to test 16 infants aged 12 months and 16 aged 14 months. This target reflected the sample sizes commonly used in infant behavioral research at the time and was broadly comparable to those of previous studies of person permanence studies with 8-to 14-month-olds, which reported significant effects with samples ranging from 11 to 36 infants <ref type="bibr" target="#b2">(Bell, 1970;</ref><ref type="bibr" target="#b3">Bigelow et al., 1995;</ref><ref type="bibr" target="#b11">Jackson et al., 1978;</ref><ref type="bibr" target="#b15">Lamb, 1973;</ref><ref type="bibr" target="#b19">Lingle &amp; Lingle, 1981;</ref><ref type="bibr" target="#b22">Paradise &amp; Curcio, 1974;</ref><ref type="bibr" target="#b32">Slaughter &amp; Boh, 2001)</ref>. A prospective power analysis was not conducted. Recruitment to the 14-month-old age group was subsequently discontinued when it became apparent that there would be insufficient time to complete data collection before the undergraduate project deadline. Recruitment therefore focused on the 12-month-old age group.</p><p>A G*Power 3.1.9.2 analysis <ref type="bibr" target="#b8">(Faul et al., 2007)</ref> was conducted retrospectively when the data were revisited for publication. It indicated that a sample of 21 participants would provide 85% power to detect an effect of f = .35 for the primary within-participant comparison in a twofactor (person vs. object) repeated-measures design. This retrospective calculation was not used to determine the original sample size or data-collection stopping point. The final sample was also insufficient to provide adequate power to detect small-to-moderate correlations between AQSderived scores and search performance. The study was conducted before preregistration had become an established practice in psychological research and was not preregistered.</p><p>Participants <ref type="bibr" target="#b2">(Bell, 1970;</ref><ref type="bibr" target="#b3">Bigelow et al., 1995;</ref><ref type="bibr" target="#b11">Jackson et al., 1978;</ref><ref type="bibr" target="#b15">Lamb, 1973;</ref><ref type="bibr" target="#b19">Lingle &amp; Lingle, 1981;</ref><ref type="bibr" target="#b22">Paradise &amp; Curcio, 1974;</ref><ref type="bibr" target="#b32">Slaughter &amp; Boh, 2001)</ref>Twenty-four 1-year-old infants were recruited from a southeastern UK research-participant database. All were born full-term (37 or more weeks' gestation), had normal birth weight, and were developing typically, with no known developmental disorders. Two infants were excluded because they did not successfully complete the practice trials, leaving a final sample of 22 infants (M = 12.70 months, SD = .83, range = 11.47-13.93; 14 girls, 8 boys). <ref type="bibr" target="#b8">Faul et al., 2007)</ref>The sample was73% White-British, 9% White-Other, 4% Asian-British, and 14% unreported. At least one parent with a university degree in Failure was categorized as either searching the incorrect location or not searching at all.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Apparatus and Stimuli</head><p>Two tables (80 x 80 x 72 cm) served as hiding locations, with floor-length black tablecloths (178 x 229 cm) acting as occluders (Figure <ref type="figure">1</ref>). The tables were 60 cm apart and perpendicular to each other, with a female researcher seated between them. The infant and parent sat opposite the researcher, 1 m away, at a position marked on the floor.</p><p>In the person condition, the stimulus was an unfamiliar female assistant who sat under the table. In the object condition, it was a very large brown teddy bear (67 x 67 x 63 cm when seated) which occupied approximately the same space beneath the table as the person.</p><p>White noise masked external sounds. The researcher wore a metronome earpiece to time the delays accurately. Two video cameras recorded the session, one from above and one behind the parent and infant. Apparatus and Stimuli Person Condition Object Condition Note. The stimulus was placed under one of two tables, with location randomized across trials, and hidden by the researcher, who sat between the tables, lowered the tablecloths, and counted the delay aloud. An unfamiliar female assistant was hidden in the person condition (left) and the teddy bear in the object condition (right).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Questionnaire</head><p>As an independent measure of infants' responses to unfamiliar people and contexts, a proxy for stranger wariness was derived from the Attachment Q-Set (AQS; Version 3.0; <ref type="bibr" target="#b38">Waters, 1995)</ref>. The AQS comprises 90 items describing children's secure-base behavior with their parent. The standard AQS uses a Q-sort procedure in which items are sorted according to how characteristic they are of the child. For the present study, selected items were adapted into a parent-report questionnaire, with responses rated on a 9-point scale from 1 ("least like my child") to 9 ("most like my child").</p><p>The AQS can be organized into seven themes <ref type="bibr" target="#b34">(Strayer et al., 1995)</ref>, five of which include items about unfamiliar people and places. These items were extracted to form a 31-item questionnaire assessing responses to unfamiliarity, with items presented in random order and 12 reverse-scored before calculating the theme and overall means, to reduce response bias.</p><p>The five themes were Proximity/Exploration Balance (9 items; higher scores indicate greater exploration relative to proximity to the parent; see Appendix), Differential Responsiveness to Caregiver (5 items; higher scores indicate greater willingness to accept support from other adults), Positive Affect (5 items; higher scores indicate more positive emotional responses to unfamiliarity), Sociability (10 items; higher scores indicate greater interest in interacting with unfamiliar people), and Endurance (2 items; higher scores indicate greater preference for new activities or</p><p>toys over familiar ones). These items were selected to provide an exploratory index of individual differences in infants' responses to unfamiliar people and contexts, rather than a direct or validated measure of stranger wariness.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Procedure</head><p>Upon arrival, the parent completed the AQS-derived questions while the researcher played with the infant. The procedure then began in an adjacent room, with the researcher seated between the two tables with their tablecloths up, and the parent holding the infant opposite.</p><p>Practice Trials. Infants received two practice trials with a plastic shape-sorter toy, one visible and one hidden, to familiarize them with searching under the tables. The researcher placed the object under one table and signalled the parent to release the infant. The tablecloths remained up on the visible trial and were lowered on the hidden trial. Parents could encourage infants to search but not direct them to a particular table. These trials had no delay. Infants had to choose the correct location on both trials before testing began. Trials were repeated if necessary.</p><p>Test Trials. In each condition, the researcher presented the stimulus to the infant before positioning it under one of the tables. The stimulus was the teddy bear in the object condition and an unfamiliar female assistant in the person condition. Parents were blind to the hypotheses and instructed not to interact with the infant once released.</p><p>Each condition began with a visible trial in which the tablecloths remained up followed by a hidden trial with no delay. Infants had 10 s to search, and testing stopped when they failed to search the correct location, either by not searching within 10 s or by searching the incorrect location. If they succeeded, the delay between hiding and release was increased to 3 s, then 5, 8, and 10 s, followed by 10-s increments until the infant failed to search the correct location. Delays were counted aloud by the researcher in synchrony with the metronome.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Measures</head><p>Trials were scored as correct search (reaching to the curtain hiding the stimulus), incorrect search (reaching to the control curtain), or no search (failing to reach to either curtain within 10 s).</p><p>In each condition, delay tolerated was defined as the delay preceding the first unsuccessful search (incorrect search or no search). This measure was adapted from Slaughter and Boh's (2001) maximum delay measure, defined as the longest delay at which infants successfully searched. Because many infants in the present study, particularly in the person condition, failed to search the correct location on the initial 0-s hidden trial, their measure could not be calculated for these infants. The present measure retained the logic of quantifying search persistence while allowing performance to be quantified for all infants.</p><p>AQS-derived scores were calculated as the mean of items within each of the five themes (Proximity/Exploration Balance, Differential Response to Caregiver, Positive Affect, Sociability, and Endurance), and as an overall mean across all 31 items.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical Analyses</head><p>The distribution of delay to first unsuccessful search was assessed using Kolmogorov-Smirnov tests. As delays were non-normally distributed, the primary within-participant comparison of delay between person and object conditions was conducted using a Wilcoxon signed-rank test. Fisher's exact test compared the numbers of infants who searched more for the person than the object in the Slaughter and Boh ( <ref type="formula">2001</ref>) study vs. the present study. McNemar tests were used to compare the frequencies of incorrect searches and no-search failures within each condition. Potential condition-order effects were examined using Mann-Whitney U tests comparing delay scores between order groups, both separately for each condition and for the difference between object-and person-condition delays. Associations between AQS-derived scores and delay to first unsuccessful search in each condition were examined using Pearson correlations. All tests were two-tailed with statistical significance set at α = .05. All analyses were conducted using IBM SPSS Statistics version 30.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Search Performance</head><p>Delay to the first unsuccessful search was non-normally distributed in both object and person conditions, Kolmogorov-Smirnov Z = 1.64, p =.009, and Z = 1.45, p = .030, respectively.</p><p>Because delays were drawn from a discrete sequence of 0, 3, 5, 8, 10, and subsequent 10-s increments, individual delay values are shown in Figure <ref type="figure" target="#fig_2">2</ref>. Infants tolerated longer delays before their first unsuccessful search for the object (M = 11.41 s, SD = 18.27, Mdn = 4.00, Q1 = .00, Q3 = 8.50) than for the person (M = 2.77 s, SD = 4.80, Mdn = .00, Q1 = .00, Q3 = 3.50). Thirteen infants tolerated a longer delay for the object, 5 for the person, and 4 equal delays, Wilcoxon Z = 2.34, p = .019, two-tailed, r = .55. Individual Delays to First Unsuccessful Search by Condition Note. Each point represents one infant, and lines connect observations from the same infant. Delays indicate the interval between hiding the stimulus and the first unsuccessful search.Flebel Slaughter and Boh (2001) Comparison. This pattern contrasts with Slaughter and Boh's (2001) finding that infants aged 8-14 months (M = 10.88, SD = 1.82) tolerated longer delays for their mother (M = 27.65 s, SD = 28.15) than for an object (M = 7.00 s, SD = 8.08). In their study, 0 10 20 30 40 50 60 Object Person</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Seconds Condition</head><p>13 infants tolerated a longer delay for the mother, 1 for the object, and 3 equal delays, sign test p &lt; .001, one-tailed, r ≈ .79.</p><p>A Fisher's exact test revealed a significant association between study and direction of decalage (p &lt; .001, two-sided). Participants in Slaughter and Boh's ( <ref type="formula">2001</ref>) study were more likely to demonstrate positive decalage favoring the person over the object (13/14, 92.9%) than negative decalage favoring the object over the person (1/14, 7.1%). In contrast, participants in the current study were more likely to demonstrate negative decalage favoring the object over the person (13/18, 72.2%) than positive decalage favoring the person over the object (5/18, 27.8%).</p><p>The odds of a positive decalage response were approximately 34 times greater in Slaughter and <ref type="bibr" target="#b32">Boh's (2001)</ref> study than in the current study (OR = 33.8, 95% CI <ref type="bibr">[3.46, 330.3]</ref>). This comparison examines the direction of individual differences between conditions rather than the magnitude of Infants in the present study also showed different patterns of failure to search the correct location in the two conditions. In the object condition, equal numbers did not search (11) vs.</p><p>searched the incorrect location (11), McNemar  2 = .00, p = 1.000. However, in the person condition, 18 infants did not search and only 4 searched incorrectly, McNemar  2 = 7.68, p = .004, two-tailed, φ = .59. Thus, failure to search the correct location in the person condition was substantially more likely to involve no search than incorrect search. This pattern differs from that of <ref type="bibr" target="#b32">Slaughter and Boh (2001)</ref>, who reported similar numbers of infants not searching vs.</p><p>searching the incorrect location for both object (10 vs. 7) and person <ref type="bibr">(12 vs. 5)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Condition Order</head><p>To explore potential order and transfer effects, two sets of analyses were conducted. First, Mann-Whitney U tests compared delay to first unsuccessful search between infants who completed each condition first and those who completed it second. Neither the person-condition comparison, U = 67.00, p = .699, nor the object-condition comparison, U = 51.50, p = .562, was significant. Second, to test whether the difference in search performance between conditions varied with condition order, a difference score was calculated for each infant (object delay minus person delay) and compared between the two order groups using a Mann-Whitney U test, U = 48.00, p = .438. These analyses provided no evidence of condition-order effects on search, although transfer effects cannot be ruled out.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>AQS</head><p>Descriptive statistics and internal consistency for the five AQS-derived themes and overall 31-item score are shown in Table <ref type="table" target="#tab_1">2</ref>. None of the AQS measures was significantly correlated with delay to first unsuccessful search in either condition. The largest correlation was between Sociability and person-condition delay, r = .31, p = .080. These results provide no clear evidence that parent-reported responses to unfamiliar people and contexts were associated with infants' search performance in either condition. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>The present study addresses whether Slaughter and Boh's (2001) finding of positive decalage in a delayed-response search task replicates when the hidden person is an unfamiliar woman rather than the infant's mother and when the object's size better matches that of a person.</p><p>The main prediction was that if person permanence generalizes beyond the mother, then infants (aged 11 to 13 months) should show positive decalage by searching the correct location across longer delays for the unfamiliar hidden person than for the unfamiliar hidden object.</p><p>However, the opposite pattern occurred. Infants stopped searching correctly for the object after longer delays (11 s) than for the person (3 s), demonstrating negative decalage. The pattern of failures to search the correct location also differed. In the object condition, infants were equally likely to not search as to search the incorrect location, but in the person condition, they were significantly more likely to not search than to search the incorrect location.</p><p>A second prediction was that if infants represent larger hidden stimuli more robustly than smaller ones, then equating the size of the person and the object may result in comparable levels of search for them. However, the finding of negative decalage means that equating their size did not result in equating infants' search for them.</p><p>A final prediction was that if stranger wariness affects infants' search for unfamiliar individuals, then Attachment Q-Set scores <ref type="bibr" target="#b38">(Waters, 1995)</ref> should correlate with the delay tolerated for finding the person but not the object. However, no correlations reached significance, with only a marginally significant positive correlation between the AQS Sociability scale and the delay tolerated for finding the person.</p><p>The findings contrast with those of <ref type="bibr" target="#b32">Slaughter and Boh (2001)</ref>, who found that 8-to 14month-old crawling infants succeeded in searching the correct location across longer delays for a familiar person (the mother, 28 s) than for an unfamiliar object (7 s), i.e., positive decalage. This was interpreted as supporting prior findings (e.g., (e.g., <ref type="bibr" target="#b2">Bell, 1970;</ref><ref type="bibr" target="#b3">Bigelow et al., 1995;</ref><ref type="bibr" target="#b11">Jackson et al., 1978;</ref><ref type="bibr" target="#b17">Legerstee, 1994b)</ref> showing that mother permanence precedes object permanence in infants older than 8 months. The effect size was substantial, despite the small sample size (N = 17). Regardless of age, infants tolerated delays of three to five times longer when searching for their mother than the object. Crawling infants thus appear better able to keep in mind where their mother is hiding than where an object is hiding. Slaughter and Boh ( <ref type="formula">2001)</ref> Why do infants persist in searching more for a familiar person than an unfamiliar object in Slaughter and Boh's ( <ref type="formula">2001</ref>) study but less for an unfamiliar person than an unfamiliar object in the present study? The pattern of findings across these studies may be explained solely by familiarity: Although the mother is more familiar than the object in Slaughter and Boh's study, the stranger and the object are equally unfamiliar in the present study. It also cannot be explained solely by size: Although the mother is larger than the object in Slaughter and Boh's study, the person and the object were more closely matched in size in the present study than in any previous studies, yet search differed between them -both in the delay tolerated before failing to search the correct location and in the pattern of searching the incorrect location vs. not searching at all. <ref type="bibr">Bigelow et al. (1995, Experiment 1)</ref> reported a similar ordering in a within-participants design using standard Piagetian search tasks: 12-month-olds searched more for their mother than for a small object, and more for the small object than for a stranger, whereas younger infants showed different patterns. The present findings are therefore broadly consistent with the possibility that infants search less persistently for unfamiliar people than for objects. The main contribution of the present study is methodological. It extends this comparison to a delayedresponse paradigm while matching the person and object more closely in size and using the same occlusion and search procedures. This provides a more controlled test of the difference in search behavior, although it does not establish the underlying cause.</p><p>The pattern of findings across these studies may be explained, at least in part, by two motivational factors -attachment to caregivers and avoidance of unfamiliar people, including possible stranger wariness. First, infants in Slaughter and Boh's (2001) study were attached to the hidden person whereas those in the present study were not, and attachment may increase search persistence. Motivational and emotional aspects of attachment may help infants maintain a representation of their mother or primary caregiver longer than that of other hidden entities, either by enhancing the strength of the representation or by increasing infants' persistence in acting on it. This explanation fits with other studies in which infants searched more for their mother than for an object (e.g., <ref type="bibr" target="#b2">Bell, 1970;</ref><ref type="bibr">Bigelow et al., 1995, Experiment 2;</ref><ref type="bibr" target="#b6">Chazan, 1981;</ref><ref type="bibr">Jackson et al., 1978, Experiment 2;</ref><ref type="bibr" target="#b15">Lamb, 1973)</ref>. It also fits with the few studies where search for the mother was compared with search for a stranger: Ten-and 12-month-olds reliably searched more for their mother whereas younger 8-and 6-month-olds sometimes searched more for their mother and sometimes searched equally for their mother and a stranger <ref type="bibr" target="#b3">(Bigelow et al., 1995;</ref><ref type="bibr" target="#b11">Jackson et al., 1978;</ref><ref type="bibr" target="#b17">Legerstee, 1994b)</ref>. Moreover, the quality of the relationship with the mother affects infants' search for her. Securely attached infants are more likely to show positive decalage (mother &gt; object), whereas insecurely attached infants are more likely to show negative decalage (object &gt; mother; <ref type="bibr" target="#b2">Bell, 1970;</ref><ref type="bibr" target="#b18">Levitt et al., 1984)</ref>. Likewise, maternally deprived infants showed more advanced search for object &gt; stranger <ref type="bibr" target="#b15">(Lamb, 1973)</ref>. The environmental circumstances that affect the development of the attachment relationship between about 6 and 12 months also appear to affect the development of mother permanence <ref type="bibr" target="#b2">(Bell, 1970)</ref>. When parents are the most important thing in the infant's world, they activate the most advanced search <ref type="bibr" target="#b3">(Bigelow et al., 1995)</ref>. These early studies may have thus demonstrated infants' attachmentspecific representation of their mother, rather than a generalized understanding of people's continued existence, i.e., person permanence. One unanswered question for future studies is to assess whether positive decalage generalises from mothers to other caregivers such as fathers or grandparents.</p><p>Second, infants in the present study may have represented the hidden person and hidden object equally well but searched less for the person than infants in <ref type="bibr" target="#b32">Slaughter and Boh's (2001)</ref> study because the person was unfamiliar, and stranger wariness may contribute to reduced search for unfamiliar people. Around the same time that infants start developing specific attachments to their caregivers, they also start showing more stranger wariness <ref type="bibr" target="#b28">(Scarr &amp; Salapatek, 1970)</ref>.</p><p>Caution toward strangers is rare in the first 6 months of life, starts between 7 and 9 months, and increases until 12 to 13 months, after which it stabilizes <ref type="bibr" target="#b4">(Bronson, 1972;</ref><ref type="bibr" target="#b5">Brooker et al., 2013;</ref><ref type="bibr" target="#b29">Schaffer, 1966;</ref><ref type="bibr" target="#b39">Waters et al., 1975)</ref>. Stranger wariness is at its peak around 12 months <ref type="bibr" target="#b33">(Sroufe, 1977)</ref>, and the average age of infants in the present study was 12.7 months. The pattern of failures to search the correct location is compatible with the possibility that infants represented the hidden person as continuing to exist but were less motivated to search for her. However, the present task cannot distinguish this possibility from difficulties maintaining or acting on a representation of the person's location. Infants' equal tendency toward incorrect search and no search for the object suggests they expected it still existed but forgot its most recent location. By contrast, their greater tendency toward no search for the person may reflect avoidance or withdrawal in response to an unfamiliar person.</p><p>Some have argued that stranger wariness itself indicates a more mature person concept <ref type="bibr">(Ricard &amp; Gouin Decarie, 1993)</ref>. For example, <ref type="bibr" target="#b22">Paradise and Curcio (1974)</ref> found that 9-to 10month-olds who were more 'fearful' of strangers had more mature person permanence. <ref type="bibr">Ricard and Gouin Decarie (1993)</ref> reported that half their sample of 9-month-olds spontaneously approached an unfamiliar object but not an unfamiliar person, preferring instead to maintain distance between themselves and the person. They argued that between 9 and 12 months, infants learn to respond differentially to objects versus people, such that objects are to be touched and manipulated but people are to be looked at, smiled at, and vocalized to, and that these behaviors may signify a more mature person concept. Likewise, Legerstee reported that infants as young as 4 months tended to reach toward a hidden object more than a hidden person but to vocalize and smile more toward a hidden person than a hidden object. Others have argued that, contrary to person permanence preceding object permanence, infants must instead grasp object permanence before they can show stranger wariness <ref type="bibr" target="#b29">(Schaffer, 1966)</ref>: That is, infants must understand that objects are permanent before they can form a permanent relationship with a person.</p><p>If search is suppressed in response to an unfamiliar person, why did infants' person search not correlate with their AQS scores? One possibility is that the measures capture different constructs. The AQS is grounded in attachment theory and assesses secure-base behavior, including the balance between proximity to the caregiver and exploration <ref type="bibr" target="#b0">(Ainsworth, 1969;</ref><ref type="bibr" target="#b38">Waters, 1995)</ref>. Although the selected items were intended to index responses to unfamiliar people and contexts, they do not directly measure stranger wariness. Moreover, the selected AQS-derived items were intended to capture infants' responses to unfamiliar people and contexts in everyday settings, whereas the present study involved a structured task with a specific unfamiliar person in a potentially ambiguous lab setting. The parent also remained present and held the infant until release on each trial. Thus, infants encountered the unfamiliar woman with their parent available as a source of reassurance, rather than in a context of separation or unsupported exploration. This may have reduced the extent to which infants' search behavior</p><p>reflected their individual differences in responses to unfamiliar people. Another possibility is that the lab task has additional demands beyond simply approaching a stranger, including goaldirected search, working memory for the most recent hiding location, and potential confusion about what the infant is being asked to do. If reduced searching is due to disengagement with the situation rather than stranger wariness, then a correlation with the AQS items may be less expected. Finally, the absence of significant correlations may reflect limitations of both statistical power and measurement. The relatively small sample limited the power to detect associations and the AQS-derived theme scores had variable internal consistency (see Table <ref type="table" target="#tab_1">2</ref>), thus measurement error may have attenuated correlations with search behavior. The restricted variability in some scores may have further limited the likelihood of detecting associations.</p><p>Thus, the null correlations should not be taken as strong evidence that infants' responses to unfamiliar people were unrelated to their search performance.</p><p>In sum, the present findings do not support a general advantage in search persistence for people over objects. Rather, they suggest that the positive decalage reported in previous studies may depend on the familiarity or attachment relationship between the infant and the hidden person. Indeed, the negative decalage shown here resembles that shown by infants who are insecurely attached or maternally deprived <ref type="bibr" target="#b2">(Bell, 1970;</ref><ref type="bibr" target="#b15">Lamb, 1973;</ref><ref type="bibr" target="#b18">Levitt et al., 1984)</ref>. Thus, the direction of decalage may shift depending on the infant's relationship to the person, with reduced search when engagement with that person is low. However, because the present study did not directly compare familiar and unfamiliar people, or familiar and unfamiliar objects, it cannot establish the extent to which these factors account for the differing patterns of search.</p><p>These findings suggest that infants' search persistence is not always a pure index of their representational ability and may also depend on their motivation to approach or avoid the hidden entity. More broadly, they highlight the importance of social context in early cognitive development.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Strengths and Limitations</head><p>The present study has several methodological strengths. First, the delayed-response task is a more sensitive measure of object and person permanence because it requires infants to actively maintain their representation of the hidden stimulus and its location throughout the period of occlusion. The delay and spatial component increase task demands, which can reveal graded differences in infants' representations. Delayed-response tasks can detect partially developed representations that standard Piagetian search tasks may miss, thus revealing how robust and usable infants' representations are. This makes the task more suitable for infants over the age of 9 months, who are already able to search reliably for an object in the first place it is hidden. Second, the present task is a close replication of Slaughter and Boh's (2001), enhancing internal validity, facilitating comparison between studies, and testing the replicability of previously reported effects. Third, the present study controls for procedural artifacts. Following <ref type="bibr" target="#b3">Bigelow (1995)</ref> and <ref type="bibr" target="#b32">Slaughter and Boh (2001)</ref>, it uses the same hiding method for both the object and the person and the same search demands in both conditions. Moreover, it controls for stimulus size better than previous studies by using a very large object that more closely approximates the size of the person when hidden under the table. Perhaps most importantly, the use of an unfamiliar person rather than the infant's mother avoids the specific attachment-related advantage that may have influenced previous comparisons, although it introduces the possibility that stranger wariness affects search. The study also explored whether parent-reported responses to unfamiliar people, places, and things were associated with search behavior, using selected items adapted from the AQS <ref type="bibr" target="#b38">(Waters, 1995)</ref>. Although this provided an exploratory source of information about infants' behavior outside the laboratory, the adapted measure was not a direct or validated measure of stranger wariness.</p><p>The present study also has several methodological limitations relating to internal and statistical aspects of the design. First, the present design compared only one unfamiliar person with one unfamiliar object. It cannot therefore independently establish the contributions of personhood, familiarity, and stimulus size to infants' search. A more systematic design would compare familiar and unfamiliar people with familiar and unfamiliar objects, while also controlling stimulus size. Such a design would help distinguish effects of familiarity and attachment from differences associated with search for people versus objects. However, it would require substantially more trials per infant, potentially increasing attrition and decreasing data quality. Future studies could distribute the comparisons across multiple shorter sessions.</p><p>Second, the sample's age (M = 12.70 months, SD = .83) was higher and less variable than Fifth, the AQS measure may not have been sufficiently sensitive or context-specific to capture stranger wariness in the laboratory task. The lack of a stronger association between it and infants' search for the unfamiliar person may reflect a limitation of the measure rather than the absence of an effect. Future studies could use more direct, context-specific measures of infants' approach or avoidance of the unfamiliar person in the lab (e.g., <ref type="bibr" target="#b22">Paradise &amp; Curcio, 1974;</ref><ref type="bibr" target="#b39">Waters et al., 1975)</ref>.</p><p>Finally, the present findings are also subject to limitations of external validity. First, in addition to the unfamiliar person being hidden, the researcher responsible for hiding the stimulus and timing the delay was also unfamiliar, and the lab setting was unfamiliar. Infants' behavior might be different at home or with a familiar person directing the task. Future studies could compare performance in the lab vs. at home, or with a caregiver directing the task. In addition, the hiding situation itself was unusual. Infants were asked to search for an unfamiliar adult who had disappeared beneath a table. Although the same hiding procedure was used in both conditions, infants may not have found searching for an adult in this situation as intuitive or engaging as searching for an object. The present study did not independently assess infants' willingness to search for an unfamiliar person in this context, so this possibility cannot be ruled out.</p><p>Second, generalizability may be limited by the relatively homogeneous sample, which was mainly white, affluent, highly educated, and British. Infants from other populations may differ in their immediate experiences with non-parental caregivers or unfamiliar adults due to variations in childcare arrangements or family routines. These variations could affect infants' willingness to search for an unfamiliar person. Future research should test infants from more diverse socioeconomic and ethnic backgrounds, including communities with different caregiving arrangements, to determine whether the results generalize beyond a Western Educated Industrialized Rich Democratic (WEIRD) sample <ref type="bibr" target="#b9">(Henrich et al., 2010)</ref>. Finally, generalizability may be limited by the broader cultural and ecological context. Where caregiving is spread among extended family or community members rather than within a nuclear family where parent-infant relationships may be more exclusive, unfamiliar adults may be less salient. In such contexts, infants may be more willing to search for unfamiliar adults. Future studies could compare infants from nuclear-family vs. extended-family caregiving contexts to assess whether such contexts change the strength or direction of person-object decalage.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>The results showed that infants tolerated longer delays when searching for an object than a person (negative decalage), contrasting with studies reporting longer persistence in searching for their mother than an object <ref type="bibr" target="#b32">(Slaughter &amp; Boh, 2001)</ref>. The present findings thus reverse the positive decalage reported when the hidden person is the infant's caregiver. Together these findings seem best explained by motivational factors -attachment increasing persistence and responses to unfamiliar individuals suppressing search -than by a domain-general advantage in representing people. Although Attachment Q-Set measures of responses toward strangers were unrelated to infants' search for either the person or the object, the pattern of failures to search the correct location -a greater tendency not to search at all in the person condition than to search the incorrect location -is consistent with avoidance of an unfamiliar person rather than weaker representation. The positive decalage reported in some previous studies may therefore reflect the particular significance of the parent, alongside methodological differences between studies, rather than a general advantage in representing people over objects. The present study improved upon past studies by using an unfamiliar person and by matching the occlusion conditions and the sizes of the person and the object, strengthening the claim that attachment-specific familiarity accounts for the earlier findings. These conclusions are qualified by limitations in sample size, age range, AQS items as an imperfect proxy for stranger wariness in the lab, and ecological validity. In future, a within-participants' factorial design comparing a familiar vs. an unfamiliar person and familiar vs. unfamiliar size-matched objects as well as more direct, context-specific measures of stranger wariness would help to further separate motivation from representation. In sum, infants' search persistence depends on motivation and familiarity and should thus not be taken as a pure index of representation strength for people vs. objects.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Social Impact and Responsibility</head><p>The results should be interpreted with regard to the sample characteristics as well as the laboratory setting where infants were tested. In particular, searching less for an unfamiliar adult than an unfamiliar object should not be assumed to reflect a general wariness for engaging with unfamiliar adults, or a shortcoming in infants' social or cognitive capacities. Infants' behavior toward unfamiliar adults likely varies with their individual experiences and caregiving contexts.</p><p>Research with more diverse populations and settings will help to establish the generalizability of findings on the development of person and object permanence.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>64% of families. The study received ethical approval from the Department of Psychology Ethics Committee at Royal Holloway, University of London and conformed to the Declaration of Helsinki. Parents provided informed consent. Design Infants received repeated trials in a within-participants design with two conditions (person and object) in which the delay between hiding and search increasing until the infant failed to search the correct location. The hiding location (left/right) was randomized across trials, with no more than two consecutive trials on the same side. Condition order was counterbalanced, with half of infants receiving the object condition first and half the person condition first. The key dependent measure was the delay to the infant's first failure to search the correct location.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>Figure1</figDesc><graphic coords="15,69.40,145.25,226.95,160.20" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 2 Individual</head><label>2</label><figDesc>Figure2</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><figDesc>the person-object difference. A direct comparison of effect magnitudes was not possible because individual-level data from Slaughter and Boh (2001) were unavailable and the studies operationalized search performance differently. Slaughter and Boh (2001) measured the maximum delay at which infants successfully searched, whereas the present study measured the delay preceding the first unsuccessful search.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><figDesc>also found that the pattern of failures to search the correct location did not differ between conditions, with infants equally likely to not search as to search the incorrect location for both their mother and the object.Although the direction of the person-object difference was opposite across the two studies, it was not possible to directly compare the magnitude of these effects. The individuallevel data from Slaughter and Boh (2001) were unavailable, and their measure of maximum successful delay differed from the present study's measured of delay to first failure to search the correct location. These differences prevent a straightforward comparison of individual difference scores across studies. Consequently, the Fisher's exact test provides evidence of a difference in the direction of individual outcomes but does not establish whether the magnitude of the personobject effect difference between studies.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><figDesc>that of<ref type="bibr" target="#b32">Slaughter and Boh (2001</ref>; M = 10.88 months, SD = 1.82), making direct comparison harder. Differences between the studies' positive vs. negative decalage could reflect not only differences in the person's familiarity or the object's size but also developmental changes in search persistence, responses to unfamiliar people, or locomotor skills. Future research could use a longitudinal design starting from 6 months to determine whether positive or negative decalage changes systematically with age.Third, the final sample size of 22, although larger than that of Slaughter and Boh's (2001) 17 infants, is still relatively small and thus has lower statistical power. With a larger sample, the correlation between infants' person search and their AQS Sociability score might have reached significance, supporting the interpretation that stranger wariness affects infants' search for an unfamiliar person. Fourth, the delay measure also had limitations. Scores were based on a discrete sequence of increasing delays, following Slaughter and Boh's (2001) methods. However, a substantial number of infants received a score of 0 because they did not search the correct location on the first hidden trial, particularly in the person condition. This floor effect may have reduced the measure's sensitivity to individual differences in search behavior. Although individual scores are displayed in Figure 2 and non-parametric tests were used for the primary comparison, the descriptive means should be interpreted with these measurement limitations in mind.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 215</head><label>1</label><figDesc>Methodological Similarities and Differences between Slaughter and Boh (2001) and the Present</figDesc><table><row><cell>216</cell><cell></cell><cell></cell><cell></cell></row><row><cell>217</cell><cell cols="2">Study's Conceptual Replication</cell><cell></cell></row><row><cell></cell><cell>Design Facet (LeBel</cell><cell>Slaughter and Boh</cell><cell></cell></row><row><cell></cell><cell></cell><cell></cell><cell>Present Study</cell><cell>Similarity</cell></row><row><cell></cell><cell>et al., 2018)</cell><cell>(2001)</cell><cell></cell></row><row><cell></cell><cell></cell><cell>Better search for</cell><cell>More comparable search</cell></row><row><cell></cell><cell>Effect, Hypothesis</cell><cell></cell><cell></cell><cell>Different</cell></row><row><cell></cell><cell></cell><cell>person than object</cell><cell>between stimuli</cell></row><row><cell></cell><cell>IV Construct</cell><cell>Person vs. Object</cell><cell>Person vs. Object</cell><cell>Same</cell></row><row><cell></cell><cell></cell><cell>Search for hidden</cell><cell></cell></row><row><cell></cell><cell>DV Construct</cell><cell></cell><cell>Same</cell><cell>Same</cell></row><row><cell></cell><cell></cell><cell>stimulus after delay</cell><cell></cell></row><row><cell></cell><cell></cell><cell>Infant's mother vs.</cell><cell>Unfamiliar woman vs.</cell></row><row><cell></cell><cell>IV Operationalization</cell><cell></cell><cell></cell><cell>Different</cell></row><row><cell></cell><cell></cell><cell>unfamiliar object</cell><cell>unfamiliar object</cell></row><row><cell></cell><cell></cell><cell>Maximum delay for</cell><cell>Delay to first failure to</cell></row><row><cell></cell><cell>DV</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>searching correct</cell><cell>search the correct</cell><cell>Different</cell></row><row><cell></cell><cell>Operationalization</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>location</cell><cell>location</cell></row><row><cell></cell><cell></cell><cell>Crawling infants aged</cell><cell>Infants aged 11-14</cell><cell>Similar but</cell></row><row><cell></cell><cell>Population</cell><cell></cell><cell></cell></row><row><cell></cell><cell></cell><cell>8-14 months</cell><cell>months</cell><cell>narrower/older</cell></row><row><cell></cell><cell></cell><cell>Mother and medium-</cell><cell>Unfamiliar woman and</cell></row><row><cell></cell><cell>IV Stimuli</cell><cell>sized unfamiliar plush</cell><cell>very large unfamiliar</cell><cell>Different</cell></row><row><cell></cell><cell></cell><cell>toy</cell><cell>teddy bear</cell></row><row><cell></cell><cell></cell><cell>Hidden person/object</cell><cell>Hidden person/object</cell></row><row><cell></cell><cell>DV Stimuli</cell><cell></cell><cell></cell><cell>Same</cell></row><row><cell></cell><cell></cell><cell>and their locations</cell><cell>and their locations</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 411</head><label>2</label><figDesc>Descriptive Statistics, Internal Consistency, and Correlations among AQS-Derived Measures and Search Performance</figDesc><table><row><cell>412</cell></row><row><cell>Measure</cell></row></table><note><p>413</p><p>Note. M = mean; SD = standard deviation; α = Cronbach's alpha; r = Pearson's correlation coefficient. Pairwise samples were N = 21-414 22 because one participant had missing data for Endurance, * p &lt; .05, ** p &lt; .01, two-tailed.</p></note></figure>
+		</body>
+		<back>
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>The author thanks the infants and parents who participated in the study as well as Kim Fairhall, Aisha Rajah, Shivani Seth, and Gurveer Virdi for their assistance with data collection.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Appendix 795</head><p>Items about the infant's responses to unfamiliar people and places from the 90-item Attachment 796 Q-Set (AQS, Version 3, <ref type="bibr" target="#b38">(Waters, 1995)</ref> categorized by theme. Italics indicate items that were 797 reverse scored.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Object relations, dependency, and attachment: A theoretical review of the infant-mother relationship</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D S</forename><surname>Ainsworth</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1127008</idno>
+		<ptr target="https://doi.org/10.2307/1127008" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="969" to="1025" />
+			<date type="published" when="1969">1969</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ainsworth, M. D. S. (1969). Object relations, dependency, and attachment: A theoretical review of the infant-mother relationship. Child Development, 40(4), 969-1025. https://doi.org/10.2307/1127008</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Recognition of mother&apos;s photographed face by the threemonth-old infant</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Barrera</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Maurer</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1129196</idno>
+		<ptr target="https://doi.org/10.2307/1129196" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="714" to="716" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barrera, M. E., &amp; Maurer, D. (1981). Recognition of mother&apos;s photographed face by the three- month-old infant. Child Development, 52(2), 714-716. https://doi.org/10.2307/1129196</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">The development of the concept of object as related to infant-mother attachment</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">M</forename><surname>Bell</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1127033</idno>
+		<ptr target="https://doi.org/https://doi.org/10.2307/1127033" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="291" to="311" />
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bell, S. M. (1970). The development of the concept of object as related to infant-mother attachment. Child Development, 41(2), 291-311. https://doi.org/https://doi.org/10.2307/1127033</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">The development of infants&apos; search for their mothers, unfamiliar people, and objects</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Bigelow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Macdonald</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Macdonald</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Merrill-Palmer Quarterly</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="191" to="208" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bigelow, A. E., MacDonald, D., &amp; MacDonald, L. (1995). The development of infants&apos; search for their mothers, unfamiliar people, and objects. Merrill-Palmer Quarterly, 41(2), 191- 208.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Infants&apos; reactions to unfamiliar persons and novel objects. Monographs of The Society for</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bowlby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hogarth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">W</forename><surname>Bronson</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1165685</idno>
+		<ptr target="https://doi.org/https://doi.org/10.2307/1165685" />
+	</analytic>
+	<monogr>
+		<title level="j">Research in Child Development</title>
+		<imprint>
+			<biblScope unit="volume">37</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1" to="46" />
+			<date type="published" when="1969">1969. 1972</date>
+		</imprint>
+	</monogr>
+	<note>Attachment and loss (Vols. 1, Attachment)</note>
+	<note type="raw_reference">Bowlby, J. (1969). Attachment and loss (Vols. 1, Attachment). Hogarth P. Bronson, G. W. (1972). Infants&apos; reactions to unfamiliar persons and novel objects. Monographs of The Society for Research in Child Development, 37(3), 1-46. https://doi.org/https://doi.org/10.2307/1165685</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">The development of stranger fear in infancy and toddlerhood: Normative development, individual differences, antecedents, and outcomes</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Brooker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">A</forename><surname>Buss</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Lemery-Chalfant</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Aksan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">J</forename><surname>Davidson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Goldsmith</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/desc.12058</idno>
+		<ptr target="https://doi.org/10.1111/desc.12058" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Science</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="864" to="878" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brooker, R. J., Buss, K. A., Lemery-Chalfant, K., Aksan, N., Davidson, R. J., &amp; Goldsmith, H. H. (2013). The development of stranger fear in infancy and toddlerhood: Normative development, individual differences, antecedents, and outcomes. Developmental Science, 16(6), 864-878. https://doi.org/10.1111/desc.12058</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Development of object permanence as a correlate of dimensions of maternal care</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Chazan</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0012-1649.17.1.79</idno>
+		<ptr target="https://doi.org/https://doi.org/10.1037/0012-1649.17.1.79" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="79" to="81" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Chazan, S. E. (1981). Development of object permanence as a correlate of dimensions of maternal care. Developmental Psychology, 17(1), 79-81. https://doi.org/https://doi.org/10.1037/0012-1649.17.1.79</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Development of the ability to use recall to guide action, as indicated by infants&apos; performance on AB</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Diamond</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1130099</idno>
+		<ptr target="https://doi.org" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="868" to="883" />
+			<date type="published" when="1985">1985</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Diamond, A. (1985). Development of the ability to use recall to guide action, as indicated by infants&apos; performance on AB. Child Development, 56(4), 868-883. https://doi.org/DOI: 10.2307/1130099</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Faul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Erdfelder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A.-G</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Buchner</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/BF03193146</idno>
+		<ptr target="https://doi.org/10.3758/BF03193146" />
+	</analytic>
+	<monogr>
+		<title level="j">Behavior Research Methods</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="175" to="191" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Faul, F., Erdfelder, E., Lang, A.-G., &amp; Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior Research Methods, 39(2), 175-191. https://doi.org/10.3758/BF03193146</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">The weirdest people in the world?</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Henrich</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">J</forename><surname>Heine</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Norenzayan</surname></persName>
+		</author>
+		<idno type="DOI">10.1017/S0140525X0999152X</idno>
+		<ptr target="https://doi.org/10.1017/S0140525X0999152X" />
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral and Brain Sciences</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">2-3</biblScope>
+			<biblScope unit="page" from="61" to="83" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Henrich, J., Heine, S. J., &amp; Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences, 33(2-3), 61-83. https://doi.org/10.1017/S0140525X0999152X</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">A multifactor model of infant preferences for novel and familiar stimuli</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Hunter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">W</forename><surname>Ames</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Infancy Research</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="page" from="69" to="95" />
+			<date type="published" when="1988">1988</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hunter, M. A., &amp; Ames, E. W. (1988). A multifactor model of infant preferences for novel and familiar stimuli. Advances in Infancy Research, 5, 69-95.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">The question of decalage between object permanence and person permanence</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Jackson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">J</forename><surname>Campos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">W</forename><surname>Fischer</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0012-1649.14.1.1</idno>
+		<ptr target="https://doi.org/10.1037/0012-1649.14.1.1" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="1978">1978</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Jackson, E., Campos, J. J., &amp; Fischer, K. W. (1978). The question of decalage between object permanence and person permanence. Developmental Psychology, 14(1), 1-10. https://doi.org/10.1037/0012-1649.14.1.1</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<monogr>
+		<title level="m" type="main">Forskningen vedrørende objektpermanens: Et review af de undersøgelser, der anvender velkendte objekter</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Krøjgaard</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1998">1998</date>
+		</imprint>
+	</monogr>
+	<note>Research on object permanence: A review of studies using familiar objects.</note>
+	<note type="raw_reference">Krøjgaard, P. (1998). Forskningen vedrørende objektpermanens: Et review af de undersøgelser, der anvender velkendte objekter [Research on object permanence: A review of studies using familiar objects.].</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title/>
+		<idno type="DOI">10.1080/00291463.1998.11863931</idno>
+		<ptr target="https://doi.org/10.1080/00291463.1998.11863931" />
+	</analytic>
+	<monogr>
+		<title level="j">Nordisk Psykologi</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="258" to="279" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Nordisk Psykologi, 50(4), 258-279. https://doi.org/10.1080/00291463.1998.11863931</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Infants&apos; search for hidden persons</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Krøjgaard</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/01650250444000379</idno>
+		<ptr target="https://doi.org/10.1080/01650250444000379" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Behavioral Development</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="70" to="79" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Krøjgaard, P. (2005). Infants&apos; search for hidden persons. International Journal of Behavioral Development, 29(1), 70-79. https://doi.org/10.1080/01650250444000379</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">The effect of maternal deprivation on the development of the concepts of object and person</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Lamb</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Behavioural Science</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="355" to="364" />
+			<date type="published" when="1973">1973</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lamb, M. E. (1973). The effect of maternal deprivation on the development of the concepts of object and person. Journal of Behavioural Science, 1(5), 355-364.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Patterns of 4-month-old infant responses to hidden silent and sounding people and objects</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Legerstee</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/edp.2430030204</idno>
+		<ptr target="https://doi.org/https://doi.org/10.1002/edp.2430030204" />
+	</analytic>
+	<monogr>
+		<title level="j">Early Development and Parenting</title>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="71" to="80" />
+			<date type="published" when="1994">1994</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Legerstee, M. (1994a). Patterns of 4-month-old infant responses to hidden silent and sounding people and objects. Early Development and Parenting, 3(2), 71-80. https://doi.org/https://doi.org/10.1002/edp.2430030204</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The role of familiarity and sound in the development of person and object permanence</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Legerstee</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.2044-835x.1994.tb00647.x</idno>
+		<ptr target="https://doi.org/10.1111/j.2044-835x.1994.tb00647.x" />
+	</analytic>
+	<monogr>
+		<title level="j">British Journal of Developmental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="455" to="468" />
+			<date type="published" when="1994">1994b</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Legerstee, M. (1994b). The role of familiarity and sound in the development of person and object permanence. British Journal of Developmental Psychology, 12(4), 455-468. https://doi.org/10.1111/j.2044-835x.1994.tb00647.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Object-person permanence and attachment: Another look</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Levitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Antonucci</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Clark</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Merrill-Palmer Quarterly</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="10" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Levitt, M. J., Antonucci, T. C., &amp; Clark, M. C. (1984). Object-person permanence and attachment: Another look. Merrill-Palmer Quarterly, 30(1), 1-10.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Effects of selected object characteristics on objectpermanence test performance</title>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Lingle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">H</forename><surname>Lingle</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1129253</idno>
+		<ptr target="https://doi.org/10.2307/1129253" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">52</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="367" to="369" />
+			<date type="published" when="1981">1981</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lingle, K. M., &amp; Lingle, J. H. (1981). Effects of selected object characteristics on object- permanence test performance. Child Development, 52(1), 367-369. https://doi.org/10.2307/1129253</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Security of Attachment and the Social Development of Cognition</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Meins</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Security of Attachment and the Social Development of Cognition</title>
+		<imprint>
+			<publisher>Psychology Press</publisher>
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note>st ed., 3)</note>
+	<note type="raw_reference">Meins, E. (1997). Security of Attachment and the Social Development of Cognition. In Security of Attachment and the Social Development of Cognition (1st ed., 3). Psychology Press.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Rethinking infant knowledge: Toward an adaptive process account of successes and failures in object permanence tasks</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Munakata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Mcclelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">H</forename><surname>Johnson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">S</forename><surname>Siegler</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-295X.104.4.686</idno>
+		<ptr target="https://doi.org/10.1037/0033-295X.104.4.686" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">104</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="686" to="713" />
+			<date type="published" when="1997">1997</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Munakata, Y., McClelland, J. L., Johnson, M. H., &amp; Siegler, R. S. (1997). Rethinking infant knowledge: Toward an adaptive process account of successes and failures in object permanence tasks. Psychological Review, 104(4), 686-713. https://doi.org/10.1037/0033- 295X.104.4.686</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Relationship of cognitive and affective behaviors to fear of strangers in male infants</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">B</forename><surname>Paradise</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Curcio</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/h0036601</idno>
+		<ptr target="https://doi.org/https://doi.org/10.1037/h0036601" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Psychology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="476" to="483" />
+			<date type="published" when="1974">1974</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Paradise, E. B., &amp; Curcio, F. (1974). Relationship of cognitive and affective behaviors to fear of strangers in male infants. Developmental Psychology, 10(4), 476-483. https://doi.org/https://doi.org/10.1037/h0036601</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<monogr>
+		<title level="m" type="main">Le mécanisme du développement mental et les lois du groupement des opérations: Esquisse d&apos;une théorie opératoire de l&apos;intelligence [The mechanism of mental development and the laws of grouping of operations</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Piaget</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1941">1941</date>
+		</imprint>
+	</monogr>
+	<note>Sketch of an operative theory of intelligence</note>
+	<note type="raw_reference">Piaget, J. (1941). Le mécanisme du développement mental et les lois du groupement des opérations: Esquisse d&apos;une théorie opératoire de l&apos;intelligence [The mechanism of mental development and the laws of grouping of operations: Sketch of an operative theory of intelligence].</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Archives de Psychologie</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">112</biblScope>
+			<biblScope unit="page" from="215" to="285" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Archives de Psychologie, 28(112), 215-285.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<monogr>
+		<title level="m" type="main">The construction of reality in the child</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Piaget</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1954">1954</date>
+			<publisher>Basic Books</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Piaget, J. (1954). The construction of reality in the child. Basic Books.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">The onset of working memory in infants</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Reznick</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">D</forename><surname>Morrow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">D</forename><surname>Goldman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Snyder</surname></persName>
+		</author>
+		<idno type="DOI">10.1207/s15327078in0601_7</idno>
+		<ptr target="https://doi.org/10.1207/s15327078in0601_7" />
+	</analytic>
+	<monogr>
+		<title level="j">Infancy</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="145" to="154" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Reznick, J. S., Morrow, J. D., Goldman, B. D., &amp; Snyder, J. (2004). The onset of working memory in infants. Infancy, 6(1), 145-154. https://doi.org/10.1207/s15327078in0601_7</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Distance-maintaining in infants&apos; reaction to an adult stranger</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ricard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">G</forename><surname>Décarie</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1467-9507.1993.tb00009.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1467-9507.1993.tb00009.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Social Development</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="145" to="165" />
+			<date type="published" when="1993">1993</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ricard, M., &amp; Décarie, T. G. (1993). Distance-maintaining in infants&apos; reaction to an adult stranger. Social Development, 2(2), 145-165. https://doi.org/10.1111/j.1467- 9507.1993.tb00009.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Patterns of fear development during infancy</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Scarr</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Salapatek</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Merrill-Palmer Quarterly of Behavior and Development</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="53" to="90" />
+			<date type="published" when="1970">1970</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Scarr, S., &amp; Salapatek, P. (1970). Patterns of fear development during infancy. Merrill-Palmer Quarterly of Behavior and Development, 16(1), 53-90.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title level="a" type="main">The onset of fear of stranger and the incongruity hypothesis</title>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">R</forename><surname>Schaffer</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1469-7610.1966.tb02167.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1469-7610.1966.tb02167.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Child Psychology and Psychiatry</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="95" to="106" />
+			<date type="published" when="1966">1966</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Schaffer, H. R. (1966). The onset of fear of stranger and the incongruity hypothesis. Journal of Child Psychology and Psychiatry, 7(2), 95-106. https://doi.org/10.1111/j.1469- 7610.1966.tb02167.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Measuring infant spatial working memory using a modified delayed-response procedure</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">B</forename><surname>Schwartz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">S</forename><surname>Reznick</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/741943714</idno>
+		<ptr target="https://doi.org/10.1080/741943714" />
+	</analytic>
+	<monogr>
+		<title level="j">Memory</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="124" />
+			<date type="published" when="1999">1999</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Schwartz, B. B., &amp; Reznick, J. S. (1999). Measuring infant spatial working memory using a modified delayed-response procedure. Memory, 7(1), 1-124. https://doi.org/10.1080/741943714</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Familiarity breeds searching: Infants reverse their novelty preferences when reaching for hidden objects</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Shinskey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Munakata</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="596" to="600" />
+			<date type="published" when="2005">2005</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Shinskey, J. L., &amp; Munakata, Y. (2005). Familiarity breeds searching: Infants reverse their novelty preferences when reaching for hidden objects. Psychological Science, 16(8), 596- 600.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Something old, something new: A developmental transition from familiarity to novelty preferences with hidden objects</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Shinskey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Munakata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><surname>Slaughter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Boh</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1467-7687.2009.00899.x</idno>
+		<ptr target="https://doi.org/https://doi.org/10.1207/S15327078IN0203_8" />
+	</analytic>
+	<monogr>
+		<title level="j">Developmental Science</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="405" to="413" />
+			<date type="published" when="2001">2010. 2001</date>
+		</imprint>
+	</monogr>
+	<note>Decalage in infants&apos; search for mothers versus toys demonstrated with a delayed response task Infancy</note>
+	<note type="raw_reference">Shinskey, J. L., &amp; Munakata, Y. (2010). Something old, something new: A developmental transition from familiarity to novelty preferences with hidden objects. Developmental Science, 13(2), 378-384. https://doi.org/10.1111/j.1467-7687.2009.00899.x Slaughter, V., &amp; Boh, W. (2001). Decalage in infants&apos; search for mothers versus toys demonstrated with a delayed response task. Infancy, 2(3), 405-413. https://doi.org/https://doi.org/10.1207/S15327078IN0203_8</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Wariness of strangers and the study of infant development</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">L</forename><surname>Sroufe</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1128323</idno>
+		<ptr target="https://doi.org/https://doi.org/10.2307/1128323" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">48</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="731" to="746" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Sroufe, A. L. (1977). Wariness of strangers and the study of infant development. Child Development, 48(3), 731-746. https://doi.org/https://doi.org/10.2307/1128323</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">A quantitative approach to the description and classification of primary social relationships</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">F</forename><surname>Strayer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Verissimo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">E</forename><surname>Vaughn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Howes</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Monographs of the Society for Research in Child Development</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="49" to="70" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Strayer, F. F., Verissimo, M., Vaughn, B. E., &amp; Howes, C. (1995). A quantitative approach to the description and classification of primary social relationships. Monographs of the Society for Research in Child Development, 60(2), 49-70.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">Novelty, familiarity, and significance of object in the assessment of object permanence</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Tardona</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bradley-Johnson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Psychoeducational Assessment</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="109" to="116" />
+			<date type="published" when="1984">1984</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Tardona, D. R., &amp; Bradley-Johnson, S. (1984). Novelty, familiarity, and significance of object in the assessment of object permanence. Journal of Psychoeducational Assessment, 2(2), 109- 116.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">The dynamics of embodiment: A field theory of infant perseverative reaching</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Thelen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Schoner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Scheier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">B</forename><surname>Smith</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Behavioral and Brain Sciences</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="page" from="1" to="86" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Thelen, E., Schoner, G., Scheier, C., &amp; Smith, L. B. (2001). The dynamics of embodiment: A field theory of infant perseverative reaching. Behavioral and Brain Sciences, 24, 1-86.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<monogr>
+		<title level="m" type="main">Assessment in Infancy: Ordinal Scales of Psychological Development</title>
+		<author>
+			<persName><forename type="first">I</forename><forename type="middle">C</forename><surname>Uzgiris</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Hunt</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1975">1975</date>
+			<publisher>University of Illinois Press</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Uzgiris, I. C., &amp; Hunt, J. M. (1975). Assessment in Infancy: Ordinal Scales of Psychological Development. University of Illinois Press.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Appendix A: The Attachment Q-Set (Version 3.0). Monographs of the Society for</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Waters</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1540-5834.1995.tb00214.x</idno>
+		<ptr target="https://doi.org/https://doi.org/10.1111/j.1540-5834.1995.tb00214.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Research in Child Development</title>
+		<imprint>
+			<biblScope unit="volume">60</biblScope>
+			<biblScope unit="issue">2-3</biblScope>
+			<biblScope unit="page" from="234" to="246" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Waters, E. (1995). Appendix A: The Attachment Q-Set (Version 3.0). Monographs of the Society for Research in Child Development, 60(2-3), 234-246. https://doi.org/https://doi.org/10.1111/j.1540-5834.1995.tb00214.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title level="a" type="main">Infants&apos; reactions to an approaching stranger: Description, validation, and functional significance of wariness</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Waters</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Matas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">A</forename><surname>Sroufe</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1128127</idno>
+		<ptr target="https://doi.org/https://doi.org/10.2307/1128127" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="348" to="356" />
+			<date type="published" when="1975">1975</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Waters, E., Matas, L., &amp; Sroufe, L. A. (1975). Infants&apos; reactions to an approaching stranger: Description, validation, and functional significance of wariness. Child Development, 46(2), 348-356. https://doi.org/https://doi.org/10.2307/1128127</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<monogr>
+		<title level="m" type="main">Proximity/Exploration Balance 35. Child is independent with parent. Prefers to play on his/her own; leaves parent easily when he/she wants to play</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Proximity/Exploration Balance 35. Child is independent with parent. Prefers to play on his/her own; leaves parent easily when he/she wants to play.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<monogr>
+		<title level="m" type="main">Child clearly shows a pattern of using parent as a base from which to explore</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child clearly shows a pattern of using parent as a base from which to explore.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<monogr>
+		<title level="m" type="main">Child will accept and enjoy loud sounds or being bounced around in play, if parent smiles and shows that it is supposed to be fun</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child will accept and enjoy loud sounds or being bounced around in play, if parent smiles and shows that it is supposed to be fun.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<monogr>
+		<title level="m" type="main">If parent reassures him/her by saying &quot;It&apos;s OK&apos; or &quot;It won&apos;t hurt you</title>
+		<imprint/>
+	</monogr>
+	<note>child will approach or play with things that initially made him/her cautious or afraid</note>
+	<note type="raw_reference">If parent reassures him/her by saying &quot;It&apos;s OK&apos; or &quot;It won&apos;t hurt you&quot;, child will approach or play with things that initially made him/her cautious or afraid.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<monogr>
+		<title level="m" type="main">When child is near parent and sees something he/she wants to play with, he/she fusses or tries to drag parent over to it</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">When child is near parent and sees something he/she wants to play with, he/she fusses or tries to drag parent over to it.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<monogr>
+		<title level="m" type="main">When child finds something new to play with, he/she carries it to parent or shows it to them from across the room</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">When child finds something new to play with, he/she carries it to parent or shows it to them from across the room.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<monogr>
+		<title level="m" type="main">Child enjoys relaxing in parent&apos;s lap</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child enjoys relaxing in parent&apos;s lap.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<monogr>
+		<title level="m" type="main">Child stays closer to parent or returns to parent more often than the simple task of keeping track of them requires</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child stays closer to parent or returns to parent more often than the simple task of keeping track of them requires.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<monogr>
+		<title level="m" type="main">Child uses parent&apos;s facial expressions as good source of information when something looks risky or threatening</title>
+		<imprint/>
+	</monogr>
+	<note>Differential Response to Caregiver</note>
+	<note type="raw_reference">Child uses parent&apos;s facial expressions as good source of information when something looks risky or threatening. Differential Response to Caregiver</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<monogr>
+		<title level="m" type="main">When he/she is upset or injured, child will accept comforting from adults other than parent</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">When he/she is upset or injured, child will accept comforting from adults other than parent.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<monogr>
+		<title level="m" type="main">Child readily lets new adults hold or share things he/she has</title>
+		<imprint/>
+	</monogr>
+	<note>if they ask to</note>
+	<note type="raw_reference">Child readily lets new adults hold or share things he/she has, if they ask to.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<monogr>
+		<title level="m" type="main">Child enjoys being hugged or held by people other than his/her parents and/or grandparents</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child enjoys being hugged or held by people other than his/her parents and/or grandparents.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<monogr>
+		<title level="m" type="main">Child cries when parent leaves him/her at home with babysitter or grandparent</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child cries when parent leaves him/her at home with babysitter or grandparent.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<monogr>
+		<title level="m" type="main">Runs to parent with a shy smile when new people visit the home</title>
+		<imprint/>
+	</monogr>
+	<note>Positive Affect</note>
+	<note type="raw_reference">Runs to parent with a shy smile when new people visit the home. Positive Affect</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<monogr>
+		<title level="m" type="main">Child quickly gets used to people or things that initially made him/her shy or frightened him/her</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child quickly gets used to people or things that initially made him/her shy or frightened him/her.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<monogr>
+		<title level="m" type="main">Child acts like an affectionate parent toward dolls, pets</title>
+		<imprint/>
+	</monogr>
+	<note>or infants</note>
+	<note type="raw_reference">Child acts like an affectionate parent toward dolls, pets, or infants.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Child is fearless</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child is fearless.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<monogr>
+		<title level="m" type="main">Child easily grows fond of adults who visit his/her home and are friendly to him/her</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child easily grows fond of adults who visit his/her home and are friendly to him/her.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<monogr>
+		<title level="m">Child is more interested in people than in things</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child is more interested in people than in things.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<monogr>
+		<title level="m" type="main">Child laughs and smiles easily with a lot of different people</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child laughs and smiles easily with a lot of different people.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<monogr>
+		<title level="m" type="main">Child is willing to talk to new people, show them toys, or show them what he/she can do</title>
+		<imprint/>
+	</monogr>
+	<note>if parent asks him/her to</note>
+	<note type="raw_reference">Child is willing to talk to new people, show them toys, or show them what he/she can do, if parent asks him/her to.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<monogr>
+		<title level="m" type="main">If visitors laugh at or approve of something the child does, he/she repeats it again and again</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">If visitors laugh at or approve of something the child does, he/she repeats it again and again.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<monogr>
+		<title level="m" type="main">Child enjoys climbing all over visitors when he/she plays with them</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child enjoys climbing all over visitors when he/she plays with them.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<monogr>
+		<title level="m" type="main">When the family has visitors, child wants them to pay a lot of attention to him/her</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">When the family has visitors, child wants them to pay a lot of attention to him/her.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<monogr>
+		<title level="m" type="main">Child quickly loses interest in new adults if they do anything that annoys him/her</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child quickly loses interest in new adults if they do anything that annoys him/her.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<monogr>
+		<title level="m" type="main">Child&apos;s initial reaction when people visit the home is to ignore or avoid them, even if he/she eventually warms up to them</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child&apos;s initial reaction when people visit the home is to ignore or avoid them, even if he/she eventually warms up to them.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<monogr>
+		<title level="m" type="main">Child largely ignores adults who visit the home, finds his/her own activities more interesting</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child largely ignores adults who visit the home, finds his/her own activities more interesting.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<monogr>
+		<title level="m" type="main">When given a choice, child would rather play with toys than with adults</title>
+		<imprint>
+			<publisher>Endurance</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">When given a choice, child would rather play with toys than with adults. Endurance</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<monogr>
+		<title level="m">Child is strongly attracted to new activities and new toys</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child is strongly attracted to new activities and new toys.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<monogr>
+		<title level="m" type="main">Child spends most of his/her play time with just a few favorite toys or activities</title>
+		<imprint/>
+	</monogr>
+	<note type="raw_reference">Child spends most of his/her play time with just a few favorite toys or activities.</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

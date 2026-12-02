@@ -1,0 +1,25 @@
+{
+  "status": "done",
+  "format": "html",
+  "engine": "plagiarism",
+  "report_file": "plagiarism_report_Replication-of-Comparative-Framing-in-the-Workplac.html",
+  "paper_id": "manuscript",
+  "title": "Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?",
+  "modules": [
+    "plagiarism"
+  ],
+  "phrases": {
+    "total": 519,
+    "searched": 120,
+    "seed": 590642,
+    "cumulative": 118,
+    "runs": 1
+  },
+  "summary": [
+    {
+      "module": "plagiarism",
+      "traffic_light": "green",
+      "summary_text": "Text overlap 0.9% across 18 source(s); 0.9% from sources not in the reference list."
+    }
+  ]
+}

@@ -1,0 +1,949 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main"></title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">81560855C06D8CDCC7B29A3411DD0018</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-13T08:01+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>emotion differentiation</term>
+					<term>robustness</term>
+					<term>reproducibility</term>
+					<term>preregistration</term>
+					<term>experience sampling</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Wabnegger and colleagues proposed that the variables belief in conspiracy theories and alternative medicine are associated with maladaptive emotion regulation, although only the conspiracy belief part was tested in their recent paper <ref type="bibr" target="#b30">(Wabnegger et al., 2024)</ref>, whereas the alternative medicine part was hypothesized in their preregistration <ref type="bibr" target="#b29">(Wabnegger, 2022)</ref>. This article presents a reanalysis of their experience-sampling study, examining the robustness of these hypothesized associations with emotion granularity. Across 24 analyses, only two (8%) yielded statistically significant effects consistent with the original hypotheses: Conspiracy belief only showed a statistically significant effect in the reproduced analysis, while beliefs in alternative medicine yielded inconsistent effects. These findings challenge the robustness of the original findings. Small effect sizes and missing data preclude definitive conclusions about null effects. The reanalysis highlights the importance of transparent preregistration and analytical robustness checks when interpreting both confirmatory and exploratory findings and planning future replications.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>In a recent article, entitled "Believing in conspiracy theories: The role of emotional granularity and maladaptive emotion regulation strategies", <ref type="bibr">Wabnegger and colleagues (2024)</ref> have described and tested the association between an inclination to believe in conspiracy theories and emotion granularity in a comprehensive experience-sampling study. The focus of their study was to identify predictors for emotion granularity, where they tested sets of preregistered predictors across several models. In this work, I aim to complement their approach by proposing additional analytical strategies designed to more directly test their preregistered confirmatory hypothesis, as outlined in the preregistration by <ref type="bibr" target="#b29">Wabnegger (2022)</ref>. <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref> described emotional granularity, also known as emotion differentiation, as the capacity of human beings to discern subtle differences between similar emotional states <ref type="bibr" target="#b1">(Barrett et al., 2001)</ref>. This ability is argued to be critical for effective emotion regulation <ref type="bibr" target="#b14">(Kalokerinos et al., 2019)</ref>. To select the appropriate regulation strategy, individuals should ideally identify the specific emotion they are experiencing. Low differentiation hinders successful emotion regulation, whereas high differentiation may enable individuals to better manage their daily emotional experiences <ref type="bibr" target="#b16">(Kashdan et al., 2015)</ref>.</p><p>The authors theorized that individuals who endorse conspiracy theories often exhibit blackand-white thinking. This rigid cognitive style oversimplifies complex issues <ref type="bibr" target="#b12">(Iannello et al., 2022)</ref> and, consequently, individuals may struggle to appreciate the nuances of emotional experiences. Given that the belief in conspiracies (or conspiracy ideation) is driven by negative emotions and linked to emotional dysregulation, <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref> hypothesized an association between emotional granularity and belief in conspiracy theories in a way that stronger belief is associated with lower emotion granularity.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Overview of the methods of the original study</head><p>To test this hypothesis, the authors conducted an experience-sampling study, where participants first answered socio-demographic questions and filled out several questionnaires with rating scales. The relevant variables for the confirmatory hypotheses were preregistered, reported in the original article (depicted in Table <ref type="table" target="#tab_0">S1</ref>, <ref type="url" target="https://osf.io/ekzfp/">https://osf.io/ekzfp/</ref>) and included the Generic conspiracy belief scale (GCB; relevant for the hypothesis; <ref type="bibr" target="#b5">Brotherton et al., 2013)</ref>, and several control variables, including a multiple choice vocabulary intelligence test (as a measure for verbal ability; <ref type="bibr" target="#b19">Lehrl et al., 1995)</ref>, the Brief symptom inventory (including anxiety and depression scales; <ref type="bibr" target="#b25">Spitzer et al., 2011)</ref>, and Perception of own feelings (including scales for clarity of own feelings and emotional self-awareness; <ref type="bibr" target="#b20">Lischetzke et al., 2001)</ref>. Among these scales was also a self-reported granularity measure <ref type="bibr" target="#b15">(Kang &amp; Shaver, 2004</ref>; see below).</p><p>In the article, the authors also describe that they gathered data on the Holistic Complementary and Alternative Health Questionnaire <ref type="bibr" target="#b11">(Hyland et al., 2003)</ref>, which was not used due to its relatively low reliability. However, as this scale had a prominent part in the preregistration, it will be discussed further below.</p><p>For the experience-sampling desing, the authors followed Ottenstein and Lischetzke (2020) by providing participants with a smartphone app. Using this app, participants got prompted two times per day for a week (i.e., 14 times in total) to describe their current emotional states using affective adjectives. Two raters would later rate the specificity of emotions (where, e.g., "isolated" would be a more specific word than "bad" for an emotional state). In line with <ref type="bibr" target="#b1">Barrett et al. (2001)</ref>, the authors focused on negative emotions.</p><p>The authors used two emotion granularity measures. First, they created a performance-based index (interrater reliability: Cohen's κ = .65) based on the raters' categorization of participants' described negative emotion adjectives as a proxy for emotion granularity, where higher scores indicated higher granularity (for details, see <ref type="bibr" target="#b30">Wabnegger et al., 2024)</ref>. Second, they obtained self-reported ratings of emotion granularity based on the Range and Differentiation of Emotional Experience Scale (7 items, example item: "Each emotion has a very distinct and unique meaning to me"; 1 = "strongly disagree, 4 = "strongly agree", McDonald's ω = .86) When testing the self-reported emotion granularity ratings in a linear model with the predictors clarity of own feelings, emotional self-awareness, participant age, participant gender, anxiety, depression, and GCB, only the former three predictors showed an effect, but not the hypothesized last predictor, b = 0.110, SE = 0.077, β = 0.095, t (151) = 1.44, p = .152. When testing performance-based emotion granularity in a multilevel model (participants as cluster variable) with the same predictors, depression showed an effect, as well as the hypothesized predictor conspiracy belief, b = -0.193, SE = 0.095, β = -0.129, t (89.49) = -2.04, p = .044.</p><p>As the hypothesized effect was found in the performance-based measure only, the authors discussed that performance-based granularity may be the more accurate measure as it captures actual abilities in emotion regulation <ref type="bibr" target="#b30">(Wabnegger et al., 2024)</ref> <ref type="foot" target="#foot_0">foot_0</ref> : "Emotional granularity is considered a skill that varies between individuals, as it reflects the ability to differentiate between complex emotional experiences <ref type="bibr" target="#b16">(Kashdan et al., 2015)</ref>. Self-report measures, on the other hand, are more likely to reflect a person's beliefs about themselves rather than an accurate representation of their current emotional experiences <ref type="bibr" target="#b23">(Robinson &amp; Clore, 2002)</ref>."</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypothesis in the preregistration and the original article and analysis</head><p>The corresponding first author preregistered the main hypothesis on the Open Science Framework <ref type="bibr" target="#b29">(Wabnegger, 2022)</ref>, which reads as follows:</p><p>"The endorsement of conspiracy theories and alternative medicine will be associated with dysfunctional emotion regulation and diminished emotion differentiation."</p><p>Notably, "dysfunctional emotion regulation and diminished emotion differentiation" correspond with "emotion granularity", in line with the authors' theorizing. This hypothesis implies a negative association between "endorsement of conspiracy theories" and emotion granularity. Additionally, the preregistered hypothesis contains the variable of "endorsement … of alternative medicine", for which a negative association with emotion granularity is implied in the wording. Hence, the formulation of the preregistered hypothesis suggests that both predictor variables -endorsement of conspiracy theories and alternative medicine -should presumably be tested for their effects on emotional granularity.</p><p>In the original article, the authors <ref type="bibr" target="#b30">(Wabnegger et al., 2024</ref>) state the following hypothesis: "[W]e hypothesized that individuals with lower emotional granularity (i.e., considering emotions as either good or bad) would be more likely to endorse conspiracist ideation."</p><p>As stated above and transparently described in the paper, the authors directly tested this hypothesis in two confirmatory models using a linear regression for self-reported granularity and a multilevel model for performance-based granularity. Importantly, and in line with the hypothesis, in the second model performance-based granularity and conspiracy belief were negatively associated. Furthermore, the authors report in their supplemental materials that there was no statistically significant zero-order correlation for performance-based emotion granularity and conspiracy belief, r = -.159, p = .070, N = 130.</p><p>Of note, the hypothesis of the original article <ref type="bibr" target="#b30">(Wabnegger et al., 2024)</ref> did not refer to endorsement of alternative medicine, despite being present in the preregistration. Moreover, a theoretical description of the relevance of alternative medicine in their model was notably absent in both the theory section and the discussion section. But in their methods section, the authors did mention that they gathered data on the "Holistic Complementary and Alternative Health Questionnaire" (HCAHQ; <ref type="bibr" target="#b11">Hyland et al., 2003)</ref> consisting of two subscales. Those are the "holistic health" subscale, as well as the "complementary and alternative medicine" subscale. As the reliability measure of the total scale was "rather low" (McDonald's ω = .70) compared to other scales used (McDonald's ω &gt; .80), the authors excluded this scale from the later analysis.</p><p>However, I would consider the exclusion of this scale problematic for two apparent reasons: i) the established HCAHQ was presumably included in the preregistration for initial theoretical reasons, implying an intrinsic interest of at least one of the authors to identify what kind effect could be found when conducting the analysis with this predictor; ii) a reliability of McDonald's ω = .70 is actually considered at the lower bound of "good" reliability (similar to the obtained Cronbach's α = .70; see <ref type="bibr" target="#b17">Kline, 1999;</ref><ref type="bibr" target="#b6">Cortina et al., 2020)</ref>. Quite on the contrary, a recent study suggests that many authors actually try to achieve reliability scores of .70 to make their scales seem to be more convincing for a publication <ref type="bibr" target="#b10">(Hussey et al., 2025)</ref>. Even reliability scores that are closer to .60 can be considered acceptable at times <ref type="bibr" target="#b17">(Kline, 1999)</ref>. Hence, this means that an exclusion of this scale does not seem to be well justified.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Statistical models and re-analysis approach</head><p>Here, I propose a set of reanalyses, which take interindividual differences in the endorsement of alternative medicine into account.</p><p>The authors described that they conducted multilevel models in the GAMLj package (version 3; Galluci, 2019) in jamovi (version 2.3; The jamovi project, 2022). They reasonably looked for the most parsimonious model to report. For performance-based granularity as a DV -a measure that was obtained at multiple time points -they eventually stressed that "[t]he best model resulted in a random intercept for subjects with random slopes for anxiety and emotional self-awareness", which was formalized as follows:</p><p>"performance-based granularity" ~1 + "sex" + "age" + "anxiety" + "depression" + "emotional self-awareness" + "clarity of own feelings" + "generic conspiracy beliefs" + (1 + "anxiety" + "emotional self-awareness" | "subject")</p><p>A similar linear regression model, but without random effects or intercepts, was used for the second dependent variable of self-reported emotion granularity, as this was based on measures gathered at one time point.</p><p>For this reanalysis approach, I decided to test four alternative models for the dependent variables performance-based emotional granularity and self-reported emotional granularity. These would account for the endorsement of alternative medicine, which was missing in the original paper, but stressed in the preregistration. These four analyses are analytically close to the original confirmatory models tested by the original authors, but extended them in sensible ways in line with the preregistration.</p><p>• Model 1: I add the full HCAHQ to the best fitting model by the original authors (and reduce complexity by excluding random effects when singular fit issues occur in the multilevel model).</p><p>• Model 2: I add the CAM subscale to the best fitting model by the original authors (and reduce complexity by excluding random effects when singular fit issues occur in the multilevel model).</p><p>• Model 3: I perform an analysis for a reduced, parsimonious model with the full HCAHQ scale, conspiracy belief and with the control variables gender and age.</p><p>• Model 4: I perform an analysis for a more parsimonious model with CAM subscale, conspiracy belief and with the control variables gender and age</p><p>Before performing these models, three points need to be addressed. First, the original study preregistered a sample size of "at least 100 participants" <ref type="bibr" target="#b29">(Wabnegger, 2022)</ref> and achieved a sample size of N = 165 <ref type="bibr" target="#b30">(Wabnegger et al., 2024)</ref>. And the confirmatory model for self-reported emotional granularity used N = 159 participants. For experience-sampling designs, complex power analyses, tailored to the specifics of the multilevel design, may be preferred, but sample sizes larger than 100 have been proposed to achieve sufficient statistical power <ref type="bibr">(Breevart et al., 2020;</ref><ref type="bibr">Bolger &amp; Laurenceau, 2013)</ref>. Likewise important is a sufficient number of measures.</p><p>Second, before conducting the analyses steps, I checked the data of the main dependent variable performance-based granularity, which was supposed to consist of 14 potential measures of each participant. Descriptive information on that matter was not reported by <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref>. In general, multilevel models can handle some missing data when there are plenty of repeated measures. However, in this case, missing data was the rule rather than the exception: only one participant (0.6%) reported his or her emotions on all 14 occasions, 22 participants (13.8%) did so between 7 and 13 times, 43 participants (16.9%) did so four to six times, 64 participants (40.1%) did so one to three times, and 30 participants (18.8%) did not report any emotions at all. On average, participants reported 3.24 emotions, which amounts to 23% of the potential cases. Hence, all statistical results from the multilevel models should be interpreted with extra caution.</p><p>Third, I built the complementary and alternative medicine (CAM) subscale, which was not reported in the original article. It consists of six items (example: "It is worthwhile trying complementary medicine before going to the doctor."; Pearson correlation range: 0.20 ≤ r ≤ 0.54), which showed good reliability (McDonald's ω = .79; see Figure <ref type="figure" target="#fig_0">1</ref> for inter-item correlations of relevant scales). Contrary, the second subscale for "holistic health" showed a much lower correlation range (example: "Positive thinking can help you fight off a minor illness."; -0.02 ≤ r ≤ 0.29) and bad reliability (McDonald's ω = .48), which justified its exclusion from further analyses. I calculated the mean score for the full scale<ref type="foot" target="#foot_2">foot_2</ref> and the first subscale and proceeded by performing the reanalysis. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Performance-based emotional granularity</head><p>Upon checking the original data sets, I first successfully reproduced <ref type="bibr">Wabnegger et al.s (2024)</ref> original multilevel model (distribution assumption: Gaussian; optimizer: bobyqa; degrees of freedom: Satterthwaite) for the dependent variable performance-based emotion granularity, as this was part of their Jamovi file, marginal R² = .073, conditional R² = .456, AIC = 1317.79, BIC = 1385.82. As described above, GCB showed an effect in the anticipated direction, b = -0.193, SE = 0.095, t (89.48) = -2.04, p = .044 (see full reproduced Model in Table <ref type="table" target="#tab_1">S2</ref>; and Jamovi files on <ref type="url" target="https://osf.io/ekzfp/">https://osf.io/ekzfp/</ref>).</p><p>For the new Model 1, I added the full HCAHQ scale and this model showed convergence issues, resulting in missing model fit indices. After rerunning this model without random effects for emotional self-awareness and anxiety, marginal R² = .102, conditional R² = .474, AIC = 1324.52, BIC = 1375.55, none of the predictors showed a statistically significant effect, as can be seen in Table <ref type="table" target="#tab_0">1</ref>. Notably, this was also true for both conspiracy belief, b = -0.160, SE = 0.109, t(129.381) = -1.50, p = 0.137, and endorsement of alternative medicine, b = -0.072, SE = 0.121, t(123.596)= -0.59, p = 0.556.</p><p>For Model 2, I exchanged HCAHQ with the CAM subscale. Upon convergence issues of this model, I excluded random effects for emotional self-awareness and anxiety. Results of the updated model, marginal R² = .103, conditional R² = .474, AIC = 1325.02, BIC = 1376.05, are shown in Table <ref type="table" target="#tab_1">2</ref>, but again, neither conspiracy belief, nor alternative medicine showed an effect, p ≥ .167.</p><p>Results for the more parsimonious Models 3 and 4 (see Table <ref type="table">S3</ref> and S4) looked similar: none of the preregistered hypothesized effects could be confirmed, ps ≥ .348. Some minor effects were found for age and gender, but they did not seem to be particularly robust in regard to the other models.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Self-reported emotion granularity</head><p>As for the multilevel model, I reproduced the confirmatory analysis for self-reported emotion granularity as reported in <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref>, adjusted R² = .363, AIC = 312.01, BIC = 342.76. Conspiracy belief did not show an effect in this model, b = 0.110, SE = 0.077, β = 0.10, t(150)= 1.44, p = 0.152.</p><p>For Model 1 (Table <ref type="table">3</ref>), I added the full HCAHQ to the original model, adjusted R² = .385, AIC = 307.49, BIC = 341.32, which changed the model fit, ΔR² = .024, p = .014. Conspiracy belief still did not yield a meaningful effect, b = 0.038, SE = 0.081, β = 0.03, t(150) = 0.48, p = .635, but the added predictor HCAHQ showed a positive effect, b = 0.215, SE = 0.086, β = 0.17, t(150) = 2.50, p = .014. Hence, the belief in alternative medicine was associated with higher self-reported emotion granularity, which is contrary to the preregistered hypothesis.</p><p>For Model 2 (Table <ref type="table" target="#tab_2">4</ref>), I added the CAM subscale, which showed a better reliability than the full scale and addresses the preregistered hypothesis seemingly better. But this model did not fit better than the original, adjusted R² = .372, AIC = 310.84, BIC = 344.67, and consequently, neither the CAM subscale, nor conspiracy belief showed an effect, ps ≥ .085.</p><p>In the more parsimonious Models 3 and 4, which included only gender and age as control variables, I did not find any support for any of the hypothesized effects, ps ≥ .259 (see Table <ref type="table">S5</ref> and <ref type="table">S6</ref>). Discussion Understanding why some people are better in regulating their emotions -which are an integral part of our daily lives -than others is an interesting and worthwhile endeavor in psychological research. In this regard, <ref type="bibr">Wabnegger and colleagues (2024)</ref> aimed at testing several predictors in a comprehensive experience-sampling study.</p><p>The original study had multiple strengths, including the relatively large preregistered sample size for an experience-sampling design, multiple theoretically well-reasoned control variables and predictors that seem to be highly relevant to explain differences in emotion regulation, and -particularly -the use of Open Science practices, including shared, reproducible data and analyses and a preregistration of the design and hypotheses.</p><p>As previous research has shown <ref type="bibr" target="#b28">(van den Akker et al., 2023)</ref>, a preregistration can make discrepancies and changes with regard to hypotheses or analyses strategies visible. For other researchers, this visibility is a good thing as it allows for correcting and potentially improving previous analyses strategies. As a recent large-scale study has shown <ref type="bibr" target="#b0">(Aczel et al., 2026)</ref>, reanalyzing data can reveal other outcomes that are not necessarily in line with the previous finding -but which are nonetheless important to demonstrate the range of possible justifiable analytic decisions.</p><p>In this case, the original study focused solely on one aspect of the preregistration, namely a data exploration of a potentially negative association between belief in conspiracies and emotion granularity. The authors found an effect with performance-based emotion granularity, but not self-reported emotion granularity. They carefully concluded that "individuals [with a reduced ability to differentiate between negative emotions] may become more susceptible to adopting conspiracy beliefs". <ref type="foot" target="#foot_3">3</ref> They also wrote that self-report measures may be inferior to performance-based measures, as they reflect actual behavior and, hence, may be more accurate.</p><p>However, when re-analyzing these predictors in these extended analyses, belief in conspiracies did not show an effect in any of the models that I tested. Furthermore, the belief in alternative medicine showed a positive effect in three models, where two pointed in the opposite direction than hypothesized. Together with the reproduced analyses from <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref>, only 2 out of 24 analyses showed a statistically significant effect in line with the hypotheses (see Figure <ref type="figure" target="#fig_1">2</ref>), which is equivalent to 8% of all performed models. Of note, these effects emerged for the DV performance-based granularity alone, which was based on limited data from the participants. With this in mind and based on the improved statistical models, I come to a different conclusion than the original authors: it cannot be concluded that maladaptive emotion regulation strategies are substantially associated with belief in conspiracy theories or belief in alternative medicine.</p><p>However, as also mentioned in the original publication, I cannot conclude either that there is really no association, as the small effect sizes imply that larger samples may be required to spot such effects. Taking the significant standardized effect of alternative medicine from Model 1 as a threshold for meaningful effects, β = 0.171 (equivalent to f² = .051), one would need to replicate this study with a sample of at least N = 213 participants (based on an a priori power analysis for linear models with one tested predictor among nine predictors, α error rate = .05 and a suggested power of 1-β = 0.90; <ref type="bibr" target="#b7">Faul et al., 2007)</ref> to gain more confidence in these effects if they indeed show. Naturally, one would also have to assure that a much larger proportion of the performance-based measure is filled out to really draw substantial conclusions. Furthermore, equivalence testing may be applied to make qualified statements on potential null effects <ref type="bibr" target="#b18">(Lakens et al. 2018)</ref>.</p><p>Given the results of this reanalysis, I want to reiterate common suggestions for the reporting and discussion of future research. First, using the preregistration actively as a guide <ref type="bibr" target="#b21">(Nosek et al., 2018)</ref> in a paper is valuable for readers to later distinguish confirmatory from exploratory analyses: the former should be based on a solid theoretical foundation, whereas the latter may spark follow-up research to gain more confidence. However, keeping a preregistration deliberately vague or omitting central information about it in the paper can actually be damaging to science, as it could fuel the impression that preregistration can be used as means to mere virtue signaling <ref type="bibr" target="#b4">(Brohmer et al., 2026)</ref>. Second, one should actively consider effect sizes, which illuminate whether results at hand need to be interpreted with care in case effect sizes -even if statistically significant -may be too small to allow conclusions. This can also be beneficial in discussions about future research with an emphasis on which sample sizes may actually be required in future replication attempts (as I did in the previous paragraph; see <ref type="bibr">also Funder &amp; Ozer, 2019)</ref>. Third, when precise analyses strategies were not possible to be preregistered for confirmatory analyses, it may be beneficial to highlight multiple possible, reasonable paths of analyzing data (see <ref type="bibr" target="#b26">Steegen et al., 2016)</ref>. That way, one can show to what degree identified effects may or may not be robust. Note: Effects can be found in the tables in the supplemental materials and Jamovi file; * two p-values are reported for the alternative medicine full and subscale, respectively.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>Upon reanalyzing the data by <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref> in line with their preregistration <ref type="bibr" target="#b29">(Wabnegger, 2022)</ref>, I did not find evidence for their previously reported association between conspiracy beliefs and performance-based or self-reported emotion granularity in the large majority of the tested models. Furthermore, I did not find robust evidence for an association between belief in alternative medicine and emotion granularity in the same models. Hence, these findings extend the original results of <ref type="bibr" target="#b30">Wabnegger et al. (2024)</ref> by demonstrating that if different predictors and paths of analysis are considered, the original effect of conspiracy belief vanishes. But further research with much larger samples would be required to verify, if this null effect is robust, or if a small effect, as it was found in the original study, is indeed present.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Inter-item correlations of the conspiracy belief scale and endorsement of alternative medicine scale. Note: A: GCB full scale; B: HCAHQ full scale; C: CAM subscale; D: holistic health subscale (not analyzed further)</figDesc><graphic coords="7,70.85,163.10,453.60,420.90" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Summary of reasonable hypothesis tests.</figDesc><graphic coords="12,70.85,452.11,453.60,264.00" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1 .</head><label>1</label><figDesc>Fixed effects of Model 1 with performance-based granularity</figDesc><table><row><cell>Variable</cell><cell>b</cell><cell>SE</cell><cell>Lower 95%CI</cell><cell>Upper 95%CI</cell><cell>df</cell><cell>t</cell><cell>p</cell></row><row><cell>Intercept</cell><cell>1.814</cell><cell>0.136</cell><cell>1.547</cell><cell cols="2">2.081 112.893</cell><cell>13.345</cell><cell>&lt;.001</cell></row><row><cell>BSI_Anxiety</cell><cell>-0.052</cell><cell>0.112</cell><cell>-0.271</cell><cell cols="2">0.168 113.511</cell><cell>-0.464</cell><cell>0.643</cell></row><row><cell>BSI_Depression</cell><cell>0.141</cell><cell>0.114</cell><cell>-0.084</cell><cell cols="2">0.365 120.204</cell><cell>1.228</cell><cell>0.222</cell></row><row><cell>WEGF_ESA</cell><cell>-0.114</cell><cell>0.108</cell><cell>-0.326</cell><cell cols="2">0.098 120.123</cell><cell>-1.056</cell><cell>0.293</cell></row><row><cell>WEGF_KLA</cell><cell>0.236</cell><cell>0.139</cell><cell>-0.038</cell><cell cols="2">0.509 117.885</cell><cell>1.690</cell><cell>0.094</cell></row><row><cell>age</cell><cell>-0.014</cell><cell>0.007</cell><cell>-0.027</cell><cell cols="2">0 134.776</cell><cell>-2.002</cell><cell>0.047</cell></row><row><cell>female -male</cell><cell>0.157</cell><cell>0.160</cell><cell>-0.157</cell><cell cols="2">0.471 128.549</cell><cell>0.984</cell><cell>0.327</cell></row><row><cell>diverse -male</cell><cell>1.011</cell><cell>0.400</cell><cell>0.225</cell><cell cols="2">1.797 111.752</cell><cell>2.526</cell><cell>0.013</cell></row><row><cell>GCB</cell><cell>-0.163</cell><cell>0.109</cell><cell>-0.377</cell><cell cols="2">0.051 129.381</cell><cell>-1.494</cell><cell>0.137</cell></row><row><cell>HCAHQ</cell><cell>-0.072</cell><cell>0.121</cell><cell>-0.310</cell><cell cols="2">0.167 123.596</cell><cell>-0.590</cell><cell>0.556</cell></row><row><cell cols="8">Note: multilevel model; hypothesized effects are bold; intercept variance = 0.360, residual</cell></row><row><cell cols="2">variance = 0.509, ICC = 0.415</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2 .</head><label>2</label><figDesc>Fixed effects of Model 2 with performance-based granularity</figDesc><table><row><cell>Variable</cell><cell>b</cell><cell>SE</cell><cell>Lower 95%CI</cell><cell>Upper 95%CI</cell><cell>df</cell><cell>t</cell><cell>p</cell></row><row><cell>Intercept</cell><cell>1.811</cell><cell>0.135</cell><cell>1.545</cell><cell cols="2">2.077 112.732</cell><cell cols="2">13.38 &lt;.001</cell></row><row><cell>BSI_Anxiety</cell><cell>-0.052</cell><cell>0.111</cell><cell>-0.271</cell><cell cols="2">0.167 113.651</cell><cell cols="2">-0.467 0.641</cell></row><row><cell>BSI_Depression</cell><cell>0.141</cell><cell>0.113</cell><cell>-0.082</cell><cell cols="2">0.364 119.389</cell><cell cols="2">1.243 0.216</cell></row><row><cell>WEGF_ESA</cell><cell>-0.121</cell><cell>0.108</cell><cell>-0.333</cell><cell cols="2">0.092 119.025</cell><cell cols="2">-1.116 0.267</cell></row><row><cell>WEGF_KLA</cell><cell>0.233</cell><cell>0.139</cell><cell>-0.041</cell><cell cols="2">0.506 118.332</cell><cell cols="2">1.671 0.097</cell></row><row><cell>age</cell><cell>-0.014</cell><cell>0.007</cell><cell>-0.027</cell><cell cols="2">0.000 135.729</cell><cell cols="2">-2.038 0.043</cell></row><row><cell>female -male</cell><cell>0.166</cell><cell>0.159</cell><cell>-0.147</cell><cell cols="2">0.479 129.399</cell><cell cols="2">1.041 0.300</cell></row><row><cell>diverse -male</cell><cell>1.008</cell><cell>0.400</cell><cell>0.223</cell><cell cols="2">1.793 111.806</cell><cell cols="2">2.524 0.013</cell></row><row><cell>GCB</cell><cell>-0.152</cell><cell>0.109</cell><cell>-0.367</cell><cell cols="2">0.063 127.813</cell><cell cols="2">-1.389 0.167</cell></row><row><cell>CAM</cell><cell>-0.067</cell><cell>0.078</cell><cell>-0.220</cell><cell cols="2">0.086 123.872</cell><cell cols="2">-0.857 0.393</cell></row><row><cell cols="7">Note: multilevel model; hypothesized effects are bold; intercept variance = 0.359, residual</cell><cell></cell></row><row><cell cols="2">variance = 0.508, ICC = 0.414</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 4 .</head><label>4</label><figDesc>Model 2 with self-reported granularity</figDesc><table><row><cell>Variable</cell><cell>b</cell><cell>SE</cell><cell>Lower 95%CI</cell><cell>Upper 95%CI</cell><cell>df</cell><cell>t</cell><cell>p</cell></row><row><cell>Intercept</cell><cell>-0.088</cell><cell>0.469</cell><cell>-1.015</cell><cell cols="3">0.839 150 -0.188</cell><cell>0.851</cell></row><row><cell>BSI_Axiety</cell><cell>0.036</cell><cell>0.087</cell><cell>-0.136</cell><cell cols="3">0.207 150 0.413</cell><cell>0.680</cell></row><row><cell cols="2">BSI_Depression 0.055</cell><cell>0.089</cell><cell>-0.120</cell><cell cols="3">0.231 150 0.624</cell><cell>0.534</cell></row><row><cell>WEGF_ESA</cell><cell>0.386</cell><cell>0.087</cell><cell>0.215</cell><cell cols="3">0.558 150 4.448</cell><cell>&lt; .001</cell></row><row><cell>WEGF_KLA</cell><cell>0.587</cell><cell>0.102</cell><cell>0.386</cell><cell cols="3">0.788 150 5.782</cell><cell>&lt; .001</cell></row><row><cell>age</cell><cell>0.012</cell><cell>0.005</cell><cell>0.002</cell><cell cols="3">0.022 150 2.317</cell><cell>0.022</cell></row><row><cell>female-male</cell><cell>-0.033</cell><cell>0.117</cell><cell>-0.263</cell><cell cols="3">0.197 150 -0.282</cell><cell>0.778</cell></row><row><cell>diverse-male</cell><cell>-0.141</cell><cell>0.335</cell><cell>-0.803</cell><cell cols="3">0.521 150 -0.420</cell><cell>0.675</cell></row><row><cell>GCB</cell><cell>0.059</cell><cell>0.082</cell><cell>-0.102</cell><cell cols="3">0.221 150 0.725</cell><cell>0.470</cell></row><row><cell>CAM</cell><cell>0.095</cell><cell>0.055</cell><cell>-0.013</cell><cell cols="3">0.204 150 1.732</cell><cell>0.085</cell></row><row><cell cols="6">Note: general linear model; hypothesized effects are bold; all VIF &lt; 1.3</cell><cell></cell><cell></cell></row></table></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="1" xml:id="foot_0"><p>The authors also discussed further exploratory findings, such the effect of anxiety on emotion granularity, as well as effects from models with conspiracy belief as dependent variable and indices from the Heidelberg Form for Emotion Regulation Strategies scale(Izadpanah et al.,  </p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>2019). However, as they were not part of the confirmatory analysis involving emotion granularity, I do not focus on them here.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="2" xml:id="foot_2"><p>It must be noted thatWabnegger et al.s (2024)  dataset contains 12 HCAHQ items, but the scale was created with only 11 items. Upon checking the original article<ref type="bibr" target="#b11">(Hyland et al., 2003)</ref>, it turned out that the 11-item scale, excluding item 9, was recommended. Hence, I stick to the 11-item solution.</p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="3" xml:id="foot_3"><p>According to the introduction, the authors were interested in an association between conspiracy belief and emotion granularity, rather than causal effects. Hence, they also discuss the role of conspiracy belief as a potential consequence of maladaptive emotion regulation, rather than as a cause of it (which is implied from the way they tested it in their models).</p></note>
+		</body>
+		<back>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Investigating the analytical robustness of the social and behavioural sciences</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Aczel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Szaszi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">T</forename><surname>Clelland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kovacs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Holzmeister</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Van Ravenzwaaij</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Geraldes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename></persName>
+		</author>
+		<idno type="DOI">10.1038/s41586-025-09844-9</idno>
+		<ptr target="https://doi.org/10.1038/s41586-025-09844-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature</title>
+		<imprint>
+			<biblScope unit="volume">652</biblScope>
+			<biblScope unit="issue">8108</biblScope>
+			<biblScope unit="page" from="135" to="142" />
+			<date type="published" when="2026">2026</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Aczel, B., Szaszi, B., Clelland, H. T., Kovacs, M., Holzmeister, F., Van Ravenzwaaij, D., ... &amp; Geraldes, D. (2026). Investigating the analytical robustness of the social and behavioural sciences. Nature, 652(8108), 135-142. https://doi.org/10.1038/s41586-025-09844-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Knowing what you&apos;re feeling and knowing what to do about it: Mapping the relation between emotion differentiation and emotion regulation</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Barrett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gross</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C</forename><surname>Christensen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Benvenuto</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/02699930143000239</idno>
+		<ptr target="https://doi.org/10.1080/02699930143000239" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition &amp; Emotion</title>
+		<imprint>
+			<biblScope unit="volume">15</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="713" to="724" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barrett, L. F., Gross, J., Christensen, T. C., &amp; Benvenuto, M. (2001). Knowing what you&apos;re feeling and knowing what to do about it: Mapping the relation between emotion differentiation and emotion regulation. Cognition &amp; Emotion, 15(6), 713-724. https://doi.org/10.1080/02699930143000239</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<monogr>
+		<title level="m" type="main">Intense Longitudinal Methods: An Introduction to Diary and Experience Sampling Research</title>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bolder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J.-P</forename><surname>Laurenceau</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2013">2013</date>
+			<publisher>Guilford</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bolder, N. &amp; Laurenceau, J.-P. (2013). Intense Longitudinal Methods: An Introduction to Diary and Experience Sampling Research. Guilford.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Engagement during demanding workdays: A diary study on energy gained from off-job activities</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Breevaart</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Bakker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Derks</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">C V</forename><surname>Van Vuuren</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/str0000127</idno>
+		<ptr target="https://doi.org/10.1037/str0000127" />
+	</analytic>
+	<monogr>
+		<title level="j">International Journal of Stress Management</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="45" to="52" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Breevaart, K., Bakker, A. B., Derks, D., &amp; van Vuuren, T. C. V. (2020). Engagement during demanding workdays: A diary study on energy gained from off-job activities. International Journal of Stress Management, 27(1), 45-52. https://doi.org/10.1037/str0000127</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">The State of Study Preregistration -How Science Benefits From It and How to Apply It</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Brohmer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hofer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Von Götz</surname></persName>
+		</author>
+		<idno type="DOI">10.25364/978-3-903374-47-8_04</idno>
+		<ptr target="https://doi.org/10.25364/978-3-903374-47-8_04" />
+	</analytic>
+	<monogr>
+		<title level="m">Open Science -Chance oder Herausforderung?</title>
+		<editor>
+			<persName><forename type="first">E</forename><surname>Stadler</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">H</forename><surname>Klug</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Graz University Library Publishing</publisher>
+			<date type="published" when="2026">2026</date>
+			<biblScope unit="page" from="55" to="77" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brohmer, H., Hofer, G., von Götz, S. (2026). The State of Study Preregistration -How Science Benefits From It and How to Apply It. In E. Stadler &amp; H. Klug (eds.). Open Science - Chance oder Herausforderung? (pp. 55-77). Graz University Library Publishing, https://doi.org/10.25364/978-3-903374-47-8_04</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Measuring belief in conspiracy theories: The generic conspiracist beliefs scale</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Brotherton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">C</forename><surname>French</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">D</forename><surname>Pickering</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2013.00279</idno>
+		<ptr target="https://doi.org/10.3389/fpsyg.2013.00279" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in psychology</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="page">279</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brotherton, R., French, C. C., &amp; Pickering, A. D. (2013). Measuring belief in conspiracy theories: The generic conspiracist beliefs scale. Frontiers in psychology, 4, 279. https://doi.org/10.3389/fpsyg.2013.00279</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">From alpha to omega and beyond! A look at the past, present, and (possible) future of psychometric soundness in the Journal of Applied Psychology</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Cortina</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Sheng</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">K</forename><surname>Keener</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">R</forename><surname>Keeler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">K</forename><surname>Grubb</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Schmitt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Tonidandel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><forename type="middle">M</forename><surname>Summerville</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Heggestad</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">C</forename><surname>Banks</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/apl0000815</idno>
+		<ptr target="https://doi.org/10.1037/apl0000815" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Applied Psychology</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page" from="1351" to="1381" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Cortina, J. M., Sheng, Z., Keener, S. K., Keeler, K. R., Grubb, L. K., Schmitt, N., Tonidandel, S., Summerville, K. M., Heggestad, E. D., &amp; Banks, G. C. (2020). From alpha to omega and beyond! A look at the past, present, and (possible) future of psychometric soundness in the Journal of Applied Psychology. Journal of Applied Psychology, 105(12), 1351-1381. https://doi.org/10.1037/apl0000815</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">G* Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Faul</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Erdfelder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">G</forename><surname>Lang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Buchner</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/BF03193146</idno>
+		<ptr target="https://doi.org/10.3758/BF03193146" />
+	</analytic>
+	<monogr>
+		<title level="j">Behavior research methods</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="175" to="191" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Faul, F., Erdfelder, E., Lang, A. G., &amp; Buchner, A. (2007). G* Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. Behavior research methods, 39(2), 175-191. https://doi.org/10.3758/BF03193146</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Evaluating effect size in psychological research: Sense and nonsense</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">C</forename><surname>Funder</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">J</forename><surname>Ozer</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2515245919847202</idno>
+		<ptr target="https://doi.org/10.1177/2515245919847202" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in methods and practices in psychological science</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="156" to="168" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Funder, D. C., &amp; Ozer, D. J. (2019). Evaluating effect size in psychological research: Sense and nonsense. Advances in methods and practices in psychological science, 2(2), 156-168. https://doi.org/10.1177/2515245919847202</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<monogr>
+		<title level="m" type="main">GAMLj: General analyses for linear models</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Gallucci</surname></persName>
+		</author>
+		<ptr target="https://gamlj.github.io/" />
+		<imprint>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note>jamovi module</note>
+	<note type="raw_reference">Gallucci, M. (2019). GAMLj: General analyses for linear models. [jamovi module]. Retrieved from https://gamlj.github.io/</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">An aberrant abundance of Cronbach&apos;s alpha values at. 70</title>
+		<author>
+			<persName><forename type="first">I</forename><surname>Hussey</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Alsalti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bosco</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Elson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Arslan</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/25152459241287123</idno>
+		<ptr target="https://doi.org/10.1177/25152459241287123" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Methods and Practices in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">25152459241287123</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hussey, I., Alsalti, T., Bosco, F., Elson, M., &amp; Arslan, R. (2025). An aberrant abundance of Cronbach&apos;s alpha values at. 70. Advances in Methods and Practices in Psychological Science, 8(1), 25152459241287123. https://doi.org/10.1177/25152459241287123</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Developing a measure of attitudes: The holistic complementary and alternative medicine questionnaire</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">E</forename><surname>Hyland</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">T</forename><surname>Lewith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Westoby</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/s0965-2299(02)00113-9</idno>
+		<ptr target="https://doi.org/10.1016/s0965-2299(02)00113-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Complementary Therapies in Medicine</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="33" to="38" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hyland, M. E., Lewith, G. T., &amp; Westoby, C. (2003). Developing a measure of attitudes: The holistic complementary and alternative medicine questionnaire. Complementary Therapies in Medicine, 11(1), 33-38. https://doi.org/10.1016/s0965-2299(02)00113-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Black-and-white thinking and conspiracy beliefs prevent parents from vaccinating their children against COVID-19</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Iannello</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Colautti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Magenes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Antonietti</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cancer</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/acp.3999</idno>
+		<ptr target="https://doi.org/10.1002/acp.3999" />
+	</analytic>
+	<monogr>
+		<title level="j">Applied Cognitive Psychology</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1177" to="1187" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Iannello, P., Colautti, L., Magenes, S., Antonietti, A., &amp; Cancer, A. (2022). Black-and-white thinking and conspiracy beliefs prevent parents from vaccinating their children against COVID-19. Applied Cognitive Psychology, 36(6), 1177-1187. https://doi.org/10.1002/acp.3999</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Development and validation of the Heidelberg form for emotion regulation strategies (HFERST): Factor structure, reliability, and validity</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Izadpanah</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Barnow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">B</forename><surname>Neubauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Holl</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1073191117720283</idno>
+		<ptr target="https://doi.org/10.1177/1073191117720283" />
+	</analytic>
+	<monogr>
+		<title level="j">Assessment</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="880" to="906" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Izadpanah, S., Barnow, S., Neubauer, A. B., &amp; Holl, J. (2019). Development and validation of the Heidelberg form for emotion regulation strategies (HFERST): Factor structure, reliability, and validity. Assessment, 26(5), 880-906. https://doi.org/10.1177/1073191117720283</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Differentiate to regulate: Low negative emotion differentiation is associated with ineffective use but not selection of emotion-regulation strategies</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Kalokerinos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Erbas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ceulemans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kuppens</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0956797619838763</idno>
+		<ptr target="https://doi.org/10.1177/0956797619838763" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">30</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="863" to="879" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kalokerinos, E. K., Erbas, Y., Ceulemans, E., &amp; Kuppens, P. (2019). Differentiate to regulate: Low negative emotion differentiation is associated with ineffective use but not selection of emotion-regulation strategies. Psychological Science, 30(6), 863-879. https://doi.org/10.1177/0956797619838763</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Individual differences in emotional complexity: Their psychological implications</title>
+		<author>
+			<persName><forename type="first">S.-M</forename><surname>Kang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">R</forename><surname>Shaver</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.0022-3506.2004.00277.x</idno>
+		<ptr target="https://doi.org/10.1111/j.0022-3506.2004.00277.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Personality</title>
+		<imprint>
+			<biblScope unit="volume">72</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="687" to="726" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kang, S.-M., &amp; Shaver, P. R. (2004). Individual differences in emotional complexity: Their psychological implications. Journal of Personality, 72(4), 687-726. https://doi.org/10.1111/j.0022-3506.2004.00277.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title level="a" type="main">Unpacking emotion differentiation: Transforming unpleasant experience by perceiving distinctions in negativity</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">B</forename><surname>Kashdan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">F</forename><surname>Barrett</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">E</forename><surname>Mcknight</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0963721414550708</idno>
+		<ptr target="https://doi.org/10.1177/0963721414550708" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Directions in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">24</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="10" to="16" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kashdan, T. B., Barrett, L. F., &amp; McKnight, P. E. (2015). Unpacking emotion differentiation: Transforming unpleasant experience by perceiving distinctions in negativity. Current Directions in Psychological Science, 24(1), 10-16. https://doi.org/10.1177/0963721414550708</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<monogr>
+		<title level="m" type="main">Handbook of Psychological Testing</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Kline</surname></persName>
+		</author>
+		<idno type="DOI">10.4324/9781315812274</idno>
+		<ptr target="https://doi.org/10.4324/9781315812274" />
+		<imprint>
+			<date type="published" when="1999">1999</date>
+			<publisher>Routledge</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kline, P. (1999). Handbook of Psychological Testing. Routledge. https://doi.org/10.4324/9781315812274</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Equivalence testing for psychological research: A tutorial</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Lakens</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Scheel</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Isager</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2515245918770963</idno>
+		<ptr target="https://doi.org/10.1177/2515245918770963" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in methods and practices in psychological science</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="259" to="269" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lakens, D., Scheel, A. M., &amp; Isager, P. M. (2018). Equivalence testing for psychological research: A tutorial. Advances in methods and practices in psychological science, 1(2), 259- 269. https://doi.org/10.1177/2515245918770963</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Multiple choice vocabulary test MWT as a valid and short test to estimate premorbid intelligence</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Lehrl</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Triebig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Fischer</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1600-0404.1995.tb07018.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1600-0404.1995.tb07018.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Neurologica Scandinavica</title>
+		<imprint>
+			<biblScope unit="volume">91</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="335" to="345" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lehrl, S., Triebig, G., &amp; Fischer, B. (1995). Multiple choice vocabulary test MWT as a valid and short test to estimate premorbid intelligence. Acta Neurologica Scandinavica, 91(5), 335-345. https://doi.org/10.1111/j.1600-0404.1995.tb07018.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Die Wahrnehmung eigener und fremder Gefühle</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lischetzke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Eid</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Wittig</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Trierweiler</surname></persName>
+		</author>
+		<idno type="DOI">10.1026//0012-1924.47.4.167</idno>
+		<ptr target="https://doi.org/10.1026//0012-1924.47.4.167" />
+	</analytic>
+	<monogr>
+		<title level="j">Diagnostica</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="167" to="177" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lischetzke, T., Eid, M., Wittig, F., &amp; Trierweiler, L. (2001). Die Wahrnehmung eigener und fremder Gefühle. Diagnostica, 47(4), 167-177. https://doi.org/10.1026//0012-1924.47.4.167</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">The preregistration revolution</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">A</forename><surname>Nosek</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">R</forename><surname>Ebersole</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">C</forename><surname>Dehaven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Mellor</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.1708274114</idno>
+		<ptr target="https://doi.org/10.1073/pnas.1708274114" />
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">115</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="2600" to="2606" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Nosek, B. A., Ebersole, C. R., DeHaven, A. C., &amp; Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Development of a novel method of emotion differentiation that uses open-ended descriptions of momentary affective states</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Ottenstein</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Lischetzke</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1073191119839138</idno>
+		<ptr target="https://doi.org/10.1177/1073191119839138" />
+	</analytic>
+	<monogr>
+		<title level="j">Assessment</title>
+		<imprint>
+			<biblScope unit="volume">27</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<biblScope unit="page" from="1928" to="1945" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ottenstein, C., &amp; Lischetzke, T. (2020). Development of a novel method of emotion differentiation that uses open-ended descriptions of momentary affective states. Assessment, 27(8), 1928-1945. https://doi.org/10.1177/1073191119839138</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">Belief and feeling: Evidence for an accessibility model of emotional self-report</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">D</forename><surname>Robinson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">L</forename><surname>Clore</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-2909.128.6.934</idno>
+		<ptr target="https://doi.org/10.1037/0033-2909.128.6.934" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">128</biblScope>
+			<biblScope unit="page" from="934" to="960" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Robinson, M. D., &amp; Clore, G. L. (2002). Belief and feeling: Evidence for an accessibility model of emotional self-report. Psychological Bulletin, 128, 934-960. https://doi.org/10.1037/0033-2909.128.6.934</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">At what sample size do correlations stabilize</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">D</forename><surname>Schönbrodt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Perugini</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jrp.2013.05.009</idno>
+		<ptr target="https://doi.org/10.1016/j.jrp.2013.05.009" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Research in Personality</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="609" to="612" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Schönbrodt, F. D., &amp; Perugini, M. (2013). At what sample size do correlations stabilize? Journal of Research in Personality, 47(5), 609-612. https://doi.org/10.1016/j.jrp.2013.05.009</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Die Kurzform des Brief Symptom Inventory (BSI-18): Erste Befunde zu den psychometrischen Kennwerten der deutschen Version. [The short version of the Brief Symptom Inventory (BSI-18): Preliminary psychometric properties of the German translation</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Spitzer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Hammer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Löwe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Grabe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Barnow</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Rose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Wingenfeld</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">J</forename><surname>Freyberger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">H</forename><surname>Franke</surname></persName>
+		</author>
+		<idno type="DOI">10.1055/s-0031-1281602</idno>
+		<ptr target="https://doi.org/10.1055/s-0031-1281602" />
+	</analytic>
+	<monogr>
+		<title level="m">Fortschritte der Neurologie, Psychiatrie</title>
+		<imprint>
+			<publisher>Georg Thieme Verlag KG</publisher>
+			<date type="published" when="2011">2011</date>
+			<biblScope unit="volume">79</biblScope>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Spitzer, C., Hammer, S., Löwe, B., Grabe, H. J., Barnow, S., Rose, M., Wingenfeld, K., Freyberger, H. J., &amp; Franke, G. H. (2011). Die Kurzform des Brief Symptom Inventory (BSI- 18): Erste Befunde zu den psychometrischen Kennwerten der deutschen Version. [The short version of the Brief Symptom Inventory (BSI-18): Preliminary psychometric properties of the German translation.]. In Fortschritte der Neurologie, Psychiatrie (Bd. 79). Georg Thieme Verlag KG. https://doi.org/10.1055/s-0031-1281602</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Increasing transparency through a multiverse analysis</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Steegen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Tuerlinckx</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Gelman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Vanpaemel</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1745691616658637</idno>
+		<ptr target="https://doi.org/10.1177/1745691616658637" />
+	</analytic>
+	<monogr>
+		<title level="j">Perspectives on Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="702" to="712" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Steegen, S., Tuerlinckx, F., Gelman, A., &amp; Vanpaemel, W. (2016). Increasing transparency through a multiverse analysis. Perspectives on Psychological Science, 11(5), 702-712. https://doi.org/10.1177/1745691616658637</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<monogr>
+		<ptr target="https://www.jamovi.org" />
+		<title level="m">The jamovi project</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note>jamovi. (Version 2.3 Computer Software</note>
+	<note type="raw_reference">The jamovi project (2022). jamovi. (Version 2.3) [Computer Software]. Retrieved from https://www.jamovi.org</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title level="a" type="main">Selective hypothesis reporting in psychology: Comparing preregistrations and corresponding publications</title>
+		<author>
+			<persName><forename type="first">O</forename><forename type="middle">R</forename><surname>Van Den Akker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Van Assen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Enting</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>De Jonge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><forename type="middle">H</forename><surname>Ong</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Rüffer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">.</forename><forename type="middle">.</forename><surname>Bakker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename></persName>
+		</author>
+		<idno type="DOI">10.1177/25152459231187988</idno>
+		<ptr target="https://doi.org/10.1177/25152459231187988" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Methods and Practices in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">25152459231187988</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">van den Akker, O. R., van Assen, M. A., Enting, M., de Jonge, M., Ong, H. H., Rüffer, F., ... &amp; Bakker, M. (2023). Selective hypothesis reporting in psychology: Comparing preregistrations and corresponding publications. Advances in Methods and Practices in Psychological Science, 6(3), 25152459231187988. https://doi.org/10.1177/25152459231187988</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wabnegger</surname></persName>
+		</author>
+		<ptr target="https://osf.io/kxrds" />
+		<title level="m">Conspiracy, Emotion regulation, Emotion differentiation</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wabnegger, A. (2022). Conspiracy, Emotion regulation, Emotion differentiation. Preregistration retrieved from https://osf.io/kxrds</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Believing in conspiracy theories: The role of emotional granularity and maladaptive emotion regulation strategies</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wabnegger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Potthoff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Schienle</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/acp.4198</idno>
+		<ptr target="https://doi.org/10.1002/acp.4198" />
+	</analytic>
+	<monogr>
+		<title level="j">Applied Cognitive Psychology</title>
+		<imprint>
+			<biblScope unit="volume">38</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">4198</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wabnegger, A., Potthoff, J., &amp; Schienle, A. (2024). Believing in conspiracy theories: The role of emotional granularity and maladaptive emotion regulation strategies. Applied Cognitive Psychology, 38(3), e4198. https://doi.org/10.1002/acp.4198</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

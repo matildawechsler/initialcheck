@@ -1,0 +1,45 @@
+{
+  "package": "R2 Shinskey",
+  "audit_date": "2026-11-19",
+  "engine": "opencode/DeepSeek-V4-Flash",
+  "rules": "REPRO_STANDARDS.md",
+  "type": "CONCEPTUAL_REPLICATION",
+  "target": {
+    "study": "Slaughter, V., & Boh, W. (2001). Decalage in infants' search for mothers versus toys demonstrated with a delayed response task. Infancy, 2(3), 405-413.",
+    "doi": "10.1207/S15327078IN0203_8",
+    "claim": "Positive decalage: infants tolerated longer delays when searching for their mother than an object (M=28 s vs 7 s)"
+  },
+  "submission": {
+    "title": "Decalage in Infants' Search for a Person Versus an Object in a Delayed Response Task",
+    "author": "Dr Jeanne L Shinskey, Royal Holloway, University of London",
+    "article_type": "Conceptual replication (LeBel et al. 2018 taxonomy)",
+    "manuscript_assessed": "Decalage in Search for Person vs Object unblinded R1.docx (tracked changes resolved to accepted/final state; authoritative latest version)",
+    "files": [
+      "Decalage in Search for Person vs Object unblinded R1.docx (authoritative manuscript, changes accepted)",
+      "Decalage submitted.pdf (blinded version, superseded)",
+      "JRR revisn ltr.docx (cover letter + response to reviewers)",
+      "Infancy reviews.pdf (0 bytes - empty/corrupt)"
+    ]
+  },
+  "data_code": {
+    "data_available": false,
+    "code_available": false,
+    "preregistered": false,
+    "reason_data": "Parental consent for public data sharing not obtained (collected 2011-2012)",
+    "reason_code": "All analyses conducted in SPSS",
+    "reproducibility_mode": "static/consistency verification only"
+  },
+  "replication_definition": {
+    "taxonomy": "LeBel et al. (2018)",
+    "closeness": "Conceptual replication - same core construct (person vs object search persistence) and delayed-response paradigm, but different person (unfamiliar woman vs mother), larger object (67x67x63 cm teddy bear vs 38 cm), and different operationalization of search persistence (delay to first failure vs maximum successful delay)",
+    "success_criterion": "Greater search persistence for the unfamiliar person than the unfamiliar object would be consistent with generalization of the original finding; the observed opposite (negative decalage) is reported as a reversal",
+    "closeness_table": "Table 1 in the manuscript compares hypotheses, constructs, operationalizations, populations, stimuli, procedures, physical settings and contextual variables"
+  },
+  "notable": [
+    "Study data collected 2011-2012 as an undergraduate research project (author was the supervisor, not the student); retrospectively framed as a conceptual replication",
+    "Two-age-group recruitment plan; older group discontinued due to undergraduate project deadline",
+    "Power analysis conducted retrospectively (G*Power 3.1.9.2, N=21, 85% power, f=.35)",
+    "Manuscript now includes a Lay Summary and a 'Social Impact and Responsibility' section (present in the DOCX), and names the institution (Royal Holloway, University of London)",
+    "Participants section opens with a stray/misplaced citation block (see SHK-008)"
+  ]
+}

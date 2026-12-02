@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ReproAI run report — Kaicher, Markman &amp; Gwilliams (2026) Lupyan-2007 replication</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:0;color:#1a1a1a;background:#f5f6f8;line-height:1.5}
+  .wrap{max-width:1080px;margin:0 auto;padding:24px}
+  header{background:#1f2a44;color:#fff;padding:28px 24px;border-bottom:5px solid #3a9f6d}
+  header h1{margin:0;font-size:22px}
+  header p{margin:6px 0 0;font-size:13px;opacity:.9}
+  h2{font-size:19px;margin:34px 0 10px;border-bottom:2px solid #d5d9e0;padding-bottom:6px;color:#1f2a44}
+  h3{font-size:15px;margin:18px 0 6px;color:#2c3e5c}
+  table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff;font-size:13px}
+  th,td{border:1px solid #dde1e8;padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:#eef1f6;font-weight:600}
+  tr:nth-child(even) td{background:#fafbfc}
+  .ok{color:#1f8a4c;font-weight:600}
+  .warn{color:#b8860b;font-weight:600}
+  .bad{color:#c0392b;font-weight:600}
+  .na{color:#7f8c8d}
+  .verdict{background:#fff;border-left:5px solid #3a9f6d;padding:14px 18px;margin:14px 0;font-size:14px}
+  .verdict b{color:#1f2a44}
+  .meta{background:#fff;border:1px solid #dde1e8;padding:12px 16px;font-size:13px}
+  .meta b{color:#1f2a44}
+  .finding{border:1px solid #dde1e8;background:#fff;border-radius:6px;margin:12px 0;padding:0}
+  .finding .h{padding:10px 14px;font-weight:600;border-bottom:1px solid #e5e8ee}
+  .finding.p0 .h{background:#fbeaea;color:#9b1c1c}
+  .finding.p1 .h{background:#fdf2e3;color:#a35b00}
+  .finding.p2 .h{background:#fdf8e6;color:#8a6d00}
+  .finding.p3 .h{background:#f2f4f7;color:#4a5568}
+  .finding .b{padding:10px 14px;font-size:13px}
+  .finding .b p{margin:6px 0}
+  .tag{display:inline-block;background:#e8edf5;border-radius:4px;padding:1px 7px;font-size:11px;margin-left:6px;vertical-align:middle}
+  code{background:#eef1f6;padding:1px 5px;border-radius:3px;font-family:Consolas,Menlo,monospace;font-size:12px}
+  .legend{font-size:12px;color:#555}
+  footer{margin:40px 0 20px;font-size:11px;color:#888;border-top:1px solid #dde1e8;padding-top:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:800px){.grid2{grid-template-columns:1fr}}
+  ul{margin:6px 0 6px 20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ReproAI run report — <em>Are Redundant Labels Helpful during Category Learning?</em> (Kaicher, Markman &amp; Gwilliams, 2026)</h1>
+  <p>Engine: opencode (DeepSeek-V4-Flash) · rules: REPRO_STANDARDS.md · audit date: 2026-10-30 · package: <code>R2 Kaicher</code></p>
+</header>
+<div class="wrap">
+
+<div class="meta">
+  <b>Package audited:</b> <code>R2 Kaicher</code> — close/online replication of Experiment 2 of Lupyan, Rakison &amp; McClelland (2007), <em>Journal of Experimental Psychology: General</em>.<br>
+  <b>Manuscript:</b> <code>StaRT+Replication_Lupyan2007-v2.docx</code> (8 pp.). <b>Analysis code:</b> <code>final_analyses.R</code> (and <code>final_analyses_revisions.R</code>, reviewer CIs) — R/tidyverse + emmeans.<br>
+  <b>Data:</b> 76 raw PsychoPy CSVs (<code>data/Full Sample/raw data</code>) → shipped <code>all_participants.csv</code> (10,944 trials) + <code>verification_scores.csv</code> (57 rows). <b>Prereg:</b> OSF <code>osf.io/rktc6</code>.<br>
+  <b>Mode:</b> <b>live execution (R 4.6.1) of the author's cleaning + analysis pipeline from the RAW data, plus raw→clean provenance trace.</b> The author's <code>clean_data()</code>/<code>glm()+joint_tests()</code> pipeline was run end-to-end from the 76 raw CSVs and verified to regenerate the shipped <code>all_participants.csv</code> byte-for-byte on the join key. No analysis-logic edits — the only deviations from the shipped script are (a) the unused <code>codebookr</code> library load dropped, and (b) the figure/plotting blocks skipped (not load-bearing for any number). Originals untouched; all work in <code>exec_check/</code>.
+</div>
+
+<h2>Bottom line</h2>
+<table>
+<tr><th>Severity</th><th>Count</th></tr>
+<tr><td><b>Total findings</b></td><td><b>6</b></td></tr>
+<tr><td>P0 — blocker</td><td>0</td></tr>
+<tr><td>P1 — high</td><td>0</td></tr>
+<tr><td>P2 — medium</td><td>2</td></tr>
+<tr><td>P3 — low</td><td>4</td></tr>
+</table>
+
+<div class="verdict">
+<b>Every statistic in the manuscript reproduces exactly from the shipped data and code.</b> A live run of the author's own R pipeline (R 4.6.1) reproduces the key Condition × Block interaction <b>exactly</b> — F(24, 648) = 0.235, p = 1.00, partial η² = 0.009 — and both main effects exactly as reported: Condition F(3, 648) = 6.774 (p = .0002, η² = 0.03) and Block F(8, 648) = 7.341 (η² = 0.08). All follow-up analyses reproduce too: the planned sidak contrasts (Auditory vs Written t(648) = 4.247, d = 0.459; Location vs No Label t(648) = −1.094, d = −0.118), the pooled F(8, 666) = 0.205 and written-vs-location F(8, 324) = 0.276 ANOVAs, the verification correlation r(55) = 0.468 and F(2, 54) = 1.105, and every exploratory analysis (block-as-numeric, age covariate F(3, 594) = 8.973, age-bin median split, younger-half t(324) = 3.98). The raw→clean pipeline regenerates the shipped <code>all_participants.csv</code> exactly (participant, condition, block, alien_stim, correct, trial all match). <b>The earlier best-effort Python check (which reported Condition ≈ 8.66 / Block ≈ 8.05) is superseded:</b> those values came from a standard Type II/III ANOVA in Python, not the author's <code>emmeans::joint_tests()</code> — the live R run confirms the reported 6.774 / 7.341 are correct. All findings are therefore <b>statistical-reporting / documentation / model-specification</b> issues (P2/P3) about the manuscript's own text and its fidelity to the preregistration — none affects the correctness of the shipped numbers.
+</div>
+
+<h2>Independent reimplementation / live execution</h2>
+<p class="legend">Console log: <code>exec_check/_R_run_console.log</code> (<code>==== DUMP ... ====</code> markers). The author's pipeline (raw CSVs → clean → summary → <code>glm(mean_correct ~ condition*block)</code> → <code>joint_tests()</code> → <code>emmeans</code> contrasts) was run end-to-end on R 4.6.1.</p>
+<table>
+<tr><th>Script</th><th>Re-implements / does</th><th>Manuscript exhibit / claim</th><th>Status</th></tr>
+<tr><td><code>run_and_dump.R</code> (author pipeline, unmodified logic)</td><td>Raw→clean (76 CSVs) → <code>all_participants.csv</code> provenance check → summary → confirmatory glm + <code>joint_tests()</code> + <code>F_to_eta2</code> + sidak planned contrasts</td><td>Table 6 + Results (§3.x)</td><td class="ok">OK — all reproduced exactly</td></tr>
+<tr><td><code>run_and_dump.R</code> (pooled / written-vs-location / verification)</td><td>Pooled-labels ANOVA, written-vs-location ANOVA, verification correlation + one-way ANOVA</td><td>Table 6 rows 4–5, 7–8; §3.2</td><td class="ok">OK — all reproduced exactly</td></tr>
+<tr><td><code>run_and_dump.R</code> + <code>_exp.R</code> (exploratory)</td><td>Block-as-numeric, age covariate, age-bin median split, younger-half analyses</td><td>§3.3 exploratory + Figure 4/5</td><td class="ok">OK — all reproduced exactly</td></tr>
+<tr><td><code>_cmp2.R</code> (provenance)</td><td>Re-derives <code>all_participants.csv</code> from the 76 raw CSVs and compares on the join key</td><td>Data transparency</td><td class="ok">OK — byte-identical on join key</td></tr>
+</table>
+
+<h2>Numerical reproducibility</h2>
+<p class="legend">Legend: ✅ identical at printed precision · ≈ differs by one unit of the last printed digit · ⚠ discrepant · ➖ not independently checkable. All values from a live R 4.6.1 run of the author's pipeline; Python reimplementation superseded (see verdict).</p>
+
+<h3>1. Sample &amp; data integrity</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (live)</th><th>Verdict</th></tr>
+<tr><td>N (participants)</td><td>76 (19/condition)</td><td>76 (19/condition)</td><td class="ok">✅</td></tr>
+<tr><td>Age range / mean</td><td>22–78 (M = 44)</td><td>22–78 (M = 43.7)</td><td class="ok">✅</td></tr>
+<tr><td>Gender</td><td>35 F / 38 M</td><td>35 F / 38 M</td><td class="ok">✅</td></tr>
+<tr><td>Blocks / trials</td><td>9 blocks × 16 trials</td><td>10,944 trials; 684 participant×block cells</td><td class="ok">✅</td></tr>
+<tr><td>Same-button exclusions</td><td>0</td><td>0</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>2. Confirmatory mixed ANOVA (Condition between, Block within)</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (live)</th><th>Verdict</th></tr>
+<tr><td>Condition × Block</td><td>F(24, 648) = 0.235, p = 1.00, η²<sub>p</sub> = 0.009</td><td>F(24,648)=0.235, p=1.0000, η²=8.63e-03</td><td class="ok">✅</td></tr>
+<tr><td>Main effect Condition</td><td>F(3, 648) = 6.774, p &lt; .001 (Table 6: .0002), η² = 0.03</td><td>F(3,648)=6.774, p=.0002, η²=0.03</td><td class="ok">✅</td></tr>
+<tr><td>Main effect Block</td><td>F(8, 648) = 7.341, p &lt; .0001, η² = 0.08</td><td>F(8,648)=7.341, η²=0.08</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>3. Planned contrasts (sidak)</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (live)</th><th>Verdict</th></tr>
+<tr><td>Auditory vs Written</td><td>t(648) = 4.247, p &lt; .0001, d = 0.459 [0.25, 0.67]</td><td>t=4.247, p&lt;.0001, d=0.459 [0.25,0.67]</td><td class="ok">✅</td></tr>
+<tr><td>Location vs No Label</td><td>t(648) = −1.094, p = .474, d = −0.118 [−0.33, 0.09]</td><td>t=−1.094, p=.474, d=−0.118 [−0.33,0.09]</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>4. Pooled and written-vs-location ANOVAs</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (live)</th><th>Verdict</th></tr>
+<tr><td>Pooled Condition × Block</td><td>F(8, 666) = 0.205, p = .990, η² = 0.0022</td><td>F(8,666)=0.205, p=.9900, η²=2.46e-03</td><td class="ok">✅</td></tr>
+<tr><td>Written vs Location C × B</td><td>F(8, 324) = 0.276, p = .974, η² = 0.007</td><td>F(8,324)=0.276, p=.9736, η²=6.77e-03</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>5. Verification-trial analyses</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (live)</th><th>Verdict</th></tr>
+<tr><td>Training × verification correlation</td><td>r(55) = 0.47, p &lt; .001, [0.24, 0.65]</td><td>r=0.4675, p=.000245</td><td class="ok">✅</td></tr>
+<tr><td>Verification ANOVA (Condition)</td><td>F(2, 54) = 1.105, p = .339, η² = 0.04</td><td>F(2,54)=1.105, p=.3387, η²=0.04</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>6. Exploratory analyses</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (live)</th><th>Verdict</th></tr>
+<tr><td>Block-as-numeric C × B</td><td>F(3, 676) = 0.254, p = .859</td><td>F(3,676)=0.254, p=.8586</td><td class="ok">✅</td></tr>
+<tr><td>Age covariate: Condition × Age</td><td>F(3, 594) = 8.973, η² = 0.04</td><td>F(3,594)=8.973, η²=0.04</td><td class="ok">✅</td></tr>
+<tr><td>Age covariate: C × B</td><td>F(24, 594) = 0.216</td><td>F(24,594)=0.216, p=1.0000</td><td class="ok">✅</td></tr>
+<tr><td>Median age</td><td>42</td><td>42</td><td class="ok">✅</td></tr>
+<tr><td>Younger-half: Auditory vs No Label</td><td>t(324) = 3.98, d = 0.606 [0.30, 0.91]</td><td>t=3.980, d=0.606 [0.30,0.91]</td><td class="ok">✅</td></tr>
+<tr><td>Younger-half: C × B</td><td>F(24, 324) = 0.210, η² = 0.02</td><td>F(24,324)=0.210, p=1.0000</td><td class="ok">✅</td></tr>
+<tr><td>Auditory younger vs older (age-bin)</td><td>t(594) = 3.551, d = 0.55 [0.24, 0.86]</td><td>t=3.551, d=0.550 [0.24,0.86]</td><td class="ok">✅</td></tr>
+</table>
+
+<h2>Findings (for the authors)</h2>
+
+<div class="finding p2">
+  <div class="h">KCH-001 — Manuscript's "We did not deviate from the preregistration in any way" is inaccurate <span class="tag">P2</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> §3.8 states the replication did not deviate from the preregistration, but the shipped analysis code differs from the prereg: (a) the planned-comparison <code>adjust</code> is <code>"sidak"</code> in <code>final_analyses.R</code> (l.240) whereas the preregistration specifies Tukey; (b) ad-hoc data cleaning not in the prereg — <code>age == 7 → NA</code> and <code>gender == "make" → "M"</code> (<code>clean_data()</code>, l.63–73); (c) several unregistered exploratory analyses (logistic LME, block-as-numeric, age covariate, age-bin median split) are presented as results rather than clearly exploratory.</p>
+    <p><b>Why it matters.</b> This is a transparency/verifiability issue, not a numbers error — the reported statistics all reproduce. But the claim of full preregistration fidelity is not supportable, and the procedural verification-trial deviation (9 vs the original's 14; prereg says 9 vs 10) is a related inconsistency.</p>
+    <p><b>Fix.</b> Correct the §3.8 statement and explicitly list each deviation (contrast adjustment, ad-hoc cleaning, exploratory analyses), and reconcile the verification-trial count with the prereg.</p>
+  </div>
+</div>
+
+<div class="finding p2">
+  <div class="h">KCH-002 — The "mixed ANOVA" is an OLS <code>glm</code> on cell means, not a true mixed/repeated-measures model <span class="tag">P2</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> The confirmatory model is <code>glm(mean_correct ~ condition * block)</code> on participant × block cell means (684 rows) with <code>emmeans::joint_tests()</code>, i.e. no random effect for participant. This is a between-subjects-style OLS on cell means; the within-subjects Block factor is not modelled with a participant error term, and the df (648) reflect 684 cells − parameters rather than a proper repeated-measures error structure.</p>
+    <p><b>Why it matters.</b> The manuscript labels this a "mixed ANOVA with Condition as a between-subjects factor and Block as a within-subjects factor," which is not what the code computes. It is a misdescribed method, though the numbers themselves are internally consistent and reproducible.</p>
+    <p><b>Fix.</b> Either implement a genuine mixed/repeated-measures model (e.g. <code>aov_ez</code> or a mixed-effects model with a random participant intercept) or describe the model accurately (a cell-means OLS with <code>joint_tests()</code>).</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">KCH-003 — Table 6 mislabels pooled and written-vs-location F-tests as t-tests <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> Table 6 rows 4 and 5 report the pooled and written-vs-location Condition × Block tests as <code>t(8, 666) = 0.205</code> and <code>t(8, 324) = 0.276</code>; these are F-tests (the code uses <code>joint_tests()</code>, and the in-text Results §3.2 reports them as F(8, 666) and F(8, 324)).</p>
+    <p><b>Why it matters.</b> A reporting label error — the statistic and df are correct, but the test-family label is wrong.</p>
+    <p><b>Fix.</b> Change <code>t</code> to <code>F</code> for these two rows in Table 6.</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">KCH-004 — Power analysis: partial η² = 0.07 "roughly translates to a partial Cohen's f of 0.87" <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> §Power states "a partial eta-squared effect size of 0.07 … roughly translates to a partial Cohen's f of 0.87." Cohen's f = √(η²/(1−η²)) = √(0.07/0.93) ≈ <b>0.274</b>, not 0.87 (which is roughly the value for η² ≈ 0.43). The manuscript's own following sentence correctly gives the non-partial η² ≈ 0.066 and Cohen's f ≈ 0.264, contradicting the 0.87.</p>
+    <p><b>Why it matters.</b> A mathematical error in the reported effect-size conversion; the stated power analysis (f = 0.264) is otherwise consistent with the G*Power sample sizes quoted.</p>
+    <p><b>Fix.</b> Correct "0.87" to the partial Cohen's f ≈ 0.27 (or restate using the non-partial f ≈ 0.264).</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">KCH-005 — Figure 5 caption n = 40 vs text n = 38 for the younger group <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> Figure 5 caption: "Category learning performance by condition, for the younger group only (42 years or less, n = 40)." The Results text (and the per-condition counts in the caption: 8+11+9+12 = 40) conflict with §3.3 which states the younger group is n = 38 and reports younger-only contrasts at df = 324 (i.e. 38 participants).</p>
+    <p><b>Why it matters.</b> An internal inconsistency in the reported younger-group sample size; the df in the statistics (324) match n = 38, not 40.</p>
+    <p><b>Fix.</b> Reconcile the younger-group N (38 vs 40) between the text, Figure 5 caption, and the per-condition counts.</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">KCH-006 — No AI/LLM-use statement found <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> No AI/LLM-use disclosure was found anywhere in the manuscript. If the journal requires one (many now do), it is missing.</p>
+    <p><b>Why it matters.</b> A compliance gap rather than a data issue; not required to evaluate the results.</p>
+    <p><b>Fix.</b> Add the required AI-use statement (if the journal mandates one).</p>
+  </div>
+</div>
+
+<h2>What this package already does right</h2>
+<ul>
+  <li><b>Fully reproducible numbers.</b> Every statistic in the manuscript reproduces exactly at printed precision from the shipped code + raw data, confirmed by a live R run of the author's own pipeline.</li>
+  <li><b>Raw data shipped, not just summaries.</b> 76 raw PsychoPy CSVs plus the processed <code>all_participants.csv</code> and <code>verification_scores.csv</code>, enabling a primitive-source trace.</li>
+  <li><b>The raw→clean pipeline reproduces the shipped data exactly.</b> Re-running <code>clean_data()</code> on the 76 raw CSVs regenerates <code>all_participants.csv</code> byte-for-byte on the join key (participant, condition, block, alien_stim, correct, trial — 0 mismatches), and the participant→condition mapping and per-participant row counts all match.</li>
+  <li><b>Open and preregistered.</b> Data, code, preregistration, and reproduction instructions are all openly available on OSF (DOI 10.17605/OSF.IO/XJFPU), preregistered 2025-12-02.</li>
+  <li><b>No PII.</b> The raw files are already anonymised (<code>-anon.csv</code>); participant IDs are sequential integers, no identifying fields found.</li>
+  <li><b>Deterministic live run.</b> The author's R analysis ran end-to-end without errors; no committed cache or hidden artifact is load-bearing.</li>
+</ul>
+
+<h2>What this audit does not guarantee</h2>
+<ul>
+  <li><b>The reported statistics are confirmed correct, but the analysis model is not a true mixed ANOVA.</b> See KCH-002 — this is a methodological/misdescription finding, not a reproduction failure.</li>
+  <li><b>Original-study (Lupyan et al., 2007) numbers</b> (e.g. F(24, 568) = 1.66, F(3, 71) = 3.18, the original effect sizes and CIs in the comparison table) are cited background values and were <b>not</b> independently recomputed from the original paper.</li>
+  <li><b>Figure pixel content</b> was validated via the underlying statistics, not regenerated pixel-wise; the figures were not re-rendered here.</li>
+  <li><b>Preregistration fidelity</b> (see KCH-001) is judged against the shipped code and the OSF preregistration, but the preregistration document was not re-verified line-by-line against the manuscript beyond the noted deviations.</li>
+  <li><b>The earlier Python reimplementation</b> (which reported Condition ≈ 8.66 / Block ≈ 8.05) is superseded — those values came from a standard Type II/III ANOVA, not the author's <code>emmeans::joint_tests()</code>. The live R run confirms 6.774 / 7.341.</li>
+</ul>
+
+<h2>Artifacts on disk (<code>exec_check/</code>)</h2>
+<table>
+<tr><th>Path</th><th>Contents</th></tr>
+<tr><td><code>data/</code></td><td>Working copy of the shipped data (raw + processed + all_participants.csv + verification_scores.csv); originals untouched.</td></tr>
+<tr><td><code>run_and_dump.R</code></td><td>Author pipeline (raw→clean→summary→confirmatory + pooled + written-vs-location + verification + exploratory) with <code>====DUMP====</code> markers.</td></tr>
+<tr><td><code>_cmp2.R</code>, <code>_cmp.R</code>, <code>_exp.R</code></td><td>Provenance comparison (raw→clean vs shipped) and exploratory-analysis drivers.</td></tr>
+<tr><td><code>out/author_stats.rds</code></td><td>All author-computed statistics (ANOVA tables, contrasts, effect sizes, scalars).</td></tr>
+<tr><td><code>_R_run_console.log</code></td><td>Console log (live run evidence).</td></tr>
+<tr><td><code>out/risk_register.json</code>, <code>out/architecture_report.json</code>, <code>out/advisory_plan.json</code></td><td>Machine-readable findings / architecture / remediation.</td></tr>
+</table>
+
+<footer>
+ReproAI reproducibility check · Kaicher, Markman &amp; Gwilliams (2026) · generated 2026-10-30 · all work performed on a copy in <code>exec_check/</code>; shipped originals unmodified.
+</footer>
+</div>
+</body>
+</html>

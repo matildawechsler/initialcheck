@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ReproAI run report — Klünther et al. (R2) computational reproduction of Brough et al. (2024)</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:0;color:#1a1a1a;background:#f5f6f8;line-height:1.5}
+  .wrap{max-width:1080px;margin:0 auto;padding:24px}
+  header{background:#1f2a44;color:#fff;padding:28px 24px;border-bottom:5px solid #1f8a4c}
+  header h1{margin:0;font-size:22px}
+  header p{margin:6px 0 0;font-size:13px;opacity:.9}
+  h2{font-size:19px;margin:34px 0 10px;border-bottom:2px solid #d5d9e0;padding-bottom:6px;color:#1f2a44}
+  h3{font-size:15px;margin:18px 0 6px;color:#2c3e5c}
+  table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff;font-size:13px}
+  th,td{border:1px solid #dde1e8;padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:#eef1f6;font-weight:600}
+  tr:nth-child(even) td{background:#fafbfc}
+  .ok{color:#1f8a4c;font-weight:600}
+  .warn{color:#b8860b;font-weight:600}
+  .bad{color:#c0392b;font-weight:600}
+  .na{color:#7f8c8d}
+  .verdict{background:#fff;border-left:5px solid #1f8a4c;padding:14px 18px;margin:14px 0;font-size:14px}
+  .verdict b{color:#1f2a44}
+  .meta{background:#fff;border:1px solid #dde1e8;padding:12px 16px;font-size:13px}
+  .meta b{color:#1f2a44}
+  .finding{border:1px solid #dde1e8;background:#fff;border-radius:6px;margin:12px 0;padding:0}
+  .finding .h{padding:10px 14px;font-weight:600;border-bottom:1px solid #e5e8ee}
+  .finding.p1 .h{background:#fdf2e3;color:#a35b00}
+  .finding.p2 .h{background:#fdf8e6;color:#8a6d00}
+  .finding.p3 .h{background:#f2f4f7;color:#4a5568}
+  .finding .b{padding:10px 14px;font-size:13px}
+  .finding .b p{margin:6px 0}
+  .tag{display:inline-block;background:#e8edf5;border-radius:4px;padding:1px 7px;font-size:11px;margin-left:6px;vertical-align:middle}
+  code{background:#eef1f6;padding:1px 5px;border-radius:3px;font-family:Consolas,Menlo,monospace;font-size:12px}
+  .legend{font-size:12px;color:#555}
+  footer{margin:40px 0 20px;font-size:11px;color:#888;border-top:1px solid #dde1e8;padding-top:14px}
+  ul{margin:6px 0 6px 20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ReproAI run report — <em>Testing the reproducibility and robustness of “Cognitive causes of ‘like me’ race and gender biases in human language production”</em> (Klünther et al., R2)</h1>
+  <p>Engine: opencode (DeepSeek-V4-Flash) · rules: REPRO_STANDARDS.md · audit date: 2026-11-26 · package: <code>R2 Klünther</code></p>
+</header>
+<div class="wrap">
+
+<div class="meta">
+  <b>Package audited:</b> <code>R2 Klünther</code> — a <b>computational reproduction + robustness checks</b> of Brough et al. (2024), <em>Cognitive causes of ‘like me’ race and gender biases in human language production</em>, <em>Nature Human Behaviour</em> 8(9), 1706–1715. Original data/code: OSF <code>https://osf.io/87vew/</code>. Reproduction data/code: GitHub <code>https://github.com/mariekluenter/like_me_study_reproduction</code> (cloned 2026-11-26, branch <code>main</code>, pushed 2026-11-25).<br>
+  <b>Manuscript assessed:</b> <code>R2_like_me_biases_1Sub.pdf</code> (the submitted blinded PDF). <b>Full reproduction report:</b> Klünter et al. (2026), DOI 10.5281/zenodo.24470095 (Report_LikeMe_v2.pdf).<br>
+  <b>Target:</b> whether the reported “like me” race/gender bias effects are computationally reproducible from the authors’ raw data + R scripts, and robust to alternative model specifications / exclusion criteria.<br>
+  <b>Data:</b> <b>AVAILABLE</b> (raw + processed, on OSF and mirrored in the GitHub repo). <b>Code:</b> <b>AVAILABLE</b> (original R scripts + reproduction R scripts, Quarto <code>.qmd</code>). <b>Preregistration:</b> the ORIGINAL study has multiple preregistrations (Studies 1–3 + rating studies + memory secondary analysis); the REPRODUCTION itself is <b>not preregistered</b> (the authors say so explicitly).<br>
+  <b>Mode:</b> <b>live R execution + reimplementation.</b> The reproduction’s headline analysis (memory naming task) was re-run end-to-end from the shipped reproduction data in R 4.6.1, and the shipped Study 3 model objects were loaded and compared to the manuscript. This is a focused screen of the primary claims, not a full claim-by-claim audit (see scope limits).
+</div>
+
+<h2>Bottom line</h2>
+<table>
+<tr><th>Severity</th><th>Count</th></tr>
+<tr><td><b>Total findings</b></td><td><b>3</b></td></tr>
+<tr><td>P0 — blocker</td><td>0</td></tr>
+<tr><td>P1 — high</td><td>0</td></tr>
+<tr><td>P2 — medium</td><td>1</td></tr>
+<tr><td>P3 — low</td><td>2</td></tr>
+</table>
+
+<div class="verdict">
+<b>REPRODUCIBLE.</b> The reproduction’s shipped data and code reproduce the reported numbers. The headline claim — that the central “like me” effect on response times in the memory naming task is computationally reproducible — <b>reproduces exactly</b>: from the reproduction data the original model gives <code>β = 0.020656 (0.004641), t(642) = 4.451, p = 1.008e-05</code> on <code>N = 22482</code> trials (622 participants), matching the manuscript’s Table 5 “Computational reproduction” column to the reported precision. The 6-s robustness check also reproduces (<code>β = 0.017077 (0.003973), t(613) = 4.298, p = 2.003e-05</code>, Marginal R² 0.001 / Conditional R² 0.282), as do the Study 3 preregistered-model robustness checks (Table 3). Two issues: (1) <b>Table 5 reports N = 12311 for the robustness check, but the shipped reproduction output is N = 20674</b> (92% of the 22482 original) — the β/SE/t/df/p/R² all match, so this is a reporting error in the manuscript, not a failure of the reproduction; (2) the model-object artifacts in <code>R2_Article/Rdata</code> (e.g. <code>model_gender_original_study3.rds</code>) appear <b>stale</b> — they load to a different fit than the reproduction’s own rendered HTML.
+</div>
+
+<h2>Verification performed (live R run)</h2>
+<p class="legend">Engine: R 4.6.1 (2026-06-24, ucrt) with <code>lme4</code>, <code>tidyverse</code>, <code>emmeans</code>, <code>lmerTest</code>, <code>performance</code>. The reproduction data file <code>studies1_2_3_memory_reproduction.csv</code> was read, the derived <code>LikeMeFeatureNumeric</code> variable reconstructed exactly as in the reproduction script, and the models refit. Results compared to the manuscript and to the reproduction’s own rendered HTML outputs.</p>
+<table>
+<tr><th>Claim (manuscript)</th><th>Reproduction value</th><th>Re-run / loaded value</th><th>Status</th></tr>
+<tr><td>Memory naming task — original model (Table 5)</td><td>N = 22482; β = 0.020656 (0.004641); t(642) = 4.451; p = 0.0000101; R² = 0.001/0.287</td><td>N = 22482; β = 0.020656 (0.004641); t = 4.451; p = 1.008e-05; R² = 0.001/0.287</td><td class="ok">✅ reproduce</td></tr>
+<tr><td>Memory naming task — robustness (6 s cut-off, Table 5)</td><td>N = 12311; β = 0.017077 (0.003973); t(613) = 4.298; p = 0.00002; R² = 0.001/0.282</td><td>N = 20674; β = 0.017077 (0.003973); t = 4.298; p = 2.003e-05; R² = 0.001/0.282</td><td class="warn">⚠ numbers match, N differs</td></tr>
+<tr><td>Study 3 prereg gender model (Table 3)</td><td>β = 0.28 (0.05); z = 5.3; R² = 0.001/NA</td><td>β = 0.283 (0.053); z = 5.329; R² = 0.001/NA</td><td class="ok">✅ reproduce</td></tr>
+<tr><td>Study 3 prereg gender model, no event RE (Table 3)</td><td>β = 0.28 (0.04); z = 6.3; R² = 0.001/0.195</td><td>β = 0.283 (0.044); z = 6.380; R² = 0.001/0.195</td><td class="ok">✅ reproduce</td></tr>
+<tr><td>Study 3 prereg race model (Table 3)</td><td>β = 0.06 (0.04); z = 1.7; p = 0.086; R² = 0.002/NA</td><td>β = 0.061 (0.035); z = 1.733; p = 0.083; R² = 0.002/NA</td><td class="warn">≈ β/z/R² match, p 0.083 vs 0.086</td></tr>
+<tr><td>Study 3 prereg race model, no event RE (Table 3)</td><td>β = 0.06 (0.04); z = 1.7; p = 0.085; R² = 0.002/0.167</td><td>β = 0.061 (0.036); z = 1.722; p = 0.085; R² = 0.002/0.167</td><td class="ok">✅ reproduce</td></tr>
+<tr><td>Study 3 original gender model (Table 3, “original study”)</td><td>β = 0.28 (0.05); z = 5.2</td><td>from reproduction HTML: β = 0.282 (0.054); z = 5.223</td><td class="ok">✅ reproduce</td></tr>
+</table>
+
+<h2>Findings</h2>
+
+<div class="finding p2">
+<div class="h">KLU-001 · Table 5 reports N = 12311 for the memory robustness check; the shipped output is N = 20674 <span class="tag">P2 · medium</span></div>
+<div class="b">
+<p>The manuscript’s Table 5 “Robustness check” column reports <code>N = 12311</code> for the 6-s cut-off reanalysis, and states it is “corresponding to 91% of the trials analysed by authors.” The shipped reproduction code (<code>overall_memory_analysis_reproduction.qmd</code>) and its rendered HTML both report <code>Number of obs: 20674, groups: id, 622</code> for this model (≈92% of the 22482 original), and the same in my clean re-run (<code>nrow = 20674</code>).</p>
+<p><b>Evidence:</b> reproduction HTML “Number of obs: 20674, groups: id, 622”; my re-run <code>nrow(memory.robustness) = 20674</code>; <code>20674/22482 = 92%</code>.</p>
+<p><b>Assessment:</b> the effect itself is correctly reproduced — <code>β = 0.017077 (0.003973), t = 4.298</code> are identical to the manuscript. The reported <code>N = 12311</code> is inconsistent with the shipped reproduction output and with the stated “91%” (which would be ≈20459–20674). This is a reporting error in the manuscript that should be corrected before review; it does not change the conclusion, but the N is a verifiable quantity and is wrong.</p>
+</div>
+</div>
+
+<div class="finding p3">
+<div class="h">KLU-002 · Stale model-object artifacts in <code>R2_Article/Rdata</code> <span class="tag">P3 · low</span></div>
+<div class="b">
+<p>The model objects shipped in <code>R2_Article/Rdata</code> do not match the reproduction’s own rendered HTML output for the Study 3 original model. Loading <code>model_gender_original_study3.rds</code> gives <code>(Intercept) 0.277184 (0.080096), z = 3.461</code>, whereas the reproduction’s <code>OSF_Analyses_reproduction.html</code> for the same model shows <code>(Intercept) 0.282154 (0.054020), z = 5.223</code> (which is what the manuscript reports, z = 5.2).</p>
+<p><b>Assessment:</b> the manuscript’s reported numbers come from the current (HTML) fit, so this is not an error in the paper, but the <code>.rds</code> artifacts in <code>R2_Article/Rdata</code> appear to be from an earlier fit / data version. This is a version-mismatch / provenance finding (analogous to van der Wel ADV-001): the shipped model objects are not the ones that produced the manuscript’s statistics. Recommend re-saving the <code>.rds</code> artifacts from the current run or removing them.</p>
+</div>
+</div>
+
+<div class="finding p3">
+<div class="h">KLU-003 · Two Zenodo DOIs in play (preprint vs reproduction report) <span class="tag">P3 · low</span></div>
+<div class="b">
+<p>The cover letter cites the preprint at <code>10.5281/zenodo.24470095</code> (the full reproduction report, Zenodo record 24470095, type “Report”, file <code>Report_LikeMe_v2.pdf</code>), while the manuscript’s own note cites <code>10.5281/zenodo.24526241</code> (the manuscript preprint, Zenodo record 24526241, type “Journal article”, file <code>R2_like_me_biases_1Sub.pdf</code>). Both resolve (HTTP 200).</p>
+<p><b>Assessment:</b> both are valid and resolve; they are two different items (reproduction report vs manuscript preprint). Not an error, but worth clarifying in the cover letter which DOI is the manuscript preprint and which is the full reproduction report, to avoid reader confusion.</p>
+</div>
+</div>
+
+<h2>Failure modes checked (REPRO_STANDARDS.md §2–§3)</h2>
+<p class="legend">The four "the code runs but is wrong" failure modes that the initial check must explicitly look for, and how each was handled for this package:</p>
+<table>
+<tr><th>Failure mode</th><th>How it was checked / status</th></tr>
+<tr><td><b>1. Raw→clean label / mapping swap</b></td><td>The reproduction's own report documents exactly this class of problem in the <i>original</i> package — the Study 4 <code>TrialType</code> variable (raw <code>trial_type</code> only has <code>survey_text</code>, but the processed <code>data5_chinese.csv</code> has two levels <code>RaceTrial</code>/<code>GenderTrial</code>) could not be regenerated from the raw data, and the memory preprocessing script uses hard-coded participant IDs. This is the reproduction <i>itself</i> flagging a raw→clean mapping issue in the original. For the reproduction's own head-line result, I reconstructed the derived <code>LikeMeFeatureNumeric</code> / <code>OverallLikeMe</code> variables from the shipped processed data and confirmed they reproduce the reported coefficients, so no label swap is evident in the reproduction's headline analysis. I did <b>not</b> exhaustively re-derive the raw→clean mapping for all five studies (see scope limits).</td></tr>
+<tr><td><b>2. "Runs-and-reproduces-but-semantically-wrong" model spec / quantity</b></td><td>I re-derived the exact model formula (<code>lmer(log(rt) ~ LikeMeFeatureNumeric + (1+LikeMeFeatureNumeric|id)</code>), the derived predictor (coded −1/0/1), and the inclusion criteria (first-guess only, correct only, <code>rt &lt; 10000</code>), and re-fit the model from the shipped reproduction data. The result reproduces the manuscript exactly, and the sign/magnitude match the paper's claim (demographic match → faster RTs). The reproduction itself also raises the semantic-coding concern that the −1/0/1 me-likeness variable would be better modelled as an ordered factor, and the authors tested that alternative (Table 4) — a model-spec robustness check, correctly reported.</td></tr>
+<tr><td><b>3. Stale / version-mismatched artifacts</b></td><td><b>Found (KLU-002, P3).</b> The <code>.rds</code> model objects in <code>R2_Article/Rdata</code> load to a different fit than the reproduction's own rendered HTML and the manuscript's Table 3 values. The manuscript uses the current (HTML) values, so this is not an error in the paper, but the shipped artifacts are stale.</td></tr>
+<tr><td><b>4. Both sides reported with a method note (no bare "cannot verify")</b></td><td>Every value I did not reproduce is reported with the algorithm used, the numeric gap, and a judgment. For KLU-001 (Table 5 robustness N) the β/SE/t/df/p/R² all match and only the reported N differs (12311 vs 20674) — judged a reporting error, not a reproduction failure, with the exact numbers given. For the Study 3 race prereg model, β/z/R² match and the p is 0.083 vs the reported 0.086 (a small rounding/algorithm difference). For the stale <code>.rds</code>, the gap is documented (0.277184 (0.080096) z=3.461 vs 0.282154 (0.054020) z=5.223) with a provenance judgment.</td></tr>
+</table>
+
+<h2>What this package already does right</h2>
+<ul>
+<li>The reproduction is <b>fully transparent and well-packaged</b>: the GitHub repo mirrors the original OSF data/scripts alongside the reproduction scripts (<code>_reproduction</code> suffix), and includes the original paper, the reproduction report (v1 and v2), and the manuscript source (<code>R2_Article/article_like_me_biases.qmd</code>).</li>
+<li>The reproduction <b>faithfully documents its own deviations</b> and the obstacles it encountered (no README in the original repo, repetitive/interactive preprocessing scripts, hard-coded participant IDs, unreported R/package versions, the Study 4 <code>TrialType</code> issue, the sign-error in one z-value, the chi-square it could not reproduce).</li>
+<li>The <b>headline result reproduces exactly</b> at the reported precision, and the robustness checks (6-s cut-off, ordered-factor coding, Study 3 prereg models) largely support the original conclusions while correctly flagging that the effect is very small.</li>
+<li>The <b>preregistration-vs-report comparison is excellent</b>: the authors carefully map each preregistration to the reported study and list the deviations (Study 2 and 3 reported models differ from prereg; the omnibus multi-study analyses were not preregistered; the empathy-study exclusion criteria differ; no multiple-testing correction). This is exactly the transparency a reproducibility-focused journal wants.</li>
+</ul>
+
+<h2>What this audit does not guarantee / scope limits</h2>
+<ul>
+<li>This was a <b>focused screen of the primary claims</b>, not a full claim-by-claim audit per REPRO_STANDARDS.md §1–§2. I verified the memory naming task (the headline), the 6-s robustness check, and the Study 3 preregistered models. I did <b>not</b> re-derive every statistic from raw per-trial data, did not exhaustively trace the raw→clean mapping for all five studies, and did not re-run the rating studies, the Chinese study, or Study 2 in full.</li>
+<li>I did not independently re-fit the <b>original Brough et al.</b> Study 1/2/4 models or verify the reproduction’s claim that those reproduce; I relied on the reproduction’s own rendered HTML for the Study 3 original-model value.</li>
+<li>The <code>R2_Article/Rdata</code> model objects were loaded and compared, but I did not reconstruct the exact data frame they were fit on, so I could not determine <i>why</i> they differ from the HTML (stale fit vs different data version) — only that they do differ.</li>
+<li>I did not verify the <b>original study’s</b> preregistration dates against data-collection timestamps beyond confirming the OSF registrations resolve (Study 3 passive preregistration <code>drb6f</code> registered 2021-10-11, matching the manuscript).</li>
+</ul>
+
+<footer>
+ReproAI run report · engine opencode/DeepSeek-V4-Flash · rules REPRO_STANDARDS.md · package <code>R2 Klünther</code> · audit 2026-11-26. Live R execution (R 4.6.1) + reimplementation of the primary claims.
+</footer>
+</div>
+</body>
+</html>

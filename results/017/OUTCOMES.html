@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - A comment on &quot;A Mother&#x27;s Voice: Impacts of Spousal Communication Training on Child Health Investments&quot;</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">017 Veer (revision v2)</div>
+      <div>2026-11-25</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> Claude Code</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> Claude Sonnet 5.5</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas Röseler</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">A comment on &quot;A Mother&#x27;s Voice: Impacts of Spousal Communication Training on Child Health Investments&quot;</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_A-comment-on--A-Mother-s-Voice--Impacts-of-Spousal.html">ChetaMeck</a></td><td>ChetaMeck v0.6.3: 30 p-values (none imprecise); 6 references, all cited; 4 URLs; &#x27;no funding statement&#x27; false positive; no retractions or PubPeer comments.</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Metacheck v0.4.4.40 (remote server): no imprecise p-values; no t/F tests detected (coefficient tables).</td></tr><tr><td><a href="metacheck_run/plagiarism_report_A-comment-on--A-Mother-s-Voice--Impacts-of-Spousal.html">Plagiarism / text overlap</a></td><td>Plagiarism / text-overlap (plagcheck v0.2.0): LOW. 4.4% across 35 sources (734 local PDFs + open full texts; 120 of 380 phrases searched); all outside the reference list; largest match 2.3% textbook boilerplate.</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">WITHIN_SCOPE_PENDING_DISCIPLINE_DECISION (EDITOR_DECISION_NEEDED: discipline/JCR referral; V1 PII handling).</span></p>
+<h2>Results</h2>
+<ul><li>Revised v2 of a reproduction/robustness comment on BJZ24 (I4R). Of 12 requests: 5 done, 2 resolved by explanation, 5 partly/open (discipline, terminology, alpha wording, Dataverse citation details, V1 explanation).</li><li>No Stata available: no .do file executed. Revised .do differs in one line (variable names). Table 20 (untrimmed) independently re-estimated in Python: qualitatively reproduced (meat/fish effect not significant).</li><li>Table 5: not reproducible from public data (V2 lacks birthdate); V1 contained participant PII (cover letter).</li><li>References: 6, all with DOIs, none fabricated; Dataverse/Brodeur details to fix.</li><li>Checks: metacheck server, ChetaMeck, plagiarism (see reports).</li></ul>
+<h2>Prereg vs reported comparison (key findings)</h2>
+<ul><li>Reproduction not preregistered (stated). BJZ24 AEA entry registered 2013-09-18, after trial start 2012-08-01; no pre-analysis plan; the manuscript&#x27;s phrase &#x27;did not find any discrepancies&#x27; is uninformative.</li><li>Robustness checks are exploratory; alpha not defined; q-values computed table-wise (explanation now in Section 3.1).</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A: SEND BACK (changes before peer review)
+
+Subject: Replication Research: revised submission, remaining points before peer review
+
+Dear Evan Veer and Lenka Fiala,
+
+Thank you very much for the revised manuscript, the registry printout and the
+point-by-point reply. Most of our points are resolved. The following remain
+(please answer in your response letter and update the manuscript and preprint):
+
+1. Discipline. We will come back to you on the discipline/JCR question
+   separately. For the article, please state the discipline you propose in the
+   submission form and remove the JEL codes from page 1 (R2 does not publish
+   them).
+2. Significance language. Please define alpha once (e.g., in Section 3.1) and
+   use &quot;significant&quot;/&quot;non-significant&quot; throughout. For example, &quot;narrowly
+   crosses the 5% significance level&quot; (q = 0.051, Section 3.1) and &quot;somewhat
+   sensitive&quot; (Section 3.5.3) should be replaced by the statistics. Please also
+   make the Abstract consistent with Table 20: without trimming the WCommHN
+   effect on meat/fish expenditure (84.56, SE 90.08) is not significant, which
+   concerns BJZ24&#x27;s finding 4. Please mention this in the Abstract.
+3. Terminology. Please replace &quot;robustness replication&quot; (keywords, Section 3
+   title) and &quot;replication of BJZ24&quot; (Data, Materials and Code Availability)
+   with &quot;reproduction&quot;/&quot;robustness reproduction&quot; as appropriate.
+4. AEA registration. The registry printout shows an initial registration on
+   18 September 2013 and a trial start of 1 August 2012. Please describe the
+   entry as a registration made after the start of the trial (not as a
+   &quot;pre-registration&quot;) and revise the sentence that no discrepancies were found
+   (there is no pre-analysis plan to compare against). Please keep the URL on
+   one line.
+5. Dataverse citation. Please use the website&#x27;s recommended citation, including
+   version and UNF: Björkman Nyqvist, Jayachandran, &amp; Zipfel (2024), &quot;Replication
+   Data for: ...&quot;, https://doi.org/10.7910/DVN/QLRMBX, Harvard Dataverse, V2,
+   UNF:6:iO0NzQv8lRa/+xl0fv7epg== [fileUNF]. Please also cite V1 (released
+   24 Feb 2024; V2 was released 17 Apr 2026), where it was used.
+6. Version 1 of the data. Thank you for the explanation in your letter. Please
+   put the essential parts into the manuscript (not the PII itself): that V1
+   contained participant-identifying information, that the original authors
+   removed it on your request (V2), that you are not distributing V1, which
+   variable is absent in V2 (in our check: birthdate in child_level_mcm.dta,
+   needed for Table 5), when you accessed each version, and that Table 5 was
+   reproduced from V1 only (log files). We will not ask for V1. Please also
+   make sure V1 is stored securely and not shared with anyone else, including
+   in the OSF project.
+7. Conflicts of interest. The report is prepared for the Institute for
+   Replication and the corresponding author is affiliated with it and coauthors
+   Brodeur et al. (2026). Please declare this under Conflicts of Interest
+   instead of &quot;no competing interests&quot;.
+8. AI use. Please move the sentence on ChatGPT-5 from the Transparency
+   Statement into a separate &quot;AI Use Statement&quot; and give the exact tool and
+   version and how the output was checked.
+9. Code. Thank you for the fix of line 1774. Please make sure the second .do
+   file in the OSF project (&quot;main results and appendices&quot;) also uses the full
+   variable names (EEotherfru, EEw_otherfru), and state the Stata version and
+   the setting of variable abbreviation you assume.
+10. References. Brodeur et al. (2026): Nature 652(8108), 151-156, title
+   &quot;Reproducibility and robustness of economics and political science
+   research&quot; (the manuscript gives a different title, &quot;151--156&quot; and &quot;and et
+   al.&quot;).
+
+Thank you,
+Lukas</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B: ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research: submission for handling (Veer &amp; Fiala)
+
+Dear [AE name],
+
+would you be willing to handle the revised submission &quot;A comment on &#x27;A Mother&#x27;s
+Voice: ...&#x27;&quot; (Veer &amp; Fiala; computational reproduction and robustness of
+Björkman Nyqvist et al. 2024, prepared for the Institute for Replication)?
+
+- 12 pre-screening requests: 5 done, 2 resolved by explanation, 5 partly open
+  (discipline, terminology, alpha/significance wording, Dataverse citation
+  details, explanation of the removal of Dataverse V1 in the text).
+- Reproducibility: no Stata available, no .do file executed. The revised file
+  differs from the earlier one in a single line (variable names). Table 5 is not
+  reproducible from public data (V2 lacks birthdate; V1 contained participant
+  PII, kept by the authors, not shared). An independent check of the untrimmed
+  Table 20 agrees qualitatively: without trimming the effect on meat/fish
+  spending is not significant (BJZ24 finding 4).
+- Preregistration: the AEA registry entry (2013-09-18) post-dates the trial
+  start (2012-08-01); there is no pre-analysis plan; the reproduction itself
+  is not preregistered.
+- Other: the authors should declare their Institute for Replication
+  affiliation; AI use should be a separate statement; references all exist
+  (3 minor corrections); plagiarism check low (4.4%, textbook boilerplate).
+- Not checked: execution of Stata code, v2 Tables 2-34 (except Table 20
+  directionally), V1 data, Grammarly screening, Problematic Paper Screener,
+  PubPeer, ReproCrowd bundle.
+
+Open editorial decisions: discipline/JCR referral, and how to treat Table 5
+(reproduced only from a withdrawn dataset) for the Code Works badge.
+Full report: Editorial_Assessment.md and OUTCOMES.html.
+
+Best wishes,
+Lukas</pre></details>
+<div style="margin:2em 0;border-top:2px solid #6495ED;padding-top:.8em"><h2>Further files</h2><ul><li><a href="ReproAI_claude/REPROAI_REPORT_claude.html">ReproAI re-check (claude): no Stata, partial Python check</a></li><li><a href="References_Verification_claude.md">References verification</a></li><li><a href="revised_cover_letter.txt">Authors' revised cover letter (text)</a></li><li><a href="links_check.log">Link check log</a></li></ul></div></body></html>

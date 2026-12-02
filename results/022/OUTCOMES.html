@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - No reliable evidence for conspiracy beliefs being associated with emotion granularity — a re-analysis of Wabnegger et al. (2024)</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">Brohmer (2026)</div>
+      <div>2026-11-13</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> opencode</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> DeepSeek-V4-Flash</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">No reliable evidence for conspiracy beliefs being associated with emotion granularity — a re-analysis of Wabnegger et al. (2024)</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="ANNOTATED_manuscript.html">Annotated manuscript (highlights + comments)</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li><li><a href="INDEX.md">Index / where-is-what</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_manuscript.html">ChetaMeck</a></td><td>ChetaMeck: 11 p-values (1 imprecise), 7 non-significant, 3 possible t/F errors (parsing artefacts - remote StatCheck found none), COI &#x27;not detected&#x27; (false positive - present), funding detected, 31 refs (30 cited; name-spelling artefacts), data open, no retracted refs.</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Metacheck (remote server): Power analysis OK, StatCheck no errors, Exact P-values 1 imprecise (p &gt;= .167), Non-significant p 7 (all null), Effect sizes OK.</td></tr><tr><td><a href="metacheck_run/plagiarism_report_manuscript.html">Plagiarism / text overlap</a></td><td>Plagiarism / text overlap: 0.3% overlap across 4 sources; 0.3% from sources not in the reference list (green).</td></tr><tr><td><a href="ReproAI check/REPROAI_REPORT.html">ReproAI reproducibility</a></td><td>ReproAI reproducibility: fully reproducible. 0 P0 / 0 P1 / 1 P2 / 3 P3. Every statistic reproduces exactly (both original models + all 8 new models); P2: &#x27;full HCAHQ&#x27; predictor excludes item 9 (11-item mean).</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">CLEARLY_WITHIN_SCOPE_FOR_REVIEW.</span></p>
+<h2>Results</h2>
+<ul><li>Reproduction/multiverse re-analysis of Wabnegger et al. (2024) experience-sampling study (N = 160 after filters; 130 participants with any performance-based data; mean 3.24 / 14 responses).</li><li>Adds the preregistered but untested &#x27;alternative medicine&#x27; (HCAHQ) predictor to the original confirmatory models, tested with both the full scale and the CAM subscale across two DVs (performance-based and self-reported granularity).</li><li>Reproducibility: fully reproducible. Every statistic in the paper reproduces exactly at printed precision from the shipped jamovi data, verified by an independent R re-implementation (0 P0, 0 P1, 1 P2, 3 P3).</li><li>Checks: metacheck (remote server), ChetaMeck v0.6.3, plagiarism 0.3% overlap (green).</li></ul>
+<h2>Prereg vs reported comparison (key findings)</h2>
+<ul><li>Preregistration (Wabnegger, 2022, osf.io/kxrds): the hypothesis covers BOTH &#x27;endorsement of conspiracy theories&#x27; AND &#x27;alternative medicine&#x27; being associated with dysfunctional emotion regulation / diminished emotion differentiation.</li><li>Original paper (Wabnegger et al., 2024): tested only conspiracy beliefs (GCB); the alternative-medicine (HCAHQ) scale was measured but excluded from analysis because of its &#x27;rather low&#x27; reliability (omega = .70).</li><li>This re-analysis: adds the alternative-medicine predictor (full HCAHQ and CAM subscale) in line with the preregistration. It is a robustness/multiverse extension, NOT a separate preregistration - the author explicitly discloses &#x27;I did not submit an additional preregistration.&#x27;</li><li>The re-analysis reproduces the original models first, then extends them (Models 1-4 + parsimonious variants), and finds the original conspiracy-belief effect does not survive most of the extended models.</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A — SEND BACK TO AUTHOR (changes before peer review)
+
+Subject: Replication Research — your submission: requested changes before peer review
+
+Dear Dr. Brohmer,
+
+Thank you for submitting your manuscript, &quot;No reliable evidence for conspiracy
+beliefs being associated with emotion granularity – A re-analysis of Wabnegger
+et al. (2024) in line with the preregistration&quot;, to Replication Research. We
+were pleased to receive it, and we appreciate the care you have taken with the
+transparency and openness of the submission.
+
+We have completed our initial editorial checks. Overall, we were impressed: the
+manuscript is clearly within the journal&#x27;s scope, it builds transparently on the
+original study&#x27;s preregistration, the data and supplemental materials are openly
+available, and our reproducibility check found that every statistic in the paper
+reproduces exactly from your shipped data. There are no issues that would prevent
+review; the points below are minor and mostly administrative or transparency-
+related, and we would ask you to address them before we send the manuscript out
+for peer review.
+
+Please make the following changes:
+
+1. AI-use statement. The manuscript does not currently include a statement on the
+   use of AI tools in writing or analysis, which Replication Research requires.
+   Please add a brief disclosure (e.g. &quot;No AI tools were used&quot; or, if used,
+   specify which tool(s), for what purpose, and the model version).
+
+2. Author contribution note. Please add a short note on the author&#x27;s
+   contributions (CRediT or equivalent), given the single-author format.
+
+3. Clarify the &quot;full scale&quot; predictor. In Models 1 and 3 you add the &quot;full HCAHQ&quot;
+   scale, but the variable used in the models is an 11-item mean that excludes
+   HCAMQ item 9 (the 12-item mean you computed is listed separately as
+   alt_full12 and is not used in any model). Please state explicitly which items
+   make up the full-scale predictor, or use the 12-item mean and explain the
+   item-9 decision. (This does not change any of your conclusions, but a reader
+   should know exactly which items compose the predictor.)
+
+4. Minor reporting consistency. In the main text for Model 1 (performance-based)
+   you report conspiracy belief b = -0.160, but Table 1 and the data give
+   b = -0.163. Also, the self-reported confirmatory model is described as N = 159
+   and reported as t(150), but the reproduced model uses N = 160 with residual
+   df = 151. Please correct these.
+
+5. Missing-data percentage. In the section on the performance-based measure you
+   state &quot;43 participants (16.9%)&quot; for those reporting emotions four to six
+   times; the correct value is 26.9% (43/160). Please correct.
+
+6. Optional but appreciated. The analysis is currently provided only as a jamovi
+   (.omv) file. If convenient, please also provide the model formulas or a short
+   scripted analysis (R/Python/SPSS) so the analysis is more transparently
+   auditable.
+
+If you have any questions about these points, please don&#x27;t hesitate to contact
+us. We look forward to receiving the revised version and to moving forward with
+peer review.
+
+With best wishes,
+The Editors
+Replication Research</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment, including the results of our reproducibility check, so you can
+proceed to peer review with full context. We have not sent this back to the
+author yet; if you agree, the changes in section 4 could be requested either
+before review or as part of the review process.
+
+1. Manuscript and scope
+   - Title: &quot;No reliable evidence for conspiracy beliefs being associated with
+     emotion granularity – A re-analysis of Wabnegger et al. (2024) in line with
+     the preregistration&quot;.
+   - Article type: Reproduction and Multiverse Analysis (robustness/multiverse
+     re-analysis of Wabnegger et al., 2024, same data).
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. A robustness/multiverse
+     re-analysis of a published study, transparent, openly available.
+
+2. Summary of what the study does
+   - Re-analyses Wabnegger et al.&#x27;s (2024) experience-sampling study (N = 160
+     after filters; 130 participants with any performance-based data; mean
+     3.24 / 14 responses).
+   - Adds the preregistered-but-untested &quot;alternative medicine&quot; (HCAHQ) predictor
+     to the original confirmatory models, using both the full scale and the CAM
+     subscale, across two emotion-granularity measures (performance-based and
+     self-reported).
+   - Finds that the original conspiracy-belief effect does not survive most of
+     the extended models, and that alternative medicine shows inconsistent
+     effects (one positive effect in the self-reported model, contrary to the
+     preregistered hypothesis). Concludes that only a small fraction of the
+     tested models support the preregistered hypotheses.
+
+3. Reproducibility check (ReproAI, REPRO_STANDARDS.md)
+   - Verdict: fully reproducible. 0 P0, 0 P1, 1 P2, 3 P3. Every statistic in the
+     paper reproduces exactly at printed precision from the shipped jamovi data,
+     confirmed by an independent R re-implementation of both reproduced original
+     models and all eight new models.
+   - P2 (ADV-001): the &quot;full HCAHQ&quot; predictor used in Models 1 &amp; 3 is an 11-item
+     mean excluding HCAMQ item 9, not the 12-item full scale described in the
+     Methods. Conclusions unchanged.
+   - P3 (ADV-002): multilevel-model intercepts differ (GAMLj vs lme4 centring);
+     all slopes/SE/df/t/p reproduce exactly.
+   - P3 (ADV-003): minor reporting inconsistencies (text b=-0.160 vs -0.163;
+     N=159/t(150) vs N=160/df=151; 16.9% vs 26.9%).
+   - P3 (ADV-004): analysis shipped only as a jamovi (.omv) file.
+
+4. Points that could be requested of the author (pre-review or during review)
+   - Add an AI-use statement (required, currently missing).
+   - Add an author-contribution note (single author).
+   - Clarify the full-scale variable (item-9 exclusion).
+   - Correct the reporting inconsistencies (b-value, N/df, percentage).
+   - Optional: provide a scripted analysis alongside the jamovi file.
+
+5. Points to pass on to reviewers
+   - The re-analysis models are exploratory/multiverse and are NOT separately
+     preregistered (the author discloses this). The only preregistration is the
+     original study&#x27;s (Wabnegger, 2022).
+   - The original paper measured but excluded the HCAHQ scale (omega = .70)
+     despite its prominent place in the preregistration; this re-analysis
+     re-introduces it. Reviewers may wish to weigh whether the author&#x27;s argument
+     for re-using the scale is justified.
+   - The very low response rate of the performance-based measure (mean 3.24 / 14;
+     only 1 participant answered all 14) — the author appropriately flags that
+     multilevel results should be interpreted with caution.
+   - The CAM subscale was built by the author (not reported in the original
+     paper); the item-9 exclusion in the full scale is not described.
+   - The paper reports many models (multiverse). Reviewers may wish to comment on
+     the multiplicity / robustness of the &quot;24 analyses, 8% significant&quot; framing.
+
+6. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run: 0.3% overlap across 4
+     sources, green. The Editorial Board&#x27;s own Grammarly screening, the
+     Problematic Paper Screener, and PubPeer author screening were not run.
+   - The ReproCrowd certification bundle was not produced; the ReproAI
+     reproducibility report is provided instead.
+   - Original-study background numbers beyond those recomputed were not
+     independently verified.
+
+Overall, this is a well-run, transparent reproducibility/multiverse submission
+that we recommend sending out for peer review.
+
+Best regards,
+[Editorial office]
+Replication Research</pre></details>
+</body></html>

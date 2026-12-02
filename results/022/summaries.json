@@ -1,0 +1,6 @@
+{
+  "metacheck_server_report.html": "Metacheck (remote server): Power analysis OK, StatCheck no errors, Exact P-values 1 imprecise (p >= .167), Non-significant p 7 (all null), Effect sizes OK.",
+  "chetameck_report_manuscript.html": "ChetaMeck: 11 p-values (1 imprecise), 7 non-significant, 3 possible t/F errors (parsing artefacts - remote StatCheck found none), COI 'not detected' (false positive - present), funding detected, 31 refs (30 cited; name-spelling artefacts), data open, no retracted refs.",
+  "plagiarism_report_manuscript.html": "Plagiarism / text overlap: 0.3% overlap across 4 sources; 0.3% from sources not in the reference list (green).",
+  "REPROAI_REPORT.html": "ReproAI reproducibility: fully reproducible. 0 P0 / 0 P1 / 1 P2 / 3 P3. Every statistic reproduces exactly (both original models + all 8 new models); P2: 'full HCAHQ' predictor excludes item 9 (11-item mean)."
+}

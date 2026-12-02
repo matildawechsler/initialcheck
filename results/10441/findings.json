@@ -1,4 +1,5 @@
 {
+  "doi": "10.31234/osf.io/erp9w_v1",
   "summary": [
     "This submission is a well-run, fully transparent close replication (N=38) of Drew, Boettcher, & Wolfe (2017).",
     "It is clearly within scope and fully reproducible: the ReproAI check found every statistic reproduces exactly (0 blockers, 0 high-severity findings).",

@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annotated manuscript - Are Redundant Labels Helpful during Category Learning?</title>
+<style>
+:root {
+  --bg:#ffffff; --panel:#f6f6f8; --panel2:#eaeaf0; --line:#dcdce4;
+  --text:#1a1a22; --muted:#6b6b7b; --accent:#009dd0; --link:#1a56db;
+  --green:#2e7d32; --yellow:#c9a227; --red:#c0392b; --orange:#e67e22;
+  --blue:#2980b9; --grey:#7f8c8d;
+}
+[data-theme="dark"] {
+  --bg:#1e1e2e; --panel:#27273a; --panel2:#31314a; --line:#3b3b58;
+  --text:#e6e6ee; --muted:#9a9ab5; --accent:#009dd0; --link:#7aa2f7;
+  --green:#2e7d32; --yellow:#c9a227; --red:#c0392b; --orange:#e67e22;
+  --blue:#2980b9; --grey:#7f8c8d;
+}
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:'Segoe UI',system-ui,sans-serif; margin:0; padding:0;
+       background:var(--bg); color:var(--text); line-height:1.5; }
+header { background:var(--panel); padding:18px 32px; border-bottom:1px solid var(--line);
+         display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.header-left { display:flex; align-items:center; gap:16px; }
+.header-left .logo { height:48px; width:auto; }
+header h1 { margin:0 0 4px; font-size:1.2rem; }
+header .sub { color:var(--muted); margin:0; font-size:.85rem; }
+.theme-toggle { background:var(--panel2); color:var(--text); border:1px solid var(--line);
+                width:38px; height:38px; padding:0; border-radius:8px; cursor:pointer; }
+.banner { background:var(--panel); border-left:4px solid var(--accent); margin:16px 32px;
+          padding:12px 16px; border-radius:6px; font-size:.9rem; }
+.layout { display:flex; gap:24px; align-items:flex-start; max-width:1500px;
+          margin:0 auto; padding:0 32px; }
+.content { flex:1 1 auto; min-width:0; max-width:820px; }
+.sidebar { flex:0 0 360px; position:sticky; top:16px; max-height:calc(100vh - 32px);
+           overflow-y:auto; padding-right:4px; }
+@media (max-width: 1100px) {
+  .layout { flex-direction:column; }
+  .sidebar { position:static; max-height:none; width:100%; overflow:visible; }
+}
+
+/* --- manuscript --- */
+.manuscript { font-family:Georgia,'Times New Roman',serif; font-size:1.05rem; }
+.manuscript p { margin:.85rem 0; text-align:justify; }
+.manuscript h3.sec { font-family:'Segoe UI',system-ui,sans-serif; font-size:1.05rem;
+       margin:1.6rem 0 .6rem; padding:.4rem .6rem; background:var(--panel);
+       border-left:4px solid var(--accent); border-radius:4px; }
+.manuscript .cite { color:var(--muted); font-size:.9em; }
+.manuscript .figure { margin:1.2rem 0; padding:.8rem; background:var(--panel);
+       border:1px solid var(--line); border-radius:6px; }
+.manuscript .figure .cap { font-family:'Segoe UI',system-ui,sans-serif;
+       font-size:.8rem; color:var(--muted); margin-bottom:.5rem; }
+.manuscript .figure table { width:100%; border-collapse:collapse; font-size:.85rem;
+       font-family:'Segoe UI',system-ui,sans-serif; }
+.manuscript .figure table td, .manuscript .figure table th { border:1px solid var(--line);
+       padding:3px 6px; vertical-align:top; }
+.manuscript .figdesc { font-size:.85rem; color:var(--muted); font-family:'Segoe UI',system-ui,sans-serif; }
+.manuscript .figimg { color:var(--muted); font-style:italic; padding:1rem 0; }
+.manuscript .note { font-size:.85rem; color:var(--muted); border-top:1px solid var(--line);
+       padding:.5rem 0; font-family:'Segoe UI',system-ui,sans-serif; }
+details.refs { margin-top:2rem; }
+details.refs summary { cursor:pointer; font-weight:600; color:var(--accent); }
+details.refs p { font-size:.9rem; }
+
+/* --- highlights --- */
+mark { padding:0 .1em; border-radius:2px; }
+mark.h-red { background:#ffcdd2; }
+mark.h-orange { background:#ffe0b2; }
+mark.h-yellow { background:#fff3cd; }
+mark.h-green { background:#c8e6c9; }
+mark.h-blue { background:#bbdefb; }
+mark.h-grey { background:#e0e0e0; }
+
+/* --- sidebar cards --- */
+.panel-src { font-size:.85rem; text-transform:uppercase; letter-spacing:.5px;
+       color:var(--muted); border-bottom:1px solid var(--line); padding-bottom:.3rem;
+       margin:1.2rem 0 .5rem; }
+.panel-src .cnt { background:var(--panel2); color:var(--muted); border-radius:10px;
+       padding:1px 8px; font-size:.75em; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+       padding:10px 12px; margin:.6rem 0; border-left:4px solid var(--grey); }
+.card.red { border-left-color:var(--red); }
+.card.orange { border-left-color:var(--orange); }
+.card.yellow { border-left-color:var(--yellow); }
+.card.green { border-left-color:var(--green); }
+.card.blue { border-left-color:var(--blue); }
+.card.grey { border-left-color:var(--grey); }
+.card-head { display:flex; align-items:center; gap:8px; margin-bottom:4px; }
+.badge { font-size:.72rem; padding:2px 8px; border-radius:10px; color:#fff; font-weight:700; }
+.badge.red { background:var(--red); } .badge.orange { background:var(--orange); }
+.badge.yellow { background:var(--yellow); } .badge.green { background:var(--green); }
+.badge.blue { background:var(--blue); } .badge.grey { background:var(--grey); }
+.card-id { font-size:.75rem; color:var(--muted); }
+.card .jump { margin-left:auto; font-size:.8rem; color:var(--link); text-decoration:none; }
+.card .jump:hover { text-decoration:underline; }
+.card .jump.off { color:var(--muted); font-size:.72rem; font-style:italic; }
+.card h4 { margin:.1rem 0 .3rem; font-size:.95rem; }
+.card-body { font-size:.85rem; color:var(--text); }
+.card-body strong { color:var(--text); }
+.summary-bar { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:1rem; }
+.summary-bar .s { background:var(--panel); border:1px solid var(--line); border-radius:8px;
+       padding:6px 12px; font-size:.8rem; }
+.summary-bar .s b { display:block; font-size:1.1rem; color:var(--accent); }
+</style></head><body>
+<header>
+  <div class="header-left">
+    <img src="logo.png" alt="R2" class="logo" onerror="this.style.display='none'">
+    <div>
+      <h1>Annotated manuscript</h1>
+      <p class="sub">Are Redundant Labels Helpful during Category Learning? &middot; Kaicher &middot; 2026-11-06</p>
+    </div>
+  </div>
+  <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">◐</button>
+</header>
+<div class="banner">Everything is read-only. Highlights are placed automatically
+from the findings; click a highlight or a card to jump between them.
+<b>8/33</b> findings have at least one highlight in the text.</div>
+<div class="layout">
+  <div class="content manuscript" id="manuscript">
+<p>(1) Background Objects can be organized into categories, on the basis of shared traits and characteristics <span class="cite">(Murphy, 2010)</span>. These categories allow humans to carve up the world around them into meaningful classes that are necessary for concept formation and knowledge generalization. Language is an important source of category information, because linguistic labels (i.e., words) act as category markers, informing interlocutors of the category a referent does, and does not, belong to. For example, an object could be an exemplar of the &quot;dog&quot; category, and therefore implicitly not of the &quot;wolf&quot;, &quot;cat&quot;, or &quot;bowl&quot; category. In turn, labeling objects allows humans to infer properties of the object based on the category membership communicated in the label. For example, once an object is identified as a &quot;dog,&quot; one can infer that it barks, has fur, and walks on four legs. Labels can also be useful during the process of learning object categories. While it is possible to learn an object category without having a label for it, for instance, by coming to treat objects as the same kind based on having several features in common <span class="cite">(Mervis, 1987)</span>, labels provide multiple advantages. They provide a simple way to represent perceptually complex distinctions, and when used in a communicative setting, they serve the pragmatic function of signaling that a certain category is relevant or important. It may come as a surprise, then, that labels do not assist humans in all category learning scenarios. Research suggests that the benefit of having labels during category learning differs across different types of categorization and age groups.</p><p>One interesting case where the role of labels is unclear is in the learning of subtle, fine-grained categories in children and adults. These subtle categories are often referred to as subordinate categories that exist within higher-level categories. For example, &quot;crow&quot; and &quot;raven&quot; are subordinate categories within the higher-level category &quot;bird.&quot; Subordinate categories are particularly difficult because subordinate category members share many of the same properties as other members of the higher-level category of which they are a part <span class="cite">(Rosch et al., 1976)</span>. This makes subordinate categories difficult to contrast with each other, and easily confused <span class="cite">(Mervis &amp; Crisafi, 1982)</span>. To extend the previous example, it might be difficult for a bird-watching novice to distinguish between a crow and a raven. However, learning such fine-grained categories can result in a high level of precision and even expertise in object knowledge <span class="cite">(Tanaka et al., 2005)</span>; a bird-watching expert would have no problem distinguishing between a crow and a raven.</p><p>One might think that labels would be useful while learning fine-grained categories because words can signal that two objects belong to different subordinate categories, despite being perceptually similar. There is evidence for this position in adults <span class="cite">(Boutonnet et al., 2013)</span>, finding that event-related potentials (ERPs) lead to distinct neural responses for perceptually similar objects that are assigned different labels. However, in children, labels do not provide a consistent behavioural advantage when learning fine-grained categories. For instance, <span class="cite">Waxman (1990)</span> found that novel nouns made subordinate categorization more difficult for 3-4 yearold children; whereas other studies have shown that 3-year-olds are not hindered by novel nouns when they are given specific contrasting information about the subordinate categories, such as information about function, location, or perceptual attributes, or when the novel category labels are anchored to familiar higher-level labels <span class="cite">(Mervis et al., 1994;</span><span class="cite">Waxman, 1990;</span><span class="cite">Waxman et al., 1991)</span>.</p><p>In adults, the seminal study <span class="cite">Lupyan, Rakison, &amp; McClelland (2007)</span> showed that labels help adults learn fine-grained object categories faster than when they have no labels, or have other nonlinguistic cues. The authors utilized &quot;alien&quot; stimuli that participants learned to categorize by the shape of the alien&#x27;s head, and the base that the alien was standing on. While not explicitly stated by the authors, these can be considered subordinate categories given that they exist within the larger category &quot;alien,&quot; and have quite subtle distinctions. This study is particularly compelling because the labels were &quot;redundant,&quot; in other words they did not provide additional information to the participants about the category distinctions. The authors told participants that one category of aliens should be approached and the other should be avoided, making the category labels redundant and constituting extra information to be learned. The study included 2 experiments, with the second experiment replicating and expanding upon the first experiment. In Experiment 2 of the study, the authors compared four conditions of the category learning task, Auditory Label, Written Label, Location, and No Label, while in Experiment 1 only Written Label and No Label conditions were used.In the Auditory Label and Written Label conditions, participants were given the nonsense words &quot;leebish&quot; and &quot;grecious&quot; as labels for the two alien categories. In the Location condition, participants associated the two alien categories as living in different locations on the planet, acting as a nonlinguistic cue to contrast the label conditions with. Lastly, in the No Label condition, participants did not receive any labels or get any other cues to associate with the categories. The authors found that there was a label advantage for the participants, with those in the two label conditions learning the categories faster than those in the Location and No Label conditions. This suggests that for adults, there is something &quot;special&quot; about having a label to associate category exemplars with as they are learning fine-grained categories.</p><p>Replicating Experiment 2 of <span class="cite">Lupyan et al. (2007)</span> would help determine how robust the label advantage is during subordinate category learning in adults. Understanding whether the effect is reliably present in adults would clarify what to expect when trying to track its developmental trajectory, and further characterize the relationship between words and category learning. Additionally, refining a procedure to investigate the label advantage during subordinate category learning in adults is an important first step before investigating the phenomenon in children. A pilot study conducted by the present authors attempted a conceptual replication of <span class="cite">Lupyan et al. (2007)</span> by comparing performance of participants with labels versus no labels on a category learning task inspired by <span class="cite">Lupyan et al. (2007)</span>. Twenty-one participants completed the task, 11 in the Label condition and 10 in the No Label condition. Based on the prior study, we expected to observe higher category learning for the label condition as compared to the no label condition; instead, we found that the No Label group trended higher in category learning performance compared to the Label group.</p><p>This result left open the question of whether we failed to replicate the Label &gt; No Label effect because of various task differences and the relatively small sample size, or whether the label benefit is itself not a robust effect. Therefore, we wanted to conduct a close replication that reduced the number of differences between the original and replication and matched the sample size of the original. We conducted the replication online rather than in-person. The results of this replication will help address the question of how robust the benefit of labels is during fine-grained object category learning for adults. If participants learn the categories faster in the Auditory Label and Written Label conditions compared to the Location and No Label conditions, this would be evidence that the original effect survives differences in task implementation and participant population. Then, future work could further investigate the phenomenon to better understand the conditions under which there is a benefit of having a label versus not having a label during fine-grained category learning.</p><h3 class="sec" id="sec-original-and-replication-study-references">1.1 Original and Replication Study References</h3><p>APA-formatted reference with DOI Original Lupyan, G., Rakison, D. H., &amp; McClelland, J. L. (2007). Language is not Just for Talking: Redundant Labels Facilitate Learning of Novel Categories. Psychological Science, 18(12), 1077-1083. <span class="cite">https://doi.org/10.1111/j.1467-9280.2007.02028.x</span> Replication <span class="cite">https://doi.org/10.17605/OSF.IO/XJFPU</span> </p><h3 class="sec" id="sec-replicated-study-and-hypothesis">1.2 Replicated Study and Hypothesis</h3><p>We aimed to replicate Experiment 2 from <span class="cite">Lupyan et al. (2007)</span>, which reports that participants learn object categories faster when they are given labels compared to when they have no labels, or other nonlinguistic cues. Experiment 2 was chosen because it captures the full scope of the claims made in the original paper. Specifically, Experiment 2 compares labels to both having no label and having other types of nonlinguistic cues, while Experiment 1 only includes a label versus no label comparison.</p><p>(2) Methods Participants 76 participants completed the study, ages 22-78 (M = 44). Nineteen participants were randomly assigned to each of the four conditions. Of those that reported their gender, 35 were female and 38 were male. Participants were recruited online through Prolific and compensated $8/hr. Participants were required to be fluent in English, to ensure they would understand the instructions of the task. The sample was also limited to participants from the United States, since the original sample were people living in the US.</p><h3 class="sec" id="sec-materials-and-procedure">Materials and Procedure</h3><p>To conduct this experiment, we recreated the original category learning task using PsychoPy and hosted it online using Pavlovia. The 16 alien images used in the replication were the same as the original, as they are a subset of the publicly available YUFO stimulus set originally used in <span class="cite">Gauthier et al. (2003)</span>. The category learning task was designed as close as possible to the original. In the task, participants were tasked with learning two groups of aliens. They were asked to imagine that they are an explorer on another planet, learning which group to approach and which to avoid. The task had four conditions: Auditory Label, Written Label, Location (nonlinguistic cue), and No Label. For those in the two label conditions (Auditory and Written), the instructions included the statement, &quot;Previous visitors to the planet have found it useful to name the two kinds of aliens, and you should pay careful attention to the labels.&quot; For those in the Location condition, the instructions stated, &quot;One group of aliens live on one side of the planet, and the other lives on the other side…The alien will move up or down to signal where it lives.&quot; The No Label condition did not have any unique instructions.</p><p>On each trial, one of the aliens was presented in the center of the screen, and then an astronaut character appeared on one side of the alien (left, right, above, or below) after 500ms. In the instructions, participants were told that if they believe the alien should be approached, they should press the arrow key on their keyboard that would result in the astronaut moving toward the alien. Likewise, if they believe the alien should be avoided, the participant should press the arrow key on their keyboard that would result in the astronaut moving away from the alien. After the participant made their response, the astronaut moved in their chosen direction. Then, 200ms after the astronaut stopped moving, the participant received auditory feedback of whether they were correct (bell sound) or incorrect (buzz sound).</p><p>After getting feedback, the trial differed depending on which condition the participant was assigned to. In the Auditory Label condition, participants heard the alien&#x27;s category label 300 ms after getting feedback. The labels used were the same as the original study: the nonsense words &quot;leebish&quot; and &quot;grecious.&quot; A text-to-speech converter was used to generate the auditory labels in a female voice. In the Written Label condition, a written label was used, which appeared to the right of the alien 300ms after feedback. In the Location condition, the alien moved up or down to signal where it &quot;lives&quot; 300ms after feedback. Lastly, in the No Label condition, no additional cue was given to participants after feedback. However, the alien remained on the screen for the same duration as the other conditions to equate exposure to the stimuli. The total time the stimuli remained on the screen after participants got feedback on each trial was 1800ms for the Auditory Label, Written Label, and No Label conditions and 2000ms for the Location condition. Then, the trial ended and a fixation cross appeared to signal the next trial would be starting. The timing of stimulus presentation throughout the task was the same as the original study. The pairing of the labels/locations with the approach versus avoid categories, and with the set of images used, were counterbalanced across subjects.</p><p>Participants completed 9 blocks of 16 trials of the category learning trials, which is the same length as the original study. Just as in the original study, verification trials were also included throughout the task. In the verification trials for the two label conditions, an alien appeared in the center of screen with the question: &quot;Is this one leebish/grecious? Left arrow key = yes, right arrow key = no.&quot; In the Location condition, the alien instead moved up or down and the question &quot;Is this correct? Left arrow key = yes, right arrow key = no&quot; was presented. No verification trials were given in the No Label condition, as their purpose was to measure how well participants were learning the association between the alien stimuli and cues (labels or locations).</p><p>Just as in the original study, participants did not get feedback on the verification trials. One verification trial was presented at the end of each block of 16 training trials. This resulted in 9 verification trials throughout the task. This differs from the original study, which had 14 verification trials that were presented &quot;after a random 10% of training trials&quot; (p. 1080). This difference is due to limitations of the experimental presentation software PsychoPy; the set-up of loops for trial blocks makes it difficult to insert a new trial type within a block without it being repeated every iteration of the loop. One other difference in the verification trials was that in the original Location condition, participants could repeat the motion before making their response. In the replication, we decided to not include this option because after the alien moves, it remains in the location where it stopped moving, so it is clear to participants which direction the alien moved even if they missed the initial movement (because the alien always starts in the center of the screen).</p><p>A black background and white text were used in accordance with the original task. One aspect of the task that could not be equated with the original study is the size and visual angle subtended by the screen. In the original study, a 17in computer screen was used that subtended 8 degrees of visual angle. However, since we ran our replication online, participants could be using a range of laptop or desktop screen sizes. One other small difference is that in the original study, participant responses were collected using a gamepad controller. In the replication, participants used their computer keyboards. Other minor differences include the buzz and bell sounds used for feedback, the recordings for the auditory labels, and the astronaut image used.</p><h3 class="sec" id="sec-analysis">Analysis</h3><p>The analysis plan is pre-registered here: <span class="cite">https://osf.io/rktc6/overview</span>. All data analysis was conducted using R (version 4.5.2; R Core Team, 2025), implemented in RStudio <span class="cite">(Posit Team, 2025)</span>. Data were cleaned and tidied such that trials were excluded if their response time is more than 3 minutes. We also checked for our preregistered exclusion criterion of pressing the same arrow key for more than 90% of trials.</p><p>The key analysis of interest is a <mark class="h-KCH-002" data-find="KCH-002">mixed ANOVA</mark> with Condition as a between-subjects factor and Block as a within-subjects factor. This is used to test the hypothesis that those who received category labels (Auditory and Written Label conditions) learned the categories faster than those who did not receive labels (No Label condition) or got nonlinguistic cues (Location condition). A significant Block x Condition interaction and main effect of Condition would suggest that there is a difference in category learning efficiency and accuracy across the conditions. Additionally, planned comparisons of the conditions were conducted to see whether the two label conditions differ from one another and whether the No Label and Location conditions differ from one another. The original authors also conducted two more Condition x Block ANOVAs: 1) with the pooled data from the label conditions and pooled data from the No Label and Location conditions, and 2) with just the Written Label and Location conditions. We also conducted these analyses.</p><p>Other analyses used participants&#x27; performance on the verification trials to see if their verification accuracy correlates with training accuracy, and whether an ANOVA with Condition as a between-subjects factor is significant. If the ANOVA was significant, we planned to follow up with pairwise comparisons of the conditions. These verification trial analyses were only conducted for the Auditory Label, Written Label, and Location conditions, as the No Label condition does not have verification trials.  </p><h3 class="sec" id="sec-original-and-replication-study-features">2.1 Original and Replication Study Features</h3><h3 class="sec" id="sec-replication-closeness">2.2 Replication Closeness</h3><h3 class="sec" id="sec-involvement-of-original-authors">2.3 Involvement of Original Authors</h3><p>We reached out to Dr. Gary Lupyan, the first author of the original paper, before data collection and he sent us the stimuli used in the original paper. We also contacted him with an initial draft of the report, at which point he made analysis suggestions that we included in our Further Results section.</p><h3 class="sec" id="sec-sample-size-justification">2.4 Sample Size Justification</h3><p>Our target sample size was 76 participants, 19 in each condition. The original study had 75 participants, and we adjusted it to 76 to have the same number of participants in each group.</p><p>The original authors reported a partial eta-squared effect size of 0.07 for their key analysis of interest, the Condition x Block interaction. This <mark class="h-KCH-004" data-find="KCH-004">roughly translates to a partial Cohen</mark>&#x27;s f of 0.87. Looking at the non-partial effect sizes, they are an etasquared of about 0.066 and Cohen&#x27;s f of about 0.264, indicating a medium effect size. Thus, a power analysis to detect an interaction with a medium effect size in a <mark class="h-KCH-002" data-find="KCH-002">mixed ANOVA</mark> was conducted using G*Power <span class="cite">(Faul et al., 2009)</span>. The power analysis indicated that a sample of 24 participants was needed to achieve 80% power, 28 participants were needed to achieve 90% power, and 32 participants were needed to achieve 95% power. However, we decided to match the original study&#x27;s sample size in order to replicate it as closely as possible. We also thought this would allow for the detection of smaller effects, as we anticipated may be the case since we were running the study online rather than in the lab.</p><h3 class="sec" id="sec-preregistration">2.5 Preregistration</h3><p>Link for preregistration Original Replication <span class="cite">https://osf.io/rktc6/overview</span>, <mark class="h-study-registration" data-find="study-registration">OSF-Standard Pre-Data Collection Registration</mark></p><h3 class="sec" id="sec-3-results">3) Results</h3><p>The raw and processed data are available online (<span class="cite">https://doi.org/10.17605/OSF.IO/XJFPU</span>). Instructions to reproduce results are also available (<span class="cite">https://osf.io/xjfpu/files/jk3my</span>). No participants met the exclusion criterion of pressing the same key for more than 90% of trials. No trials were excluded based on a response time of more than 3 minutes.</p><p>The key analysis of interest was a <mark class="h-KCH-002" data-find="KCH-002">mixed ANOVA</mark> with Condition as a betweensubjects factor and Block as a within-subjects factor, from which the original paper reported a significant Condition x Block interaction, F(24,568) = 1.66, p &lt; .01, ηp 2 = 0.07, 95% CI [0.00, 0.07], and main effect of Condition, F(3, 71) = 3.18, p &lt; .03, ηp 2 = 0.08, 95% CI [0.00, 0.25]. <span class="cite">1</span> In the replication data, there was not a significant Condition x Block interaction, F(24, 648) = 0.235, p = 1.00, ηp<span class="cite">foot_1</span> = 0.009 2 , but there was a main effect of Condition, F(3, 648) = 6.774, p &lt; .001, η p 2 = 0.03, 95% CI [0.01, 0.06]. These effects both lie within the inferred confidence intervals of the original effects.</p><p>There was also a main effect of Block such that participants improved their performance over time, F(8, 648) = 7.341, p &lt; .0001, ηp 2 = 0.08, 95% CI [0.04, 0.12]. We conducted the same follow-up analyses as the original authors, as detailed in the Analysis section. First, we conducted planned comparisons of the conditions to test whether the two label conditions differ significantly from one another, and whether the no-label and location conditions differ significantly from one another. In the original paper, the authors found that both these pairs were not significantly different. Therefore, they followed up with a Condition x Block ANOVA with the pooled data from the label conditions and pooled data from the no-label and location conditions and found a significant interaction. In the replication, the Auditory Label and Written Label conditions were significantly different from each other, t(648) = 4.247, p &lt; .0001, Cohen&#x27;s d = 0.459, 95% CI [0.25, 0.67], and the Location and No Label conditions were not, t(648) = -1.094, p = .474, Cohen&#x27;s d = -0.118, 95% CI [-0.33, 0.09]. In the ANOVA with the pooled data, there was not a significant Condition x Block interaction, F(8, 666) = 0.205, p = .990, ηp 2 = 0.002 2 , with the effect being smaller than the lower bound of the original effect&#x27;s confidence interval. Lastly, the authors conducted a Condition x Block ANOVA of just the Written Label and Location conditions, as they were the highest-and lowest-performing conditions in the original paper, and found a significant interaction. In the replication data, the interaction was not significant, F(8, 324) = 0.276, p = .974, ηp 2 = 0.007, 95% CI [0.00, 0.0004]<span class="cite">foot_2</span> . This effect was also smaller than the lower bound of the original effect&#x27;s confidence interval.</p><p>Next, we conducted analyses on the verification trials from the Auditory Label, Written Label, and Location conditions. In the original paper, they found that verification accuracy correlated with performance on the training trials, which was replicated, r(55) = 0.47, p &lt; .001, 95% CI [0.24, 0.65]. They also found that an ANOVA with Condition as a between-subjects factor was significant, which was not the case in our replication data, F(2, 54) = 1.105, p = .339, ηp 2 = 0.04, 95% CI [0.00, 0.16]. Both of these effects lie within the confidence intervals of the original effects. </p><h3 class="sec" id="sec-original-key-statistical-result-and-interpretation-claim">3.1 Original key statistical result and interpretation (&quot;claim&quot;)</h3><p>The key statistical result was a mixed ANOVA with Condition as a between-subjects factor and Block as a within-subjects factor, from which the original paper reported a significant Condition x Block interaction, F(24, 568) = 1.66, p &lt; .01, ηp 2 = 0.07, and main effect of Condition, F(3, 71) = 3.18, p &lt; .03, ηp 2 = 0.08. This result is interpreted as showing that labels improve categorization, as participants learn the categories faster in the Auditory and Written Label conditions than the No Label and Location conditions (pp. 1080-1081). </p><h3 class="sec" id="sec-comparison-of-effect-sizes-between-original-study-and-replication">3.2 <mark class="h-KCH-003" data-find="KCH-003">Comparison of Effect Sizes Between Original Study and Replication</mark></h3><h3 class="sec" id="sec-further-results">3.3 <mark class="h-KCH-005" data-find="KCH-005">Further results</mark></h3><p>We conducted a couple of exploratory analyses to better understand the patterns in our replication data. First, since our planned condition contrasts did not pattern in the same way as the original study, we did pairwise contrasts on the category training data to see which conditions differed from each other. These contrasts revealed that the Auditory Label condition performed better than the Written Label, t( <span class="cite">648</span> The original authors of the paper also gave the helpful suggestion to account for inter-dependence between multiple observations from the same participant by incorporating a random effect of participant in our analysis. Therefore, we conducted a mixed effects logistic regression on trial accuracy with predictors of Block and Condition and random intercepts of Participant and Alien Stimulus (the image used for each trial). In our model, Block was a weak predictor of trial accuracy, but was estimated most precisely (β = 0.100, SE = 0.009, z = 11.769, 95% CI [0.08, 0.12]). Meanwhile, the condition predictors had stronger estimates but were not precise (Table <span class="cite">5</span>). When conducting pairwise contrasts between the conditions with this model, we found that the confidence intervals for all contrasts included 0. (<mark class="h-KCH-003" data-find="KCH-003">Table </mark><mark class="h-KCH-003" data-find="KCH-003"><span class="cite">6</span></mark>). Additionally, the original authors suggested treating Block as numeric rather than as a factor in the Condition x Block ANOVA. We redid the ANOVA with this adjustment and found that the results replicated our previous analysis such that there was a negligible Condition x Block interaction, F(3, 676) = 0.254, ηp 2 = 1.17e-3, 95% CI [0.00, 0.01], but there was a moderate effect of Condition, F(3, 676) = 6.914, ηp 2 = 0.03, 95% CI [0.01, 0.06], and stronger effect of Block, F(1, 676) = 50.345, ηp 2 = 0.07, 95% CI [0.04, 0.11].</p><p>We also conducted an exploratory analysis to see if age might have affected the results, as the original study had participants aged 18-24 and the replication participants ranged from 22-78. When age is added as a covariate in the ANOVA, the Condition x Block interaction remains negligible, F(24, 594) = 0.216, ηp 2 = 0.009<span class="cite">foot_3</span> , and the Auditory Label versus No Label contrast remains weak, t(594) = 0.040, Cohen&#x27;s d = 0.218, 95% CI [0.01, 0.45]. However, there is a moderate Condition x Age interaction, F(3, 594) = 8.973, ηp 2 = 0.04, 95% CI [0.01, 0.08]. To probe this interaction, we split the data by the median age (42) into older and younger age bins, shown in Figure <span class="cite">4</span>. The median split shows that younger participants performed better than older participants in the Auditory Label condition, as confirmed by an estimated marginal means contrast, t(594) = 3.551, Cohen&#x27;s d = 0.55, 95% CI [0.24, 0.86]. Additionally, younger participants seem to be performing slightly worse than older participants in the Written Label condition,, t(594) = -2.726, Cohen&#x27;s d = -0.422, 95% CI [-0.73, -0.12]. As a further analysis, we wanted to see whether in the younger group, performance in the Auditory Label condition was greater than the No Label condition. When the contrasts are conducted on just the younger group (n = 38), the Auditory Label versus No Label contrast is stronger, t(324) = 3.98, Cohen&#x27;s d = 0.606, 95% CI [0.30, 0.91]. The Auditory Label group also performs better than the Written Label group, t(324) = 6.016, Cohen&#x27;s d = 0.932, 95% CI [0.62, 1.24], and Location group, t(324) = 3.901, Cohen&#x27;s d = 0.632, 95% CI [0.31, 0.95]. Meanwhile, the Condition x Block interaction remains negligible, F(24, 324) = 0.210, ηp 2 = 0.02<span class="cite">foot_4</span> . 3.4 Dataset and Materials link <span class="cite">https://doi.org/10.17605/OSF.IO/XJFPU</span> 3.5 Object/file name all_participants.csv</p><h3 class="sec" id="sec-limits-to-sharing">3.6 Limits to sharing</h3><p>All materials are openly available at <span class="cite">https://osf.io/xjfpu/overview?view_only=0a18126d16e84cc8b26320fb0ac422d3</span>. These include the analysis scripts, data, and preregistration.</p><h3 class="sec" id="sec-fair-data-codebook">3.7 FAIR data/Codebook</h3><p>The processed and raw datasets including a codebook and all code used for the analyses are available online: <span class="cite">https://osf.io/xjfpu/overview?view_only=0a18126d16e84cc8b26320fb0ac422d3</span> </p><h3 class="sec" id="sec-deviations-from-the-preregistration">3.8 Deviations from the Preregistration</h3><p><mark class="h-KCH-001" data-find="KCH-001">We did not deviate from the preregistration in any way</mark>.</p><h3 class="sec" id="sec-forrt-replication-database-fred-entry">3.9 FORRT Replication Database (FReD) Entry</h3><p>These results will be entered in the FORRT Replication Database.</p><h3 class="sec" id="sec-4-evaluation">(4) Evaluation</h3><p>Even though the replication data show a partial replication of the primary analysis of interest (the main effect of Condition), the lack of a Condition x Block interaction fails to support the main claim made in the original paper: adults learn categories quicker if they have labels versus when they do not. While the Auditory Label group performed better than the No Label group, the Written Label group had lower performance than the Auditory Label and Location groups. This suggests that having a label is not always beneficial in this category learning task. Lastly, while performance on the verification trials was numerically higher for the Auditory Label group compared to the Written Label and Location groups, this was not a statistically significant difference. The benefit of having a label may be sensitive to task implementation and participant population differences.</p><h3 class="sec" id="sec-feedback-from-the-original-study-s-authors">4.1 Feedback from the original study&#x27;s authors</h3><p>Comment provided by Gary Lupyan:</p><p>We commend the authors for undertaking this replication of our 2007 study and thank the authors for providing this opportunity to comment. Our original study has been the subject of numerous extensions, as we review below. However, to our knowledge there have not been prior exact replications. The closest is <span class="cite">Lupyan and Casasanto (2015)</span> who successfully replicated the main effect of labels (though with slightly different stimuli), and <span class="cite">Brojde et al., (2011)</span> who showed that labels significantly interfere with category learning when the category contrast is not based on shape (see also <span class="cite">Tolins &amp; Colunga, 2013;</span><span class="cite">and Mertens et al., 2025</span> for a partial replication). When it is based on shape (as in the original study), labels were found to lead to numerically, but not significantly better learning. Other work aiming to investigate effects of labels on learning different types of categories, found labels to help learning of probabilistic categories <span class="cite">(Fotiadis &amp; Protopapas, 2014)</span> as well as learning hard-to-name shape-based categories in a within-subject design <span class="cite">(Fotiadis &amp; Protopapas, 2023)</span>. The facilitating effect of labels has also been extended to other modalities, e.g., in learning olfactory <span class="cite">(Vanek et al., 2021)</span> and tactile <span class="cite">(Miller et al., 2018)</span> categories. An attempt to find effects of labels on emotion-categories was unsuccessful <span class="cite">(Hoemann et al., 2022)</span>. Consistent with our proposal that labels affect category learning by highlighting category-diagnostic features (e.g., <span class="cite">Lupyan, 2012)</span>, a number of findings have confirmed that labels selectively increase looking toward diagnostic features in both children and adults <span class="cite">(Althaus &amp; Mareschal, 2014;</span><span class="cite">Barnhart et al., 2018)</span>.</p><p>One factor that may help explain the present non-replication is the lower overall categorization accuracy observed here compared to the original experiments. It is possible that online testing may have contributed to a lower general engagement with the task, contributing to a larger proportion of participants (in both conditions) who struggled with the basic task. It is also worth noting that the sample sizes in the original sizes were small by current standards; we cannot rule out that the original effect size was therefore an over-estimate. We hope this replication attempt, together with the broader literature, will help the field develop a clearer picture of the conditions under which labels facilitate category learning and home in on the factors that modulate this effect.</p><h3 class="sec" id="sec-limitations-and-recommendations-for-future-replications">4.2 Limitations and Recommendations for Future Replications</h3><p>The major difference between this replication study and the original study is that the replication was done online and the original was in-person. It is possible that this influenced the findings, especially given that the participants&#x27; overall performance was lower than the original study.</p><p>Some work has suggested that switching to online for a replication study when the original was done in person, compared to using the same modality for both the original and replication, results in lower replicability <span class="cite">(Boyce et al., 2023)</span>. We speculate that this may be for a couple of reasons: 1) conducting a study online introduces more flexibility for participants in the amount of attention paid to the task, meaning that the participants may not be reliably engaged throughout the task, or 2) it could be due to the differences introduced to the task when converting it to an online task. In our case, any validity concerns would most likely coincide with the first possibility. This is because the differences in the tasks across studies are minor, as participants completed the task at a computer in the original study as well (just inperson rather than online). Technical differences include uncontrolled screen size, visual angle, and audio delivery (e.g., volume, headphone vs speakers), as well as potential noise introduced to the stimulus presentation timing as a result of using browser-based timing. These differences can be reduced in future replications through additional checks such as standardized audio checks and timing validation procedures.</p><p>Ideally, the effect would be robust enough to survive potential differences in level of participant engagement -however, it is difficult to know whether the nonreplication of the primary analysis of interest, the Condition x Block interaction showing a benefit of having labels, was due to this difference. The present study does not include attention checks, which would be helpful in determining how the level of participant engagement affected the results <span class="cite">(Cuskley &amp; Sulik, 2024)</span>. Additionally, in the present study there are wide confidence intervals for some effects, especially in the exploratory analyses using the mixed effects model. This indicates that some estimated effects are not precise. It is also worth noting, as the original author does above, that the original study may have overestimated the size of the effect. In addition, our inferred confidence intervals from the original study include 0 for both the Condition x Block interaction and main effect of Condition. In light of these considerations, we suggest that future attempts to replicate this effect should aim to detect smaller effect sizes and include more participants. Additionally, we recommend including attention checks to ensure sufficient data quality.</p><p>Another difference between this study and the original study is the age range of participants. Our study had participants with ages ranging from 22-78, while the original study had college student participants ranging from ages 18-24. The greater age range in our replication may have introduced more variation that resulted in our smaller effect size. Our exploratory analyses showed that age did not substantially influence our main analysis of interest, the Condition x Block interaction. However, we did see that for the younger half of participants, the difference in performance on the Auditory Label and No Label conditions was much greater than in our full sample. This could perhaps be due to a higher prevalence of hearing loss in older adults, thus hindering their performance in the Auditory Label condition <span class="cite">(Agrawal et al., 2008)</span>.</p><p>With our participant sample, we are not able to subsample to the original study age range, as only 3 participants fall in the range of 18-24. Additionally, since the original study participants were all college students, this could be another relevant difference that would remain even if age was equated. Therefore, while it seems that age in general did not influence our ability to detect the main analysis of interest, it is not possible to know whether the effect would have been replicated if the participant samples were more closely matched on age and other demographics such as education status. Additionally, while both samples were English speakers, another potential difference between samples could be first language and language(s) spoken, which are relevant to language processing. We do not have this information from our participants, and the original study did not report this information.</p><p>As detailed above, there are a number of demographic differences between participant samples in the original study and our replication. Future work could help gain further clarity as to what extent these differences influence the label benefit in category learning, and inform how researchers can investigate this phenomenon in children.</p><h3 class="sec" id="sec-brief-evaluation">4.3 Brief Evaluation</h3><p>□ success X failure □ mixed □ inconclusive</p><h3 class="sec" id="sec-5-social-impact-responsibility">(5) Social Impact &amp; Responsibility</h3><p>Fine-grained category knowledge is often acquired with the help of linguistic labels in adults, and is a form of expertise across many domains. While this project aimed to replicate the finding that linguistic labels boost fine-grained category learning for adults, this was intended as a first step before extending the experimental paradigm to children. Examining the development of this ability in children helps us understand how surprisingly sophisticated world knowledge can develop at a young age. Additionally, the broader goal of understanding the mechanisms supporting category learning in children can be translated to the educational context in the form of pedagogical applications. </p><h3 class="sec" id="sec-other-information-required-for-submission-not-for-review">Other information required for submission, not for review</h3><h3 class="sec" id="sec-transparency-statement">Transparency Statement</h3><p>We report how we determined our sample size, all data exclusions (if any), all manipulations, and all measures in the study.</p><div class="figure"><div class="cap">Figure 1 .</div><div class="figdesc">Figure 1. Subset of YUFO stimulus set used, courtesy of Michael J. Tarr, Carnegie Mellon University, http://www.tarrlab.org/.</div></div><div class="figure"><div class="cap">Figure 2 .</div><div class="figdesc">Figure 2. Category learning performance by condition.</div></div><div class="figure"><div class="cap">Figure 3 .</div><div class="figdesc">Figure 3. Verification trial results. A) Training accuracy correlates with training performance. B) Auditory Label, Written Label, and Location conditions do not vary significantly in verification performance.</div></div><div class="figure"><div class="cap">) = 4.247, Cohen&#x27;s d = 0.459, 95% CI [0.</div><div class="figdesc">) = 4.247, Cohen&#x27;s d = 0.459, 95% CI [0.25, 0.67], Location, t(648) = 3.408, Cohen&#x27;s d = 0.369, 95% CI [0.16, 0.58], and No Label conditions, t(648) = 2.315, Cohen&#x27;s d = 0.250, 95% CI [0.04, 0.46]. They also revealed that the No Label condition performed better than the Written Label, t(648) = 1.932, Cohen&#x27;s d = 0.209, 95% CI [0.00, 0.42], and Location conditions, t(648) = 1.094, Cohen&#x27;s d = 0.118, 95% CI [-0.09, 0.33]. This is a different pattern than was shown in the original study, where the Auditory Label and Written Label conditions performed better than the Location and No Label conditions.</div></div><div class="figure"><div class="cap">Figure 4 .</div><div class="figdesc">Figure 4. Participant performance by condition, split by median age.</div></div><div class="figure"><div class="cap">Figure 5 .</div><div class="figdesc">Figure 5. Category learning performance by condition, for the <mark class="h-KCH-005" data-find="KCH-005">younger group only (42 years or less, n = 40)</mark>. Auditory Label condition has 8 participants, Written Label has 11, Location has 9, and No Label has 12.</div></div><div class="figure"><div class="cap">•</div><div class="figdesc">Caroline Kaicher: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing -original draft, Writing -review &amp; editing • Ellen M. Markman: Conceptualization, Writing -review &amp; editing • Laura Gwilliams: Conceptualization, Writing -review &amp; editing Ethical Statement This research was <mark class="h-ethical-approval" data-find="ethical-approval">approved by the IRB of Stanford University under protocol #IRB-23274</mark>. The procedures used in this study adhere to the tenets of the Declaration of Helsinki.</div></div><div class="figure"><div class="cap">Table 1</div><table><tr><td>Study Feature</td><td>Original Study</td><td colspan="2">Replication Study Justification and</td></tr><tr><td></td><td></td><td></td><td>Possible Effect on</td></tr><tr><td></td><td></td><td></td><td>Interpretability</td></tr><tr><td>Data collection</td><td>2007</td><td>12/2025</td><td>Does not apply.</td></tr><tr><td>time</td><td></td><td></td><td></td></tr><tr><td>Administration</td><td>In the lab</td><td>Online</td><td>Facilitate</td></tr><tr><td></td><td></td><td></td><td>participant</td></tr><tr><td></td><td></td><td></td><td>recruitment and</td></tr><tr><td></td><td></td><td></td><td>save time spent on</td></tr><tr><td></td><td></td><td></td><td>data collection.</td></tr><tr><td></td><td></td><td></td><td>May cause less</td></tr><tr><td></td><td></td><td></td><td>reliable participant</td></tr><tr><td></td><td></td><td></td><td>engagement.</td></tr><tr><td>Type of sample</td><td>University</td><td>Prolific</td><td>If the effect is</td></tr><tr><td></td><td>undergraduates</td><td>participants,</td><td>robust, it should</td></tr><tr><td></td><td></td><td>education</td><td>extend to online</td></tr><tr><td></td><td></td><td>unknown</td><td>participants and</td></tr><tr><td></td><td></td><td></td><td>those with more</td></tr><tr><td></td><td></td><td></td><td>variable education</td></tr><tr><td></td><td></td><td></td><td>backgrounds.</td></tr><tr><td>Exclusion criteria</td><td>Not reported</td><td>Pressing same key</td><td>Want to ensure</td></tr><tr><td></td><td></td><td>for more than 90%</td><td>participants were</td></tr><tr><td></td><td></td><td>of trials</td><td>engaging with the</td></tr><tr><td></td><td></td><td></td><td>task.</td></tr><tr><td>Compensation</td><td>Course credit</td><td>Monetary</td><td>Necessary because</td></tr><tr><td></td><td></td><td></td><td>sample was</td></tr><tr><td></td><td></td><td></td><td>recruited on</td></tr><tr><td></td><td></td><td></td><td>Prolific.</td></tr></table><div class="figdesc">Differences Between the Original and the Replication Study.</div></div><div class="figure"><div class="cap">Table 2</div><table><tr><td>Study Feature</td><td>Closeness (type: exact,</td><td>Description</td></tr><tr><td></td><td>close, different, or does</td><td></td></tr><tr><td></td><td>not apply.</td><td></td></tr><tr><td>Instructions</td><td>close</td><td>Complete instructions not</td></tr><tr><td></td><td></td><td>reported in original,</td></tr><tr><td></td><td></td><td>though anything that was</td></tr><tr><td></td><td></td><td>reported was used in</td></tr><tr><td></td><td></td><td>replication.</td></tr><tr><td>Measures</td><td>exact</td><td>Both using trial accuracy</td></tr><tr><td>Stimuli</td><td>exact</td><td>YUFO stimulus set used</td></tr><tr><td></td><td></td><td>for both</td></tr><tr><td>Procedure</td><td>close</td><td>Procedure followed as</td></tr><tr><td></td><td></td><td>close as possible to the</td></tr><tr><td></td><td></td><td>original, implemented in</td></tr><tr><td></td><td></td><td>PsychoPy</td></tr><tr><td>Location (e.g., lab vs.</td><td>different</td><td>Lab (original) vs online</td></tr><tr><td>online, alone vs. in</td><td></td><td>(replication)</td></tr><tr><td>groups)</td><td></td><td></td></tr><tr><td>Remuneration</td><td>different</td><td>Course credit (original) vs</td></tr><tr><td></td><td></td><td>monetary (replication)</td></tr><tr><td>Participant populations</td><td>different</td><td>Undergraduate students</td></tr><tr><td></td><td></td><td>aged 18-24 (original) vs</td></tr><tr><td></td><td></td><td>Prolific participants ages</td></tr><tr><td></td><td></td><td>22-78 (replication)</td></tr><tr><td>Participant exclusions /</td><td>different</td><td>Exclusion criteria not</td></tr><tr><td>exclusion criteria</td><td></td><td>reported in the original</td></tr><tr><td></td><td></td><td>study</td></tr><tr><td>Language</td><td>exact</td><td>English used for both</td></tr><tr><td>Nationality of the</td><td>exact</td><td>US residents used for</td></tr><tr><td>participants</td><td></td><td>both</td></tr></table><div class="figdesc">Replication Closeness According to Features Proposed by<span class="cite">Brandt et al. (2014)</span> </div></div><div class="figure"><div class="cap">Table 3</div><table><tr><td>Hypothesis / Item</td><td>N</td><td>Test</td><td>p-</td><td>Tails</td><td>Effect Size</td><td colspan="2">Effect Size</td><td>95% CI</td><td colspan="2">Type of</td></tr><tr><td>/ Sample</td><td></td><td>statistic</td><td>value</td><td></td><td>Value</td><td>Type</td><td></td><td></td><td colspan="2">analysis</td></tr><tr><td>Condition x Block</td><td colspan="2">75 F(24,568)</td><td colspan="2">p &lt; .01 1</td><td>0.07</td><td>partial</td><td></td><td>[0.00,</td><td colspan="2">mixed</td></tr><tr><td>interaction</td><td></td><td>= 1.66</td><td></td><td></td><td></td><td>etasq</td><td></td><td>0.07]</td><td colspan="2">ANOVA</td></tr><tr><td>Main effect of</td><td colspan="2">75 F(3, 71) =</td><td colspan="2">p &lt; .03 1</td><td>0.08</td><td>partial</td><td></td><td>[0.00,</td><td colspan="2">mixed</td></tr><tr><td>condition</td><td></td><td>3.18</td><td></td><td></td><td></td><td>etasq</td><td></td><td>0.25]</td><td colspan="2">ANOVA</td></tr><tr><td>Auditory Label</td><td colspan="2">36 F(1, 34) =</td><td colspan="4">Not available/Not possible to infer</td><td></td><td></td><td></td></tr><tr><td>and Written Label</td><td></td><td>0.26</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>comparison</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Location and No</td><td colspan="2">39 F(1, 37) =</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Label comparison</td><td></td><td>0.0</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Condition x Block</td><td colspan="2">75 F(8, 584)</td><td>p &lt;</td><td>1</td><td>0.04</td><td>partial</td><td></td><td>[0.01,</td><td colspan="2">mixed</td></tr><tr><td>with pooled data</td><td></td><td>= 2.99</td><td>.001</td><td></td><td></td><td>etasq</td><td></td><td>0.06]</td><td colspan="2">ANOVA</td></tr><tr><td>Condition x Block</td><td colspan="2">75 F(8, 264)</td><td>p &lt;</td><td>1</td><td>0.09</td><td>partial</td><td></td><td>[0.02,</td><td colspan="2">mixed</td></tr><tr><td>with just written</td><td></td><td>= 3.58</td><td>.001</td><td></td><td></td><td>etasq</td><td></td><td>0.15]</td><td colspan="2">ANOVA</td></tr><tr><td>label and location</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Verification and</td><td colspan="2">75 r(50) =</td><td colspan="2">p = .02 2</td><td></td><td></td><td></td><td>[0.07,</td><td colspan="2">correlation</td></tr><tr><td>category learning</td><td></td><td>0.34</td><td></td><td></td><td></td><td></td><td></td><td>0.56]</td><td></td></tr><tr><td>correlation</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Difference in</td><td colspan="2">75 F(2, 50) =</td><td colspan="2">p &lt; .01 1</td><td>0.17</td><td>partial</td><td></td><td>[0.01,</td><td colspan="2">one-way</td></tr><tr><td>verification</td><td></td><td>5.28</td><td></td><td></td><td></td><td>etasq</td><td></td><td>0.35]</td><td colspan="2">ANOVA</td></tr><tr><td>performance</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>across conditions</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Table 4</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td colspan="10">Replication Results. 95% CIs are rounded to 2 decimal places, except for values</td></tr><tr><td colspan="10">smaller than 0.01, which are reported with additional precision. 95% CIs of [0.00,</td></tr><tr><td colspan="3">0.00] were degenerate at zero.</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>Hypothesis /</td><td>N</td><td>Test</td><td colspan="3">p-value Tails Effect</td><td>Effect</td><td colspan="2">95 % CI</td><td>Type of</td><td>Within</td><td>Calc</td></tr><tr><td>Item / Sample</td><td></td><td>statistic</td><td></td><td></td><td>Size</td><td>Size Type</td><td></td><td></td><td>analysis</td><td>origina</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>Value</td><td></td><td></td><td></td><td></td><td>l CI?</td></tr><tr><td>Condition x</td><td colspan="2">76 F(24,</td><td>p =</td><td>1</td><td>0.009</td><td>partial</td><td colspan="2">[0.00,</td><td>mixed</td><td>yes</td><td>http</td></tr><tr><td>Block</td><td></td><td>648) =</td><td>1.00</td><td></td><td></td><td>etasq</td><td colspan="2">0.00]</td><td>ANOVA</td><td>s://d</td></tr><tr><td>interaction</td><td></td><td>0.235</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>oi.or</td></tr><tr><td>Main effect of</td><td colspan="2">76 F(3, 648)</td><td>p =</td><td>1</td><td>0.03</td><td>partial</td><td colspan="2">[0.01,</td><td>mixed</td><td>yes</td><td>g/10</td></tr><tr><td>condition</td><td></td><td>= 6.774</td><td>.0002</td><td></td><td></td><td>etasq</td><td colspan="2">0.06]</td><td>ANOVA</td><td>.176</td></tr></table><div class="figdesc"><span class="cite">Lupyan et al. (2007)</span> Results. All present values were reported in the paper except for the tails and confidence intervals, which were inferred based on the available information.</div></div><div class="figure"><div class="cap">Table 5</div><table><tr><td>Fixed effect</td><td>Estimate</td><td>SE</td><td>z-value</td><td>95% CI</td></tr><tr><td>Intercept</td><td>0.606</td><td>0.199</td><td>3.052</td><td>[0.21,</td></tr><tr><td></td><td></td><td></td><td></td><td>1.00]</td></tr><tr><td>Condition (No Label)</td><td>-0.202</td><td>0.251</td><td>-0.804</td><td>[-0.70,</td></tr><tr><td></td><td></td><td></td><td></td><td>0.30]</td></tr><tr><td>Condition (Location)</td><td>-0.342</td><td>0.250</td><td>-1.366</td><td>[-0.84,</td></tr><tr><td></td><td></td><td></td><td></td><td>0.15]</td></tr><tr><td>Condition (Written Label)</td><td>-0.430</td><td>0.250</td><td>-1.720</td><td>[-0.93,</td></tr><tr><td></td><td></td><td></td><td></td><td>0.07]</td></tr><tr><td>Block</td><td>0.100</td><td>0.009</td><td>11.769</td><td>[0.08,</td></tr><tr><td></td><td></td><td></td><td></td><td>0.12]</td></tr><tr><td>Random intercept</td><td></td><td></td><td></td><td>s 2</td></tr><tr><td>participant</td><td></td><td></td><td></td><td>0.556</td></tr><tr><td>alien stimulus</td><td></td><td></td><td></td><td>0.102</td></tr></table><div class="figdesc">Fixed effect and variance estimates for LME model of trial accuracy. Auditory Label is used as the reference level for Condition.</div></div><div class="figure"><div class="cap">Table 6</div><table><tr><td>Contrast</td><td colspan="2">Estimate SE</td><td>z-ratio</td><td>95% CI</td></tr><tr><td>Auditory Label -No Label</td><td>0.202</td><td>0.251</td><td>0.804</td><td>[-0.29, 0.69]</td></tr><tr><td>Auditory Label -Location</td><td>0.342</td><td>0.250</td><td>1.366</td><td>[-0.15, 0.833]</td></tr><tr><td>Auditory Label -Written</td><td>0.430</td><td>0.250</td><td>1.720</td><td>[-0.06, 0.92]</td></tr><tr><td>Label</td><td></td><td></td><td></td><td></td></tr><tr><td>No Label -Location</td><td>0.140</td><td>0.250</td><td>0.561</td><td>[-0.35, 0.63]</td></tr><tr><td>No Label -Written Label</td><td>0.229</td><td>0.250</td><td>0.914</td><td>[-0.26, 0.72]</td></tr><tr><td>Location -Written Label</td><td>0.088</td><td>0.250</td><td>0.354</td><td>[-0.40, 0.58]</td></tr></table><div class="figdesc">Pairwise condition comparisons of estimated marginal means.</div></div><div class="note">At the suggestion of a reviewer, we have computed confidence intervals for the statistics from the original study, though they were not reported in the original study.</div><div class="note">The reported 95% confidence interval was degenerate at zero [0,0].</div><div class="note">Rounding includes additional digits to show that the value is non-zero.</div><div class="note">The reported 95% confidence interval was degenerate at zero [0,0].</div><div class="note">The reported 95% confidence interval was degenerate at zero [0,0].</div><details class="refs"><summary>References</summary><p>AcknowledgementsWe thank Gary Lupyan for his willingness to clarify the original stimuli used, helpful discussion and suggestions of additional analyses, and for providing a comment for section 4.1. We thank Jay McClelland for helpful discussions about the paper, Mike Frank for facilitating this replication as a class assignment, and Irmak Ergin for her helpful feedback along the way as a teaching assistant. We thank the reviewers for their thoughtful and constructive comments.</p><p>Funding StatementL.G. was supported by BRAIN Foundation A-0741551370, Whitehall Foundation 2024-08-043, and the Esther A. &amp; Joseph Klingenstein Fund. This material is based upon work supported by the National Science Foundation Graduate Research Fellowship Program under Grant No. DGE-2146755. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the authors and do not necessarily reflect the views of the National Science Foundation.</p><p>
+				
+					A-0741551370
+				
+				
+					2024-08-043
+				
+				
+					DGE-2146755
+				
+			</p><p>Conflicts of interest<mark class="h-conflicts-of-interest" data-find="conflicts-of-interest">The authors declare no conflict of interest associated with the publication of this manuscript.</mark></p><p>
+
+
+	
+		Prevalence of hearing loss and differences by demographic characteristics among US adults: data from the National Health and Nutrition Examination Survey, 1999-2004
+		
+			YAgrawal
+		
+		
+			EAPlatz
+		
+		
+			JKNiparko
+		
+		10.1001/archinte.168.14.1522
+	
+	
+		Archives of internal medicine
+		
+			168
+			14
+			
+			2008
+		
+	
+	Agrawal, Y., Platz, E. A., &amp; Niparko, J. K. (2008). Prevalence of hearing loss and differences by demographic characteristics among US adults: data from the National Health and Nutrition Examination Survey, 1999-2004. Archives of internal medicine, 168(14), 1522-1530. doi:10.1001/archinte.168.14.1522
+
+
+
+	
+		Labels Direct Infants&#x27; Attention to Commonalities during Novel Category Learning
+		
+			NAlthaus
+		
+		
+			DMareschal
+		
+		10.1371/journal.pone.0099670
+		
+	
+	
+		PLoS ONE
+		
+			9
+			7
+			99670
+			2014
+		
+	
+	Althaus, N., &amp; Mareschal, D. (2014). Labels Direct Infants&#x27; Attention to Commonalities during Novel Category Learning. PLoS ONE, 9(7), e99670. https://doi.org/10.1371/journal.pone.0099670
+
+
+
+	
+		Effects of linguistic labels on visual attention in children and young adults
+		
+			WBarnhart
+		
+		
+			SRivera
+		
+		
+			CRobinson
+		
+		10.3389/fpsyg.2018.00358
+		
+	
+	
+		Frontiers in Psychology
+		
+			358
+			9
+			2018
+		
+	
+	Barnhart, W., Rivera, S., &amp; Robinson, C. (2018). Effects of linguistic labels on visual attention in children and young adults. Frontiers in Psychology, 358(9). https://doi.org/10.3389/fpsyg.2018.00358
+
+
+
+	
+		Seeing objects through the language glass
+		
+			BBoutonnet
+		
+		
+			BDering
+		
+		
+			NViñas-Guasch
+		
+		
+			GThierry
+		
+		10.1162/jocn_a_00415
+		
+	
+	
+		Journal of Cognitive Neuroscience
+		
+			25
+			10
+			
+			2013
+		
+	
+	Boutonnet, B., Dering, B., Viñas-Guasch, N., &amp; Thierry, G. (2013). Seeing objects through the language glass. Journal of Cognitive Neuroscience, 25(10), 1702-1710. https://doi.org/10.1162/jocn_a_00415
+
+
+
+	
+		Eleven years of student replication projects provide evidence on the correlates of replicability in psychology
+		
+			VBoyce
+		
+		
+			MMathur
+		
+		
+			MCFrank
+		
+		10.1098/rsos.231240
+		
+	
+	
+		Royal Society Open Science
+		
+			10
+			11
+			231240
+			2023
+		
+	
+	Boyce, V., Mathur, M., &amp; Frank, M. C. (2023). Eleven years of student replication projects provide evidence on the correlates of replicability in psychology. Royal Society Open Science, 10(11), 231240. https://doi.org/10.1098/rsos.231240
+
+
+
+	
+		The replication recipe: What makes for a convincing replication?
+		
+			MJBrandt
+		
+		
+			HIjzerman
+		
+		
+			ADijksterhuis
+		
+		
+			FJFarach
+		
+		
+			JGeller
+		
+		
+			RGiner-Sorolla
+		
+		
+			..Van&#x27;t Veer
+		
+		
+			A
+		
+		10.1016/j.jesp.2013.10.005
+		
+	
+	
+		Journal of Experimental Social Psychology
+		
+			50
+			
+			2014
+		
+	
+	Brandt, M. J., IJzerman, H., Dijksterhuis, A., Farach, F. J., Geller, J., Giner-Sorolla, R., ... &amp; Van&#x27;t Veer, A. (2014). The replication recipe: What makes for a convincing replication?. Journal of Experimental Social Psychology, 50, 217-224. https://doi.org/10.1016/j.jesp.2013.10.005
+
+
+
+	
+		Words can slow down category learning
+		
+			CLBrojde
+		
+		
+			CPorter
+		
+		
+			EColunga
+		
+		10.3758/s13423-011-0103-z
+		
+	
+	
+		Psychonomic Bulletin &amp; Review
+		
+			18
+			4
+			
+			2011
+		
+	
+	Brojde, C. L., Porter, C., &amp; Colunga, E. (2011). Words can slow down category learning. Psychonomic Bulletin &amp; Review, 18(4), 798-804. https://doi.org/10.3758/s13423-011-0103-z
+
+
+
+	
+		The Burden for High-Quality Online Data Collection Lies With Researchers, Not Recruitment Platforms
+		
+			CCuskley
+		
+		
+			JSulik
+		
+		10.1177/17456916241242734
+		
+	
+	
+		Perspectives on Psychological Science
+		
+			19
+			6
+			
+			2024
+		
+	
+	Cuskley, C., &amp; Sulik, J. (2024). The Burden for High-Quality Online Data Collection Lies With Researchers, Not Recruitment Platforms. Perspectives on Psychological Science, 19(6), 891-899. https://doi.org/10.1177/17456916241242734
+
+
+
+	
+		Journal of Open Psychology Data -Data Paper Template
+		
+			TREvans
+		
+		10.31234/osf.io/9ms7h
+		
+		
+			2024
+		
+	
+	Evans, T. R. (2024). Journal of Open Psychology Data -Data Paper Template. https://doi.org/10.31234/osf.io/9ms7h
+
+
+
+	
+		Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses
+		
+			FFaul
+		
+		
+			EErdfelder
+		
+		
+			ABuchner
+		
+		
+			A.-GLang
+		
+	
+	
+		Behavior Research Methods
+		
+			41
+			
+			2009
+		
+	
+	Faul, F., Erdfelder, E., Buchner, A., &amp; Lang, A.-G. (2009). Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses. Behavior Research Methods, 41, 1149-1160.
+
+
+
+	
+		The effect of newly trained verbal and nonverbal labels for the cues in probabilistic category learning
+		
+			FAFotiadis
+		
+		
+			AProtopapas
+		
+		10.3758/s13421-013-0350-5
+		
+	
+	
+		Memory &amp; Cognition
+		
+			42
+			1
+			
+			2014
+		
+	
+	Fotiadis, F. A., &amp; Protopapas, A. (2014). The effect of newly trained verbal and nonverbal labels for the cues in probabilistic category learning. Memory &amp; Cognition, 42(1), 112-125. https://doi.org/10.3758/s13421-013-0350-5
+
+
+
+	
+		Immediate and sustained effects of verbal labels for newly-learned categories
+		
+			FAFotiadis
+		
+		
+			AProtopapas
+		
+		10.1177/17470218221126659
+		
+	
+	
+		Quarterly Journal of Experimental Psychology
+		
+			76
+			8
+			
+			2023
+		
+	
+	Fotiadis, F. A., &amp; Protopapas, A. (2023). Immediate and sustained effects of verbal labels for newly-learned categories. Quarterly Journal of Experimental Psychology, 76(8), 1773-1789. https://doi.org/10.1177/17470218221126659
+
+
+
+	
+		The influence of conceptual knowledge on visual discrimination
+		
+			IGauthier
+		
+		
+			TWJames
+		
+		
+			KMCurby
+		
+		
+			MJTarr
+		
+		10.1080/02643290244000275
+		
+	
+	
+		Cognitive Neuropsychology
+		
+			20
+			
+			2003
+		
+	
+	Gauthier, I., James, T.W., Curby, K.M., &amp; Tarr, M.J. (2003). The influence of conceptual knowledge on visual discrimination. Cognitive Neuropsychology, 20, 507-523. https://doi.org/10.1080/02643290244000275
+
+
+
+	
+		Assessing the Power of Words to Facilitate Emotion Category Learning
+		
+			KHoemann
+		
+		
+			MGendron
+		
+		
+			LFBarrett
+		
+		10.1007/s42761-021-00084-4
+		
+	
+	
+		Affective Science
+		
+			3
+			1
+			
+			2022
+		
+	
+	Hoemann, K., Gendron, M., &amp; Barrett, L. F. (2022). Assessing the Power of Words to Facilitate Emotion Category Learning. Affective Science, 3(1), 69-80. https://doi.org/10.1007/s42761-021-00084-4
+
+
+
+	
+		Language is not Just for Talking: Redundant Labels Facilitate Learning of Novel Categories
+		
+			GLupyan
+		
+		
+			DHRakison
+		
+		
+			JLMcclelland
+		
+		10.1111/j.1467-9280.2007.02028.x
+		
+	
+	
+		Psychological Science
+		
+			18
+			12
+			
+			2007
+		
+	
+	Lupyan, G., Rakison, D. H., &amp; McClelland, J. L. (2007). Language is not Just for Talking: Redundant Labels Facilitate Learning of Novel Categories. Psychological Science, 18(12), 1077-1083. https://doi.org/10.1111/j.1467- 9280.2007.02028.x
+
+
+
+	
+		Linguistically modulated perception and cognition: The labelfeedback hypothesis
+		
+			GLupyan
+		
+		10.3389/fpsyg.2012.00054
+		
+	
+	
+		Frontiers in Cognition
+		
+			3
+			54
+			2012
+		
+	
+	Lupyan, G. (2012). Linguistically modulated perception and cognition: The label- feedback hypothesis. Frontiers in Cognition, 3, 54. https://doi.org/10.3389/fpsyg.2012.00054
+
+
+
+	
+		Meaningless words promote meaningful categorization
+		
+			GLupyan
+		
+		
+			DCasasanto
+		
+		10.1017/langcog.2014.21
+		
+	
+	
+		Language and Cognition
+		
+			7
+			2
+			
+			2015
+		
+	
+	Lupyan, G., &amp; Casasanto, D. (2015). Meaningless words promote meaningful categorization. Language and Cognition, 7(2), 167-193. https://doi.org/10.1017/langcog.2014.
+
+
+
+	
+		Labels Facilitate Categorical Perception Effects during Novel Category Learning
+		
+			AJMertens
+		
+		
+			EColunga
+		
+		
+			AEKim
+		
+		
+	
+	
+		Proceedings of the Annual Meeting of the Cognitive Science Society
+		the Annual Meeting of the Cognitive Science Society
+		
+			2025
+			47
+		
+	
+	Mertens, A. J., Colunga, E., &amp; Kim, A. E. (2025). Labels Facilitate Categorical Perception Effects during Novel Category Learning. Proceedings of the Annual Meeting of the Cognitive Science Society, 47(0). https://escholarship.org/uc/item/5m4272cf
+
+
+
+	
+		Child-basic object categories and early lexical development
+		
+			CBMervis
+		
+		
+			1987
+		
+	
+	Mervis, C. B. (1987). Child-basic object categories and early lexical development.
+
+
+
+	
+		Order of Acquisition of Subordinate-, Basic-, and Superordinate-Level Categories
+		
+			CBMervis
+		
+		
+			MACrisafi
+		
+		10.2307/1129660
+		
+	
+	
+		Child Development
+		
+			53
+			1
+			
+			1982
+		
+	
+	Mervis, C. B., &amp; Crisafi, M. A. (1982). Order of Acquisition of Subordinate-, Basic-, and Superordinate-Level Categories. Child Development, 53(1), 258-266. https://doi.org/10.2307/1129660
+
+
+
+	
+		Acquisition of subordinate categories by 3-year-olds: The roles of attribute salience, linguistic input, and child characteristics
+		
+			CBMervis
+		
+		
+			KEJohnson
+		
+		
+			CAMervis
+		
+		10.1016/0885-2014(94)90004-3
+		
+	
+	
+		Cognitive Development
+		
+			9
+			2
+			
+			1994
+		
+	
+	Mervis, C. B., Johnson, K. E., &amp; Mervis, C. A. (1994). Acquisition of subordinate categories by 3-year-olds: The roles of attribute salience, linguistic input, and child characteristics. Cognitive Development, 9(2), 211-234. https://doi.org/10.1016/0885-2014(94)90004-3
+
+
+
+	
+		Verbal labels facilitate tactile perception
+		
+			TMMiller
+		
+		
+			TTSchmidt
+		
+		
+			FBlankenburg
+		
+		
+			FPulvermüller
+		
+		10.1016/j.cognition.2017.10.010
+		
+	
+	
+		Cognition
+		
+			171
+			
+			2018
+		
+	
+	Miller, T. M., Schmidt, T. T., Blankenburg, F., &amp; Pulvermüller, F. (2018). Verbal labels facilitate tactile perception. Cognition, 171, 172-179. https://doi.org/10.1016/j.cognition.2017.10.010
+
+
+
+	
+		What are categories and concepts?
+		
+			GLMurphy
+		
+		10.1093/acprof:oso/9780199549221.003.02
+		
+	
+	
+		The Making of Human Concepts
+		
+			DMareschal
+		
+		
+			PCQuinn
+		
+		
+			SE GLea
+		
+		
+			Oxford University Press
+			2010
+		
+	
+	Murphy, G. L. (2010). What are categories and concepts? In D. Mareschal, P. C. Quinn, &amp; S. E. G. Lea (Eds.), The Making of Human Concepts (p. 0). Oxford University Press. https://doi.org/10.1093/acprof:oso/9780199549221.003.02
+
+
+
+	
+		RStudio: Integrated Development Environment for R. Posit Software
+		
+		
+			2025
+			PBC
+			Boston, MA
+		
+		
+			Posit team
+		
+	
+	Posit team (2025). RStudio: Integrated Development Environment for R. Posit Software, PBC, Boston, MA. http://www.posit.co/.
+
+
+
+	
+		Basic objects in natural categories
+		
+			ERosch
+		
+		
+			CBMervis
+		
+		
+			WDGray
+		
+		
+			DMJohnson
+		
+		
+			PBoyes-Braem
+		
+		10.1016/0010-0285(76)90013-X
+		
+	
+	
+		R Foundation for Statistical Computing
+		Vienna, Austria
+		
+			1976
+			8
+			
+		
+	
+	Rosch, E., Mervis, C. B., Gray, W. D., Johnson, D. M., &amp; Boyes-Braem, P. (1976). Basic objects in natural categories. Cognitive Psychology, 8(3), 382-439. https://doi.org/10.1016/0010-0285(76)90013-X R Core Team (2025). _R: A Language and Environment for Statistical Computing_. R Foundation for Statistical Computing, Vienna, Austria. https://www.
+
+
+
+	
+		Rproject
+		
+	
+	org
+	R- project.org.
+
+
+
+	
+		
+			LRöseler
+		
+		
+			MHein
+		
+		
+			POppong Boakye
+		
+		10.17605/OSF.IO/BRXTD
+		
+		StaRT Reports
+		
+			2025
+		
+	
+	Röseler, L., Hein, M., &amp; Oppong Boakye, P. (2025). StaRT Reports. https://doi.org/10.17605/OSF.IO/BRXTD
+
+
+
+	
+		The Training and Transfer of Real-World Perceptual Expertise
+		
+			JWTanaka
+		
+		
+			TCurran
+		
+		
+			DLSheinberg
+		
+		10.1111/j.0956-7976.2005.00795.x
+		
+	
+	
+		Psychological Science
+		
+			16
+			2
+			
+			2005
+		
+	
+	Tanaka, J. W., Curran, T., &amp; Sheinberg, D. L. (2005). The Training and Transfer of Real- World Perceptual Expertise. Psychological Science, 16(2), 145-151. https://doi.org/10.1111/j.0956-7976.2005.00795.x
+
+
+
+	
+		Exploring the role of verbal category labels in flexible cognition
+		
+			JTolins
+		
+		
+			EColunga
+		
+	
+	
+		Proceedings of the Thirty-Fifth Annual Conference of the Cognitive Science Society
+		
+			MKnauff
+		
+		
+			MPauen
+		
+		
+			NSebanz
+		
+		
+			IWachsmuch
+		
+		the Thirty-Fifth Annual Conference of the Cognitive Science Society
+		
+			2013
+		
+	
+	Tolins, J., &amp; Colunga, E. (2013). Exploring the role of verbal category labels in flexible cognition. In M. Knauff, M. Pauen, N. Sebanz, &amp; I. Wachsmuch (Eds.), Proceedings of the Thirty-Fifth Annual Conference of the Cognitive Science Society.
+
+
+
+	
+		Consistent verbal labels promote odor category learning
+		
+			NVanek
+		
+		
+			MSóskuthy
+		
+		
+			AMajid
+		
+		10.1016/j.cognition.2020.104485
+		
+	
+	
+		Cognition
+		
+			206
+			104485
+			2021
+		
+	
+	Vanek, N., Sóskuthy, M., &amp; Majid, A. (2021). Consistent verbal labels promote odor category learning. Cognition, 206, 104485. https://doi.org/10.1016/j.cognition.2020.104485
+
+
+
+	
+		Linguistic biases and the establishment of conceptual hierarchies: Evidence from preschool children
+		
+			SRWaxman
+		
+		
+			EFShepperson
+		
+		
+			B
+		
+		10.1111/j.1467-8624.1991.tb01519.x
+		
+	
+	
+		Cognitive Development
+		
+			5
+			2
+			
+			1990. 1991
+		
+	
+	Establishing New Subcategories: The Role of Category Labels and Existing Knowledge Child Development
+	Waxman, S. R. (1990). Linguistic biases and the establishment of conceptual hierarchies: Evidence from preschool children. Cognitive Development, 5(2), 123-150. https://doi.org/10.1016/0885-2014(90)90023-M Waxman, S. R., Shipley, E. F., &amp; Shepperson, B. (1991). Establishing New Subcategories: The Role of Category Labels and Existing Knowledge. Child Development, 62(1), 127-138. https://doi.org/10.1111/j.1467- 8624.1991.tb01519.x
+
+
+				</p></details>
+  </div>
+  <div class="sidebar" id="sidebar">
+    <div class="summary-bar">
+      <div class="s"><b>13</b>highlight(s)</div>
+      <div class="s"><b>33</b>finding(s)</div>
+      <div class="s"><b>8</b>anchored</div>
+    </div>
+<h3 class="panel-src">ReproAI reproducibility <span class="cnt">6</span></h3><article class="card yellow" id="card-kch-001"><div class="card-head"><span class="badge yellow">P2</span><span class="card-id">KCH-001</span><a href="#mark-kch-001" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Manuscript&#x27;s &#x27;We did not deviate from the preregistration in any way&#x27; is inaccurate</h4><div class="card-body">final_analyses.R: (a) planned-comparison adjust=&#x27;sidak&#x27; (l.240) vs prereg Tukey; (b) ad-hoc cleaning age==7-&gt;NA and gender &#x27;make&#x27;-&gt;&#x27;M&#x27; (clean_data(), l.63-73); (c) unregistered exploratory analyses (logistic LME, block-as-numeric, age covariate, age-bin median split) presented as results. Also verification-trial count: manuscript 9 (and &#x27;vs 14&#x27; original) vs prereg &#x27;9 vs 10&#x27;.<br><br><strong>Impact:</strong> Transparency/verifiability issue, not a numbers error. All reported statistics reproduce. The claim of full preregistration fidelity is not supportable.<br><br><strong>Fix:</strong> Correct the §3.8 statement, list each deviation explicitly, and reconcile the verification-trial count with the prereg.</div></article><article class="card yellow" id="card-kch-002"><div class="card-head"><span class="badge yellow">P2</span><span class="card-id">KCH-002</span><a href="#mark-kch-002" class="jump" title="3 highlight(s)">3&times;</a></div><h4>The &#x27;mixed ANOVA&#x27; is an OLS glm on cell means, not a true mixed/repeated-measures model</h4><div class="card-body">glm(mean_correct ~ condition * block) on participant x block cell means (684 rows) + emmeans::joint_tests(); no random effect for participant. Block (within-subjects) is not modelled with a participant error term; df=648 reflect 684 cells - parameters.<br><br><strong>Impact:</strong> The manuscript labels this a &#x27;mixed ANOVA with Condition between, Block within&#x27;, which is not what the code computes. A misdescribed method; the numbers are internally consistent and reproducible.<br><br><strong>Fix:</strong> Implement a genuine mixed/repeated-measures model (aov_ez or mixed-effects with random participant intercept) or describe the model accurately as a cell-means OLS with joint_tests().</div></article><article class="card grey" id="card-kch-003"><div class="card-head"><span class="badge grey">P3</span><span class="card-id">KCH-003</span><a href="#mark-kch-003" class="jump" title="3 highlight(s)">3&times;</a></div><h4>Table 6 mislabels pooled and written-vs-location F-tests as t-tests</h4><div class="card-body">Table 6 rows 4-5 report the pooled and written-vs-location Condition x Block tests as &#x27;t(8, 666) = 0.205&#x27; and &#x27;t(8, 324) = 0.276&#x27;; these are F-tests (code uses joint_tests(); Results §3.2 reports F(8, 666) and F(8, 324)).<br><br><strong>Impact:</strong> A reporting label error; the statistic and df are correct, the test-family label is wrong.<br><br><strong>Fix:</strong> Change &#x27;t&#x27; to &#x27;F&#x27; for these two rows in Table 6.</div></article><article class="card grey" id="card-kch-004"><div class="card-head"><span class="badge grey">P3</span><span class="card-id">KCH-004</span><a href="#mark-kch-004" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Power analysis: partial eta2 = 0.07 &#x27;roughly translates to a partial Cohen&#x27;s f of 0.87&#x27;</h4><div class="card-body">Cohen&#x27;s f = sqrt(0.07/0.93) ~ 0.274, not 0.87 (which corresponds to eta2 ~ 0.43). The manuscript&#x27;s own next sentence gives non-partial eta2 ~ 0.066 and Cohen&#x27;s f ~ 0.264, contradicting the 0.87.<br><br><strong>Impact:</strong> A mathematical error in the effect-size conversion; the quoted G*Power sample sizes are otherwise consistent with f = 0.264.<br><br><strong>Fix:</strong> Correct &#x27;0.87&#x27; to the partial Cohen&#x27;s f ~ 0.27 (or restate using the non-partial f ~ 0.264).</div></article><article class="card grey" id="card-kch-005"><div class="card-head"><span class="badge grey">P3</span><span class="card-id">KCH-005</span><a href="#mark-kch-005" class="jump" title="2 highlight(s)">2&times;</a></div><h4>Figure 5 caption n = 40 vs text n = 38 for the younger group</h4><div class="card-body">Figure 5 caption &#x27;younger group only (42 years or less, n = 40)&#x27; with per-condition counts 8+11+9+12=40, but §3.3 states younger group n = 38 and reports younger-only contrasts at df = 324 (i.e. 38 participants).<br><br><strong>Impact:</strong> An internal inconsistency in the reported younger-group sample size; the df in the statistics (324) match n = 38, not 40.<br><br><strong>Fix:</strong> Reconcile the younger-group N (38 vs 40) between the text, Figure 5 caption, and the per-condition counts.</div></article><article class="card grey" id="card-kch-006"><div class="card-head"><span class="badge grey">P3</span><span class="card-id">KCH-006</span><span class="jump off">no anchor</span></div><h4>No AI/LLM-use statement found</h4><div class="card-body">No AI/LLM-use disclosure was found anywhere in the manuscript.<br><br><strong>Impact:</strong> A compliance gap rather than a data issue; not required to evaluate the results.<br><br><strong>Fix:</strong> Add the required AI-use statement (if the journal mandates one).</div></article><h3 class="panel-src">Editorial form / desk check <span class="cnt">25</span></h3><article class="card grey" id="card-ai-use-statement"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">ai-use-statement</span><span class="jump off">no anchor</span></div><h4>AI Use Statement</h4><div class="card-body">NOT FOUND. No AI/LLM-use statement was found anywhere in the manuscript. If the journal requires one, this must be added before review.</div></article><article class="card green" id="card-analysis-plan"><div class="card-head"><span class="badge green">MET</span><span class="card-id">analysis-plan</span><span class="jump off">no anchor</span></div><h4>Analysis Plan</h4><div class="card-body">Met (preregistered) but with a model concern. The plan is preregistered; however the &#x27;mixed ANOVA&#x27; is implemented as OLS glm(mean_correct ~ condition*block) + joint_tests() on cell means, with no random effect for participant, so Block is not modelled as a true within-subjects factor.</div></article><article class="card green" id="card-analytic-codetransparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">analytic-codetransparency</span><span class="jump off">no anchor</span></div><h4>Analytic CodeTransparency</h4><div class="card-body">Met (verified live). Analysis scripts (final_analyses.R, final_analyses_revisions.R, get_original_CIs.R) and prereg code shipped. A live R 4.6.1 run of the author&#x27;s pipeline reproduced EVERY statistic exactly at printed precision, and the raw-to-clean pipeline regenerates the shipped all_participants.csv byte-for-byte on the join key. (The earlier Python main-effect discrepancy is superseded - a standard-ANOVA vs emmeans::joint_tests() nuance.)</div></article><article class="card green" id="card-author-contributions-credit"><div class="card-head"><span class="badge green">MET</span><span class="card-id">author-contributions-credit</span><span class="jump off">no anchor</span></div><h4>Author Contributions (CRediT)</h4><div class="card-body">Met. Contribution statement lists all 3 authors with full CRediT roles. No ORCIDs given.</div></article><article class="card green" id="card-conflicts-of-interest"><div class="card-head"><span class="badge green">MET</span><span class="card-id">conflicts-of-interest</span><a href="#mark-conflicts-of-interest" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Conflicts of Interest</h4><div class="card-body">Met. &#x27;The authors declare no conflict of interest associated with the publication of this manuscript.&#x27;</div></article><article class="card green" id="card-data-repository-standards"><div class="card-head"><span class="badge green">MET</span><span class="card-id">data-repository-standards</span><span class="jump off">no anchor</span></div><h4>Data Repository Standards</h4><div class="card-body">Met. OSF project (DOI-assigning, recommended); raw + processed + codebook + code + prereg all openly available.</div></article><article class="card green" id="card-data-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">data-transparency</span><span class="jump off">no anchor</span></div><h4>Data Transparency</h4><div class="card-body">Met. Raw and processed data on OSF (DOI 10.17605/OSF.IO/XJFPU); 76 participants x 144 trials raw/anon files and all_participants.csv. Verified the data is present and loadable.</div></article><article class="card green" id="card-effect-size-reporting"><div class="card-head"><span class="badge green">MET</span><span class="card-id">effect-size-reporting</span><span class="jump off">no anchor</span></div><h4>Effect Size Reporting</h4><div class="card-body">Met. Generalized partial eta-squared + 95% CIs for the ANOVAs; Cohen&#x27;s d + CIs for the contrasts. Original-study effect sizes and CIs tabulated.</div></article><article class="card green" id="card-ethical-approval"><div class="card-head"><span class="badge green">MET</span><span class="card-id">ethical-approval</span><a href="#mark-ethical-approval" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Ethical Approval</h4><div class="card-body">Met. &#x27;Approved by the IRB of Stanford University under protocol #IRB-23274&#x27; and &#x27;adhere to the tenets of the Declaration of Helsinki.&#x27;</div></article><article class="card green" id="card-funding-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">funding-transparency</span><span class="jump off">no anchor</span></div><h4>Funding Transparency</h4><div class="card-body">Met. Specific: L.G. supported by BRAIN Foundation A-0741551370, Whitehall Foundation 2024-08-043, and the Esther A. &amp; Joseph Klingenstein Fund; plus NSF GRFP Grant No. DGE-2146755. No funding is stated for the lead author C.K. (the project was a class assignment).</div></article><article class="card green" id="card-materials-transparency"><div class="card-head"><span class="badge green">MET</span><span class="card-id">materials-transparency</span><span class="jump off">no anchor</span></div><h4>Materials Transparency</h4><div class="card-body">Met. PsychoPy/Pavlovia task, same YUFO stimuli, labels, and task versions; experiment links in the prereg; stimuli on OSF. Materials available at osf.io/xjfpu.</div></article><article class="card grey" id="card-open-access-availability-preprint"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">open-access-availability-preprint</span><span class="jump off">no anchor</span></div><h4>Open Access Availability (Preprint)</h4><div class="card-body">No preprint DOI or PsyArXiv link found in the manuscript; nothing to verify at this stage.</div></article><article class="card green" id="card-osf-repository-links"><div class="card-head"><span class="badge green">MET</span><span class="card-id">osf-repository-links</span><span class="jump off">no anchor</span></div><h4>OSF / Repository Links</h4><div class="card-body">Met. Public, open, not request-restricted.</div></article><article class="card grey" id="card-peer-review-transparency"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">peer-review-transparency</span><span class="jump off">no anchor</span></div><h4>Peer Review Transparency</h4><div class="card-body">Not applicable at this stage - review-report publication is decided at the editorial outcome.</div></article><article class="card green" id="card-plagiarism-check"><div class="card-head"><span class="badge green">MET</span><span class="card-id">plagiarism-check</span><span class="jump off">no anchor</span></div><h4>Plagiarism Check</h4><div class="card-body">Met. Automated text-overlap check (plagcheck v0.2.0) against 734 local library PDFs + open full texts (Europe PMC/OpenAlex): 1.8% overlap across 49 sources; 1.8% from sources not in the reference list; no plagiarised passages. The Editorial Board&#x27;s own Grammarly screening was not run.</div></article><article class="card green" id="card-references"><div class="card-head"><span class="badge green">MET</span><span class="card-id">references</span><span class="jump off">no anchor</span></div><h4>References</h4><div class="card-body">Met. 31 references; all cited. ChetaMeck flags &#x27;9 orphan citations&#x27; - a GROBID parsing artifact (mangled author names).</div></article><article class="card green" id="card-retractions"><div class="card-head"><span class="badge green">MET</span><span class="card-id">retractions</span><span class="jump off">no anchor</span></div><h4>Retractions</h4><div class="card-body">Met. No retracted references (ChetaMeck RetractionWatch check).</div></article><article class="card grey" id="card-run-through-problematic-paper-screener"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">run-through-problematic-paper-screener</span><span class="jump off">no anchor</span></div><h4>Run through Problematic Paper Screener</h4><div class="card-body">NOT CHECKED BY ME. Not run (no tool access). Flag to the handling editor.</div></article><article class="card grey" id="card-screen-authors-on-pubpeer"><div class="card-head"><span class="badge grey">NOTCHK</span><span class="card-id">screen-authors-on-pubpeer</span><span class="jump off">no anchor</span></div><h4>Screen authors on Pubpeer</h4><div class="card-body">NOT CHECKED BY ME. Not performed. No PubPeer comments on cited references.</div></article><article class="card green" id="card-social-impact-responsibility"><div class="card-head"><span class="badge green">MET</span><span class="card-id">social-impact-responsibility</span><span class="jump off">no anchor</span></div><h4>Social Impact &amp; Responsibility</h4><div class="card-body">Met. Section (5) Social Impact &amp; Responsibility present and coherent (links the work to category learning in children and educational applications).</div></article><article class="card yellow" id="card-statistical-reporting-issues"><div class="card-head"><span class="badge yellow">BEFORE</span><span class="card-id">statistical-reporting-issues</span><span class="jump off">no anchor</span></div><h4>Statistical Reporting Issues</h4><div class="card-body">Some issues to fix before review. Table 6 mislabels the pooled and written-vs-location F-tests as &#x27;t(8, 666)&#x27;/&#x27;t(8, 324)&#x27; (they are F-tests). The original study&#x27;s F(24,568)=1.66 is quoted as &#x27;p &lt; .01&#x27; although the actual p is ~.026. The main effect of Condition is &#x27;p &lt; .001&#x27; in the text but &#x27;p = .0002&#x27; in Table 6. The interaction p = 1.00 is reported (unusual but correct).</div></article><article class="card green" id="card-study-protocol"><div class="card-head"><span class="badge green">MET</span><span class="card-id">study-protocol</span><span class="jump off">no anchor</span></div><h4>Study Protocol</h4><div class="card-body">Met. Full procedure, stimuli (YUFO set), labels, and counterbalancing described; verification trials and their differences from the original detailed.</div></article><article class="card green" id="card-study-registration"><div class="card-head"><span class="badge green">MET</span><span class="card-id">study-registration</span><a href="#mark-study-registration" class="jump" title="1 highlight(s)">1&times;</a></div><h4>Study Registration</h4><div class="card-body">Met. https://osf.io/rktc6/overview, &#x27;OSF-Standard Pre-Data Collection Registration&#x27;, public, registered 2025-12-02. NOTE: some Full-Sample raw data files are dated 2025-12-01, i.e. before the registration timestamp - verify no data were collected before the preregistration was finalised.</div></article><article class="card green" id="card-supplementary-materials"><div class="card-head"><span class="badge green">MET</span><span class="card-id">supplementary-materials</span><span class="jump off">no anchor</span></div><h4>Supplementary Materials</h4><div class="card-body">Met. Data, code, preregistration, and reproduction instructions on OSF (osf.io/xjfpu).</div></article><article class="card green" id="card-url-integrity"><div class="card-head"><span class="badge green">MET</span><span class="card-id">url-integrity</span><span class="jump off">no anchor</span></div><h4>URL Integrity</h4><div class="card-body">Met. All key URLs verified live (HTTP 200): osf.io/rktc6, osf.io/xjfpu, DOI 10.17605/OSF.IO/XJFPU, osf.io/xjfpu/files/jk3my, github.com/psych251/lupyan2007, tarrlab.org.</div></article><h3 class="panel-src">Editorial summary <span class="cnt">2</span></h3><article class="card grey" id="card-prereg-vs-reported-comparison-key-findings"><div class="card-head"><span class="badge grey">INFO</span><span class="card-id">prereg-vs-reported-comparison-key-findings</span><span class="jump off">no anchor</span></div><h4>Prereg vs reported comparison (key findings)</h4><div class="card-body">The manuscript&#x27;s section 3.8 claim &#x27;We did not deviate from the preregistration in any way&#x27; is inaccurate. I found:<br>Contrast adjustment changed in code: prereg adjust=&#x27;tukey&#x27; to final adjust=&#x27;sidak&#x27; (an undocumented model parameter, the kind you mentioned).<br>Model is OLS glm(mean_correct ~ condition*block) on cell means - not a true mixed ANOVA (no random participant effect).<br>Ad-hoc cleaning not in prereg: age=7 to NA, gender &#x27;make&#x27; to M.<br>Unregistered exploratory analyses (mixed-effects logistic regression, Block-as-numeric, age/median-split).<br>Verification-trial count discrepancy (prereg &#x27;9 vs 10&#x27;; manuscript &#x27;9 vs 14&#x27;).<br>Data-collection timing: some Full-Sample files dated 2025-12-01, before the 2025-12-02 registration - flagged to verify.<br>Minor: power-analysis f=0.87 error; Table 6 F/t mislabels; Figure 5 n=40 vs 38; no AI-use statement.</div></article><article class="card grey" id="card-results"><div class="card-head"><span class="badge grey">INFO</span><span class="card-id">results</span><span class="jump off">no anchor</span></div><h4>Results</h4><div class="card-body">Replication of Lupyan et al. (2007) Exp. 2 (N=76, 19/condition, online). Failure to replicate the key result: Condition x Block interaction F(24,648)=0.235, p=1.00; main effect of Condition F(3,648)=6.774, p&lt;.001. Reported honestly with the original author&#x27;s comment.<br>Preregistered: OSF osf.io/rktc6, registered 2025-12-02, public. All data/code/prereg open (DOI 10.17605/OSF.IO/XJFPU). All URLs verified live.<br>Reproducibility: every statistic in the manuscript reproduces EXACTLY from the shipped data in a live R 4.6.1 run of the author&#x27;s pipeline (raw-to-clean regenerates all_participants.csv byte-for-byte). The earlier Python main-effect discrepancy (8.66/8.05 vs 6.774/7.341) is superseded - a standard-ANOVA vs emmeans::joint_tests() nuance; the live run confirms 6.774/7.341.<br>Checks: metacheck (remote server v0.4.1.11), ChetaMeck v0.6.3, plagiarism 1.8% overlap (green).</div></article>
+  </div>
+</div>
+<script>
+function toggleTheme() {
+  var d = document.documentElement;
+  d.setAttribute('data-theme', d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+}
+// clicking a card scrolls to its first highlight (if any)
+document.querySelectorAll('.card .jump').forEach(function(a) {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    var fid = this.closest('.card').id.replace('card-','');
+    var m = document.querySelector('mark[data-find="'+fid+'"]');
+    if (m) { m.scrollIntoView({behavior:'smooth', block:'center'});
+               m.style.outline='2px solid '+getComputedStyle(document.documentElement).getPropertyValue('--accent');
+               setTimeout(function(){m.style.outline='';},1500); }
+  });
+});
+// clicking a highlight scrolls to its card
+document.querySelectorAll('mark[data-find]').forEach(function(m) {
+  m.style.cursor='pointer';
+  m.addEventListener('click', function() {
+    var c = document.getElementById('card-'+this.getAttribute('data-find'));
+    if (c) { c.scrollIntoView({behavior:'smooth', block:'center'}); c.style.outline='2px solid #009dd0'; setTimeout(function(){c.style.outline='';},1500); }
+  });
+});
+</script>
+</body></html>

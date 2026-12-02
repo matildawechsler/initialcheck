@@ -1,0 +1,26 @@
+{
+  "package": "R2 Brohmer",
+  "audit_date": "2026-11-13",
+  "remediation": [
+    {
+      "id": "ADV-001",
+      "action": "State explicitly in the Methods which items compose the full-scale predictor, or use the 12-item mean and explain the item-9 decision.",
+      "effort": "low"
+    },
+    {
+      "id": "ADV-002",
+      "action": "No change required for the slopes; if the intercept is to be reproduced exactly, note the centering convention / software version explicitly.",
+      "effort": "low"
+    },
+    {
+      "id": "ADV-003",
+      "action": "Correct the text b-value to -0.163, the self-reported N / df to 160 / 151, and the missing-data percentage 16.9% to 26.9%.",
+      "effort": "low"
+    },
+    {
+      "id": "ADV-004",
+      "action": "Consider adding the model formulas / a short R script alongside the jamovi file.",
+      "effort": "low"
+    }
+  ]
+}

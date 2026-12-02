@@ -1,0 +1,164 @@
+AUTHOR EMAIL — Brohmer (2026), submission to Replication Research
+"No reliable evidence for conspiracy beliefs being associated with emotion granularity – A re-analysis of Wabnegger et al. (2024) in line with the preregistration"
+===========================================================================
+
+Two versions are provided, depending on the editorial decision:
+
+    OPTION A — send back to the author (changes BEFORE peer review)
+    OPTION B — assign to an associate editor (email with findings + assessment so far)
+
+Choose the one you need and delete the other before sending.
+
+===========================================================================
+OPTION A — SEND BACK TO AUTHOR (changes before peer review)
+===========================================================================
+
+Subject: Replication Research — your submission: requested changes before peer review
+
+Dear Dr. Brohmer,
+
+Thank you for submitting your manuscript, "No reliable evidence for conspiracy
+beliefs being associated with emotion granularity – A re-analysis of Wabnegger
+et al. (2024) in line with the preregistration", to Replication Research. We
+were pleased to receive it, and we appreciate the care you have taken with the
+transparency and openness of the submission.
+
+We have completed our initial editorial checks. Overall, we were impressed: the
+manuscript is clearly within the journal's scope, it builds transparently on the
+original study's preregistration, the data and supplemental materials are openly
+available, and our reproducibility check found that every statistic in the paper
+reproduces exactly from your shipped data. There are no issues that would prevent
+review; the points below are minor and mostly administrative or transparency-
+related, and we would ask you to address them before we send the manuscript out
+for peer review.
+
+Please make the following changes:
+
+1. AI-use statement. The manuscript does not currently include a statement on the
+   use of AI tools in writing or analysis, which Replication Research requires.
+   Please add a brief disclosure (e.g. "No AI tools were used" or, if used,
+   specify which tool(s), for what purpose, and the model version).
+
+2. Author contribution note. Please add a short note on the author's
+   contributions (CRediT or equivalent), given the single-author format.
+
+3. Clarify the "full scale" predictor. In Models 1 and 3 you add the "full HCAHQ"
+   scale, but the variable used in the models is an 11-item mean that excludes
+   HCAMQ item 9 (the 12-item mean you computed is listed separately as
+   alt_full12 and is not used in any model). Please state explicitly which items
+   make up the full-scale predictor, or use the 12-item mean and explain the
+   item-9 decision. (This does not change any of your conclusions, but a reader
+   should know exactly which items compose the predictor.)
+
+4. Minor reporting consistency. In the main text for Model 1 (performance-based)
+   you report conspiracy belief b = -0.160, but Table 1 and the data give
+   b = -0.163. Also, the self-reported confirmatory model is described as N = 159
+   and reported as t(150), but the reproduced model uses N = 160 with residual
+   df = 151. Please correct these.
+
+5. Missing-data percentage. In the section on the performance-based measure you
+   state "43 participants (16.9%)" for those reporting emotions four to six
+   times; the correct value is 26.9% (43/160). Please correct.
+
+6. Optional but appreciated. The analysis is currently provided only as a jamovi
+   (.omv) file. If convenient, please also provide the model formulas or a short
+   scripted analysis (R/Python/SPSS) so the analysis is more transparently
+   auditable.
+
+If you have any questions about these points, please don't hesitate to contact
+us. We look forward to receiving the revised version and to moving forward with
+peer review.
+
+With best wishes,
+The Editors
+Replication Research
+
+===========================================================================
+OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+===========================================================================
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment, including the results of our reproducibility check, so you can
+proceed to peer review with full context. We have not sent this back to the
+author yet; if you agree, the changes in section 4 could be requested either
+before review or as part of the review process.
+
+1. Manuscript and scope
+   - Title: "No reliable evidence for conspiracy beliefs being associated with
+     emotion granularity – A re-analysis of Wabnegger et al. (2024) in line with
+     the preregistration".
+   - Article type: Reproduction and Multiverse Analysis (robustness/multiverse
+     re-analysis of Wabnegger et al., 2024, same data).
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. A robustness/multiverse
+     re-analysis of a published study, transparent, openly available.
+
+2. Summary of what the study does
+   - Re-analyses Wabnegger et al.'s (2024) experience-sampling study (N = 160
+     after filters; 130 participants with any performance-based data; mean
+     3.24 / 14 responses).
+   - Adds the preregistered-but-untested "alternative medicine" (HCAHQ) predictor
+     to the original confirmatory models, using both the full scale and the CAM
+     subscale, across two emotion-granularity measures (performance-based and
+     self-reported).
+   - Finds that the original conspiracy-belief effect does not survive most of
+     the extended models, and that alternative medicine shows inconsistent
+     effects (one positive effect in the self-reported model, contrary to the
+     preregistered hypothesis). Concludes that only a small fraction of the
+     tested models support the preregistered hypotheses.
+
+3. Reproducibility check (ReproAI, REPRO_STANDARDS.md)
+   - Verdict: fully reproducible. 0 P0, 0 P1, 1 P2, 3 P3. Every statistic in the
+     paper reproduces exactly at printed precision from the shipped jamovi data,
+     confirmed by an independent R re-implementation of both reproduced original
+     models and all eight new models.
+   - P2 (ADV-001): the "full HCAHQ" predictor used in Models 1 & 3 is an 11-item
+     mean excluding HCAMQ item 9, not the 12-item full scale described in the
+     Methods. Conclusions unchanged.
+   - P3 (ADV-002): multilevel-model intercepts differ (GAMLj vs lme4 centring);
+     all slopes/SE/df/t/p reproduce exactly.
+   - P3 (ADV-003): minor reporting inconsistencies (text b=-0.160 vs -0.163;
+     N=159/t(150) vs N=160/df=151; 16.9% vs 26.9%).
+   - P3 (ADV-004): analysis shipped only as a jamovi (.omv) file.
+
+4. Points that could be requested of the author (pre-review or during review)
+   - Add an AI-use statement (required, currently missing).
+   - Add an author-contribution note (single author).
+   - Clarify the full-scale variable (item-9 exclusion).
+   - Correct the reporting inconsistencies (b-value, N/df, percentage).
+   - Optional: provide a scripted analysis alongside the jamovi file.
+
+5. Points to pass on to reviewers
+   - The re-analysis models are exploratory/multiverse and are NOT separately
+     preregistered (the author discloses this). The only preregistration is the
+     original study's (Wabnegger, 2022).
+   - The original paper measured but excluded the HCAHQ scale (omega = .70)
+     despite its prominent place in the preregistration; this re-analysis
+     re-introduces it. Reviewers may wish to weigh whether the author's argument
+     for re-using the scale is justified.
+   - The very low response rate of the performance-based measure (mean 3.24 / 14;
+     only 1 participant answered all 14) — the author appropriately flags that
+     multilevel results should be interpreted with caution.
+   - The CAM subscale was built by the author (not reported in the original
+     paper); the item-9 exclusion in the full scale is not described.
+   - The paper reports many models (multiverse). Reviewers may wish to comment on
+     the multiplicity / robustness of the "24 analyses, 8% significant" framing.
+
+6. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run: 0.3% overlap across 4
+     sources, green. The Editorial Board's own Grammarly screening, the
+     Problematic Paper Screener, and PubPeer author screening were not run.
+   - The ReproCrowd certification bundle was not produced; the ReproAI
+     reproducibility report is provided instead.
+   - Original-study background numbers beyond those recomputed were not
+     independently verified.
+
+Overall, this is a well-run, transparent reproducibility/multiverse submission
+that we recommend sending out for peer review.
+
+Best regards,
+[Editorial office]
+Replication Research

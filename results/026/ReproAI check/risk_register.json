@@ -1,0 +1,30 @@
+{
+  "package": "R2 Klünther",
+  "audit_date": "2026-11-26",
+  "engine": "opencode/DeepSeek-V4-Flash",
+  "rules": "REPRO_STANDARDS.md",
+  "verdict": "REPRODUCIBLE",
+  "summary": "Computational reproduction + robustness checks of Brough et al. (2024). Data and code are available (OSF + GitHub). Live R re-run confirms the headline memory naming task reproduces exactly (N=22482, beta=0.020656 (0.004641), t(642)=4.451, p=1.008e-05, R2=0.001/0.287) and the 6-s robustness check (beta=0.017077 (0.003973), t(613)=4.298, p=2.003e-05, R2=0.001/0.282). Study 3 preregistered-model robustness checks also reproduce (Table 3). Two issues: Table 5 reports N=12311 for the robustness check but the shipped output is N=20674 (reporting error, P2); model objects in R2_Article/Rdata appear stale relative to the reproduction's rendered HTML (P3).",
+  "findings": [
+    {"id": "KLU-001", "severity": "P2", "title": "Table 5 robustness N = 12311 vs shipped N = 20674", "category": "statistical_reporting", "status": "open", "detail": "The manuscript's Table 5 'Robustness check' column reports N=12311 for the 6-s cut-off reanalysis; the shipped reproduction output (overall_memory_analysis_reproduction.qmd/HTML) and a clean re-run both give Number of obs: 20674 (92% of the 22482 original). The reported '91%' would be ~20459-20674. beta/SE/t/df/p/R2 all match; only the reported N is wrong."},
+    {"id": "KLU-002", "severity": "P3", "title": "Stale model-object artifacts in R2_Article/Rdata", "category": "provenance", "status": "open", "detail": "model_gender_original_study3.rds loads to (Intercept) 0.277184 (0.080096), z=3.461, but the reproduction's own OSF_Analyses_reproduction.html for the same model shows (Intercept) 0.282154 (0.054020), z=5.223 (matching the manuscript z=5.2). The .rds artifacts appear to be from an earlier fit/data version; the manuscript uses the current (HTML) values."},
+    {"id": "KLU-003", "severity": "P3", "title": "Two Zenodo DOIs (preprint vs reproduction report)", "category": "url_integrity", "status": "open", "detail": "Cover letter cites 10.5281/zenodo.24470095 (reproduction report, Report_LikeMe_v2.pdf); manuscript note cites 10.5281/zenodo.24526241 (manuscript preprint, R2_like_me_biases_1Sub.pdf). Both resolve (200). Two distinct items; clarify in the cover letter."}
+  ],
+  "verified": [
+    "Memory naming task (original model): N=22482, beta=0.020656 (0.004641), t=4.451, p=1.008e-05, Marginal R2=0.0008, Conditional R2=0.2873",
+    "Memory naming task (6-s robustness): beta=0.017077 (0.003973), t=4.298, df=613, p=2.003e-05, Marginal R2=0.0008, Conditional R2=0.2821",
+    "Study 3 prereg gender model: beta=0.283 (0.053), z=5.329, p<0.001, R2=0.001/NA",
+    "Study 3 prereg gender model (no event RE): beta=0.283 (0.044), z=6.380, R2=0.001/0.195",
+    "Study 3 prereg race model: beta=0.061 (0.035), z=1.733, p=0.083, R2=0.002/NA (z/beta match; p 0.083 vs 0.086 reported)",
+    "Study 3 prereg race model (no event RE): beta=0.061 (0.036), z=1.722, p=0.085, R2=0.002/0.167",
+    "Study 3 original gender model (from reproduction HTML): beta=0.282 (0.054), z=5.223 (matches manuscript z=5.2)",
+    "All key URLs resolve (OSF 87vew, Zenodo x2, GitHub repo, 7 preregistrations, Springer peer-review files)"
+  ],
+  "not_verified": [
+    "Full claim-by-claim audit of every statistic across all five original studies and the rating studies (focused screen only)",
+    "Independent re-fit of original Brough et al. Study 1/2/4 models (relied on reproduction's rendered HTML for Study 3 original model)",
+    "Why the R2_Article/Rdata model objects differ from the reproduction HTML (stale fit vs different data version)",
+    "Original-study preregistration dates vs data-collection timestamps beyond confirming drb6f registered 2021-10-11",
+    "Raw-to-clean mapping for all five studies (Study 4 TrialType issue and memory preprocessing non-reproducibility are reported by the authors themselves)"
+  ]
+}

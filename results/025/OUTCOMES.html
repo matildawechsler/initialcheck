@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - To replicate or not to replicate? My nine failures to publish a successful replication</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">025</div>
+      <div>2026-11-20</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> opencode</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> DeepSeek-V4-Flash</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">To replicate or not to replicate? My nine failures to publish a successful replication</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="ANNOTATED_manuscript.html">Annotated manuscript (highlights + comments)</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li><li><a href="INDEX.md">Index / where-is-what</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_To-replicate-or-not-to-replicate--My-nine-failures.html">ChetaMeck</a></td><td>ChetaMeck: 5 references, all cited (ref_consistency &#x27;red&#x27; and ref_accuracy &#x27;yellow&#x27; are GROBID parsing artifacts — all 5 references verified correct against CrossRef by hand); funding, COI and AI-use statements present; no statistics/p-values; open_practices green flag (&#x27;Data are openly available&#x27;) is a false positive — the text discusses data-sharing practices but the perspective contains no data; no retractions/PubPeer; prereg_check none (not applicable).</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Remote metacheck (server): no statistics or p-values to check (perspective, not an empirical study); no power analyses; ethics approval not applicable (no human participants); references present; no preregistration links (not applicable).</td></tr><tr><td><a href="metacheck_run/plagiarism_report_To-replicate-or-not-to-replicate--My-nine-failures.html">Plagiarism / text overlap</a></td><td>Plagiarism / text-overlap check: 0.0% overlap across 3 source(s); 0.0% from sources not in the reference list; 82 phrases searched. No plagiarised passages (green).</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">CLEARLY_WITHIN_SCOPE_FOR_REVIEW.</span></p>
+<h2>Results</h2>
+<ul><li>Perspective/commentary (not an empirical study): no data, code, statistics or preregistration. The underlying replication is published elsewhere (Kreichman et al., 2025, Visual Cognition 33(6):353-370).</li><li>Narrative is internally consistent: 10 journals = 4 editorial rejections + 4 post-review rejections + 1 withdrawal + 1 acceptance = &#x27;nine failures&#x27;; March 2023 to Dec 2025 (2.75 yrs).</li><li>References: all 5 verified against CrossRef (correct authors/journal/vol/pages). Preprint DOI 10.31234/osf.io/yrdc2_v2 resolves (200).</li><li>Checks: metacheck (remote server) + ChetaMeck + plagiarism. No stats present to check. Plagiarism 0.0% (green). ChetaMeck ref_consistency &#x27;red&#x27; and ref_accuracy &#x27;yellow&#x27; are GROBID parsing artifacts (all references verified correct by hand).</li></ul>
+<h2>Prereg vs reported comparison (key findings)</h2>
+<ul><li>Not applicable. This is a perspective on publication practices; it reports no study, so there is no preregistration to compare against. The author does not claim to have preregistered the replication described (the piece is about the publication journey, not a new empirical claim).</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A — SEND BACK TO AUTHOR (changes before peer review)
+
+Subject: Replication Research — your submission: requested changes before peer review
+
+Dear Prof. Gilaie-Dotan,
+
+Thank you for submitting your manuscript, &quot;To replicate or not to replicate?
+My nine failures to publish a successful replication&quot;, to Replication Research.
+We were pleased to receive it and appreciate the transparency of the piece,
+including the clear statement of its single-case, retrospective and selective
+nature, and the anonymisation of journals and reviewers.
+
+We have completed our initial editorial checks. The manuscript is clearly within
+our &quot;Replication Methods and Perspectives&quot; remit, and we were glad to confirm
+that all five references are correct and that the preprint link resolves. There
+are only a couple of minor points we would ask you to consider before we send
+the manuscript out for peer review:
+
+1. Author contributions (CRediT). The manuscript does not currently include an
+   author-contribution statement. As it is single-authored, please add a brief
+   CRediT statement (or an explicit single-author contribution note).
+
+2. Figure 1 and Box 1. Both are embedded as images in the PDF, so their content
+   could not be extracted during our checks. Please ensure they are legible in
+   the submitted file, and consider providing text versions for accessibility
+   (this would also help readers and screen readers).
+
+3. Minor wording (optional). The abstract says &quot;Nine submissions ... were
+   unsuccessful&quot; while the main text says &quot;We submitted our paper to 10
+   journals&quot;. These are consistent (nine unsuccessful of ten), but you may wish
+   to tighten the wording to avoid any first-glance tension (e.g. &quot;we submitted
+   to 10 journals; nine were unsuccessful&quot;).
+
+Please do not hesitate to contact us with any questions. We look forward to
+receiving the revised version.
+
+With best wishes,
+The Editors
+Replication Research</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment so you can proceed with full context.
+
+1. Manuscript and scope
+   - Title: &quot;To replicate or not to replicate? My nine failures to publish a
+     successful replication&quot;.
+   - Author: Prof. Sharon Gilaie-Dotan (Bar-Ilan University, Israel; UCL
+     Institute of Cognitive Neuroscience, London) — single author.
+   - Article type: Replication Methods and Perspectives.
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. A perspective on replication
+     publication norms, squarely within a replication-focused journal&#x27;s remit,
+     and transparent about its single-case, retrospective, selective nature.
+
+2. Summary of what the manuscript does
+   - Reflects on the lab&#x27;s nine unsuccessful attempts to publish a transparent,
+     fully-disclosed online replication and extension of the author&#x27;s earlier
+     PNAS finding (Masarwa et al., 2022, larger images are better remembered).
+   - The lab followed the disclosure practices proposed by Simmons, Nelson &amp;
+     Simonsohn (2011); the manuscript was rejected by 8 journals and withdrawn
+     from 1, then accepted at Visual Cognition only after the replication
+     framing was minimised in favour of additional signal-detection analyses
+     (Kreichman et al., 2025, Visual Cognition 33(6):353-370).
+   - Argues the field&#x27;s stated commitment to replications has not kept pace
+     with editorial practice, and proposes: (i) editorial policies that
+     theoretical novelty is not required for replications; (ii) dedicated
+     replication article types; (iii) results-blind review; (iv) predetermined
+     criteria for what is &quot;replication-worthy&quot;.
+   - Not an empirical study: no data, no analyses, no statistics, no
+     preregistration.
+
+3. Reproducibility check (ReproAI)
+   - Not applicable. There is no data, code or statistics to reproduce. The
+     empirical claims referenced are from the author&#x27;s already-published papers
+     (Masarwa et al., 2022; Kreichman et al., 2025), outside this submission&#x27;s
+     scope.
+
+4. Checks run
+   - metacheck (remote server) + ChetaMeck + plagiarism/text-overlap.
+   - References: all 5 verified against CrossRef and correct.
+   - Preprint DOI 10.31234/osf.io/yrdc2_v2 resolves (HTTP 200 -&gt; osf.io/yrdc2_v2).
+   - Plagiarism / text-overlap: 0.0% across 3 sources (green).
+   - Statistics: none reported to check.
+   - ChetaMeck flagged ref_consistency &quot;red&quot; and ref_accuracy &quot;yellow&quot; — both
+     confirmed to be GROBID parsing artifacts (no real reference problem).
+
+5. Points to pass on to reviewers
+   - This is a perspective, so the standard data/code reproducibility checks do
+     not apply. The central question is the intellectual merit and balance of
+     the argument: whether the author&#x27;s characterisation of the field&#x27;s
+     evaluation of replications is fair, well-evidenced and appropriately
+     caveated.
+   - The author is explicit that this is a single, retrospective, selective
+     account from one lab and one field, and that journal names and reviewer
+     identities are anonymised; reviewers should bear this in mind and evaluate
+     the strength of the argument rather than treating it as a data-driven
+     generalisation.
+   - Figure 1 and Box 1 are embedded as images; their content could not be read
+     during our check.
+
+6. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run: 0.0% overlap, green.
+     The Editorial Board&#x27;s own Grammarly screening, the Problematic Paper
+     Screener, and PubPeer author screening were not run.
+   - Figure 1 and Box 1 image content was not extracted (images, not text).
+   - The cited studies&#x27; own data/analyses were not re-analysed (previously
+     published, outside scope).
+
+Overall, this is a transparent, well-structured perspective that is clearly
+within scope. There are no desk-level blockers. We recommend proceeding to
+review; the only pre-review point worth raising with the author is minor and
+optional (adding a CRediT statement).
+
+Best regards,
+[Editorial office]
+Replication Research</pre></details>
+</body></html>

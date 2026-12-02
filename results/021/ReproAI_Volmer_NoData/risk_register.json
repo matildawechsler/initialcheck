@@ -1,0 +1,105 @@
+{
+  "engine": "Claude Sonnet 5.5 (ReproAI auditor)",
+  "rules": "ReproAI/REPRO_STANDARDS.md",
+  "audit_date": "2026-11-02",
+  "package": "R2 Volmer (no data/code shipped)",
+  "mode": "static internal-consistency audit; NOT ASSESSABLE for reproducibility",
+  "reproducibility_verdict": "NOT ASSESSABLE: no data or code shared",
+  "severity_scheme": "P0 blocker / P1 high / P2 medium / P3 low",
+  "summary": {
+    "total": 10,
+    "P0": 1,
+    "P1": 2,
+    "P2": 6,
+    "P3": 1
+  },
+  "recomputation_counts": {
+    "OK": 249,
+    "DISCREPANT": 7,
+    "INFO": 18,
+    "NOT_COMPARABLE": 2
+  },
+  "n_recomputations": 276,
+  "findings": [
+    {
+      "id": "ADV-001",
+      "severity": "P0",
+      "title": "No data, code or analysis script shared: reproducibility NOT ASSESSABLE",
+      "detail": "The submission folder contains only the manuscript (DOCX/PDF) and an ethics letter. The only linked repository is OSF registration ajrnm (has_data=false, has_analytic_code=false, has_materials=false, storage empty, no components, wiki = abstract). The second OSF link, 3xab8, is a private project (HTTP 401). No Zenodo/GitHub/OSF hit for the title or authors (Zenodo, GitHub, OSF title/description/user searches; Volmer's and Muller's public OSF nodes are unrelated). P0 by the house rubric ('primary input missing') - it blocks the reproducibility check; it is an availability finding, not evidence of an error. Verdict: NOT ASSESSABLE: no data or code shared.",
+      "evidence": "osf_snapshot/ajrnm_registration_api.json; console_log_osf.txt (200/200/200/200/200/401/401/404)",
+      "fix": "Deposit the cleaned data (incl. the codings of both coders, the survey export with the exclusion flags) and the analysis script (SPSS syntax / R) on OSF/Zenodo; state software and versions; make 3xab8 public or remove the link."
+    },
+    {
+      "id": "ADV-002",
+      "severity": "P1",
+      "title": "Headline claim rests on unregistered, post hoc DVs; the registered DV is null",
+      "detail": "Abstract: 'we found effects on support for interventions, indicating that women-focused descriptions increase support for different types of interventions'. The registered H3b/H2b DV (support for women-targeted relative to organisation-targeted interventions, Table A.32) is null: F(1,501)=0.56, p=.453, eta2p=.001 (recomputed OK). The two significant focus effects are on two DVs created after an exploratory factor analysis (Sum_Int_women_org: F=8.31, p=.004; Total_Int_Scale: F=6.19, p=.013). These are overall-support levels, not 'different types'; the authors themselves write they 'cannot determine which specific measures participants supported'. Exploratory recompute from Tables A.33/A.35: the focus effect sits in male participants (t(501)=2.76, p=.006 and 2.70, p=.007) and is absent in women (p=.22 / .49) - an interaction-type pattern the paper does not test (interaction p=.209/.117). No alpha or multiplicity statement.",
+      "evidence": "Abstract; Results 'Conceptual Analysis' / 'Analysis of ... Women and Situation'; Tables A.32, A.34, A.36; scripts/01_consistency_audit.py blocks C and D",
+      "fix": "Label the two sum-score analyses exploratory in Abstract/Results/Discussion; report the registered DV as the primary H2b test; drop 'different types'; state alpha and the number of tests; report the focus effect within participant gender as exploratory."
+    },
+    {
+      "id": "ADV-003",
+      "severity": "P1",
+      "title": "Preregistered analysis ('same analysis as the original') not what was run; no deviations section",
+      "detail": "Registration item27: 'We will use the same analysis as the original study' (robust 20%-trimmed-mean ANOVA + one-sample tests). Run: parametric Type III 2x2 ANOVA, justified post hoc by ANOVA robustness although the authors state non-normality and heteroskedasticity (no test statistics given). Disclosed in Method ('Unlike the original ...'), but the same paragraph claims to parallel the 'analytical approach'; there is no 'Deviations from the preregistration' section, and no robust sensitivity analysis. Table 1 asserts a 'higher confirmatory status' for the replication. See Prereg_Comparison.md (24-row table).",
+      "evidence": "osf_snapshot/ajrnm_registered_meta.json item26-28; manuscript Method, Results intro, Table 1 rows 'Preregistration', 'Statistical approach'",
+      "fix": "Add a deviations table (registered vs run, reason, effect on conclusions) and report the registered (robust) analysis, or explain why it was not run."
+    },
+    {
+      "id": "ADV-004",
+      "severity": "P2",
+      "title": "Six of eight exclusion categories (311 of 745 cases) are post hoc; 'fraud' criterion (n=210) undefined",
+      "detail": "Registered exclusions: language level, failed control questions, missing gender. Post hoc: <3 years experience (52), age-experience plausibility (10), duration=-1 (21), fraud (210), diverse gender (11), non-responses (7). The fraud rule removes 16.8% of recruits (42% of the final N) and is not described. Arithmetic is internally consistent (745 = sum; 1250-745 = 505; 59.6%). 25 (explanations) and 29 (interventions) further participants have no codable statement (Table A.4) without a stated reason; 'do nothing' participants, excluded in the original (n=46/81), were retained (df=475) - disclosed only in Table 1.",
+      "evidence": "Method 'Selection Criteria'; Table 1 row 'Exclusion criteria'; Table A.4; registration item26",
+      "fix": "Define the fraud criterion and who/when it was applied; give a flow diagram with registered vs post hoc exclusions; report main results with registered exclusions only."
+    },
+    {
+      "id": "ADV-005",
+      "severity": "P2",
+      "title": "Preregistration link points to a private project; 'materials in the preregistration' is untrue; tails claim not registered",
+      "detail": "Method and Table 1 cite osf.io/3xab8 (private source project of the registration; /nodes/3xab8/ = 401, /registrations/3xab8/ = 404); the registration itself is osf.io/ajrnm (cited in the s2.5 table and the citation row). The Method states all materials are 'in the preregistration' - the registration has no files and its wiki is only the abstract. Table 1 states 'One-tailed for directional hypotheses' - not registered, and the reported F tests are two-sided (the one-sample tables carry one-sided CIs in A.9/A.14 but a two-sided CI in A.29).",
+      "evidence": "osf_snapshot/*; Method; Table 1; Tables A.9, A.14, A.29 (CI bounds recomputed: A.9 lower .1629 = one-sided t.95; A.29 -.5899/-.3982 = two-sided)",
+      "fix": "Cite ajrnm consistently; upload materials; state tails and alpha; use one CI convention."
+    },
+    {
+      "id": "ADV-006",
+      "severity": "P2",
+      "title": "'Item difficulty index' is a scaled mean (M/3*100), takes an impossible negative value, and is described with ability-test wording",
+      "detail": "All ten pi values in Table 2/A.18 match M/3*100 (e.g. Mentoring .95/3*100 = 31.67; Gender Quotas -0.01/3*100 -> -0.40 via the unrounded M=-.012). A difficulty index is defined on 0-100 ((M-min)/(max-min)*100 would give 65.8 for Mentoring and 49.8 for Quotas). A negative value is impossible under that definition, and the text calls quotas/preferential hiring 'difficult to solve' and the range 31.67-55.44 'good to excellent', which is ability-test language misapplied to an attitude scale. Also 'sum score' (A.33/A.35) is the item MEAN (8-item mean 10.94/8 = 1.3675 vs 1.3688 reported).",
+      "evidence": "Table 2 / A.18; Results 'Descriptive Statistics and Item Characteristics'; scripts/01_consistency_audit.py block E (20 pi checks: M/3*100 matches 10/10; standard formula 0/10)",
+      "fix": "Report item M, SD and corrected item-total r only; drop 'difficulty' wording or use (M+3)/6; call the scores means."
+    },
+    {
+      "id": "ADV-007",
+      "severity": "P2",
+      "title": "Section 4.2: 'descriptive results showed no trend in the predicted direction' is contradicted by Tables A.11 and A.31",
+      "detail": "Explanation focus: women-focused M=.248 vs men-focused M=.182 (difference +.065, d=.09) - predicted direction. Relative support: -.465 vs -.526 (+.061, d=.06) - predicted direction. Only intervention focus is flat/opposite (-.183 vs -.174). Table 1's own justification column concedes 'explanations and the support difference score point descriptively in the predicted direction'. The text claim also leans on power: the sentence argues low power alone cannot explain the null; with 2 of 3 DVs in the predicted direction that argument is not available.",
+      "evidence": "Tables A.11, A.16, A.31; s4.2; Table 1 last column; audit block D",
+      "fix": "Replace by the actual pattern (small, non-significant effects in the predicted direction for 2 of 3 DVs) and report CIs for the focus effects."
+    },
+    {
+      "id": "ADV-008",
+      "severity": "P2",
+      "title": "Coding statistics do not reconcile (938 vs 939; Table A.6 Ns sum to 725; coder labels inconsistent)",
+      "detail": "Text: 480 participants made 939 codable statements; Table A.5 prints 938 with a footnote saying 'a total sum score of 939'. Table A.6 N-valid for focus statements 1-9 sums to 725 (statement 1: N=382 although 479 participants have >=1 statement), a gap of 213 vs 938; Table A.7 sums to 819 vs 821 (gap 2). A plausible cause is that code 0 (neither/ambiguous) cells are treated as missing in the kappa table, but then the kappas exclude the ambiguous category. Appendix C assigns coding to coders 2 and 3 (coder 1 only segments); Table A.6/A.7 are labelled 'Coder 1_Coder 2' and analyses 'use Coder 1'. Kappa .95-1.00 (all recomputed as printed text OK) after 'discussing and resolving discrepancies': unclear whether pre- or post-resolution.",
+      "evidence": "Results Hypothesis 1/2a; Tables A.4-A.7; Appendix C; audit block A",
+      "fix": "Provide the statement-level coded file; fix labels; report kappa before resolution and the treatment of code 0."
+    },
+    {
+      "id": "ADV-009",
+      "severity": "P2",
+      "title": "Analyses and counts mentioned only in the Discussion (no method, table or number)",
+      "detail": "(a) 'Reanalyses of the original studies' (Study 2 H2a effect not significant without metaphor conditions); (b) 'almost one-fifth' of participants mentioned a quota; (c) male open responses 'appeared consistent with' reactance; (d) factor structure 'similar to the original'. None is documented in Methods/Results/Appendix; (a) is used to explain the failed replication. Original-study numbers could not be verified (SAGE returned HTTP 403).",
+      "evidence": "s4.2; s Practical Implications",
+      "fix": "Report each analysis with data source and numbers, or remove; mark as exploratory."
+    },
+    {
+      "id": "ADV-010",
+      "severity": "P3",
+      "title": "Reporting hygiene and leftover text",
+      "detail": "(1) Method text uses original hypothesis numbers ('To test Hypothesis 2 ...', 'Hypothesis 3a') inside H1/H2a sections; the H2a section says 'general tendency in their explanations' (copy-paste). (2) Results cite 'Table 2' for the rotated factor loadings; they are Table 3. (3) Table 2 rows carry three discrimination values although only two columns are labelled (rit_2, rit_1; Hiring Process Review row has two). (4) 'RStudio (Version 4.6.1)' - 4.6.1 is an R version; appendix tables look like SPSS (German 'Konstanter Term') and R output ('Residuals', 'inf'); software/versions undocumented. (5) Table 1 justification column contains text about 'the replication text' that is not in the manuscript ('labels eta2p .01-.02 and .06-.08 as large and d=.30 as trivial'; the text says 'small') - looks like leftover commentary from another draft or source. (6) Data collection 'March 2023' (s4.2) vs '2022/2023' (Table 1). (7) Normality/heteroskedasticity asserted without any test statistics. (8) Figure 1: y-axis label and error-bar definition missing; plotted means match Table A.35 (1.49/1.39/.95/.51: OK). (9) Appendix images of coded examples contain 2016 UK statements from the original materials (not this sample); Appendix C contains untranslated German instructions. (10) Ethics letter PDF: creation date 2023-02-03 vs letter date 2023-02-04, plus a non-rendered text string 'den 30.01.2021' (template residue). (11) A near-Heywood ML solution: quota loading .986 (communality >=.97), so 'factor 2' is essentially one item. (12) Initial eigenvalue shares (52.95%/10.81%) and the quoted 38.37%/19.16% (rotated) come from different columns of Table A.20.",
+      "evidence": "manuscript text; docx word/media/image1-7; ethics PDF metadata",
+      "fix": "Tidy; document software; remove stray commentary."
+    }
+  ]
+}

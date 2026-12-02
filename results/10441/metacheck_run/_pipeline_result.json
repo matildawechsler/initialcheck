@@ -28,8 +28,8 @@
     }
   ],
   "error": null,
-  "xml_path": "C:\\Users\\<user>\\Claude_Code\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\manuscript.xml",
-  "report_path": "C:\\Users\\<user>\\Claude_Code\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\plagiarism_report_Visual-search-with-many-targets-in-mind--A-success.html",
+  "xml_path": "C:\\Users\\<user>\\[claude-code]\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\manuscript.xml",
+  "report_path": "C:\\Users\\<user>\\[claude-code]\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\plagiarism_report_Visual-search-with-many-targets-in-mind--A-success.html",
   "report_format": "html",
   "report_json": {
     "status": "done",
@@ -56,8 +56,8 @@
       }
     ]
   },
-  "pdf_path": "C:\\Users\\<user>\\Claude_Code\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\manuscript.pdf",
-  "outdir": "C:\\Users\\<user>\\Claude_Code\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run",
+  "pdf_path": "C:\\Users\\<user>\\[claude-code]\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\manuscript.pdf",
+  "outdir": "C:\\Users\\<user>\\[claude-code]\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run",
   "engine": "plagiarism",
   "engines": [
     "plagiarism"
@@ -92,7 +92,7 @@
         ]
       },
       "report_file": "plagiarism_report_Visual-search-with-many-targets-in-mind--A-success.html",
-      "report_path": "C:\\Users\\<user>\\Claude_Code\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\plagiarism_report_Visual-search-with-many-targets-in-mind--A-success.html",
+      "report_path": "C:\\Users\\<user>\\[claude-code]\\R2 Initial Check\\Submissions\\de Leeuw\\Initial Check Outputs\\metacheck_run\\plagiarism_report_Visual-search-with-many-targets-in-mind--A-success.html",
       "report_format": "html"
     }
   ]

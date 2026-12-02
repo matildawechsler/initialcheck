@@ -1,0 +1,136 @@
+AUTHOR EMAIL — Gilaie-Dotan (R2), submission to Replication Research
+"To replicate or not to replicate? My nine failures to publish a successful replication"
+===========================================================================
+
+Two versions are provided, depending on the editorial decision:
+
+    OPTION A — send back to the author (changes BEFORE peer review)
+    OPTION B — assign to an associate editor (email with findings + assessment so far)
+
+Choose the one you need and delete the other before sending.
+
+===========================================================================
+OPTION A — SEND BACK TO AUTHOR (changes before peer review)
+===========================================================================
+
+Subject: Replication Research — your submission: requested changes before peer review
+
+Dear Prof. Gilaie-Dotan,
+
+Thank you for submitting your manuscript, "To replicate or not to replicate?
+My nine failures to publish a successful replication", to Replication Research.
+We were pleased to receive it and appreciate the transparency of the piece,
+including the clear statement of its single-case, retrospective and selective
+nature, and the anonymisation of journals and reviewers.
+
+We have completed our initial editorial checks. The manuscript is clearly within
+our "Replication Methods and Perspectives" remit, and we were glad to confirm
+that all five references are correct and that the preprint link resolves. There
+are only a couple of minor points we would ask you to consider before we send
+the manuscript out for peer review:
+
+1. Author contributions (CRediT). The manuscript does not currently include an
+   author-contribution statement. As it is single-authored, please add a brief
+   CRediT statement (or an explicit single-author contribution note).
+
+2. Figure 1 and Box 1. Both are embedded as images in the PDF, so their content
+   could not be extracted during our checks. Please ensure they are legible in
+   the submitted file, and consider providing text versions for accessibility
+   (this would also help readers and screen readers).
+
+3. Minor wording (optional). The abstract says "Nine submissions ... were
+   unsuccessful" while the main text says "We submitted our paper to 10
+   journals". These are consistent (nine unsuccessful of ten), but you may wish
+   to tighten the wording to avoid any first-glance tension (e.g. "we submitted
+   to 10 journals; nine were unsuccessful").
+
+Please do not hesitate to contact us with any questions. We look forward to
+receiving the revised version.
+
+With best wishes,
+The Editors
+Replication Research
+
+===========================================================================
+OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+===========================================================================
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment so you can proceed with full context.
+
+1. Manuscript and scope
+   - Title: "To replicate or not to replicate? My nine failures to publish a
+     successful replication".
+   - Author: Prof. Sharon Gilaie-Dotan (Bar-Ilan University, Israel; UCL
+     Institute of Cognitive Neuroscience, London) — single author.
+   - Article type: Replication Methods and Perspectives.
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. A perspective on replication
+     publication norms, squarely within a replication-focused journal's remit,
+     and transparent about its single-case, retrospective, selective nature.
+
+2. Summary of what the manuscript does
+   - Reflects on the lab's nine unsuccessful attempts to publish a transparent,
+     fully-disclosed online replication and extension of the author's earlier
+     PNAS finding (Masarwa et al., 2022, larger images are better remembered).
+   - The lab followed the disclosure practices proposed by Simmons, Nelson &
+     Simonsohn (2011); the manuscript was rejected by 8 journals and withdrawn
+     from 1, then accepted at Visual Cognition only after the replication
+     framing was minimised in favour of additional signal-detection analyses
+     (Kreichman et al., 2025, Visual Cognition 33(6):353-370).
+   - Argues the field's stated commitment to replications has not kept pace
+     with editorial practice, and proposes: (i) editorial policies that
+     theoretical novelty is not required for replications; (ii) dedicated
+     replication article types; (iii) results-blind review; (iv) predetermined
+     criteria for what is "replication-worthy".
+   - Not an empirical study: no data, no analyses, no statistics, no
+     preregistration.
+
+3. Reproducibility check (ReproAI)
+   - Not applicable. There is no data, code or statistics to reproduce. The
+     empirical claims referenced are from the author's already-published papers
+     (Masarwa et al., 2022; Kreichman et al., 2025), outside this submission's
+     scope.
+
+4. Checks run
+   - metacheck (remote server) + ChetaMeck + plagiarism/text-overlap.
+   - References: all 5 verified against CrossRef and correct.
+   - Preprint DOI 10.31234/osf.io/yrdc2_v2 resolves (HTTP 200 -> osf.io/yrdc2_v2).
+   - Plagiarism / text-overlap: 0.0% across 3 sources (green).
+   - Statistics: none reported to check.
+   - ChetaMeck flagged ref_consistency "red" and ref_accuracy "yellow" — both
+     confirmed to be GROBID parsing artifacts (no real reference problem).
+
+5. Points to pass on to reviewers
+   - This is a perspective, so the standard data/code reproducibility checks do
+     not apply. The central question is the intellectual merit and balance of
+     the argument: whether the author's characterisation of the field's
+     evaluation of replications is fair, well-evidenced and appropriately
+     caveated.
+   - The author is explicit that this is a single, retrospective, selective
+     account from one lab and one field, and that journal names and reviewer
+     identities are anonymised; reviewers should bear this in mind and evaluate
+     the strength of the argument rather than treating it as a data-driven
+     generalisation.
+   - Figure 1 and Box 1 are embedded as images; their content could not be read
+     during our check.
+
+6. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run: 0.0% overlap, green.
+     The Editorial Board's own Grammarly screening, the Problematic Paper
+     Screener, and PubPeer author screening were not run.
+   - Figure 1 and Box 1 image content was not extracted (images, not text).
+   - The cited studies' own data/analyses were not re-analysed (previously
+     published, outside scope).
+
+Overall, this is a transparent, well-structured perspective that is clearly
+within scope. There are no desk-level blockers. We recommend proceeding to
+review; the only pre-review point worth raising with the author is minor and
+optional (adding a CRediT statement).
+
+Best regards,
+[Editorial office]
+Replication Research

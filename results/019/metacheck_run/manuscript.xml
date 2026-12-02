@@ -1,0 +1,2231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)</title>
+				<funder>
+					<orgName type="full">Ministry of University and Research</orgName>
+					<orgName type="abbreviated">MUR</orgName>
+				</funder>
+				<funder ref="#_BbSmCZA">
+					<orgName type="full">Department of Philosophy &quot;Piero Martinetti&quot; of the University of Milan</orgName>
+				</funder>
+				<funder ref="#_6S3U2eF">
+					<orgName type="full">National Science Foundation</orgName>
+				</funder>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><forename type="first">Robrecht</forename><surname>Van Der Wel</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="institution">Rutgers University</orgName>
+								<address>
+									<settlement>Camden</settlement>
+									<region>NJ</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Shaheed</forename><surname>Azaad</surname></persName>
+							<affiliation key="aff1">
+								<orgName type="institution">University of Münster</orgName>
+								<address>
+									<country key="DE">Germany</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Pernille</forename><surname>Hemmer</surname></persName>
+							<affiliation key="aff2">
+								<orgName type="institution">Rutgers University</orgName>
+								<address>
+									<settlement>New Brunswick</settlement>
+									<region>NJ</region>
+									<country key="US">USA</country>
+								</address>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">John</forename><surname>Michael</surname></persName>
+							<affiliation key="aff3">
+								<orgName type="department">Department of Philosophy</orgName>
+								<orgName type="institution">University of Milan</orgName>
+								<address>
+									<settlement>Milan</settlement>
+									<country key="IT">Italy</country>
+								</address>
+							</affiliation>
+						</author>
+						<title level="a" type="main">No evidence that positive outcomes elicit a stronger sense of agency once correcting for publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">A0062C9D6355C95225A1F81F8221DEEE</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-09T13:38+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"> Mariano et al.'s (2025)  <p>meta-analysis tested whether people feel a stronger sense of agency (SoA) over actions when they lead to positive outcomes. The meta-analysis concluded that positive outcomes (e.g. rewards) elicit a stronger implicitly measured SoA than negative outcomes (e.g., punishments). This pattern is sometimes attributed to a selfserving bias (Takahata et al., 2012). If such a bias truly exists in implicit measures of SoA, then it could mean that people's reluctance to take responsibility for negative outcomes, such as harm or losses, is less intentional and more fundamental than one might assume. However, we identify methodological issues in Mariano et al.'s meta-analysis that cast doubt on their core finding. Our re-analysis addressed these issues and found that, after adjusting for publication bias toward significant results, whether an outcome is negative or positive did not affect people's implicitly measured SoA over their actions. Caution is needed before interpreting this result to mean that outcome valence does not affect SoA in general, because there is considerable debate about the validity of implicit SoA measures (e.g., <ref type="bibr" target="#b46">Buehner &amp; Humphreys, 2009)</ref>.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>argue that TC effects should be standardized before being combined, because values in milliseconds are not necessarily comparable across different paradigms. Analysis of standardized effects found no evidence of an outcome valence effect on TC once correcting for publication bias. Second, we identified data integrity issues, identifying several studies that were included but either (1) did not manipulate outcome valence at all, or (2) compared only a positive or negative condition with a neutral condition. After excluding these ineligible studies, even Mariano et al.'s original analysis of unstandardized effects failed to support their headline finding.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>publication bias: a commentary on, and re-analysis of, Mariano et al. (2025)</head><p>We tend to have a feeling or sense that we are in control of our actions and their outcomes. A commonly used measure of this sense of agency (SoA) comes from people's estimates of the time that passed between their action and its effects <ref type="bibr" target="#b52">(Haggard et al., 2002)</ref>.</p><p>The typical finding is that, when people voluntarily generate an action, they underestimate the time between their action and outcome compared with when they generate the same action involuntarily (e.g., their movement is induced by TMS; <ref type="bibr" target="#b52">Haggard et al., 2002)</ref>. This phenomenon, described as intentional binding (IB) or temporal compression (TC), has been used to investigate the conditions that modulate SoA <ref type="bibr" target="#b59">(Moore &amp; Obhi, 2012</ref> for a review).</p><p>One proposed moderator is outcome valence, such that SoA, and therefore TC, is amplified when an action generates a positive effect such as a reward, but attenuated for negative outcomes such as punishments <ref type="bibr">(Takahata et al., 2012;</ref><ref type="bibr">Yoshie &amp; Haggard, 2013</ref><ref type="bibr" target="#b3">, 2017)</ref>. Recently, <ref type="bibr">Mariano et al. (2025)</ref> conducted a meta-analytic review of the literature investigating outcome valence effects on TC. The study comprised three meta-analyses: one on TC for negative outcomes, one on TC for positive outcomes, and one on the difference in TC between positive and negative outcomes. The third meta-analysis was central to Mariano et al.'s titular claim: that people feel a stronger SoA (as indexed by larger TC), or greater control, over positive rather than negative outcomes.</p><p>In this commentary, we detail two issues that call into question the credibility of Mariano et al.'s headline finding. First, Mariano et al. failed to standardize effects to ensure comparability across studies employing different designs. Our re-analysis based on standardized effects revealed evidence for the null hypothesis after adjusting for publication bias. Second, the authors included several studies in their meta-analysis that either (1) did not manipulate outcome valence at all, or (2) contained only positive or only negative outcomes (i.e., no comparison between them). Removing these studies made the unstandardized effect (as reported in <ref type="bibr">Mariano et al.)</ref> no longer significant.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Re-analysis</head><p>Our analysis code and raw output are available at <ref type="url" target="https://osf.io/ubc3e">https://osf.io/ubc3e</ref>. Data are available from Mariano et al.'s OSF repository at <ref type="url" target="https://osf.io/t87md/files/cnk3r">https://osf.io/t87md/files/cnk3r</ref> <ref type="foot" target="#foot_0">foot_0</ref> .</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Artificial intelligence use</head><p>We used  to partially generate plot code and to debug analysis code.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Standardized effects</head><p>Meta-analyses are typically conducted on standardized effects (e.g., Cohen's d) to enable comparisons across studies using different designs and measures. While meta-analyses can use unstandardized effects when all studies report outcomes on the same scale (e.g., weight in kilograms), this does not hold for Mariano et al.'s study. That all of the TC effects are in the same unit (milliseconds) does not mean they are on the same scale with respect to SoA, which is the underlying construct of interest. In other words, TC values from one experimental setup might not imply the same SoA as another. For example, the variability of both perceived and produced intervals increases with interval duration (e.g., <ref type="bibr" target="#b55">Ivry &amp; Hazeltine, 1995)</ref>, and this alone may affect TC if intervals differ across studies.</p><p>To illustrate, we compare two positive-outcome TCs in Mariano et al.'s dataset from <ref type="bibr">Moreton et al. (2017)</ref>. In experiment 2 of Moreton et al.'s study, the stimuli were human faces with positive expressions, yielding a TC of 14.8ms. In experiment 4, stimuli were sounds with positive connotations, yielding a TC of 280.ms. Because these experiments did not vary in any other dimension that Mariano et al. coded (e.g., how predictable they were), it seems implausible that the sound stimuli genuinely elicited around 18 times more agency than the face stimuli. This disparity was more likely due to differences in the stimulus modality across experiments 2 .</p><p>To obtain a standardized estimate of the overall effect of outcome valence on TC, we fit a three-level random effects model as in Mariano et al., modelling random effects at both the effect and study levels (Figure <ref type="figure">1</ref> for funnel plot). We used the metafor package in R <ref type="bibr" target="#b68">(Viechtbauer, 2010)</ref>, then ran coefficient tests with the clubSandwich package <ref type="bibr" target="#b63">(Pustejovsky, 2016)</ref>. We computed Cohen's dz by dividing each study's TC by its SD. We applied a small sample bias correction to obtain Hedge's gz and computed its variance as in <ref type="bibr" target="#b67">Viechtbauer (2007)</ref>. This analysis yielded a small but significant delta TC, gz = -.07, t(24.6) = -2.8, p = .010.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Figure 1</head><p>Funnel plot of standardized delta TCs 2 These effects were given the same, imputed, SD by Mariano et al. in their dataset, so in this case, we do not know how the standardized effect sizes would have compared if we had computed them based on the true SDs.</p><p>To obtain an estimate adjusting for publication bias, we conducted a Robust Bayesian Meta-analysis (RoBMA) using the RoBMA (v. 4.0.0) package for R <ref type="bibr" target="#b41">(Bartoš et al., 2022)</ref>. We adjusted for publication bias with the package's default method: publication selection modelaveraging (PSMA; <ref type="bibr" target="#b42">Bartoš et al., 2023)</ref>. Individual methods of adjusting for publication bias do not consistently outperform one another <ref type="bibr" target="#b47">(Carter et al., 2019)</ref>. PSMA involves averaging across estimates from several selection models and has been shown to produce adjusted metaanalytic estimates closer to "gold standard" estimates from registered replication reports <ref type="bibr" target="#b42">(Bartoš et al., 2023)</ref>. This analysis produced moderate evidence against the effect (BF01 = 4.93), a much smaller overall estimate of gz = -.002 (95% CrI [-0.082, 0.070]), moderate evidence in favour of publication bias (BFpb = 6.42), and moderate evidence against heterogeneity (BFfr = 7.19).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Data integrity issues</head><p>Our re-analysis also raised two major data integrity issues. First, the authors imputed missing SDs for studies, citing <ref type="bibr" target="#b51">Furukawa et al. (2006)</ref> as supporting this procedure. A re-analysis without effects with imputed SDs still produced a significant overall outcome valence on TC (gz = -.09, t(17.8) = -2.6, p = .018). But RoBMA-PSMA again produced moderate evidence against the effect (BF01 = 3.11), a much smaller overall estimate of gz = -0.012, 95% CrI [-0.117, 0.046], moderate evidence in favour of publication bias (BFpb = 3.77), and moderate evidence against heterogeneity (BFfr = 3.29).</p><p>The second issue concerns how Mariano et al. coded and included studies. Their abstract states that TC was larger for positive than negative outcomes, implying their delta TC meta-analysis was conducted on the difference in TC between these outcome valences.</p><p>But a closer look at the included studies reveals that over half of the 64 effects (from 21 articles) included are not comparisons between positive and negative conditions. Seven effects (from four articles) came from studies that did not manipulate outcome valence at all, but manipulated whether the outcomes were self-related <ref type="bibr">(Chiarella et al., 2020;</ref><ref type="bibr">Hari et al., 2023;</ref><ref type="bibr">Makwana &amp; Srinivasan, 2019;</ref><ref type="bibr">Muth et al., 2024)</ref>. Four effects (from one article) came from designs without a negative outcome <ref type="bibr">(Bu et al., 2022)</ref>, and 23 effects (from six articles) came from designs without a positive outcome comparison; negative outcomes were compared to either less negative or neutral outcomes <ref type="bibr">(Beck et al., 2017;</ref><ref type="bibr">Borhani et al., 2017;</ref><ref type="bibr">Caspar et al., 2018</ref><ref type="bibr">Caspar et al., , 2021;;</ref><ref type="bibr">Hayashida et al., 2024;</ref><ref type="bibr">Moretto et al., 2011)</ref>.</p><p>After removing these effects, even the unstandardized analysis reported in Mariano et al. no longer produced a significant effect (p = .20). We did not find a significant overall effect in standardized effects, either (p = .30). RoBMA-PSMA yielded moderate evidence against the effect (BF01 = 7.13), a very small overall estimate of gz = -0.009, 95% CrI [-0.033, 0.176], weak evidence in favour of publication bias (BFpb = 1.34), and moderate evidence against heterogeneity (BFfr = 5.01).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Our reanalysis suggests that, once standardizing effects and accounting for publication bias, there is no difference in the magnitude of TC for negative versus positive outcomes. Further, once excluding ostensibly ineligible studies from Mariano et al.'s dataset, the outcome valence effect was no longer significant even for unstandardized effects.</p><p>Incidentally, standardizing effects revealed another issue with <ref type="bibr">Mariano et al.'s conclusions. Mariano et al. descriptively</ref> analyzed studies that produced the largest reverse valence effects (i.e., larger TCs for negative versus positive outcomes) to argue that outcome type (e.g., economic versus emotional) might moderate the effect of valence on TC. First, this approach conflicts with the fact that the authors did not find that outcome type significantly moderated the valence effect on TC, and our re-analysis also found no significant heterogeneity between effects. These between-study differences are therefore better explained by sampling error. Second, the relative differences between the discussed studies change substantially when effects are standardized (Figure <ref type="figure">2</ref>). For example, Mariano et al. base some conclusions on the fact that <ref type="bibr">Moretto et al. (2011)</ref> produced the two largest reverse effects in their dataset. Not only were these effects relatively small when standardized (gs &lt; .2), but several other studies produced larger reverse effects.</p><p>Critically, our standardized effect analysis found evidence against heterogeneity in the delta TC meta-analysis. This means that differences in effect sizes between studies are better explained by sampling variance than methodological factors. Therefore, Mariano et al.'s discussion, which offers a post hoc account that "moral, physical, and social salience" (p. 36) might reverse the outcome valence effect, should be taken with caution, given the lack of evidence for systematic heterogeneity in effect sizes.</p><p>We note two additional concerns that future analyses should address. First, while <ref type="bibr">Mariano et al. combined</ref> publications using the Libet clock and interval estimation paradigms, these have been shown to produce TCs of different magnitudes (e.g. <ref type="bibr" target="#b64">Siebertz &amp; Jansen, 2025)</ref>. While standardizing effects puts them on the same scale, it does not account for true differences in effects (i.e., differences in SoA) between different designs. Task type should therefore be entered as a covariate in moderator analyses to account for the possibility that it is confounded with moderators of interest (e.g. outcome type).</p><p>Second, there are differences across studies used in Mariano et al. in how TC is computed. In most of the included studies, authors first calculate the difference between the actual and reported interval durations for each experimental condition. They then compare the resulting values between an active, free-choice condition and some baseline comparison condition (ideally, a passive condition that matches the task on all other dimensions) to arrive at TC. The critical comparison with respect to the TB effect as a proxy for SoA is the difference between acting (in an active condition) and not acting (in a passive comparison condition). Thus, the inferences one can draw from a given TC effect depend as much on the chosen comparison condition.</p><p>To drive home this point, it should be noted that the included study by <ref type="bibr">Chiarella et al. (2020)</ref>, for example, only included active conditions, in which participants always pressed a key that caused one of three possible shapes to appear after some time interval. Participants then estimated the interval and reported whether the shape belonged to them, a close friend, or a stranger (with the associations being created during an initial training). In this case, differences in TC for one's own versus others' shapes might be explained by differences in how the shapes are encoded in memory, which may then result in differences in TC (as just one possible explanation). Because the study did not include a passive baseline condition (i.e., a no-action condition), it is impossible to discern the extent to which changes in TC related to SoA. This example highlights the importance of choosing an appropriate experimental and baseline condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>In short, our re-analysis of <ref type="bibr">Mariano et al.'</ref>s data shows that there is likely no outcome valence effect on SoA. Interestingly, the question of outcome valence effects on agency was also addressed in a recent meta-analysis by <ref type="bibr" target="#b71">Zhao et al. (2025)</ref>, who analyzed standardized effects and found that TC was larger for positive outcomes. However, although <ref type="bibr">Zhao et al.</ref> report a significant one-sided comparison (β = 0.38, p = .028) between TCs for positive and negative outcomes, the two-tailed 95% CI for the estimate crosses zero [-0.01, 0.78]. While the authors did not find evidence of publication bias, their publication bias analysis was conducted on TC effects rather than delta TC effects. This does not account for the kind of publication bias where authors do not report studies in which positive outcomes do not yield greater TC than negative outcomes, even if TC in both conditions is significant. It is clear that further research -perhaps in the form of high-powered registered replications -is needed before conclusions about outcome valence effects on SoA can be drawn with confidence.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Furukawa</head><figDesc>et al. validated imputation using two meta-analyses in which the outcome measure (the Hamilton Rating Scale for Depression) was the same for all studies. In such scenarios, SDs may be sufficiently homogeneous across studies to be interchangeable. In Mariano et al.'s meta-analysis, however, means and SDs differ dramatically between studies, likely because of differences in experimental setup. For example, SDs for Moretto et al. (2011) are well above 400ms, whereas other studies report SDs around 100-150ms. To illustrate the problem, we downloaded and analysed the raw data for Tanaka and Kawabata (Experiment 1, free choice; 2021), for which Mariano et al. imputed an SD of 149ms. Recalculation from raw data revealed that the SD for delta TC was actually 45ms.</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" n="1" xml:id="foot_0"><p>These data are corrected data published in a corrigendum by the authors(Mariano et al.,  </p></note>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_1"><p>2026).</p></note>
+		</body>
+		<back>
+
+			<div type="funding">
+<div><p><rs type="person">John Michael</rs>'s work was funded by research was funded by the <rs type="funder">Department of Philosophy "Piero Martinetti" of the University of Milan</rs> under the Project "<rs type="programName">Departments of Excellence</rs> <rs type="grantNumber">2023-2027</rs>" awarded by the <rs type="funder">Ministry of University and Research (MUR)</rs>. <rs type="person">Pernille Hemmer</rs>'s work was supported by the <rs type="funder">National Science Foundation</rs> under award number <rs type="grantNumber">NRT-FW-HTF 2021628</rs>. CRediT: <rs type="person">Robrecht van Wel</rs>: Conceptualization, Writing -original draft, Writing -review &amp; editing; <rs type="person">Shaheed Azaad</rs>: Conceptualization, Formal Analysis, Visualization, Writingoriginal draft, Writing -review &amp; editing; <rs type="person">Pernille Hemmer</rs>: Conceptualization, Writingoriginal draft, Writing -review</p></div>
+			</div>
+			<listOrg type="funding">
+				<org type="funding" xml:id="_BbSmCZA">
+					<idno type="grant-number">2023-2027</idno>
+					<orgName type="program" subtype="full">Departments of Excellence</orgName>
+				</org>
+				<org type="funding" xml:id="_6S3U2eF">
+					<idno type="grant-number">NRT-FW-HTF 2021628</idno>
+				</org>
+			</listOrg>
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"> <ref type="formula">Hayashida (2024</ref><p>) ΔTC = -35.3 Muth -Exp1 (2024) ΔTC = -17.6 Muth -Exp2 (2024) ΔTC = 10.3 Muth -Exp3 (2024) ΔTC = -2.0 Muth -Exp4 (2024) ΔTC = -3.5 g = 0.12 Moretto (2011) g = -0.02 Moretto (2011) g = 0.03 Moretto (2011) g = 0.15 Moretto (2011) g = -0. <ref type="formula">39 Takahata (2012)</ref>g = -0.60 <ref type="bibr">Yoshie -Exp1 (2013)</ref> g = -0.47 <ref type="bibr">Yoshie -Exp2 (2013)</ref> g = 0.31 <ref type="bibr" target="#b3">Barlas (2017)</ref> g = -0.21 <ref type="bibr" target="#b3">Barlas (2017)</ref> g = -0.07 <ref type="bibr" target="#b3">Barlas (2017)</ref> g = -0.05 <ref type="bibr" target="#b3">Barlas (2017)</ref> g = -0.10 Beck -Condition1 (2017) g = -0.15 <ref type="bibr">Beck -Condition1 (2017)</ref> g = -0.19 <ref type="bibr">Beck -Condition2 (2017)</ref> g = 0.01 <ref type="bibr">Beck -Condition2 (2017)</ref> g = -0.13 <ref type="bibr">Borhani -Condition1 (2017)</ref> g = -0.29 <ref type="bibr">Borhani -Condition1 (2017)</ref> g = 0.25 <ref type="bibr">Borhani -Condition2 (2017)</ref> g = 0.19 <ref type="bibr">Borhani -Condition2 (2017)</ref> g = 0.02 <ref type="bibr">Moreton -Exp1 (2017)</ref> g = -0.02 <ref type="bibr">Moreton -Exp2 (2017)</ref> g = -0. <ref type="formula">28 Moreton -Exp4 (2017</ref> </p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><figDesc>Ranked byΔTC (unstandardised)   Ranked by g (standardised)ΔTC: raw difference in temporal compression | g: Hedges' g (bias-corrected standardised mean difference)</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Ranked standardised and unstandardised delta TC. Lines show rank changes when moving from unstandardised to standardised effects. Orange and blue points indicate whether positive (versus negative) outcomes produced larger or smaller temporal compression, respectively. Moretto</title>
+		<author>
+			<persName><surname>Moretto</surname></persName>
+		</author>
+		<idno>ΔTC = -61.0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">ΔTC =</title>
+		<editor>
+			<persName><surname>Moretto</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="issue">0</biblScope>
+			<date type="published" when="2011">2011. 2011. 2011. 2011. 2012</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC = 14.0 Moretto</note>
+	<note type="raw_reference">Ranked standardised and unstandardised delta TC. Lines show rank changes when moving from unstandardised to standardised effects. Orange and blue points indicate whether positive (versus negative) outcomes produced larger or smaller temporal compression, respectively. Moretto (2011) ΔTC = 58.0 Moretto (2011) ΔTC = -11.0 Moretto (2011) ΔTC = 14.0 Moretto (2011) ΔTC = 79.0 Takahata (2012) ΔTC = -61.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -65</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Yoshie -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Yoshie -Exp1 (2013) ΔTC = -65.7</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">ΔTC = -76.6 Barlas</title>
+		<idno>ΔTC = -21.1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Yoshie -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2013">2013. 2017. 2017</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Yoshie -Exp2 (2013) ΔTC = -76.6 Barlas (2017) ΔTC = 30.1 Barlas (2017) ΔTC = -21.1</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">ΔTC = -6.5 Barlas</title>
+		<author>
+			<persName><surname>Barlas</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ΔTC</title>
+		<imprint>
+			<biblScope unit="issue">4</biblScope>
+			<date type="published" when="2017">2017. 2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas (2017) ΔTC = -6.5 Barlas (2017) ΔTC = -4.4</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -15.6</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Beck -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Beck -Condition1 (2017) ΔTC = -15.6</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -23</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Beck -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Beck -Condition1 (2017) ΔTC = -23.9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -30</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Beck -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">0</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Beck -Condition2 (2017) ΔTC = -30.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Beck -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Beck -Condition2 (2017) ΔTC = 0.9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Borhani -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Borhani -Condition1 (2017) ΔTC = -16.8</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -39</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Borhani -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">0</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Borhani -Condition1 (2017) ΔTC = -39.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">ΔTC = 37.5 Borhani -Condition2</title>
+		<idno>ΔTC = -3.1</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Borhani -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<date type="published" when="2017">2017. 2017. 2017. 2017</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC Moreton -Exp ΔTC = 3.0 Moreton -Exp2</note>
+	<note type="raw_reference">Borhani -Condition2 (2017) ΔTC = 37.5 Borhani -Condition2 (2017) ΔTC = 25.4 Moreton -Exp1 (2017) ΔTC = 3.0 Moreton -Exp2 (2017) ΔTC = -3.1</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">ΔTC = -45</title>
+		<idno>ΔTC = -56.3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Moreton -Exp</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<date type="published" when="2017">2017. 2017</date>
+		</imprint>
+	</monogr>
+	<note>Yoshie</note>
+	<note type="raw_reference">Moreton -Exp4 (2017) ΔTC = -45.7 Yoshie (2017) ΔTC = -56.3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<monogr>
+		<title level="m" type="main">ΔTC = -1</title>
+		<author>
+			<persName><forename type="first">Yoshie</forename></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Yoshie (2017) ΔTC = -1.2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -3</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp1 (2018) ΔTC = -3.3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">ΔTC = -9</title>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp1 (2018) ΔTC = -9.2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -11.2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp1 (2018) ΔTC = -11.2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -28.0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp1 (2018) ΔTC = -28.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -3.4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp1 (2018) ΔTC = -3.4</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -21.2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp1 (2018) ΔTC = -21.2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -31.2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp2 (2018) ΔTC = -31.2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -17.4</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp2 (2018) ΔTC = -17.4</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -23</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Caspar -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar -Exp2 (2018) ΔTC = -23.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -13.0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp2 -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp2 -Condition1 (2019) ΔTC = -13.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -12</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp2 -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp2 -Condition1 (2019) ΔTC = -12.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -10.0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp2 -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp2 -Condition1 (2019) ΔTC = -10.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -7.0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp2 -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp2 -Condition2 (2019) ΔTC = -7.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -10.0</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Barlas -Exp2 -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp2 -Condition2 (2019) ΔTC = -10.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">ΔTC = 8.0 Makwana</title>
+		<idno>ΔTC = -2.6</idno>
+	</analytic>
+	<monogr>
+		<title level="m">ΔTC = -50.5 Chiarella</title>
+		<imprint>
+			<date type="published" when="2019">2019. 2019. 2020. 2021</date>
+			<biblScope unit="volume">2</biblScope>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas -Exp2 -Condition2 (2019) ΔTC = 8.0 Makwana (2019) ΔTC = -50.5 Chiarella (2020) ΔTC = -78.5 Caspar (2021) ΔTC = -2.6</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<analytic>
+		<title/>
+		<author>
+			<persName><forename type="first">Caspar</forename></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">ΔTC</title>
+		<imprint>
+			<biblScope unit="volume">41</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar (2021) ΔTC = -41.3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Tanaka -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Tanaka -Exp1 (2021) ΔTC = 8.8</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -15</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Tanaka -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Tanaka -Exp1 (2021) ΔTC = -15.1</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Tanaka -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">8</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Tanaka -Exp2 (2021) ΔTC = 12.8</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">ΔTC = 13.6 Reis -Exp2</title>
+		<idno>ΔTC = 1.9</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Tanaka -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2021">2021. 2022. 2022. 2022</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC = 29.0 Reis -Exp2</note>
+	<note type="raw_reference">Tanaka -Exp2 (2021) ΔTC = 13.6 Reis -Exp2 (2022) ΔTC = 29.0 Reis -Exp2 (2022) ΔTC = 30.0 Bu -Exp1 (2022) ΔTC = 1.9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -28.2</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bu -Exp</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bu -Exp1 (2022) ΔTC = -28.2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Bu -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Bu -Exp2 (2022) ΔTC = 7.1</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title/>
+		<idno>ΔTC = -0.5</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Bu -Exp</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bu -Exp2 (2022) ΔTC = -0.5</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<monogr>
+		<title level="m" type="main">ΔTC = -44</title>
+		<author>
+			<persName><surname>Hari</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>baseline</note>
+	<note type="raw_reference">Hari (baseline) (2023) ΔTC = -44.4</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Huang -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Huang -Condition1 (2023) ΔTC = 22.4</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Huang -Condition</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Huang -Condition1 (2023) ΔTC = 5.6</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<analytic>
+		<title/>
+	</analytic>
+	<monogr>
+		<title level="j">Huang -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Huang -Condition2 (2023) ΔTC = 11.9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<analytic>
+		<title level="a" type="main">ΔTC = 4.8 Hayashida</title>
+	</analytic>
+	<monogr>
+		<title level="j">Huang -Condition</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">0</biblScope>
+			<date type="published" when="2023">2023. 2024</date>
+		</imprint>
+	</monogr>
+	<note>ΔTC</note>
+	<note type="raw_reference">Huang -Condition2 (2023) ΔTC = 4.8 Hayashida (2024) ΔTC = 5.0</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">Adjusting for publication bias in JASP and R: Selection models, PET-PEESE, and robust bayesian meta-analysis</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bartoš</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">S</forename><surname>Quintana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E.-J</forename><surname>Wagenmakers</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/25152459221109259</idno>
+		<ptr target="https://doi.org/10.1177/25152459221109259" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Methods and Practices in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">25152459221109259</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bartoš, F., Maier, M., Quintana, D. S., &amp; Wagenmakers, E.-J. (2022). Adjusting for publication bias in JASP and R: Selection models, PET-PEESE, and robust bayesian meta-analysis. Advances in Methods and Practices in Psychological Science, 5(3), 25152459221109259. https://doi.org/10.1177/25152459221109259</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b42">
+	<analytic>
+		<title level="a" type="main">Robust Bayesian meta-analysis: Model-averaging across complementary publication bias adjustment methods</title>
+		<author>
+			<persName><forename type="first">F</forename><surname>Bartoš</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Maier</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Wagenmakers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Doucouliagos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">D</forename><surname>Stanley</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/jrsm.1594</idno>
+		<ptr target="https://doi.org/10.1002/jrsm.1594" />
+	</analytic>
+	<monogr>
+		<title level="j">Research Synthesis Methods</title>
+		<imprint>
+			<biblScope unit="volume">14</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="99" to="116" />
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bartoš, F., Maier, M., Wagenmakers, E., Doucouliagos, H., &amp; Stanley, T. D. (2023). Robust Bayesian meta-analysis: Model-averaging across complementary publication bias adjustment methods. Research Synthesis Methods, 14(1), 99-116. https://doi.org/10.1002/jrsm.1594</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b43">
+	<analytic>
+		<title level="a" type="main">Having control over the external world increases the implicit sense of agency</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Beck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cognition.2017.02.002</idno>
+		<ptr target="https://doi.org/10.1016/j.cognition.2017.02.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">162</biblScope>
+			<biblScope unit="page" from="54" to="60" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Beck, B., Di Costa, S., &amp; Haggard, P. (2017). Having control over the external world increases the implicit sense of agency. Cognition, 162, 54-60. https://doi.org/10.1016/j.cognition.2017.02.002</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b44">
+	<analytic>
+		<title level="a" type="main">Choosing, doing, and controlling: Implicit sense of agency over somatosensory events</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Borhani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Beck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0956797617697693</idno>
+		<ptr target="https://doi.org/10.1177/0956797617697693" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="882" to="893" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Borhani, K., Beck, B., &amp; Haggard, P. (2017). Choosing, doing, and controlling: Implicit sense of agency over somatosensory events. Psychological Science, 28(7), 882-893. https://doi.org/10.1177/0956797617697693</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b45">
+	<analytic>
+		<title level="a" type="main">Influence of voluntary action, nature of outcomes on sense of agency under different predictability</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Lv</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>An</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.3724/SP.J.1041.2022.00789</idno>
+		<ptr target="https://doi.org/10.3724/SP.J.1041.2022.00789" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Psychologica Sinica</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="789" to="798" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bu, Y., Li, L., Lv, X., Guo, H., An, C., &amp; Wang, L. (2022). Influence of voluntary action, nature of outcomes on sense of agency under different predictability. Acta Psychologica Sinica, 54(7), 789-798. https://doi.org/10.3724/SP.J.1041.2022.00789</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b46">
+	<analytic>
+		<title level="a" type="main">Causal Binding of Actions to Their Effects</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Buehner</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">R</forename><surname>Humphreys</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1467-9280.2009.02435.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1467-9280.2009.02435.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1221" to="1228" />
+			<date type="published" when="2009">2009</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Buehner, M. J., &amp; Humphreys, G. R. (2009). Causal Binding of Actions to Their Effects. Psychological Science, 20(10), 1221-1228. https://doi.org/10.1111/j.1467- 9280.2009.02435.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b47">
+	<analytic>
+		<title level="a" type="main">Correcting for Bias in Psychology: A Comparison of Meta-Analytic Methods</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">C</forename><surname>Carter</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">D</forename><surname>Schönbrodt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">M</forename><surname>Gervais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hilgard</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2515245919847196</idno>
+		<ptr target="https://doi.org/10.1177/2515245919847196" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Methods and Practices in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">2</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="115" to="144" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Carter, E. C., Schönbrodt, F. D., Gervais, W. M., &amp; Hilgard, J. (2019). Correcting for Bias in Psychology: A Comparison of Meta-Analytic Methods. Advances in Methods and Practices in Psychological Science, 2(2), 115-144. https://doi.org/10.1177/2515245919847196</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b48">
+	<analytic>
+		<title level="a" type="main">The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Caspar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Beyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cleeremans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0258884</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0258884" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS ONE</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">258884</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar, E. A., Beyer, F., Cleeremans, A., &amp; Haggard, P. (2021). The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion. PLOS ONE, 16(10), e0258884. https://doi.org/10.1371/journal.pone.0258884</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b49">
+	<analytic>
+		<title level="a" type="main">Only giving orders? An experimental study of the sense of agency when giving or receiving commands</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Caspar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cleeremans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0204027</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0204027" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS ONE</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">204027</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar, E. A., Cleeremans, A., &amp; Haggard, P. (2018). Only giving orders? An experimental study of the sense of agency when giving or receiving commands. PLOS ONE, 13(9), e0204027. https://doi.org/10.1371/journal.pone.0204027</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b50">
+	<analytic>
+		<title level="a" type="main">Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Chiarella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Makwana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Simione</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hartkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Calabrese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Raffone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12671-020-01457-9</idno>
+		<ptr target="https://doi.org/10.1007/s12671-020-01457-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Mindfulness</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2411" to="2422" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Chiarella, S. G., Makwana, M., Simione, L., Hartkamp, M., Calabrese, L., Raffone, A., &amp; Srinivasan, N. (2020). Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task. Mindfulness, 11(10), 2411-2422. https://doi.org/10.1007/s12671-020-01457-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b51">
+	<analytic>
+		<title level="a" type="main">Imputing missing standard deviations in meta-analyses can provide accurate results</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">A</forename><surname>Furukawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Barbui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cipriani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Brambilla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Watanabe</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jclinepi.2005.06.006</idno>
+		<ptr target="https://doi.org/10.1016/j.jclinepi.2005.06.006" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Clinical Epidemiology</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="7" to="10" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Furukawa, T. A., Barbui, C., Cipriani, A., Brambilla, P., &amp; Watanabe, N. (2006). Imputing missing standard deviations in meta-analyses can provide accurate results. Journal of Clinical Epidemiology, 59(1), 7-10. https://doi.org/10.1016/j.jclinepi.2005.06.006</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b52">
+	<analytic>
+		<title level="a" type="main">Voluntary action and conscious awareness</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Clark</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Kalogeras</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/nn827</idno>
+		<ptr target="https://doi.org/10.1038/nn827" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Neuroscience</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="382" to="385" />
+			<date type="published" when="2002">2002</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Haggard, P., Clark, S., &amp; Kalogeras, J. (2002). Voluntary action and conscious awareness. Nature Neuroscience, 5(4), 382-385. https://doi.org/10.1038/nn827</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b53">
+	<analytic>
+		<title level="a" type="main">Effect of left temporoparietal transcranial direct current stimulation on selfbias effect and retrospective intentional binding paradigm: A randomised, doubleblind, controlled study</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Hari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">H</forename><surname>Thimmashetty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Parlikar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">S</forename><surname>Sreeraj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Venkatasubramanian</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2023.108683</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2023.108683" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">190</biblScope>
+			<biblScope unit="page">108683</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hari, V., Bose, A., Thimmashetty, V. H., Parlikar, R., Sreeraj, V. S., &amp; Venkatasubramanian, G. (2023). Effect of left temporoparietal transcranial direct current stimulation on self- bias effect and retrospective intentional binding paradigm: A randomised, double- blind, controlled study. Neuropsychologia, 190, 108683. https://doi.org/10.1016/j.neuropsychologia.2023.108683</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b54">
+	<analytic>
+		<title level="a" type="main">I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hayashida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Matsukawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nagase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Morioka</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2023.103622</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2023.103622" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page">103622</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hayashida, K., Nishi, Y., Matsukawa, T., Nagase, Y., &amp; Morioka, S. (2024). I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes. Consciousness and Cognition, 117, 103622. https://doi.org/10.1016/j.concog.2023.103622</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b55">
+	<analytic>
+		<title level="a" type="main">Perception and production of temporal intervals across a range of durations: Evidence for a common timing mechanism</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">B</forename><surname>Ivry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">E</forename><surname>Hazeltine</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0096-1523.21.1.3</idno>
+		<ptr target="https://doi.org/10.1037/0096-1523.21.1.3" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Psychology: Human Perception and Performance</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="3" to="18" />
+			<date type="published" when="1995">1995</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ivry, R. B., &amp; Hazeltine, R. E. (1995). Perception and production of temporal intervals across a range of durations: Evidence for a common timing mechanism. Journal of Experimental Psychology: Human Perception and Performance, 21(1), 3-18. https://doi.org/10.1037/0096-1523.21.1.3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b56">
+	<analytic>
+		<title level="a" type="main">Self-associated stimuli produce stronger intentional binding</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Makwana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/xhp0000687</idno>
+		<ptr target="https://doi.org/10.1037/xhp0000687" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Psychology: Human Perception and Performance</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1436" to="1442" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Makwana, M., &amp; Srinivasan, N. (2019). Self-associated stimuli produce stronger intentional binding. Journal of Experimental Psychology: Human Perception and Performance, 45(11), 1436-1442. https://doi.org/10.1037/xhp0000687</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b57">
+	<analytic>
+		<title level="a" type="main">Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mariano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Devoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zapparoli</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2025.106443</idno>
+		<ptr target="https://doi.org/10.1016/j.neubiorev.2025.106443" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">179</biblScope>
+			<biblScope unit="page">106443</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Mariano, M., Devoto, F., &amp; Zapparoli, L. (2025). Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency. Neuroscience &amp; Biobehavioral Reviews, 179, 106443. https://doi.org/10.1016/j.neubiorev.2025.106443</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b58">
+	<analytic>
+		<title level="a" type="main">Corrigendum &quot;Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mariano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Devoto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zapparoli</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neubiorev.2026.106917</idno>
+		<ptr target="https://doi.org/10.1016/j.neubiorev.2026.106917" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuroscience &amp; Biobehavioral Reviews</title>
+		<imprint>
+			<biblScope unit="volume">179</biblScope>
+			<biblScope unit="page">106917</biblScope>
+			<date type="published" when="2025">2026. 2025</date>
+		</imprint>
+	</monogr>
+	<note>Neurosci. Biobehav. Rev.</note>
+	<note type="raw_reference">Mariano, M., Devoto, F., &amp; Zapparoli, L. (2026). Corrigendum &quot;Feeling in control when things go well: A meta-analytical account of how action-outcome valence shapes the implicit sense of agency&quot; Neurosci. Biobehav. Rev., 179 (2025) 106443. Neuroscience &amp; Biobehavioral Reviews, 190, 106917. https://doi.org/10.1016/j.neubiorev.2026.106917</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b59">
+	<analytic>
+		<title level="a" type="main">Intentional binding and the sense of agency: A review</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Moore</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Obhi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2011.12.002</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2011.12.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">21</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="546" to="561" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Moore, J. W., &amp; Obhi, S. S. (2012). Intentional binding and the sense of agency: A review. Consciousness and Cognition, 21(1), 546-561. https://doi.org/10.1016/j.concog.2011.12.002</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b60">
+	<analytic>
+		<title level="a" type="main">How much does emotional valence of action outcomes affect temporal binding?</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Moreton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Callan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hughes</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2016.12.008</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2016.12.008" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="25" to="34" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Moreton, J., Callan, M. J., &amp; Hughes, G. (2017). How much does emotional valence of action outcomes affect temporal binding? Consciousness and Cognition, 49, 25-34. https://doi.org/10.1016/j.concog.2016.12.008</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b61">
+	<analytic>
+		<title level="a" type="main">Experience of agency and sense of responsibility</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Moretto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Walsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2011.08.014</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2011.08.014" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1847" to="1854" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Moretto, G., Walsh, E., &amp; Haggard, P. (2011). Experience of agency and sense of responsibility. Consciousness and Cognition, 20(4), 1847-1854. https://doi.org/10.1016/j.concog.2011.08.014</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b62">
+	<analytic>
+		<title level="a" type="main">You do you: Susceptibility of temporal binding to self-relevance</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">V</forename><surname>Muth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Kunde</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00426-023-01906-9</idno>
+		<ptr target="https://doi.org/10.1007/s00426-023-01906-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Research</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1007" to="1022" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Muth, F. V., Ebert, S., &amp; Kunde, W. (2024). You do you: Susceptibility of temporal binding to self-relevance. Psychological Research, 88(3), 1007-1022. https://doi.org/10.1007/s00426-023-01906-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b63">
+	<monogr>
+		<title level="m" type="main">clubSandwich: Cluster-Robust (Sandwich) Variance Estimators with Small-Sample Corrections</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Pustejovsky</surname></persName>
+		</author>
+		<idno type="DOI">10.32614/CRAN.package.clubSandwich</idno>
+		<ptr target="https://doi.org/10.32614/CRAN.package.clubSandwich" />
+		<imprint>
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note>0.7.0 Data set</note>
+	<note type="raw_reference">Pustejovsky, J. E. (2016). clubSandwich: Cluster-Robust (Sandwich) Variance Estimators with Small-Sample Corrections (p. 0.7.0) [Data set]. https://doi.org/10.32614/CRAN.package.clubSandwich</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b64">
+	<analytic>
+		<title level="a" type="main">Is the temporal binding effect in the Libet clock-task based in spatial working memory? A correlational and a dual-task approach</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Siebertz</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Jansen</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2025.103909</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2025.103909" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">134</biblScope>
+			<biblScope unit="page">103909</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Siebertz, M., &amp; Jansen, P. (2025). Is the temporal binding effect in the Libet clock-task based in spatial working memory? A correlational and a dual-task approach. Consciousness and Cognition, 134, 103909. https://doi.org/10.1016/j.concog.2025.103909</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b65">
+	<analytic>
+		<title level="a" type="main">It&apos;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary Gains and Losses</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takahata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Maeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Umeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Suhara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kato</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0053421</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0053421" />
+	</analytic>
+	<monogr>
+		<title level="j">PLoS ONE</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">12</biblScope>
+			<biblScope unit="page">53421</biblScope>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Takahata, K., Takahashi, H., Maeda, T., Umeda, S., Suhara, T., Mimura, M., &amp; Kato, M. (2012). It&apos;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary Gains and Losses. PLoS ONE, 7(12), e53421. https://doi.org/10.1371/journal.pone.0053421</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b66">
+	<analytic>
+		<title level="a" type="main">Sense of agency is modulated by interactions between action choice, outcome valence, and predictability</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tanaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kawabata</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12144-018-0121-3</idno>
+		<ptr target="https://doi.org/10.1007/s12144-018-0121-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Psychology</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1795" to="1806" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Tanaka, T., &amp; Kawabata, H. (2021). Sense of agency is modulated by interactions between action choice, outcome valence, and predictability. Current Psychology, 40(4), 1795- 1806. https://doi.org/10.1007/s12144-018-0121-3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b67">
+	<analytic>
+		<title level="a" type="main">Approximate Confidence Intervals for Standardized Effect Sizes in the Two-Independent and Two-Dependent Samples Design</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Viechtbauer</surname></persName>
+		</author>
+		<idno type="DOI">10.3102/1076998606298034</idno>
+		<ptr target="https://doi.org/10.3102/1076998606298034" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Educational and Behavioral Statistics</title>
+		<imprint>
+			<biblScope unit="volume">32</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="39" to="60" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Viechtbauer, W. (2007). Approximate Confidence Intervals for Standardized Effect Sizes in the Two-Independent and Two-Dependent Samples Design. Journal of Educational and Behavioral Statistics, 32(1), 39-60. https://doi.org/10.3102/1076998606298034</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b68">
+	<analytic>
+		<title level="a" type="main">Conducting Meta-Analyses in R with the metafor Package</title>
+		<author>
+			<persName><forename type="first">W</forename><surname>Viechtbauer</surname></persName>
+		</author>
+		<idno type="DOI">10.18637/jss.v036.i03</idno>
+		<ptr target="https://doi.org/10.18637/jss.v036.i03" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Statistical Software</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Viechtbauer, W. (2010). Conducting Meta-Analyses in R with the metafor Package. Journal of Statistical Software, 36(3). https://doi.org/10.18637/jss.v036.i03</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b69">
+	<analytic>
+		<title level="a" type="main">Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoshie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cub.2013.08.034</idno>
+		<ptr target="https://doi.org/10.1016/j.cub.2013.08.034" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Biology</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="2028" to="2032" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Yoshie, M., &amp; Haggard, P. (2013). Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions. Current Biology, 23(20), 2028-2032. https://doi.org/10.1016/j.cub.2013.08.034</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b70">
+	<analytic>
+		<title level="a" type="main">Effects of emotional valence on sense of agency require a predictive model</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoshie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-017-08803-3</idno>
+		<ptr target="https://doi.org/10.1038/s41598-017-08803-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientific Reports</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">8733</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Yoshie, M., &amp; Haggard, P. (2017). Effects of emotional valence on sense of agency require a predictive model. Scientific Reports, 7(1), 8733. https://doi.org/10.1038/s41598-017- 08803-3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b71">
+	<analytic>
+		<title level="a" type="main">Cognitive mechanisms underlying sense of agency: Meta-analytic reviews of behavioral and neuroimaging studies</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Zhao</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Dang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Gu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Fu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/bul0000497Studiesincludedinthemeta-analysis</idno>
+		<ptr target="https://doi.org/10.1037/bul0000497Studiesincludedinthemeta-analysis" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">151</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1307" to="1335" />
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Zhao, K., Dang, J., Gu, J., Fu, X., &amp; Haggard, P. (2025). Cognitive mechanisms underlying sense of agency: Meta-analytic reviews of behavioral and neuroimaging studies. Psychological Bulletin, 151(11), 1307-1335. https://doi.org/10.1037/bul0000497 Studies included in the meta-analysis</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b72">
+	<analytic>
+		<title level="a" type="main">When robots tell you what to do: Sense of agency in human-and robotguided actions</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Barlas</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2019.102819</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2019.102819" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="page">102819</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas, Z. (2019). When robots tell you what to do: Sense of agency in human-and robot- guided actions. Consciousness and Cognition, 75, 102819. https://doi.org/10.1016/j.concog.2019.102819</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b73">
+	<analytic>
+		<title level="a" type="main">The effects of freedom of choice in action selection on perceived mental effort and the sense of agency</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Barlas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Hockley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Obhi</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.actpsy.2017.09.004</idno>
+		<ptr target="https://doi.org/10.1016/j.actpsy.2017.09.004" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Psychologica</title>
+		<imprint>
+			<biblScope unit="volume">180</biblScope>
+			<biblScope unit="page" from="122" to="129" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas, Z., Hockley, W. E., &amp; Obhi, S. S. (2017). The effects of freedom of choice in action selection on perceived mental effort and the sense of agency. Acta Psychologica, 180, 122-129. https://doi.org/10.1016/j.actpsy.2017.09.004</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b74">
+	<analytic>
+		<title level="a" type="main">Effects of free choice and outcome valence on the sense of agency: Evidence from measures of intentional binding and feelings of control</title>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Barlas</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><forename type="middle">E</forename><surname>Hockley</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Obhi</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00221-017-5112-3</idno>
+		<ptr target="https://doi.org/10.1007/s00221-017-5112-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Experimental Brain Research</title>
+		<imprint>
+			<biblScope unit="volume">236</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="129" to="139" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barlas, Z., Hockley, W. E., &amp; Obhi, S. S. (2018). Effects of free choice and outcome valence on the sense of agency: Evidence from measures of intentional binding and feelings of control. Experimental Brain Research, 236(1), 129-139. https://doi.org/10.1007/s00221-017-5112-3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b75">
+	<analytic>
+		<title level="a" type="main">Having control over the external world increases the implicit sense of agency</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Beck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Di Costa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cognition.2017.02.002</idno>
+		<ptr target="https://doi.org/10.1016/j.cognition.2017.02.002" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">162</biblScope>
+			<biblScope unit="page" from="54" to="60" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Beck, B., Di Costa, S., &amp; Haggard, P. (2017). Having control over the external world increases the implicit sense of agency. Cognition, 162, 54-60. https://doi.org/10.1016/j.cognition.2017.02.002</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b76">
+	<analytic>
+		<title level="a" type="main">Choosing, doing, and controlling: Implicit sense of agency over somatosensory events</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Borhani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Beck</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0956797617697693</idno>
+		<ptr target="https://doi.org/10.1177/0956797617697693" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="882" to="893" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Borhani, K., Beck, B., &amp; Haggard, P. (2017). Choosing, doing, and controlling: Implicit sense of agency over somatosensory events. Psychological Science, 28(7), 882-893. https://doi.org/10.1177/0956797617697693</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b77">
+	<analytic>
+		<title level="a" type="main">Influence of voluntary action, nature of outcomes on sense of agency under different predictability</title>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Bu</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Li</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">X</forename><surname>Lv</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Guo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>An</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Wang</surname></persName>
+		</author>
+		<idno type="DOI">10.3724/SP.J.1041.2022.00789</idno>
+		<ptr target="https://doi.org/10.3724/SP.J.1041.2022.00789" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Psychologica Sinica</title>
+		<imprint>
+			<biblScope unit="volume">54</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="789" to="798" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bu, Y., Li, L., Lv, X., Guo, H., An, C., &amp; Wang, L. (2022). Influence of voluntary action, nature of outcomes on sense of agency under different predictability. Acta Psychologica Sinica, 54(7), 789-798. https://doi.org/10.3724/SP.J.1041.2022.00789</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b78">
+	<analytic>
+		<title level="a" type="main">The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Caspar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Beyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cleeremans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0258884</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0258884" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS ONE</title>
+		<imprint>
+			<biblScope unit="volume">16</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page">258884</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar, E. A., Beyer, F., Cleeremans, A., &amp; Haggard, P. (2021). The obedient mind and the volitional brain: A neural basis for preserved sense of agency and sense of responsibility under coercion. PLOS ONE, 16(10), e0258884. https://doi.org/10.1371/journal.pone.0258884</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b79">
+	<analytic>
+		<title level="a" type="main">Only giving orders? An experimental study of the sense of agency when giving or receiving commands</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">A</forename><surname>Caspar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Cleeremans</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0204027</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0204027" />
+	</analytic>
+	<monogr>
+		<title level="j">PLOS ONE</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page">204027</biblScope>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Caspar, E. A., Cleeremans, A., &amp; Haggard, P. (2018). Only giving orders? An experimental study of the sense of agency when giving or receiving commands. PLOS ONE, 13(9), e0204027. https://doi.org/10.1371/journal.pone.0204027</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b80">
+	<analytic>
+		<title level="a" type="main">Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">G</forename><surname>Chiarella</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Makwana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Simione</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Hartkamp</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Calabrese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Raffone</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12671-020-01457-9</idno>
+		<ptr target="https://doi.org/10.1007/s12671-020-01457-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Mindfulness</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="2411" to="2422" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Chiarella, S. G., Makwana, M., Simione, L., Hartkamp, M., Calabrese, L., Raffone, A., &amp; Srinivasan, N. (2020). Mindfulness meditation weakens attachment to self: Evidence from a self vs other binding task. Mindfulness, 11(10), 2411-2422. https://doi.org/10.1007/s12671-020-01457-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b81">
+	<analytic>
+		<title level="a" type="main">Effect of left temporoparietal transcranial direct current stimulation on selfbias effect and retrospective intentional binding paradigm: A randomised, doubleblind, controlled study</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Hari</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Bose</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">H</forename><surname>Thimmashetty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Parlikar</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">S</forename><surname>Sreeraj</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Venkatasubramanian</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuropsychologia.2023.108683</idno>
+		<ptr target="https://doi.org/10.1016/j.neuropsychologia.2023.108683" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuropsychologia</title>
+		<imprint>
+			<biblScope unit="volume">190</biblScope>
+			<biblScope unit="page">108683</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hari, V., Bose, A., Thimmashetty, V. H., Parlikar, R., Sreeraj, V. S., &amp; Venkatasubramanian, G. (2023). Effect of left temporoparietal transcranial direct current stimulation on self- bias effect and retrospective intentional binding paradigm: A randomised, double- blind, controlled study. Neuropsychologia, 190, 108683. https://doi.org/10.1016/j.neuropsychologia.2023.108683</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b82">
+	<analytic>
+		<title level="a" type="main">I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes</title>
+		<author>
+			<persName><forename type="first">K</forename><surname>Hayashida</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nishi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Matsukawa</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Nagase</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Morioka</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2023.103622</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2023.103622" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">117</biblScope>
+			<biblScope unit="page">103622</biblScope>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hayashida, K., Nishi, Y., Matsukawa, T., Nagase, Y., &amp; Morioka, S. (2024). I am not the cause of this pain: An experimental study of the cognitive processes underlying causal attribution in the unpredictable situation whether negative outcomes. Consciousness and Cognition, 117, 103622. https://doi.org/10.1016/j.concog.2023.103622</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b83">
+	<analytic>
+		<title level="a" type="main">Effect of predictability of emotional valence on temporal binding</title>
+		<author>
+			<persName><forename type="first">X</forename><surname>Huang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Zhang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Zhang</surname></persName>
+		</author>
+		<idno type="DOI">10.3724/SP.J.1041.2023.00036</idno>
+		<ptr target="https://doi.org/10.3724/SP.J.1041.2023.00036" />
+	</analytic>
+	<monogr>
+		<title level="j">Acta Psychologica Sinica</title>
+		<imprint>
+			<biblScope unit="volume">55</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">36</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Huang, X., Zhang, C., Wan, H., &amp; Zhang, L. (2023). Effect of predictability of emotional valence on temporal binding. Acta Psychologica Sinica, 55(1), 36. https://doi.org/10.3724/SP.J.1041.2023.00036</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b84">
+	<analytic>
+		<title level="a" type="main">Self-associated stimuli produce stronger intentional binding</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Makwana</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Srinivasan</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/xhp0000687</idno>
+		<ptr target="https://doi.org/10.1037/xhp0000687" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Psychology: Human Perception and Performance</title>
+		<imprint>
+			<biblScope unit="volume">45</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="1436" to="1442" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Makwana, M., &amp; Srinivasan, N. (2019). Self-associated stimuli produce stronger intentional binding. Journal of Experimental Psychology: Human Perception and Performance, 45(11), 1436-1442. https://doi.org/10.1037/xhp0000687</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b85">
+	<analytic>
+		<title level="a" type="main">How much does emotional valence of action outcomes affect temporal binding?</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Moreton</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Callan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Hughes</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2016.12.008</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2016.12.008" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">49</biblScope>
+			<biblScope unit="page" from="25" to="34" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Moreton, J., Callan, M. J., &amp; Hughes, G. (2017). How much does emotional valence of action outcomes affect temporal binding? Consciousness and Cognition, 49, 25-34. https://doi.org/10.1016/j.concog.2016.12.008</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b86">
+	<analytic>
+		<title level="a" type="main">Experience of agency and sense of responsibility</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Moretto</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Walsh</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2011.08.014</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2011.08.014" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">20</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1847" to="1854" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Moretto, G., Walsh, E., &amp; Haggard, P. (2011). Experience of agency and sense of responsibility. Consciousness and Cognition, 20(4), 1847-1854. https://doi.org/10.1016/j.concog.2011.08.014</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b87">
+	<analytic>
+		<title level="a" type="main">You do you: Susceptibility of temporal binding to self-relevance</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">V</forename><surname>Muth</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Ebert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Kunde</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00426-023-01906-9</idno>
+		<ptr target="https://doi.org/10.1007/s00426-023-01906-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Research</title>
+		<imprint>
+			<biblScope unit="volume">88</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="1007" to="1022" />
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Muth, F. V., Ebert, S., &amp; Kunde, W. (2024). You do you: Susceptibility of temporal binding to self-relevance. Psychological Research, 88(3), 1007-1022. https://doi.org/10.1007/s00426-023-01906-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b88">
+	<analytic>
+		<title level="a" type="main">To follow or not to follow: Influence of valence and consensus on the sense of agency</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Reis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Weller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">V</forename><surname>Muth</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.concog.2022.103347</idno>
+		<ptr target="https://doi.org/10.1016/j.concog.2022.103347" />
+	</analytic>
+	<monogr>
+		<title level="j">Consciousness and Cognition</title>
+		<imprint>
+			<biblScope unit="volume">102</biblScope>
+			<biblScope unit="page">103347</biblScope>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Reis, M., Weller, L., &amp; Muth, F. V. (2022). To follow or not to follow: Influence of valence and consensus on the sense of agency. Consciousness and Cognition, 102, 103347. https://doi.org/10.1016/j.concog.2022.103347</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b89">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takahata</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Maeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Umeda</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Suhara</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mimura</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Kato</surname></persName>
+		</author>
+		<idno type="DOI">10.1371/journal.pone.0053421</idno>
+		<ptr target="https://doi.org/10.1371/journal.pone.0053421" />
+		<title level="m">It&apos;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Takahata, K., Takahashi, H., Maeda, T., Umeda, S., Suhara, T., Mimura, M., &amp; Kato, M. (2012). It&apos;s Not My Fault: Postdictive Modulation of Intentional Binding by Monetary https://doi.org/10.1371/journal.pone.0053421</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b90">
+	<analytic>
+		<title level="a" type="main">Sense of agency is modulated by interactions between action choice, outcome valence, and predictability</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Tanaka</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kawabata</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s12144-018-0121-3</idno>
+		<ptr target="https://doi.org/10.1007/s12144-018-0121-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Psychology</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="1795" to="1806" />
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Tanaka, T., &amp; Kawabata, H. (2021). Sense of agency is modulated by interactions between action choice, outcome valence, and predictability. Current Psychology, 40(4), 1795- 1806. https://doi.org/10.1007/s12144-018-0121-3</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b91">
+	<analytic>
+		<title level="a" type="main">Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoshie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.cub.2013.08.034</idno>
+		<ptr target="https://doi.org/10.1016/j.cub.2013.08.034" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Biology</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">20</biblScope>
+			<biblScope unit="page" from="2028" to="2032" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Yoshie, M., &amp; Haggard, P. (2013). Negative Emotional Outcomes Attenuate Sense of Agency over Voluntary Actions. Current Biology, 23(20), 2028-2032. https://doi.org/10.1016/j.cub.2013.08.034</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b92">
+	<analytic>
+		<title level="a" type="main">Effects of emotional valence on sense of agency require a predictive model</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Yoshie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Haggard</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41598-017-08803-3</idno>
+		<ptr target="https://doi.org/10.1038/s41598-017-08803-3" />
+	</analytic>
+	<monogr>
+		<title level="j">Scientific Reports</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">8733</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Yoshie, M., &amp; Haggard, P. (2017). Effects of emotional valence on sense of agency require a predictive model. Scientific Reports, 7(1), 8733. https://doi.org/10.1038/s41598-017- 08803-3</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

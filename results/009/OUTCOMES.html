@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Initial checks - Are Redundant Labels Helpful during Category Learning? A replication of Lupyan, Rakison, and McClelland (2007)</title>
+<style>
+:root{
+  --accent:#009dd0;          /* R2 logo cornflower blue */
+  --accent-dark:#00769c;
+  --accent-soft:#e6f5fa;
+  --ink:#1c2733;
+  --ink-soft:#4a5866;
+  --muted:#75828f;
+  --rule:#cfe8f2;
+  --bg:#ffffff;
+  --bg-alt:#f6f8fa;
+  --sans:"Carlito","Calibri","Segoe UI",Arial,sans-serif;
+  --serif:"Carlito","Calibri",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--sans);
+  max-width:960px;
+  margin:0 auto;
+  padding:0 1rem 3rem;
+  color:var(--ink);
+  line-height:1.55;
+  background:var(--bg);
+  font-size:16px;
+}
+/* --- Header: logo top-left, metadata below it, title below --- */
+.r2-header{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  padding:1.25rem 0 1rem;
+  border-bottom:3px solid var(--accent);
+  margin-bottom:.5rem;
+}
+.r2-logo{
+  height:56px;
+  width:auto;
+  display:block;
+}
+.r2-meta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:.15rem;
+  margin-top:.6rem;
+}
+.r2-meta-text{
+  font-size:.8rem;
+  line-height:1.45;
+  color:var(--ink-soft);
+}
+.r2-meta-text .r2-meta-label{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+}
+.r2-meta-text .r2-meta-date{
+  font-weight:600;
+  color:var(--ink);
+}
+.r2-meta-kv .r2-meta-key{
+  font-weight:700;
+  color:var(--accent-dark);
+  text-transform:uppercase;
+  letter-spacing:.03em;
+  font-size:.72rem;
+  margin-right:.35rem;
+}
+.r2-brand{
+  margin-top:1.1rem;
+}
+.r2-brand h1{
+  font-family:var(--serif);
+  font-size:1.55rem;
+  line-height:1.2;
+  margin:0 0 .3rem;
+  color:var(--ink);
+  font-weight:700;
+}
+.r2-brand .r2-subtitle{
+  color:var(--ink-soft);
+  font-size:1rem;
+  margin:0;
+}
+/* --- Sections --- */
+h2{
+  font-family:var(--serif);
+  font-size:1.25rem;
+  color:var(--ink);
+  border-bottom:2px solid var(--accent);
+  padding-bottom:.35rem;
+  margin:2.2rem 0 .8rem;
+}
+h3{color:var(--ink);font-size:1.05rem;margin:1.2rem 0 .5rem}
+p{margin:.6rem 0}
+a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline}
+/* --- Tables --- */
+table{border-collapse:collapse;width:100%;margin:1rem 0}
+th,td{border:1px solid var(--rule);padding:.5rem .7rem;text-align:left;vertical-align:top;font-size:.95rem}
+th{background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border-bottom:2px solid var(--accent)}
+td:first-child{white-space:nowrap}
+tr:nth-child(even) td{background:var(--bg-alt)}
+ul{margin:.5rem 0;padding-left:1.3rem}
+li{margin:.25rem 0}
+code{background:var(--bg-alt);padding:.1rem .35rem;border-radius:3px;font-size:.85em;color:var(--accent-dark)}
+/* --- Badges --- */
+.badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;background:var(--accent-soft);color:var(--accent-dark);font-weight:700;border:1px solid var(--rule)}
+/* --- Email templates --- */
+details.email{border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;margin:.7rem 0;padding:.5rem .9rem;background:var(--bg-alt)}
+details.email summary{cursor:pointer;font-weight:700;color:var(--accent-dark)}
+details.email pre{white-space:pre-wrap;font-family:"Carlito",Consolas,monospace;font-size:.85rem;color:var(--ink)}
+.note{color:var(--muted);font-size:.9rem}
+hr{border:none;border-top:2px solid var(--accent);margin:1.5rem 0}
+</style></head><body>
+
+<header class="r2-header">
+  <img src="logo.png" alt="Replication Research (R2)" class="r2-logo">
+  <div class="r2-meta">
+    <div class="r2-meta-text">
+      <div class="r2-meta-label">Submission</div>
+      <div class="r2-meta-date">10442</div>
+      <div>2026-10-30</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Agent</span> opencode</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Model</span> DeepSeek-V4-Flash</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Prompter</span> Lukas</div>
+      <div class="r2-meta-kv"><span class="r2-meta-key">Generated</span> <code>_tools/build_outcomes.py</code></div>
+    </div>
+  </div>
+  <div class="r2-brand">
+    <h1>Initial editorial checks</h1>
+    <p class="r2-subtitle">Are Redundant Labels Helpful during Category Learning? A replication of Lupyan, Rakison, and McClelland (2007)</p>
+  </div>
+</header>
+
+<h2>Documents</h2>
+<ul><li><a href="manuscript.pdf">Manuscript (PDF)</a></li><li><a href="Editorial_Assessment.md">Editorial assessment</a></li><li><a href="ANNOTATED_manuscript.html">Annotated manuscript (highlights + comments)</a></li><li><a href="Initial Checks _ R2 (FILLED).docx">Initial-checks form (filled)</a></li><li><a href="Initial Checks _ R2 (blank template).docx">Initial-checks form (blank)</a></li><li><a href="Email_to_authors.txt">E-mail templates (text)</a></li><li><a href="findings.json">Findings (machine-readable)</a></li><li><a href="INDEX.md">Index / where-is-what</a></li></ul>
+<h2>Checks summary</h2>
+<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead><tbody><tr><td><a href="metacheck_run/chetameck_report_Are-Redundant-Labels-Helpful-during-Category-Learn.html">ChetaMeck</a></td><td>ChetaMeck v0.6.3 (independent reimplementation): same statistical flags as the server run; 31 references (30 cited, 1 not cited; 9 &#x27;orphan citations&#x27; = GROBID artifact); 13 p-values; open practices met; 3 repositories referenced. Funding/COI detected.</td></tr><tr><td><a href="metacheck_run/metacheck_server_report.html">Metacheck (remote server)</a></td><td>Metacheck v0.4.1.11 (remote server): statcheck flags 7 &#x27;possible errors&#x27;, 4 imprecise p-values, and a power-analysis note. Most statcheck flags are the original study&#x27;s re-quoted values (F(24,568)=1.66 &#x27;p &lt; .01&#x27; vs actual p~.026) and the sidak-adjusted contrast p-values; the fixable issues are the F/t mislabels in Table 6. Ethics/COI/funding/open-practices pass; no retracted refs, no PubPeer comments.</td></tr><tr><td><a href="metacheck_run/plagiarism_report_Are-Redundant-Labels-Helpful-during-Category-Learn.html">Plagiarism / text overlap</a></td><td>Plagiarism / text-overlap (plagcheck v0.2.0): LOW overlap. Overall 1.8% across 49 sources (734 local library PDFs + open full texts in Europe PMC/OpenAlex); 1.8% from sources not in the reference list. No plagiarised passages flagged.</td></tr><tr><td><a href="ReproAI check/REPROAI_REPORT.html">ReproAI reproducibility</a></td><td>ReproAI reproducibility check (live R 4.6.1 run of the author&#x27;s pipeline from the 76 raw CSVs): EVERY statistic in the manuscript reproduces exactly at printed precision. Key Condition x Block interaction F(24,648)=0.235, p=1.00, eta2p=0.009; Condition F(3,648)=6.774; Block F(8,648)=7.341; all contrasts, pooled/written-vs-location ANOVAs, verification correlation r(55)=0.468, and all exploratory analyses reproduce. The raw-to-clean pipeline regenerates all_participants.csv byte-for-byte on the join key. 0 P0, 0 P1, 2 P2, 4 P3. The earlier Python main-effect discrepancy (8.66/8.05) is superseded - a standard-ANOVA vs emmeans::joint_tests() nuance; the live R run confirms 6.774/7.341.</td></tr></tbody></table>
+<h2>Desk-stage signal</h2>
+<p><span class="badge">CLEARLY_WITHIN_SCOPE_FOR_REVIEW.</span></p>
+<h2>Results</h2>
+<ul><li>Replication of Lupyan et al. (2007) Exp. 2 (N=76, 19/condition, online). Failure to replicate the key result: Condition x Block interaction F(24,648)=0.235, p=1.00; main effect of Condition F(3,648)=6.774, p&lt;.001. Reported honestly with the original author&#x27;s comment.</li><li>Preregistered: OSF osf.io/rktc6, registered 2025-12-02, public. All data/code/prereg open (DOI 10.17605/OSF.IO/XJFPU). All URLs verified live.</li><li>Reproducibility: every statistic in the manuscript reproduces EXACTLY from the shipped data in a live R 4.6.1 run of the author&#x27;s pipeline (raw-to-clean regenerates all_participants.csv byte-for-byte). The earlier Python main-effect discrepancy (8.66/8.05 vs 6.774/7.341) is superseded - a standard-ANOVA vs emmeans::joint_tests() nuance; the live run confirms 6.774/7.341.</li><li>Checks: metacheck (remote server v0.4.1.11), ChetaMeck v0.6.3, plagiarism 1.8% overlap (green).</li></ul>
+<h2>Prereg vs reported comparison (key findings)</h2>
+<ul><li>The manuscript&#x27;s section 3.8 claim &#x27;We did not deviate from the preregistration in any way&#x27; is inaccurate. I found:</li><li>Contrast adjustment changed in code: prereg adjust=&#x27;tukey&#x27; to final adjust=&#x27;sidak&#x27; (an undocumented model parameter, the kind you mentioned).</li><li>Model is OLS glm(mean_correct ~ condition*block) on cell means - not a true mixed ANOVA (no random participant effect).</li><li>Ad-hoc cleaning not in prereg: age=7 to NA, gender &#x27;make&#x27; to M.</li><li>Unregistered exploratory analyses (mixed-effects logistic regression, Block-as-numeric, age/median-split).</li><li>Verification-trial count discrepancy (prereg &#x27;9 vs 10&#x27;; manuscript &#x27;9 vs 14&#x27;).</li><li>Data-collection timing: some Full-Sample files dated 2025-12-01, before the 2025-12-02 registration - flagged to verify.</li><li>Minor: power-analysis f=0.87 error; Table 6 F/t mislabels; Figure 5 n=40 vs 38; no AI-use statement.</li></ul>
+
+<h2>Author e-mail templates</h2>
+<details class="email"><summary>Option A - send back to authors (changes before peer review)</summary><pre>OPTION A — SEND BACK TO AUTHORS (changes before peer review)
+
+Subject: Replication Research — submission: requested changes before peer review
+
+Dear Dr. Kaicher and colleagues,
+
+Thank you for submitting your manuscript, &quot;Are Redundant Labels Helpful during
+Category Learning? Replication of Lupyan, Rakison, &amp; McClelland (2007)&quot;, to
+Replication Research. We were pleased to receive it and to see a transparent,
+preregistered, openly available close replication. We also appreciate your
+honest reporting of the failure to replicate, and the original author&#x27;s
+comment that you included.
+
+We have completed our initial editorial checks. The submission is clearly
+within the journal&#x27;s scope, and our reproducibility check found that the key
+statistic — the Condition x Block interaction, F(24, 648) = 0.235, p = 1.00 —
+reproduces exactly from your shipped data. There are no issues that would
+prevent review; the points below are minor but we would ask you to address
+them before we send the manuscript out for peer review.
+
+Please make the following changes:
+
+1. Preregistration fidelity. Section 3.8 states &quot;We did not deviate from the
+   preregistration in any way.&quot; Please revise this, because the analysis code
+   differs from the preregistered plan in several ways: (a) the planned
+   comparisons use adjust = &quot;sidak&quot; in the final scripts, whereas the
+   preregistered code used adjust = &quot;tukey&quot;; (b) additional ad-hoc data-cleaning
+   rules were added (age of 7 set to NA; the gender value &quot;make&quot; recoded to M);
+   (c) several exploratory analyses were added (the mixed-effects logistic
+   regression, Block as numeric, and the age/median-split analyses). Please
+   either document these as deviations/exploratory, or state precisely what was
+   changed.
+
+2. Verification-trial count. The preregistration says the replication has
+   &quot;9 rather than 10&quot; verification trials, implying the original had 10. The
+   manuscript says the original had 14 verification trials. Please reconcile
+   these and state the correct number.
+
+3. Analysis model. The key analysis is described as a &quot;mixed ANOVA&quot; but is
+   implemented as an OLS regression (glm(mean_correct ~ condition * block) +
+   joint_tests()) on participant x block means, with no random effect for
+   participant. Please clarify the model actually used, or run a proper
+   mixed-effects/repeated-measures model for the primary analysis.
+
+4. Statistical reporting. In Table 6, the pooled and written-vs-location tests
+   are labelled &quot;t(8, 666)&quot; and &quot;t(8, 324)&quot; but are F-tests (F(8, 666),
+   F(8, 324)). Also, the main effect of Condition is given as &quot;p &lt; .001&quot; in the
+   text but &quot;p = .0002&quot; in Table 6 — please make these consistent. The original
+   study&#x27;s F(24, 568) = 1.66 is quoted as &quot;p &lt; .01&quot;; the computed p is ~.026, so
+   &quot;p &lt; .03&quot; would be correct.
+
+5. AI-use statement. We could not find an AI/LLM-use statement. If the journal
+   requires one, please add it.
+
+6. Minor. In the power analysis, partial eta-squared of 0.07 is said to
+   &quot;roughly translate to a partial Cohen&#x27;s f of 0.87&quot; — this should be ~0.27.
+   Figure 5&#x27;s caption gives the younger group as n = 40 while the text says
+   n = 38; please reconcile. Finally, some Full-Sample raw-data files are dated
+   2025-12-01 while the preregistration is dated 2025-12-02 — please confirm
+   that no data were collected before the preregistration was finalised.
+
+If you have any questions about these points, please don&#x27;t hesitate to contact
+us. We look forward to receiving the revised version and to moving forward with
+peer review.
+
+With best wishes,
+The Editors
+Replication Research</pre></details><details class="email"><summary>Option B - assign to an associate editor</summary><pre>OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+
+Subject: Replication Research — submission: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment, including the results of our reproducibility check and a detailed
+preregistration comparison, so you can proceed to peer review with full
+context. We have not sent this back to the authors yet; if you agree, the
+changes in section 4 could be requested either before review or as part of the
+review process.
+
+1. Manuscript and scope
+   - Title: &quot;Are Redundant Labels Helpful during Category Learning? Replication
+     of Lupyan, Rakison, &amp; McClelland (2007)&quot;.
+   - Article type: close replication (N=76, 19 per condition) of Experiment 2 of
+     Lupyan, Rakison, &amp; McClelland (2007), Psychological Science 18(12).
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. Preregistered, open data/code,
+     honest failure-to-replicate conclusion.
+
+2. Summary of what the study does
+   - Online replication of a category-learning task (YUFO alien stimuli) with
+     four conditions (Auditory Label, Written Label, Location, No Label).
+   - Key result NOT replicated: the Condition x Block interaction is not
+     significant, F(24, 648) = 0.235, p = 1.00, eta2p = 0.009. Main effect of
+     Condition is significant, F(3, 648) = 6.774, p &lt; .001. The label advantage
+     did not reproduce; the authors classify the outcome as a failure.
+
+3. Reproducibility (best-effort)
+   - The key interaction reproduces exactly from the shipped data (F(24,648) =
+     0.235, p = 1.00). The reported main-effect F-values for Condition and Block
+     (6.774 and 7.341) did not exactly reproduce with a standard Type II/III
+     ANOVA on all_participants.csv (I obtain approx. 8.66 and 8.05); likely a
+     joint_tests()/Type III nuance. A full live R run was not possible (required
+     R packages not installed in the check environment).
+
+4. Points to request of the authors (pre-review or during review)
+   - Correct the &quot;we did not deviate from the preregistration in any way&quot; claim
+     (analysis code uses sidak vs the preregistered tukey; adds ad-hoc age/gender
+     cleaning; adds unregistered exploratory analyses).
+   - Reconcile the verification-trial count (prereg &quot;9 vs 10&quot;, manuscript &quot;9 vs 14&quot;).
+   - Clarify that the &quot;mixed ANOVA&quot; is an OLS on cell means (no random
+     participant effect), or use a proper mixed-effects model.
+   - Fix Table 6 F/t mislabels and the p-value precision inconsistency.
+   - Add an AI-use statement if required.
+   - Minor: fix the power-analysis Cohen&#x27;s f = 0.87 error; reconcile Figure 5&#x27;s
+     n = 40 vs the text&#x27;s n = 38; confirm data collection did not precede the
+     2025-12-02 preregistration.
+
+5. Points to pass on to reviewers
+   - Online vs in-person administration; wider age range (22-78 vs 18-24); lower
+     overall accuracy; the exploratory mixed-effects and age/median-split
+     analyses (suggested by the original author); the non-significant
+     verification-trial ANOVA.
+
+6. Checks that were NOT performed (please label accordingly)
+   - The Editorial Board&#x27;s own Grammarly screening, the Problematic Paper
+     Screener, and PubPeer author screening were not run. An automated
+     text-overlap check WAS run (1.8% overlap, green).
+   - The ReproCrowd certification bundle was not produced; a best-effort Python
+     reimplementation of the key analysis is provided instead.
+
+Overall, this is a well-conducted, transparent replication whose primary result
+does not support the original effect, and we recommend sending it out for peer
+review after the minor points above are addressed.
+
+Best regards,
+[Editorial office]
+Replication Research</pre></details>
+</body></html>

@@ -1,0 +1,1199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<title level="a" type="main">Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">B714E21F8E43423CC26A506AFF10EBCF</idno>
+					<idno type="DOI">10.17605/OSF.IO/BRXTD</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-11-02T10:05+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<textClass>
+				<keywords>
+					<term>gender inequality</term>
+					<term>framing</term>
+					<term>comparison</term>
+					<term>leadership</term>
+					<term>replication Standardized Replication Template version 0.5</term>
+				</keywords>
+			</textClass>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>Comparing social groups usually entails directional comparisons (e.g., Group A earns less than Group B) that place one group as the focus of comparison (Group A) and the other group as the referent (Group B). The referent is implicitly perceived as more powerful, higher in status, and more typical than the focus of comparison. We aimed to investigate the effects of different ways of framing gender inequality in a replication study. Prior effects were not replicated. Instead, we found effects on support for interventions, indicating that women-focused descriptions increase support for different types of interventions against inequality.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>(1) Background "Women researchers are cited less than men. Here's why -and what can be done about it" <ref type="bibr" target="#b29">(Lopez Lloreda, 2022)</ref> The underrepresentation of women in leadership and various professional careers remains an issue. The gender wage gap, child penalties, and the glass ceiling are keywords that signal workplace gender inequality persists despite various interventions and changes <ref type="bibr" target="#b0">(Babic &amp; Hansez, 2021;</ref><ref type="bibr" target="#b10">Bruckmüller &amp; Braun, 2020;</ref><ref type="bibr" target="#b27">Kleven et al., 2019)</ref>. Debates about intergroup inequality usually involve comparisons. Following norm theory, comparisons imply one normative group and the other group as the deviation from the norm <ref type="bibr" target="#b25">(Kahneman &amp; Miller, 1986)</ref>. If Group A is compared to Group B, Group B serves as the implicit norm, and Group A deviates from it. How we frame comparisons can have powerful consequences. The implicit norm group is often perceived as higher in status, more powerful, and more stereotypically masculine <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010)</ref>. Previous research showed that "women-focused descriptions [(e.g., "Women researchers are cited less than men" in contrast to men-focused description "Men researchers are cited more than women")] led to more explanations of inequality focusing on women relative to explanations focusing on men, as well as to more suggestions of interventions targeting women at the expense of interventions aimed at systemic changes." <ref type="bibr">(Bruckmüller &amp; Braun, 2020, p. 457)</ref>. Whom we compare to whom reflects not only who we believe is normative and nonnormative but also reinforces those subtle beliefs and, therefore, shapes how we perceive and explain the world <ref type="bibr" target="#b1">(Barsalou, 2008;</ref><ref type="bibr" target="#b15">Chestnut &amp; Markman, 2018)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Practical Relevance</head><p>Subtle linguistic processes that are often unrecognized influence whom we perceive to be powerful <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010)</ref>. This is problematic when linguistic normativity creates a comparative asymmetry that makes it hard to see things differently, reaffirms stereotypical beliefs, and reinforces advantaged groups as the norm <ref type="bibr" target="#b15">(Chestnut &amp; Markman, 2018;</ref><ref type="bibr" target="#b40">Wehling, 2018)</ref>. Framing gender inequality as women's disadvantage is a prototypical example of such a comparative asymmetry. In debates about unequal representation in the workplace, this framing dominates, as shown by common words like 'glass ceiling,' which suggest a non-visible boundary on the career ladder that women struggle to overcome. However, even when aiming to highlight equality, directional comparisons can create the perception that one group is favored. For example, "Girls are as good as boys at math" can make boys seem like the normative group in that field and as if they have more raw talent <ref type="bibr" target="#b15">(Chestnut &amp; Markman, 2018)</ref>. Further investigation of comparative framing processes and the impact of who serves as the comparison focus is needed to understand these phenomena better and generate practical implications for this "language challenge" <ref type="bibr" target="#b10">(Bruckmüller &amp; Braun, 2020)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Theoretical Background</head><p>The following section elaborates on theories and concepts relevant to understanding the mechanisms of comparative framing.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Norm Theory and Intergroup Comparisons</head><p>Describing differences and similarities between groups usually entails the use of comparisons. Comparisons can be non-directional (e.g., apples and pears differ from each other) or directional (e.g., apples differ from pears) <ref type="bibr" target="#b5">(Bowdle &amp; Medin, 2001)</ref>. Describing groups and pointing out differences usually entail directional comparisons (e.g., women researchers are cited less than men), placing one group as the target (focus of comparison) and the other group as the referent. The referent builds the base from which the target group (i.e., focus of comparison) deviates <ref type="bibr" target="#b5">(Bowdle &amp; Medin, 2001;</ref><ref type="bibr" target="#b32">Miller et al., 1991)</ref>. Although comparing group A to group B is the logical equivalent of comparing group B to group A, people are more likely to place the more typical and more prominent group as the referent <ref type="bibr" target="#b5">(Bowdle &amp; Medin, 2001;</ref><ref type="bibr" target="#b25">Kahneman &amp; Miller, 1986;</ref><ref type="bibr" target="#b38">Tversky, 1977)</ref>. Following norm theory <ref type="bibr" target="#b25">(Kahneman &amp; Miller, 1986)</ref>, category norms, which consist of most salient exemplars, define what people see as characteristic for a category <ref type="bibr" target="#b21">(Hegarty &amp; Bruckmüller, 2013)</ref>. Stimuli and category labels act as memory "probes" that activate exemplars from long-term memory. These probes and exemplars are defined by features, which specify attribute values. The aggregated features of exemplars then create norms that define a range of attributes considered normal <ref type="bibr" target="#b23">(Hegarty &amp; Pratto, 2001)</ref>. Mental category norms therefore define what is considered characteristic of a social category. These characteristic attributes overrepresent typical category members <ref type="bibr" target="#b11">(Bruckmüller et al., 2012)</ref>. Less typical category members with features that fall outside the defined range of typical attributes are perceived as surprising and more salient. Descriptions and explanations of intergroup differences therefore focus on less typical category members <ref type="bibr" target="#b11">(Bruckmüller et al., 2012;</ref><ref type="bibr" target="#b23">Hegarty &amp; Pratto, 2001;</ref><ref type="bibr" target="#b32">Miller et al., 1991)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Consequences of a Normative Comparison Focus</head><p>Normative, typical, and higher-status groups are more likely to be linguistically framed as the referent from which less typical and lower-status groups deviate <ref type="bibr" target="#b10">(Bruckmüller &amp; Braun, 2020)</ref>. For example, in Europe, we are more likely to say "Zebras are like Horses" than vice versa, since horses are more prototypical <ref type="bibr" target="#b14">(Chestnut &amp; Markman, 2016)</ref>. This mechanism not only reflects who is seen as the implicit norm but also shapes how a group is perceived, favoring the referent group as the norm <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010;</ref><ref type="bibr" target="#b14">Chestnut &amp; Markman, 2016)</ref>. The following section elaborates on this phenomenon through comparative framing. Consistent with norm theory, when a less typical group is compared with the normative referent, one consequence is that explanations of differences focus on the nonnormative group (focus of comparison) <ref type="bibr" target="#b21">(Hegarty &amp; Bruckmüller, 2013;</ref><ref type="bibr" target="#b32">Miller et al., 1991)</ref>. Two relevant processes underlie this shift in explanatory focus. First, the focus on the less typical group increases its salience <ref type="bibr" target="#b13">(Chambers &amp; Windschitl, 2004)</ref>. This draws more attention to the non-normative group and its characteristics, laying the groundwork for explanation <ref type="bibr" target="#b13">(Chambers &amp; Windschitl, 2004)</ref>. Judgment then depends on what one associates with the less typical group rather than the referent. Second, the referent group is implicitly perceived as the norm, and comparison focuses on deviations from it. This subtly reaffirms the referent's normative, privileged status in the respective field <ref type="bibr" target="#b8">(Bruckmüller, 2013)</ref>. Given these mechanisms, the comparison group focuses on explaining intergroup differences in a context-independent way. Interestingly, <ref type="bibr">Miller and colleagues (1991)</ref> found that in the typical male domain of college professors, spontaneous explanations of gender differences focus on women. In contrast, in the typical female domain of elementary school teachers, explanations of differences focus roughly equally on women and men, suggesting that context-specific category norms influenced by stereotypical beliefs shape these explanations <ref type="bibr" target="#b23">(Hegarty &amp; Pratto, 2001;</ref><ref type="bibr" target="#b32">Miller et al., 1991)</ref>. This focus on normative comparison can also increase stereotyping <ref type="bibr" target="#b23">(Hegarty &amp; Pratto, 2001)</ref>. The two-stage model by <ref type="bibr" target="#b23">Hegarty and Pratto (2001)</ref> postulates a first stage in which category norms define who becomes the focus of comparison. In the second stage, stereotypical beliefs about the characteristic attributes of the nonnormative group (the focus of comparison) are considered <ref type="bibr" target="#b23">(Hegarty &amp; Pratto, 2001)</ref>. By constantly comparing atypical groups with typical groups, we generate a comparative asymmetry. Who is seen and linguistically placed as "atypical" and who as "typical" can both reflect and reaffirm stereotypical beliefs. Furthermore, explanations of inequality often focus on atypical attributes and group members, implying that disadvantaged groups need to change to achieve equality <ref type="bibr" target="#b23">(Hegarty &amp; Pratto, 2001;</ref><ref type="bibr" target="#b32">Miller et al., 1991)</ref>. The role of less salient privileged groups and related societal issues is often overlooked, leaving us with only half the picture. By linguistically positioning privileged groups as the norm, speakers reaffirm their normative position; conversely, they do the same for non-normative groups.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Comparative Framing</head><p>To examine the consequences of a normative comparison, previous research has focused on comparative framing, which examines perceptions of the compared groups and their characteristics. By manipulating the order of comparison of two groups, and therefore who acts as the focus of comparison and who as the referent, there have been effects on the perception of various measures such as power, status, importance, raw talent, and stereotypical masculine attributes <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010;</ref><ref type="bibr" target="#b15">Chestnut &amp; Markman, 2018;</ref><ref type="bibr" target="#b20">Gleitman et al., 1996)</ref>. More precisely, comparative framing with two stereotypically similar groups led to higher perceptions of power, status, and agency favoring the referent <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010)</ref>. Manipulating the focus of comparison between men and women in leadership led to higher perceptions of power and status for men when women were the focus of comparison, and vice versa <ref type="bibr" target="#b11">(Bruckmüller et al., 2012)</ref>. Comparative framing aimed at demonstrating equality between boys and girls led to a higher perception of raw talent in math for boys when girls were compared to boys ("girls are as good as boys at math"). Interestingly, contrary to the stereotype, the same effect was found in the reverse direction, indicating higher raw talent in math for girls when boys were compared to girls ("boys are as good as girls at math") <ref type="bibr" target="#b15">(Chestnut &amp; Markman, 2018)</ref>. Whom we compare to whom can also affect perceptions of the legitimacy of social inequality <ref type="bibr" target="#b12">(Bruckmüller et al., 2017;</ref><ref type="bibr" target="#b21">Hegarty &amp; Bruckmüller, 2013;</ref><ref type="bibr" target="#b23">Hegarty &amp; Pratto, 2001)</ref>. Evidence suggests that inequality in leadership is perceived as more legitimate when the normative and stereotypical group in the field is used as the referent. However, these effects did not generalize across contexts, such as leisure-time activity <ref type="bibr" target="#b11">(Bruckmüller et al., 2012)</ref>. Researchers found robust effects on perceived legitimacy when they varied the description. Framing inequality as the disadvantaged group having less led to lower perceived legitimacy than framing it as the advantaged group having more <ref type="bibr" target="#b12">(Bruckmüller et al., 2017)</ref>. Furthermore, evidence suggests comparative framing affects novel stimuli that are not tied to specific category norms or stereotypes <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010;</ref><ref type="bibr" target="#b20">Gleitman et al., 1996)</ref>. When participants were asked to rate the power and status of two fictional and equal groups, they indicated the referent group as more important, famous, older <ref type="bibr" target="#b20">(Gleitman et al., 1996)</ref>, more powerful, higher in status, and more agentic than the focus of comparison group <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Workplace Gender Inequality</head><p>Workplace gender inequality remains an issue. Gender wage gap <ref type="bibr" target="#b24">(Hegewisch, 2018)</ref>, the underrepresentation of women in leadership and executive positions <ref type="bibr" target="#b39">(Vinnicombe &amp; Tessaro, 2022)</ref>, and the longer time required for women, compared to men, for their career development <ref type="bibr" target="#b3">(Blau &amp; Devaro, 2007)</ref> are issues that persist. While research suggests that descriptions of inequality usually focus on the disadvantaged group rather than the advantaged group <ref type="bibr" target="#b30">(Lowery et al., 2007)</ref>, the workplace domain allows us to observe this phenomenon in practice. This aligns with the rationale of the two-stage model <ref type="bibr" target="#b23">(Hegarty &amp; Pratto, 2001)</ref> elaborated above. The effect of comparison focuses on explanations; debating workplace gender inequality usually (1) focuses on how women differ from men, (2) entails explanations focusing on women, and (3) is influenced by stereotypical beliefs, such as a lack of ambition, less general ability, or being overly emotional <ref type="bibr" target="#b4">(Bobbitt-Zeher, 2011;</ref><ref type="bibr" target="#b17">Cundiff &amp; Vescio, 2016)</ref>. This dominant framing possibly contributes to persistent inequality, despite various interventions. Challenging linguistic norms and the associated implicit processes may be a powerful tool for shaping and changing the situation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Gender and Leadership</head><p>The concept of leadership ability, what defines and constitutes a good leader, has long been a field of interest and includes a variety of concepts. Classical leadership theories like Thomas Carlyle´s Great-Man Theory focused on identifying specific individual attributes that characterized successful leaders and differentiated them from subordinates <ref type="bibr" target="#b28">(Kraus &amp; Kreitenweis, 2020)</ref>. Modern approaches offer a wide range of theories and concepts that address personality traits and abilities, leadership styles and behaviors toward subordinates, and leadership context <ref type="bibr" target="#b28">(Kraus &amp; Kreitenweis, 2020)</ref>. Some factors identified in leadership ability include transactional or transformational leadership styles, leader efficacy, and managerial trustworthiness <ref type="bibr" target="#b28">(Kraus &amp; Kreitenweis, 2020)</ref>. However, leadership also depends on human resources decisions about hiring, training, salary, and promotion and is therefore closely intertwined with the visible, measurable consequences of workplace gender inequality <ref type="bibr" target="#b37">(Stamarski &amp; Son Hing, 2015)</ref>. Leadership is stereotypically tied to masculinity, and organizational structures, HR practices, and ultimately assessments of persons are still influenced by subjective beliefs and stereotypes <ref type="bibr" target="#b35">(Schein, 2001;</ref><ref type="bibr" target="#b37">Stamarski &amp; Son Hing, 2015)</ref>. Leadership today is still dominated by men. Current figures from the Female FTSE (Financial Times Stock Exchange) Board Report indicate that men hold 83.2% of executive directorships in the FTSE 100 <ref type="bibr" target="#b39">(Vinnicombe &amp; Tessaro, 2022)</ref>. Who is perceived as a potential leader, and who is not, can therefore be crucial.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.1">Original and Replication Study References</head><p>Original Bruckmüller, S., &amp; Braun, M. (2020). One Group's Advantage or Another Group's Disadvantage? How Comparative Framing Shapes Explanations of, and Reactions to, Workplace Gender Inequality. Journal of Language and Social Psychology, 39(4), 457-475. <ref type="url" target="https://doi.org/10.1177/0261927X20932631">https://doi.org/10.1177/0261927X20932631</ref> Replication Volmer, J. I., Göritz, A. S., Baranzew, E., Illies, A., &amp; Müller, A.-M. (2026). Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality? (Preregistration: <ref type="url" target="https://osf.io/ajrnm/overview">https://osf.io/ajrnm/overview</ref>)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="1.2">Replicated Study and Hypothesis</head><p>We replicated Hypotheses 2, 3a, and 3b of <ref type="bibr" target="#b10">Bruckmüller and Braun (2020)</ref>. We did not replicate their Hypothesis 1. Because of this omission, we number the hypotheses differently in the original study and in the replication. In the replication, we number these hypotheses H1, H2a, and H2b.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypotheses</head><p>Predictions for Explanations. Linguistic normativity reaffirms prototypical groups as the norm, even if the prototype is based on stereotypical beliefs. Comparison focusing on less typical groups makes these groups more salient when explaining intergroup differences. We therefore expect participants reading about gender inequality with a comparison focus on women to generate more explanations for inequality focusing on women, such as a lack of ambition. A focus on men should lead to a higher proportion of explanations focusing on men, such as male networks.</p><p>Hypothesis 1: Participants reading descriptions of gender inequality with a focus on women will generate a higher proportion of explanations focusing on women (relative to explanations focusing on men) than participants reading about gender inequality with a focus on men.</p><p>Predictions for (Support for) Interventions. Different descriptions about gender inequality should lead to increased salience for the respective focus of the comparison group and therefore increase attention towards interventions targeting this group <ref type="bibr" target="#b13">(Chambers &amp; Windschitl, 2004)</ref>. That is, for women-focused descriptions, participants will suggest interventions aimed at changing women, such as special training, and for men-focused descriptions, participants will suggest interventions targeting systemic changes, such as reducing gender stereotypes or changing organizational structures that systematically favor men.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypothesis 2a:</head><p>Participants reading about gender inequality with a focus on women will suggest a higher proportion of interventions focusing on women (relative to interventions focusing on structural and systemic changes) than participants reading about gender inequality with a focus on men.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypothesis 2b:</head><p>Participants reading about gender inequality with a focus on women will show higher support for given interventions focusing on women (relative to interventions focusing on structural and systemic changes) than participants reading about gender inequality with a focus on men.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Method</head><p>We conducted a preregistered, close replication of Bruckmüller &amp; Braun (2020) on how comparative framing influences explanations for workplace gender inequality, support for it, and the generation of interventions against inequality (Hypotheses 2, 3a, and 3b; for preregistration, see <ref type="url" target="https://osf.io/3xab8/">https://osf.io/3xab8/</ref>). We omitted Hypothesis 1 on the influence of metaphor use because the results were homogeneous and aligned with intuitive expectations. We aimed to stay as close as possible to <ref type="bibr" target="#b10">Bruckmüller &amp; Braun (2020)</ref>, paralleling the procedure, design, materials, and analytical approach. Unlike the original study, which used robust ANOVAs with 20% trimmed means, we used parametric ANOVAs.</p><p>(2) Methods Overview Participants read about different representations of women and men in leadership, either focusing on women or on men, and generated possible explanations for and interventions against inequality. Participants also rated their agreement with given explanations for inequality and their support for interventions against workplace gender inequality. All items within dependent measures appeared in random order. We interpret effect sizes following <ref type="bibr" target="#b16">Cohen (1988)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Participants and Design</head><p>We recruited participants for an online study via the German Platform WiSoPanel and paid €1.11 as compensation. Experimental conditions (focus on women versus focus on men) were randomly assigned. Selection Criteria and Data Cleansing. Initially, the sample consisted of N = 1250 participants. An initial item measuring participants' professional experience ensured at least 3 years of work experience; therefore, we excluded 52 participants with less than 3 years of work experience. To align as closely as possible with the procedure, we used the original English questionnaire from <ref type="bibr" target="#b10">Bruckmüller &amp; Braun (2020)</ref>. We constructed a brief 15-item English pretest to ensure most German-speaking participants met the required C2 proficiency level. We excluded N = 404 participants because they were not proficient in English. We excluded N = 30 participants who gave more than one incorrect response to the three attention check questions during the survey. If the difference between age and years of professional experience was below 15, we excluded participants for plausibility reasons (N = 10). We excluded N = 21 participants with a duration value of -1. We excluded N = 210 cases due to fraud. We excluded participants who identified their gender as diverse because of the small sample size (N = 11). Obvious nonresponses (e.g., "it is just hard to say") to the question "Please briefly describe in your own words what you have just read" were excluded as well (N = 7).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sample.</head><p>The final sample included 505 participants (w = 285, m = 220) from various professional backgrounds who met all selection criteria. The average age was 46.09</p><p>Standardized Replication Template version 0.5 years (SD = 12.32), and participants' occupational levels ranged from intermediate (N = 203) to senior (N = 189). The majority (95.25%) were based in Germany or Germanspeaking neighboring countries.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials and Procedure</head><p>Demographics. We asked all participants about their gender, age, current occupation, seniority level, and country of residence. English Pretest. To ensure participants had sufficient language skills to understand the materials, we constructed a brief 15-item English pretest using established items measuring C2 level and slightly modified them. To pass the pretest and continue the survey, participants had to answer at least 11 of 15 items correctly. Procedure. Participants read a short text about the different representation of women and men in leadership, with the focus manipulated to women versus men. We used the original material from <ref type="bibr" target="#b10">Bruckmüller &amp; Braun (2020)</ref> and the genderrepresentation numbers from the Female FTSE Board Report <ref type="bibr" target="#b39">(Vinnicombe &amp; Tessaro, 2022)</ref>. Both versions contained the same information and varied with respect to the focus of comparison within the text (e.g., 'Despite noteworthy changes over the last decades, women continue to be underrepresented in organizational leadership positions, in senior and executive positions in particular' versus 'Despite noteworthy changes over the last decades, men continue to be overrepresented in organizational leadership positions, in senior and executive positions in particular') and within the title ('Women still underrepresented in leadership' versus 'Leadership still predominantly male arena'). Attention checks. Participants briefly summarized the text in their own words to ensure they had read and understood the experimental stimuli. Additionally, three attention check questions were asked during the course of the study to ensure participation (e.g., if you have read this question, please select 'not at all' as your response) <ref type="bibr" target="#b33">(Miron et al., 2006)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Own Explanations.</head><p>Participants explained the unequal representation of men and women in leadership. We first divided explanations by content and then coded them by focus. A first judge blind to experimental conditions divided the statements into meaningful (sub)statements. Substatements were necessary when a statement contained two meaningful but content-related statements. Nonmeaningful statements were excluded. Two independent judges blind to experimental condition coded each (sub)statement by focus on women, focus on men, or 'neither/both/ambiguous'. We used initial coding instructions from <ref type="bibr" target="#b10">Bruckmüller and Braun (2020)</ref>. We discussed and resolved coding discrepancies.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Own Suggestions for Interventions.</head><p>Participants were asked to generate their own suggestions for interventions against unequal representation in the workplace.</p><p>Parallel to the process for the variable "own explanations", statements were, under the same conditions as before, first divided into (sub)statements by content. Next, two independent judges blind to condition coded them into five categories. Categories are (1) Does not discuss interventions, (2) Intervention aimed at changing women, (3) Intervention aimed at changing the situation, (4) Explicit suggestion to do nothing, (9) Other. Again, we used the initial coding instructions from <ref type="bibr" target="#b10">Bruckmüller &amp; Braun (2020)</ref>. We discussed and resolved coding discrepancies. Support for given Interventions.</p><p>In the final step, participants rated their support for interventions on a 7-point Likert scale from strongly oppose (-3) to support strongly (+3). Four interventions targeted women, four interventions targeted organizational structures, and two items referred to quotas and preferential selection. All materials and items used in this study are available in Appendix B and in the preregistration.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analytic Approach</head><p>Following Bruckmüller and Braun (2020), we used difference scores as dependent measures.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypothesis 1: Focus of Explanations</head><p>The number of meaningful statements by participant ranged from 1 to 9. Therefore, we used a proportion score with negative values indicating 'focus on men' and positive values indicating 'focus on women'. We calculated the proportion of explanations focusing on women (participants' number of statements focused on women) and divided it by that participant's total number of meaningful statements.</p><p>We then calculated the difference score by subtracting the proportion of explanations focusing on men from that of explanations focusing on women.</p><p>First, we tested whether participants had a general tendency in their explanations, as evidenced by a difference score significantly different from zero. To test Hypothesis 2, we ran a 2 (focus condition: women, men) x 2 (participant gender: women, men) between-subjects ANOVA on 'focus of own explanations'. In line with the hypothesis, we expected a significant main effect of focus condition, indicating higher 'focus of explanation' scores in the 'focus of description on women' condition.</p><p>We expected the mean score in the 'focus of description on women' condition to be positive and the mean score in the 'focus of description on men' condition to be approximately zero.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypothesis 2a: Focus of Interventions</head><p>As the number of codable statements of 'Own Suggestions for Interventions' per participant varied from 1 to 6, we calculated proportion scores for the different coding categories per participant. For 'focus of intervention ', we calculated a score with negative values indicating 'target changing system' and positive values indicating 'target changing women'. We therefore subtracted the proportion of suggestions aimed at organizational/societal change from the proportion of suggestions aimed at changing women. First, we tested whether participants had a general tendency in their explanations, as evidenced by a difference score significantly different from zero. To test Hypothesis 3a, we ran a 2 (focus condition: women, men) x 2 (participant gender: women, men) between-subjects ANOVA on 'focus of intervention'. Consistent with the hypothesis, we expected a significant effect of focus condition on 'focus of intervention ', with higher 'focus of intervention' scores in the 'focus of description on women' condition. We expected the mean score in the 'focus of description on women' condition to be roughly zero and the mean score in the 'focus of description on men' condition to be negative.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Hypothesis 2b: Support for Given Interventions</head><p>Paralleling the previous approaches, we again created a difference score for support for interventions aimed at changing women relative to interventions aimed at changing organizations.</p><p>To test Hypothesis 2b, we ran a 2 (focus condition: women, men) x 2 (participant gender: women, men) between-subjects ANOVA on 'support for given interventions'. In line with the hypothesis, we expected a significant effect of focus condition on 'support for given interventions', indicating higher 'support for given interventions' scores in the 'focus of description on women' condition relative to the 'support for given interventions' scores in the 'focus of description on men' condition.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Additional measures</head><p>Following the original procedure, we also collected ratings of the perceived importance (Rated_Imp) and stability of the issue, ratings of given internal and external explanations (expl_int, expl_ext), and perceived gender equality and legitimacy of inequality (equal, legit). We also coded the attribution (internal vs. external) of participants' open explanations. These measures were not part of the replicated hypotheses and are not analyzed here. All items are listed in Appendix B. The replication has a higher confirmatory status than Study 1. Study 1 results are more exploratory and more vulnerable to researcher degrees of freedom.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.1">Original and Replication Study Features</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Significance testing (tails)</head><p>Two-tailed throughout One-tailed for preregistered directional hypotheses</p><p>One-tailed for directional hypotheses</p><p>Follows Study 2 and the directional hypotheses.</p><p>One-tailed testing is more liberal. For the original focus effect on explanations in Study 2 (p = .047), the two-tailed value would be about .094. The replication found no significant effects on its focal measures, so the choice is not critical.</p><p>Recruitment platform Maximiles/Bilendi (UK commercial panel, n = 211) and socialpsychology.org (n = 17) Pureprofile (commercial panel) WiSoPanel (German platform) Different panels bring different participant pools and different data quality. Country/population UK (all but 3 of the Maximiles participants); mostly US for socialpsychology.org (14 of 17) UK (all but one) Mostly Germany or German-speaking neighboring countries Different cultural context, e.g., different genderequality discourse and different salience of the FTSE comparison. This limits direct comparability and could moderate the effects (no moderator was measured). Native language / English proficiency Native English speakers (implied by UK/US samples) Native English speakers (implied) Mostly German speakers answering an English questionnaire. 15-item English pretest (C2 level), at least 11 correct required. We did not translate the material or open responses, which keeps the stimulus identical. Language barriers may lower comprehension, reduce the quality and quantity of open responses, and thus reduce coding reliability. Compensation £2 (Maximiles); chance to win $50 (socialpsychology.org) £3 €1.11 Work experience (inclusion) At least 3 years (Maximiles participants) Not explicitly reported Participants with fewer than 3 years were excluded. Same criterion, more explicitly implemented. Comparable. Exclusion criteria Text summaries indicating that the stimulus had not been read; control questions (professional-service participants only): at least 2 of 3 passed; no gender information (n = 14). Total number of exclusions not reported. Same as Study 1; no gender information (n = 6)</p><p>From N = 1,250: fewer than 3 years of work experience (n = 52); failed English pretest (n = 404); more than 1 of 3 control questions failed (n = 30); age minus work experience &lt; 15 years (n = 10); duration = -1 (n = 21); fraud (n = 210); "diverse" gender (n = 11); non-responses in the text summary (n = 7). In total, 745 were excluded (59.6%).</p><p>The replication used additional and stricter cleaning (fraud, plausibility). It probably improves data quality in the replication.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Study Feature Original Study 1 Original Study 2 Replication Study Justification and Possible Effect on Interpretability</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Sample size and gender</head><p>N = 228 (110 women, 118 men) N = 495 (274 women, 221 men) N = 505 (285 women, 220 men)</p><p>The replication is as large as Study 2 and more than twice as large as Study 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Handling of gender categories</head><p>We excluded participants without gender information (n = 14), as gender was a design factor.</p><p>Excluded (n = 6) "Diverse" was a response option. We excluded participants (n = 11) because of small group size.</p><p>The diverse participants had to be excluded from the analyses due to the small group size and therefore unequal cell sizes in the subsequent analyses Age M = 44.26 (SD = 17.09)</p><p>M = 50.06 (SD = 11.56) M = 46.09 (SD = 12.32) Study 1 has a wider age range, likely because of the smaller sample. Occupational seniority Mostly intermediate (47%) or quite junior (30%) Mostly intermediate (51%) or quite junior (21%) Mostly intermediate (40,2%) or quite senior (37,4%); quite junior 7.7%, very senior 14.7% The replication sample is more senior. Seniority could affect participants' leadership experience and the explanations they give. Not tested as a moderator. Experimental design/conditions 5 conditions (women underrepresented, glass ceiling, labyrinth, men overrepresented, old boys' club), collapsed into 2 (focus: women/men) × 2 (metaphor: yes/no) Same as Study 1 2 conditions only: womenfocused (no metaphor) vs. men-focused (no metaphor); random assignment</p><p>The replication corresponds to the "no-metaphor" cells of the original. The original collapsed the women-focused metaphor conditions and had unequal cell sizes. Metaphor conditions (which could dilute or amplify the focus effect) are not part of the replication. Effects are comparable mainly for the pure focus manipulation.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Stimulus title</head><p>Manipulation also in the title (e.g., "Women still underrepresented in leadership" vs. "Leadership still predominantly male arena")</p><p>Neutral title for all conditions ("Men and women in the workplace")</p><p>Manipulation also in the title (similar to Study 1)</p><p>The authors explain the smaller effects in Study 2 by the missing title manipulation. The replication follows Study 1, which had the stronger effects. The title is a second manipulation channel, so the replication tests the combined effect of title and text.</p><p>Stimulus text: statistics and year 2013: 17% (women) vs. 83% (men) of FTSE 100 directorships 2015: less than 10% (women) vs. more than 90% (men) of FTSE 100 executive directorships 2022: 16.8% (women) vs. 83.2% (men) of FTSE 100 executive directorships (Female FTSE Board Report 2022) Numbers were updated to the most recent data, as in the original. The figures resemble Study 1, but Study 2 portrayed a more extreme inequality. Different inequality magnitudes might affect perceived severity and explanations. Stimulus text: wording "Directorships" (without "executive") "Executive directorships" "Executive directorships" Minor wording difference between the original studies. The wording in the replication matches Study 2-no relevant effect expected. Time and social context of data collection About 2013/2014 (inferred from the 2013 figures) Autumn 2016, a few weeks before the US presidential election (Clinton candidacy). The authors discuss this as a possible influence. 2022/2023 The public debate on gender equality (e.g., #MeToo, quota debates) has changed. A historical context effect cannot be ruled out and could reduce the novelty of the framing and thus its effect. Metaphor familiarity and fit items Asked at the end (collected but not analyzed) Same as Study 1 Not included Not analyzed in the original either, or not relevant without metaphor conditions. Statistical approach Robust 2 (focus) × 2 (metaphor) × 2 (participant gender) between-subjects ANOVAs with 20% trimmed means (WRS2, t3way; χ² values without df), chosen because of unequal cell sizes and non-normal distributions. DVs: difference scores (proportion of womenminus men-focused explanations; proportion of womenminus system-Same as Study 1; "do nothing" participants excluded (n = 81); one-tailed tests for preregistered directional hypotheses Parametric 2 (focus) × 2 (participant gender) between-subjects ANOVAs (Type III SS) despite non-normality and heteroskedasticity, justified by the robustness of ANOVA (Blanca Mena <ref type="bibr">et al., 2017;</ref><ref type="bibr" target="#b36">Schmider et al., 2010)</ref>. Same difference scores; onesample t-tests against zero. Exclusion of "do nothing" participants not reported (df = 475 implies that all 476 participants were analyzed). Additionally: EFA (ML, Main analytical deviation: the original authors chose robust ANOVAs precisely because of unequal cell sizes and non-normal distributions. With fairly balanced cells (n = 105-150), a parametric ANOVA is less problematic, and the focal descriptive differences are close to zero, so a robust analysis is unlikely to change the conclusions. Still, a robust reanalysis (WRS2, t2way) and a sensitivity analysis excluding "do nothing" participants would strengthen comparability. Neither study found the intended three-factor structure of the support items.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.2">Replication Closeness</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.3">Involvement of Original Authors</head><p>We received all materials from the original authors and also shared information with them about the non-replication.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.4">Sample Size Justification</head><p>We based our target sample size on the original studies' sample size.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="2.5">Preregistration</head><p>Link for preregistration Original <ref type="url" target="https://osf.io/zvktc/overview">https://osf.io/zvktc/overview</ref> Replication <ref type="url" target="https://osf.io/ajrnm/overview">https://osf.io/ajrnm/overview</ref> Study Feature Original Study 1 Original Study 2 Replication Study Justification and Possible Effect on Interpretability targeted suggestions; support for womenminus organizationtargeted interventions) plus total support. Participants with "do nothing" statements excluded from intervention analyses (n = 46). One-sample t-tests against zero. varimax; two factors by eigenvalue criterion, scree plot suggests one) and sum scores (8 women/organization items; all 10 items)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Effect size and reporting</head><p>Cohen's d for focus effects: explanations d = .46 (χ² = 8.82, p = .007); intervention suggestions d = .31 (χ² = 7.96, p = .006); support for given interventions (difference score): no significant effects (χ²s &lt; 1); total support: only participant gender (d = .77) Explanations d = .18 (χ² = 2.84, p = .047, one-tailed); intervention suggestions d = .16 (χ² = 6.46, p = .006); support for given interventions: no significant effects (χ²s &lt; 3.21, ps &gt; .075); total support: only participant gender (d = .68) Partial η² for ANOVAs, d for one-sample tests. Focus effects: explanations F(1, 476) = 1.02, p = .312, η²p = .002 (d ≈ .09); intervention suggestions F(1, 472) &lt; 0.01, p = .961, η²p &lt; .001 (d ≈ -.01); support difference score F(1, 501) = 0.56, p = .453, η²p = .001 (d ≈ .06). Additionally significant: focus on support for the 8 women/organization items, F(1, 501) = 8.31, p = .004, η²p = .016 (d ≈ .24), and on total support, F(1, 501) = 6.19, p = .013, η²p = .012 (d ≈ .20); participant gender η²p = .056 and .077 (d ≈ .48 and .57). d values computed from the descriptive statistics in Appendix A (pooled SD).</p><p>The original reports d; the replication reports η²p; the converted d values allow a direct comparison. The focal replication effects are far smaller than in Study 1 and also smaller than in Study 2 (explanations d ≈ .09 vs. .46/.18; suggestions d ≈ -.01 vs. .31/.16), although explanations and the support difference score point descriptively in the predicted direction.</p><p>The significant focus effect on total support contradicts the original null result. The replication text labels η²p = .01-.02 and .06-.08 as "large" and d = .30 as "trivial"; by Cohen's conventions, these are small, medium, and small effects. Confidence intervals for the focus effects would allow a formal comparison with the original effect sizes.</p><p>(3) Results</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>Analyses were performed using RStudio (Version 4.6.1). Test statistics and tables are in Appendix A. For most hypotheses, the data were not normally distributed and showed heteroskedasticity. Because analyses of variance can be robust to these assumption violations, we still conducted parametric analyses <ref type="bibr" target="#b2">(Blanca Mena et al., 2017;</ref><ref type="bibr" target="#b36">Schmider et al., 2010)</ref>.</p><p>Hypothesis 1: Explanation Focus Descriptive Statistics and Reliability. 480 participants made 939 codable statements. Interrater reliability ranged from .95 to 1 <ref type="bibr">(Table A.6</ref>). Since interrater agreement was almost perfect, we conducted all subsequent analyses using coding of Coder 1.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of Explanation Focus.</head><p>There was a significant overall explanation focus on women, evidenced by a mean above zero (M = .22), t(479) = 6.66, p &lt; .001, d = .30. Regarding predictions, there were no significant effects (</p><p>Table A.12). The manipulation of focus condition (descriptions of unequal representation focusing on women vs. men) did not lead to a significant difference in the focus of explanations. Descriptive means show the overall focus on women, regardless of description focus. Participant gender had no effect. Hypothesis 2a: Intervention Focus Descriptive Statistics and Reliability. 476 participants made 821 codable statements. Interrater reliability ranged from .96 to 1 (Table A.7). Since interrater agreement can be considered almost perfect, we conducted all subsequent analyses using coding of Coder 1. Analysis of Intervention Focus. Overall, participants' interventions focused significantly more on changing the situation than on changing women, as evidenced by a mean below zero (M = -.18), t(475) = -5.08, p &lt; .001, d = -.23. The predicted effect of focus condition on focus of interventions was not replicated. No other effects were significant (Table A.17). Both descriptions focused on women and descriptions focused on men led to a higher proportion of interventions aimed at changing the situation rather than changing women. There was no effect of participant gender. Hypothesis 2b: Support for Given Interventions Descriptive Statistics and Item Characteristics. Support for given interventions was measured on a 7-point Likert scale, recoded from -3 for 'Strongly oppose' to +3 for 'Strongly support'. Item responses covered the full range of [-3; +3].</p><p>Item difficulty indices were good to excellent (ranging from 31.67 to 55.44) for most items. Items "Recognition of Successful Women" (pi = 29.04), "Gender Quotas" (pi = -.40), and "Preferential Hiring of Women" (pi = 13.60) were difficult to solve, indicating low support, especially for quota regulation and preferential selection. The item difficulty index for "Work-Life Balance Programs" (pi = 65.94) was high, indicating overall high support for interventions targeting organizational work-life-balance programs, such as childcare support. Because item discrimination indices were excellent for all items and reliability analyses yielded good Cronbach's alpha scores, we kept all items. Note. N = 505. pi = Item Difficulty Index. rit_2 = Item Discrimination Index for two-factor solution. rit_1 = Item Discrimination Index for one-factor solution.</p><p>Factor Analysis. The Kaiser-Meyer-Olkin Measure of Sampling Adequacy was .89, Bartlett's Test of Sphericity was significant (p &lt; .001), and sample criteria for the conduction of an exploratory factor analysis were met <ref type="bibr">(Table A.19</ref>). The conceptually intended three-factor structure of interventions focusing on women, interventions aimed at systemic changes, and interventions regarding quota/preferential selection was not evident in factor analysis. Exploratory maximum likelihood factor analysis with varimax rotation yielded two factors with eigenvalues&gt;1, explaining 38.37% and 19.16% of the variance <ref type="bibr">(Table A.20)</ref>. The first factor (eigenvalue 5.30) reflects support for interventions aimed at changing women and the situation. The additional, small second factor (Eigenvalue 1.08) represents support for interventions regarding quotas and preferential selection. The screeplot suggested a one-factor solution with one overall factor of support for interventions against gender workplace inequality. This inconclusive picture was evident within the rotated factor loadings as well (Table <ref type="table" target="#tab_1">2</ref>). The quota item loaded highly and exclusively on the second factor, supporting a two-factor solution. The preferential selection item loaded highly on the second factor, but also loaded on the first. Given these factor loadings, a two-factor solution is plausible. Because the items mentoring programs and celebrating successful women also loaded considerably on the second factor, a one-factor solution is also plausible. To address this inconclusive factor structure, we analyzed effects on support for interventions aimed at women and the situation, as well as effects on overall support for all suggested interventions. We also conducted conceptually driven analyses of support for interventions targeting women relative to those targeting organizations. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Reliability Analyses.</head><p>Given the inconclusive factor structure, we conducted reliability analyses for both the two-factor and one-factor solutions. For the two-factor solution, internal consistency was high for both 'support for interventions targeting women and organizations' (Cronbach's α = .89) and 'support for interventions targeting quota and preferential selection' (Cronbach's α = .82). Similarly, the one-factor solution, comprising all intervention items ('overall support for interventions'), demonstrated high internal consistency (Cronbach's α = .90). All items showed excellent discrimination indices <ref type="bibr">(Table A.23</ref>)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conceptual Analysis.</head><p>We created a difference score to assess support for interventions aimed at changing women versus interventions aimed at changing organizations. Overall, participants showed significantly higher support for interventions focused on organizational and societal change compared to interventions targeting women (M = -.49), t(504) = -10.13, p &lt; .001, d = -.45. Contrary to our predictions, description focus did not significantly affect participants' relative support for interventions targeting women versus those targeting organizational and structural change. Neither participant gender nor the interaction between description focus and gender had a significant effect <ref type="bibr">(Table A.32)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of Interventions Targeting Women and Situation.</head><p>To account for the given factor structure, we calculated the sum score of 'support for interventions targeting women and interventions targeting the situation', representing the main factor. Therefore, the results no longer indicate which interventions are supported, but rather provide a measure of support for both types of interventions. Results showed a significant main effect for experimental condition, implicating that women-focused descriptions lead to higher support for interventions targeting women and/or structural (M = 1.51, SD = 1.13) compared to men-focused descriptions (M = 1.21, SD = 1.38), F(1, 501) = 8.31, p = .004, η²p = .02). Expectably, gender showed a significant main effect as well, implicating that women show higher support for interventions targeting women and/or structural change Mexp_cond_1 = 1.71, SDexp_cond_1 = 1.11; Mexp_cond_2 = 1.53, SDexp_cond_2 = 1.22) compared to men (Mexp_cond_1 = 1.25, SDexp_cond_1 = 1.10; Mexp_cond_2 = .80, SDexp_cond_2 = 1.48), F(1, 501) = 29.75, p &lt; .001, η²p = .06.</p><p>There was no significant interaction between description focus and participant gender regarding support for interventions targeting women and/or organizational and structural change <ref type="bibr">(Table A.34)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Analysis of Overall Support for Interventions.</head><p>To consider the one-factorial solution, we calculated an overall sum score of all items measuring support for interventions as a dependent measure, including interventions aimed at changing women, changing organizational structures, and quota regulations and preferential selection. We found effects parallel to the results for 'Interventions Targeting Women and the Situation'. As shown in Figure <ref type="figure">1</ref>, women-focused descriptions led to higher overall support for all suggested interventions (M = 1.26, SD = 1.14) compared to men-focused descriptions (M = 1.00, SD = 1.40), F(1, 501) = 6.19, p = .013, ηp 2 = .01. Gender showed a significant main effect, implicating that women show higher overall support for all suggested interventions Mexp_cond_1 = 1.49, SDexp_cond_1 = 1.12; Mexp_cond_2 = 1.39, SDexp_cond_2 = 1.25) compared to men (Mexp_cond_1 = .95, SDexp_cond_1 = 1.09; Mexp_cond_2 = .51, SDexp_cond_2 = 1.44), F(1, 501) = 41.54, p &lt; .001, η²p = .08. There was no significant interaction between description focus and participant gender <ref type="bibr">(Table A.36)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Figure 1 Estimated Marginal Means of Total Support Given Interventions by Description Focus and Participant Gender Total_Int_cale</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conclusion</head><p>Participants' explanations focused more on women than on men, while their suggested interventions targeted systemic change rather than changing women. Both effects were small. The overall focus of interventions targeting the situation was also evident within scale measurements. Overall, participants showed significantly higher support for interventions targeting systemic change than for those targeting women. This effect was small to medium.</p><p>The effects of the focus condition on participants' own explanations for and own interventions against inequality were not replicated. Descriptions of unequal gender representation in leadership that focused on women versus men did not shift participants' explanations or interventions. Unsurprisingly, we found significant main effects of participant gender on support for the interventions, with women showing higher support than men. We also found a significant main effect of experimental condition on support for interventions targeting women and/or systemic change, as well as on overall support for interventions against inequality, suggesting that womenfocused descriptions lead to higher support than men-focused descriptions. These effects were small.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.1">Original key statistical result and interpretation ("claim")</head><p>Women-focused descriptions of gender inequality lead to more explanations that focus on women and to more suggestions for interventions that target women rather than systemic change. The original authors quote this as: "women-focused descriptions led to more explanations of inequality focusing on women relative to explanations focusing on men, as well as to more suggestions of interventions targeting women at the expense of interventions aimed at systemic changes" <ref type="bibr">(Bruckmüller &amp; Braun, 2020, p. 457)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="3.2">Comparison of Effect Sizes Between Original Study and Replication</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Measure Original Study 1</head><p>Original Study 2 Replication Explanations (focus on women) d = .46, χ² = 8.82, p = .007 d = .18, χ² = 2.84, p = .047 (one-tailed) d = .09, F(1, 476) = 1.02, p = .312, η²p = .002 Interventions (focus on women) d = .31, χ² = 7.96, p = .006 d = .16, χ² = 6.46, p = .006 d = -.01, F &lt; 0.01, p = .961 Support difference score n.s. (χ² &lt; 1) n.s. (χ² &lt; 3.21, p &gt; .075) d = .06, F(1, 501) = 0.56, p = .453</p><p>Total support Participant gender effect only (d = .77) Participant gender effect only (d = .68) Focus effect significant: F(1, 501) = 6.19, p = .013, η²p = .012 (d = .20) (4) Evaluation</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>General Discussion</head><p>We found that describing gender inequality in the workplace as a disadvantage for women led to greater overall support for measures aimed at reducing this inequality than describing it as an advantage for men. However, because of our measurement design, we cannot determine which specific measures participants supported. One possible explanation is that a description focusing on women increases awareness of the problem. Greater awareness may then lead to stronger support for interventions. We discuss the practical implications of this finding below.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Theoretical Implications</head><p>Previous research provides evidence for comparative framing when participants respond to rating scales. To the best of our knowledge, however, this is only the second study to examine how comparative framing affects open responses. Future research should more closely examine how participants' written responses relate to their agreement-scale answers, and whether both response types reflect the same underlying processes. Our findings also highlight the importance of replication studies in addressing the replication crisis. Although we followed established quality standards, including preregistration and the replication recipe proposed by <ref type="bibr" target="#b6">Brandt et al. (2014)</ref>, we could not replicate the effects reported in the two original studies by <ref type="bibr" target="#b10">Bruckmüller and Braun (2020)</ref>. Beyond the methodological limitations mentioned above, one possible explanation is that an unmeasured mediating or moderating variable influenced the results.</p><p>Our study cannot answer who is perceived as responsible for gender inequality in the workplace. At present, the most accurate conclusion may be that the answer depends on the context. Previous research shows that comparative framing can shape how people perceive the groups being compared, how they explain inequality, and which interventions they support <ref type="bibr" target="#b10">(Bruckmüller &amp; Braun, 2020)</ref>. Our findings add to this research but also show that the underlying mechanisms are less clear than previously assumed. Further replication studies are therefore needed. They can clarify how comparative framing works, strengthen existing theories, and identify variables that shape its effects. Future research should examine these theoretical questions and investigate specific ways of framing inequality and their consequences. This could provide more concrete guidance for communicating about and addressing gender inequality.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Practical Implications</head><p>We found that descriptions focusing on women's disadvantage led to greater overall support for measures aimed at reducing gender inequality than descriptions focusing on men's advantage. Presenting gender inequality as a disadvantage for women, rather than as an advantage for men, can be understood as negative framing. Negative information often receives more attention and has a stronger influence than positive information <ref type="bibr" target="#b26">(Kahneman &amp; Tversky, 1979)</ref>. This type of framing may also increase people's perception that the situation is unfair, which could explain why it entails greater support for interventions <ref type="bibr" target="#b18">(Dietze &amp; Craig, 2021)</ref>.</p><p>At first glance, this finding suggests that focusing on women's disadvantage may help by increasing awareness of the problem. However, this conclusion warrants caution. Although the effects of comparative framing on explanations and support for interventions remain unclear, previous research provides strong evidence that referring to a privileged group can reinforce that group's position as the social norm.</p><p>For example, focusing on women when discussing gender inequality in the workplace may reinforce the idea that men represent the standard in leadership. It may also strengthen the perception that men have greater power, higher status, more typically masculine characteristics, or greater natural talent <ref type="bibr" target="#b9">(Bruckmüller &amp; Abele, 2010;</ref><ref type="bibr" target="#b15">Chestnut &amp; Markman, 2018;</ref><ref type="bibr" target="#b20">Gleitman et al., 1996)</ref>. This could unintentionally reinforce stereotypes about why women are underrepresented in leadership, such as the belief that women lack natural talent or the masculine characteristics supposedly required to be good leaders.</p><p>Framing inequality as an advantage for men creates a different challenge. This framing may help advocate for interventions that address organizational structures, such as recruitment and promotion procedures, human resources processes, and corporate culture. Stereotypes often influence these structures. However, explicitly discussing the privileged group's advantages may make some group members feel threatened. They may fear losing freedom, privileges, or social status, or feel pressured to accept a viewpoint they disagree with <ref type="bibr" target="#b34">(Raab et al., 2010;</ref><ref type="bibr" target="#b41">Zawadzki et al., 2012)</ref>. Such perceived threats can lead to psychological reactance. Reactance is a motivational response in which people try to regain a freedom they believe is being restricted. As a result, the restricted option may appear more attractive <ref type="bibr" target="#b7">(Brehm &amp; Brehm, 1981;</ref><ref type="bibr" target="#b34">Raab et al., 2010)</ref>.</p><p>In practice, this means that men who were initially open to interventions against gender inequality might reject these interventions if they feel personally threatened. Instead, they may prefer to maintain the status quo.</p><p>Although we did not assess reactance systematically, some open responses from male participants appeared consistent with such defensive reactions. Descriptively, men in the men-focused condition reported lower support for interventions, but the interaction between description focus and participant gender was not significant. These findings illustrate how difficult it can be to communicate inequality. Discussions of inequality can drive change, but they can also trigger defensive reactions that make change harder. One practical approach is to use the awareness created by a description focused on women as a starting point for discussing interventions that address systemic inequality. However, simply providing information about gender inequality is not enough. Effective communication should build a shared understanding of the problem while minimizing reactance among members of privileged groups. At the same time, it should strengthen the disadvantaged group's belief that change is possible and that they can contribute to it. Evidence-based interventions should provide information, increase awareness, and support self-efficacy without prompting counterproductive reactions <ref type="bibr" target="#b41">(Zawadzki et al., 2012)</ref>. Science has a responsibility in communicating research findings. Beyond continuing to investigate gender inequality and develop practical recommendations, researchers should consider how framing influences the communication of their findings and even how they formulate research questions. Research can only examine and explain aspects of reality that researchers recognize as relevant and are aware of.</p><p>Our goal should therefore be to deepen our understanding of the mechanisms underlying gender inequality and to increase awareness of them. It is important to communicate that gender inequality affects society as a whole, regardless of people's gender.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.1">Feedback from the original study's authors (optional) 4.2 Limitations and Recommendations for Future Replications</head><p>Our attempt to replicate the effects reported by Bruckmüller and Braun (2020) was unsuccessful. We did not reproduce the original effects, which focused on participants' open responses. Instead, our results differed from those of the original study: Contrary to the original theoretical assumptions, we found no differences between descriptions focusing on women and descriptions focusing on men. The two types of descriptions did not differ in their effects on participants' explanations of unequal representation or on their suggestions for possible interventions.</p><p>One limitation of this finding may be our analysis method. Using analyses of variance when statistical assumptions are violated remains controversial. Such violations can include non-normal data distributions and unequal variances between groups. Some studies have shown that analyses of variance are robust to these violations <ref type="bibr" target="#b2">(Blanca Mena et al., 2017;</ref><ref type="bibr" target="#b36">Schmider et al., 2010)</ref>. Other studies, however, have found that violations can reduce statistical power, particularly in large samples. They may also lead to inaccurate p-values, effect sizes, and confidence intervals <ref type="bibr" target="#b19">(Erceg Hurn &amp; Mirosevich, 2008;</ref><ref type="bibr" target="#b31">Luepsen, 2018)</ref>. However, low statistical power alone would not fully explain our results. If low statistical power alone caused the lack of significant effects, the descriptive statistics would still be expected to show a pattern consistent with the hypotheses. This was not the case. The descriptive results showed no trend in the predicted direction.</p><p>The scale measuring support for the proposed interventions also showed limited construct validity. The expected three-factor structure was not found in our data. Interestingly, the factor structure we identified was similar to that in the original study. This supports using the proposed one-or two-factor solution in our analyses. However, this factor structure also resulted in information loss. After combining the items this way, we could no longer distinguish between the different intervention targets. Therefore, we could not determine whether participants supported interventions aimed at specific aspects of gender inequality.</p><p>Although we excluded cases that were likely to be fraudulent, some undetected cases may have reduced the validity of our results. Furthermore, the unsuccessful replication might be related to the metaphors: The original studies and the replication differ in their structure. The replication used only two of the original five conditions, as it excluded the metaphor conditions. The omission of the metaphors may therefore account for the divergent results.</p><p>Reanalyses of the original studies provided descriptive support for this assumption.</p><p>In Study 2, the effect tested under Hypothesis 2a would not have been significant without the metaphor conditions. The metaphor conditions thus partly drove the effect in the original studies, a factor that is absent from the replication.</p><p>Another limitation is that most participants were German speakers, while the study materials were in English and participants needed to respond in English. Although we conducted a pretest of the English materials, we cannot rule out that participants' English proficiency affected the reliability of the results. Translating their thoughts and opinions into English may have made it harder for some participants to express themselves accurately.</p><p>Furthermore, the data collection periods differed</p><p>: Study 2 was conducted in autumn 2016 and Study 1 even earlier, both with predominantly British samples. The replication was conducted in Germany in March 2023, in the midst of the public debate surrounding the Second Act on Equal Participation of Women in Leadership Positions (FüPoG II) and gender quotas. The prevailing discourse shapes which interpretive frames are cognitively accessible. It is conceivable that the more familiar and pre-formulated people's thoughts and attitudes, the less room a single, subtle linguistic framing has to exert an influence. Notably, almost one-fifth of participants Standardized Replication Template version 0.5</p><p>in our replication mentioned a quota as part of their own intervention proposals in the open-ended response format. This response category was far less prevalent in the original studies, where the authors described it as "rare." These uniform intervention proposals may have attenuated the effect.</p><p>Another discrepancy lies in the study design. Study 1 used salient headings that reinforced the experimental condition, whereas Study 2 lacked them. Bruckmüller and Braun attribute the markedly weaker effects observed in Study 2 to this difference. Although our replication adopts the headings from Bruckmüller and Braun's Study 1, they appear considerably less salient in its design. In the replication, the titles were not displayed as standalone headlines but were appended to an instruction (e.g., "Please read the following information carefully: Women still underrepresented in leadership"). In addition, the titles were no longer printed in bold. While this may seem like a minor difference, it is not negligible in the context of framing effects, since framing research examines such subtle manipulations.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head n="4.3">Brief Evaluation</head><p>□ success □x failure □ mixed □ inconclusive Standardized Replication Template version 0.5 Special training for women, e.g., leadership skills, career planning. int_women_02 Mentoring Programs Mentoring programs for women, i.e., assigning each woman a senior manager as their special mentor. int_women_03 Female Role Models Presenting successful women in senior positions as role models for junior women. int_women_04 Recognition of Successful Women Celebrating successful women within organizations to make their achievements more visible. int_org_01 Objective Evaluation Criteria Developing objective measures for qualifications and success to reduce subtle biases. int_org_02 Diversity Training Diversity training, e.g., educating decision makers about gender stereotypes. int_org_03 Work-Life Balance Programs Work-life balance programs, e.g., flexible and part-time work; childcare support int_org_04 Hiring Process Review Regularly reviewing hiring procedures and decisions to ensure gender fairness. int_quota_01 Gender Quotas Quotas, i.e., requiring organizations to have a certain percentage of female managers. int_quota_02 Preferential Hiring of Women Preferentially hiring women with qualifications equal to male competitors.</p><p>Table A.1. Sample Statistics (N = 505) experimental condition age professional experience gender occupational level Mean 1.48 46.09 20.07 1.44 2.59 Median 1.00 45.00 18.00 1.00 3.00 Std. Deviation .50 12.32 11.52 .50 .83 Minimum 1 18.00 3.00 1 1 Maximum 2 82.00 53.00 2 4 Table A.2 Gender Frequency Percent Cumulative Percent Valid female 285 56.4 56.4 male 220 43.6 100.0 Total 505 100.0 Table A.3 Occupational Level Frequency Percent Cumulative Percent Valid Quite junior 39 7.7 7.7 Intermediate 203 40.2 47.9 Quite senior 189 37.4 85.3 Very senior 74 14.7 100.0 Total 505 100.0 Table A.4 Statistics Coding Statements and Interventions Number of Statements Coder 1 Number of Statements Coder 2 Number of Interventions Coder 1 Number of Interventions Coder 2 N Valid 480 480 476 476 Missing 25 25 29 29 Table A.5 Total Sum Scores of Codable Statements and Interventions Total Sum Score Number of Statements Coder 1 938a Number of Statements Coder 2 938 a Number of Interventions Coder 1 821 Number of Interventions Coder 2 821 a Note. Both coders missed each one codable statement, resulting in a total sum score of 939.</p><p>Table A.6 Symmetric Measures for Own Explanations Coder 1_Coder 2 Measure of Agreement Kappa N of Valid Cases Number of Statements 1 479 Focus Statement 1 .989 382 Focus Statement 2 .963 195 Focus Statement 3 .954 91 Focus Statement 4 1 33 Focus Statement 5 1 13 Focus Statement 6 1 4 Focus Statement 7 1 4 Focus Statement 8 . a 1 Focus Statement 9 1 2 a No statistics are computed because focus of statement 8 and focus of statement 8 coder 2 are constants. Table A.7 Symmetric Measures for Own Interventions Coder 1_Coder 2 Measure of Agreement Kappa N of Valid Cases Number of Interventions 1 476 Category Int1 .957 475 Category Int2 .980 208 Category Int3 .974 92 Category Int4 1 32 Category Int5 1 10 Category Int6 1 2 Table A.8 One-Sample Statistics for Overall Focus of Explanations N Mean Std. Deviation Std. Error Mean Diff_Explanation_Focus Coder 1 480 .2164 .71136 .03247 Table A.9 One-Sample Test for Overall Focus of Explanations Test Value = 0 Significance 95 % Confidence Interval of the Difference t df One-Sided P Two-Sided p Mean Difference Lower Upper Diff_Explanation_Focus Coder 1 6.664 479 &lt;.001 &lt;.001 .21637 .1629 inf Table A.10 One-Sample Effect Sizes for Overall Focus of Explanations 95% Confidence Interval Standardizer ᵃ Point Estimate Lower Upper Diff_Explanation_Focus Coder 1 Cohen's d .711 .304 .213 .396 Hedges' correction .712 .304 .212 .395 ᵃThe denominator used in estimating the effect sizes. Cohen's d uses the sample standard deviation. Hedges' correction uses the sample standard deviation, plus a correction factor.</p><p>Table A.11 Descriptive Statistics for Explanation Focus Dependent Variable: Diff_Explanation_Focus Coder 1 experimental condition gender Mean Std. Deviation N women-focused description female male .2372 .2616 .7030 .7743 140 109 Total .2479 .7337 249 men-focused description female .1778 .6678 130 male .1884 .7131 101 Total .1824 .6865 231 Total female .2086 .6857 270 male .2264 .7446 210 Total .2164 .7114 480 Table A.12 Tests of Between-Subjects Effects for Explanation Focus Dependent Variable: Diff_Explanation_Focus Coder 1 Source Type III Sum of Squares df Mean Square F Sig. Partial Eta Squared Corrected Model .557 a 3 .186 .366 .778 .002 Intercept 22.062 1 22.062 43.425 &lt;.001 .084 c_0001 .520 1 .520 1.023 .312 .002 sex .036 1 .036 .071 .790 &lt; .001 c_0001 * sex .006 1 .006 .011 .916 &lt; .001 Residuals 241.833 476 .508 Total 264.862 480 Corrected Total 242.390 479 a. R Squared = .002 (Adjusted R Squared = -.004) Table A.13 One-Sample Statistics for Overall Focus of Interventions N Mean Std. Deviation Std. Error Mean Diff_Intervention_Focus Coder 1 476 -.178 .766 .035 Table A.14 One-Sample Test for Overall Focus of Interventions Test Value = 0 Significance 95 % Confidence Interval of the Difference t df One-Sided P Two-Sided p Mean Difference Lower Upper Diff_Intervention_Focus Coder 1 -5.078 475 &lt;.001 &lt;.001 -.178 -Inf -.120 Table A.15 One-Sample Effect Sizes for Overall Focus of Interventions 95% Confidence Interval Standardizer ᵃ Point Estimate Lower Upper Diff_Intervention_Focus Coder 1 Cohen's d .7663 -.233 -.324 -.142 Hedges' correction .7675 -.232 -.323 -.141 a. The denominator used in estimating the effect sizes.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Standardized Replication Template version 0.5</head><p>Cohen's d uses the sample standard deviation.</p><p>Hedges' correction uses the sample standard deviation, plus a correction factor.</p><p>Table A.16 Descriptive Statistics for Intervention Focus Dependent Variable: Diff_Intervention_Focus Coder 1 experimental condition gender Mean Std. Deviation N women-focused description female male -.232 -.119 .772 .836 139 108 Total -.183 .801 247 men-focused description female -.183 .735 130 male -.161 .724 99 Total -.174 .729 229 Total female -.209 .753 269 male -.139 .783 207 Total -.178 .766 476 Table A.17 Tests of Between-Subjects Effects for Intervention Focus Dependent Variable: Diff_Intervention_Focus Coder 1 Source Type III Sum of Squares df Mean Square F Sig. Partial Eta Squared Corrected Model .821 a 3 .274 .465 .707 .003 Konstanter Term 14.123 1 14.124 23.970 &lt;.001 .048 c_0001 .001 1 .001 .002 .961 .000 sex .540 1 .540 .916 .339 .002 c_0001 * sex .243 1 .243 .412 .521 .001 Error 278.112 472 .589 Total 294.077 476 Corrected Total 278.934 475 a. R Squared = .003 (Adjusted R Squared = -.003) Table A.18 Descriptive Statistics and Item Characteristics for Support for Given Interventions Leadership and Career Training -3 3 1.16 1.72 38.75 .70 .67 Mentoring Programs -3 3 .95 1.83 31.67 .71 .71 Female Role Models -3 3 1.50 1.61 50.01 .76 .73 Recognition of Successful Women -3 3 .87 1.85 29.04 .70 .71 Objective Evaluation Criteria -3 3 1.66 1.44 55.44 .54 .49 Diversity Training -3 3 1.28 1.86 42.77 .72 .71 Work-Life Balance Programs -3 3 1.98 1.38 65.94 .55 .53 Hiring Process Review -3 3 1.54 1.64 51.29 .68 .70 m in m ax M S D p i r it_2 r it_1 Gender Quotas -3 3 -.01 2.23 -.40 .70 .53 Preferential Hiring of Women -3 3 .41 2.01 13.60 .70 .68</p><p>Note. N = 505. pi = Item Difficulty Index. rit_2 = Item Discrimination Index for two-factor solution. rit_1 = Item Discrimination Index for one-factor solution.</p><p>Table A.19 KMO and Bartlett's Test for 'Support for Given Interventions' Kaiser-Meyer-Olkin Measure of Sampling Adequacy .894 Bartlett's Test of Sphericity Approx. Chi-Square 2638.426 df 45 Sig. &lt;.001 Table A.20 Total Variance Explained for 'Support for Given Interventions' Facto r Initial Eigenvalues Extraction Sums of Squared Loadings Rotation Sums of Squared Loadings % of Varianc Cumulativ Total e e % % of Varianc Cumulativ Total e e % % of Tota Varianc Cumulativ l e e % 1 2 5.295 52.952 52.952 3.173 31.730 31.730 3.83 38.370 38.370 7 1.081 10.814 63.767 2.580 25.800 57.530 1.916 19.160 57.530 3 4 5 .848 .620 .540 8.484 6.201 5.396 72.251 78.451 83.847 6 .450 4.502 88.349 7 .338 3.380 91.730 8 .316 3.157 94.886 9 .264 2.642 97.528 10 .247 2.472 100.000 Extraction Method: Maximum Likelihood. Table A.21 Rotated Factor Matrix a for 'Support for Given Interventions Factor 1 2 Leadership and Career Training .717 Mentoring Programs .695 .314 Female Role Models .792 Recognition of Successful Women .691 .331 Objective Evaluation Criteria .566 Diversity Training .699 Work-Life Balance Programs .558 Hiring Process Review .631 .347 Gender Quotas .986 Preferential Hiring of Women .442 .640 Rotation Method: Varimax with Kaiser Normalization. a Table A.22 Reliability Statistics for Scale ‚Support for Interventions Targeting Women and Situation' Cronbach's Alpha Cronbach's Alpha Based on Standardized Items N of Items .892 .891 8 Table A.23 Item-Total Statistics for Scale 'Support for Interventions Targeting Women and Situation' Scale Cronbach's Scale Mean Variance if Corrected Squared Alpha if if Item Deleted Item Deleted Item-Total Correlation Multiple Correlation Item Deleted Leadership and Career Training 9.788 78.144 .696 .559 .875 Mentoring Programs 10.00 76.262 .708 .592 .874 Female Role Models 9.448 77.914 .764 .615 .869 Recognition of Successful Women 10.079 76.279 .697 .560 .875 Objective Evaluation Criteria 9.287 85.812 .536 .322 .889 Diversity Training 9.667 75.611 .718 .554 .873 Work-Life Balance Programs 8.972 86.206 .549 .320 .888 Hiring Process Review 9.412 79.671 .676 .519 .877 Table A.24 Reliability Statistics for Scale 'Support for Quota and Preferential Selection' Cronbach's Alpha Cronbach's Alpha Based on Standardized Items N of Items .820 .822 2 Table A.25 Item-Total Statistics for Scale 'Support for Quota and Preferential Selection' Scale Mean if Item Deleted Scale Variance if Item Deleted Corrected Item-Total Correlation Squared Multiple Correlation Cronbach's Alpha if Item Deleted Gender Quotas .408 4.024 .698 .488 . Preferential Hiring of Women -.012 4.972 .698 .488 . Table A.26 Reliability Statistics for Scale 'Total Support for Given Interventions' Cronbach's Alpha Cronbach's Alpha Based on Standardized Items N of Items .896 .899 10 Table A.27 Item-Total Statistics for Scale 'Total Support for Given Interventions' Scale Mean if Item Deleted Scale Variance if Item Deleted Corrected Item-Total Correlation Squared Multiple Correlation Cronbach's Alpha if Item Deleted Leadership and Career Training 10.184 133.115 .674 .565 .884 Mentoring Programs 10.396 129.791 .711 .603 .881 Female Role Models 9.844 132.942 .733 .621 .881 Recognition of Successful Women 10.475 129.488 .709 .580 .881 Objective Evaluation Criteria 9.683 143.622 .493 .337 .895 Diversity Training 10.063 129.254 .712 .558 .881 Work-Life Balance Programs 9.368 143.146 .534 .328 .893 Hiring Process Review 9.808 133.544 .698 .555 .883 Gender Quotas 11.358 130.838 .529 .530 .897 Preferential Hiring of Women 10.939 127.927 .679 .594 .884 Table A.28 One-Sample Statistics for Conceptual Difference Score 'Support for Given Interventions' N Mean Std.Deviation Std. Error Mean Diff_Intervention_Sc ale 505 -.4941 1.09652 .04879 Table A.29 One-Sample Test for Conceptual Difference Score 'Support for Given Interventions' Test Value = 0 Significance 95 % Confidence Interval of the Difference t df One-Sided P Two-Sided p Mean Difference Lower Upper Diff_Intervention_Scale -10.125 504 &lt;.001 &lt;.001 -.49406 -.5899 -.3982 Table A.30 One-Sample Effect Sizes for Conceptual Difference Score 'Support for Given Interventions' 95% Confidence Interval Standardizer ᵃ Point Estimate Lower Upper Diff_Intervention_Scale Coder 1 Cohen's d 1.097 -.451 -.542 -.359 Hedges' correction 1.098 -.450 -.541 -.358 a. The denominator used in estimating the effect sizes. Cohen's d uses the sample standard deviation. Hedges' correction uses the sample standard deviation, plus a correction factor. Table A.31 Descriptive Statistics for Conceptual Difference Score 'Support for Given Interventions' Dependent Variable: Diff_Intervention_Scale experimental condition gender Mean Std. Deviation N women-focused description female male -.513 -.402 .999 1.108 150 115 Total -.465 1.047 265 men-focused description female -.485 .990 135 male -.579 1.331 105 Total -.526 1.150 240 Total female -.500 .993 285 male -.486 1.220 220 Total -.494 1.097 505 Table A.32 Tests of Between-Subjects Effects for Conceptual Difference Score 'Support for Given Interventions' Dependent Variable: Diff_Intervention_Scale Source Type III Sum of Squares df Mean Square F Sig. Partial Eta Squared Corrected Model 1.787 a 3 .596 .494 .687 .003 Konstanter Term 121.309 1 121.309 100.589 &lt;.001 .167 c_0001 .681 1 .681 0.564 .453 .001 sex .010 1 .010 .008 .928 .000 c_0001 * sex 1.296 1 1.296 1.074 .300 .002 Error 604.195 501 1.206 Total 729.250 505 Corrected Total 605.982 504 a. R Squared = .003 (Adjusted R Squared = -.003) Table A.33 Descriptive Statistics for Sum Scale 'Support for Interventions Targeting Women and Situation' Dependent Variable: Sum_Int_women_org experimental condition gender Mean Std. Deviation N womenfocused description female 1.7117 1.10899 150 male 1.2511 1.10416 115 Total 1.5118 1.12822 265 men-focused description female 1.5333 1.21559 135 male .7964 1.47935 105 Total 1.2109 1.38383 240 Total female 1.6272 1.16207 285 male 1.0341 1.31367 220 Total 1.3688 1.26391 505 Table A.34 Tests of Between-Subjects Effects for Sum Scale 'Support for Interventions Targeting Women and Situation' Dependent Variable: Sum_Int_women_org Source Type III Sum of Squares df Mean Square F Sig. Partial Eta Squared Corrected Model 57.281 a 3 19.094 12.791 &lt;.001 .071 Konstanter Term 867.379 1 867.379 581.082 &lt;.001 .537 c_0001 12.407 1 12.407 8.312 .004 .016 sex 44.404 1 44.404 29.748 &lt;.001 .056 c_0001 * sex 2.364 1 2.364 1.584 .209 .003 Error 747.841 501 1.493 Total 1751.312 505 Corrected Total 805.121 504</p><p>a. R Squared = .071 (Adjusted R Squared = .066)</p><p>Table A.35 Descriptive Statistics for Scale 'Total Support for Given Interventions' Dependent Variable: Total_Int_Scale experimental condition gender Mean Std. Deviation N womenfocused description female 1.4873 1.12132 150 male .9522 1.09331 115 Total 1.2551 1.13861 265 men-focused description female 1.3867 1.25048 135 male .5067 1.43703 105 prof_exp How many years of professional experience (that is, holding a job parttime or fulltime) do you have?</p><p>-Followed by a text box -</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page ------------------------------------</head><p>As participating in this study, requires a high command of English, here is a little test of your English skills: engl_01</p><p>This jewelry is very ______. a) worthy (97) b) priceless (98) c) valuable (1) d) worthful (99) engl_02 Would you mind ______ these glasses a wipe before putting them in the cupboard? a) making (99) b) doing (97) c) getting (98) d) giving (1) engl_03 He was really worried about his final examination but in the end, he ______ it with no problems. a) got through (1) b) got over (97) c) got under (98) d) got on with (99) engl_04 Is Ben ______ as Linda? a) so tall as (98) b) taller (97) c) as tall (1) d) taller that (99) engl_05 We had no idea that you were planning to marry -you ______ us. a) could be warning (99) b) might have warned (1) c) should be warning (98) d) are supposed to have warned (97) engl_06 I usually ______ get up early but I like going for an early morning walk. a) can (99) b) don't have to (1) c) should (98) d) love to (97)</p><p>In order to find him, they needed to know his exact ______. The new opera is well worth ______ if you're in the area. a) being seen (98) b) to visit (97) c) a visit (1) d) the sight (99) engl_14 They ______ if they had known who would be there. a) would go (99) b) wouldn't go (97) c) wouldn't had gone (98) d) wouldn't have gone (1) engl_15</p><p>The bus station is only ______ from here.</p><p>a) 10 minutes of walking (97) b) a 10-minute walk (1) c) 10 minutes of walk (98) d) a stonethrow (99)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page ------------------------------------c_0001</head><p>Women-focused description (1)</p><p>Please read the following information carefully: Women still underrepresented in leadership Despite noteworthy changes over the last decades, women continue to be underrepresented in organizational leadership positions, in senior and executive positions in particular. For example, in 2022, only 16,8 % of executive directorships in the FTSE 100 (the top 100 companies listed on the London stock exchange) were held by women -and the situation is similar in other European Countries and in the U.S..</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------OR -------Men-focused description (2)</head><p>Please read the following information carefully: Leadership still predominantly male arena</p><p>Despite noteworthy changes over the last decades, men continue to be overrepresented in organizational leadership positions, in senior and executive positions in particular. For example, in 2022, 83,2 % of executive directorships in the FTSE 100 (the top 100 companies listed on the London</p><p>Standardized Replication Template version 0.5 stock exchange) were held by men -and the situation is similar in other European Countries and in the U.S..</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page -----------------------------------descr</head><p>Below, please briefly describe in your own words what you have just read. This need not be long or particularly formal. Just imagine you were casually mentioning this to somebody you know. Please type your response in the box below -Followed by a text box -</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page ------------------------------------</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Rated_Imp / stability</head><p>How do you see this issue? Please indicate how you feel about what you have just read. [1 = Do not agree at all; 7 = Agree completely] This issue… a) … is exaggerated. (Rated_Imp5; reverse coded) b) … is upsetting. (Rated_Imp3) c) … is important. (Rated_Imp2) d) … is interesting. (Rated_Imp1) e) … is irrelevant. (Rated_Imp4; reverse coded) f) … is inevitable. (stability 1; reverse coded) g) … will resolve itself over time. (stability 2)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page ------------------------------------own_expl</head><p>How would you explain this issue? What do you think might be the reasons for the different representation of men and women in leadership that you just read about? Please write down your ideas below. There are no right or wrong answers; we are interested in the things that spontaneously come to your mind. Write as much or as little as you like, but please try to come up with at least one or two thoughts.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-Followed by a text box --------------------------new page ------------------------------------</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>exp_int / expl_ext</head><p>Here are a few things that people might say are responsible for the</p><p>different representation of men and women in leadership. Please indicate to what extent you think the following things contribute to different representation. [1 = Not at all; 7 = Very much] a) Gender stereotypes portray men as more suitable for leadership than women. (expl_ext_1) b) Many organizations still discriminate against women. (expl_ext_2) c) Societal expectations encourage men more than women to invest in their careers. (expl_ext_4) d) Overall, men tend to make better leaders. (expl_int_3) e) Women are less competitive than men and do not put themselves forward as much. (expl_int_4) f) Women are not as ambitious as men or do not try hard enough. (expl_int_1) g) This statement is to ensure that you are reading the details. If you've read this, please select 'very much' as your response. (c_01) h) Hiring procedures favour men in subtle ways. (expl_ext_3) i) Women are less likely to choose professions and careers that lead to leadership positions. (expl_int_6) j) Fewer women than men might be interested in leadership positions. (expl_int_5)</p><formula xml:id="formula_1">k)</formula><p>Leadership is still male-dominated and less welcoming to women. (expl_ext_5) l)</p><p>For family reasons, women might more often decide against a career. (exp_int_2) m)</p><p>History: This is just the way it has always been. (expl_ext_6)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page ------------------------------------own_int</head><p>What could be done? In your view, what could be done to address the differences between men's and women's representation in leadership positions? Please write down your ideas below. Write as much or as little as you like, but please try to come up with at least one or two thoughts.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-Followed by a text box --------------------------new page ------------------------------------int_women / int_org / int_quota</head><p>Standardized Replication Template version 0.5 58 What could be done? Here are some suggestions for what could be done to address the difference between men's and women's representation in leadership. Please indicate to what extent you would support each measure. [1 = strongly oppose; 7 = strongly support] a) Developing objective measures for qualifications and success to reduce subtle biases. (int_org_01) b) Regularly reviewing hiring procedures and decisions to ensure gender fairness. (int_org_04) c) Celebrating successful women within organizations to make their achievements more visible. (int_women_04) d) Work-life balance programs, e.g., flexible and part-time work; childcare support (int_org_03) e) This is another test question. Please select the button in the middle as your response. (c_02) f) Mentoring programmes for women, i.e. assigning each woman a senior manager as their special mentor. (int_women_02) g) Presenting successful women in senior positions as role models for junior women. (int_women_03) h) Diversity training, e.g., educate decision makers about gender stereotypes. (int_org_02) i) Preferentially hiring women who have equal qualifications as male competitors. (int_quota_02) j) Special trainings for women, e.g., leadership skills, career planning. (int_women_01) k)</p><p>Quotas, i.e., requiring organizations to have a certain percentage of female managers.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>(int_quota_01) -------------------------new page -----------------------------------equal / legit</head><p>Your general views on gender in society. Next, we would like to know how Men and women have different qualities that make them better suited for different jobs and roles. (legit_04)</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>-------------------------new page ------------------------------------</head><p>-Excludes obvious nonresponses (e.g., "no idea") (durchstreichen e.g., "women will leave jobs or take maternity leave;" "business, accountancy, finance (…) fewer women graduating with these degrees;" "young girls do not aspire to be in higher positions" "better candidates for jobs just happen to be male;" "there may also be a degree of men being more competitive" 2 = external attributions (something about how others/ society perceives or acts towards women/men), e.g. "stereotypes that are held in place that women are less likely to want to be leaders;" "a lack of female role models in business"; "women may not be hired as often due to fears of leaving the company to have children", "men are perceived to have more authority;" "most of the top places have been held by men for a long time"</p><formula xml:id="formula_2">oder</formula></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><figDesc>is when she gets home from work, she always makes time to walk the dog. a) Whatever (97) b) No matter how (1) c) However much (98) d) Although (99) engl_09 I ______ taking a Mandarin course with an online language tool.He is not ______ to pass the exam if he hasn't studied.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>you think about men and women in society more generally. Please indicate to what extent you agree with each of the following statements. [1 = Not at all; 7 = Very much]a)The existing wage gap between men and women is justified because they are doing different jobs. (legit_01) b) In this country, discrimination against women is no longer a problem. (equal_03) c) Men are better suited for leadership roles than women are. (legit_03) d) Our society has reached a point where men and women have equal opportunities for achievement. (equal_01) e) If you have read this statement, please select 'not at all' as your response. (c_03) f) In our society, men and women are treated equally. (equal_02) g) Women have just as many privileges as men do. (equal_04) h) Women are better suited for nurturing roles than men are. (legit_02) i)</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>--</head><figDesc>grau einfärben) Divides all other responses into meaningful (sub)statements (meaningful interventions) -Achtung: "Nothing (needs to be done)" zählt als meaningful statement, da es ein explizite Vorschlag ist (alles beim Alten zu belassen). Example (using font colors to define and divide statements/interventions): Hier sollten sich die Proband*innen mögliche Erklärungen für ein Problem ausdenken -Number of statements: Count number of meaningful (sub)statements -Focus of statements: Code each (sub)statement as focused on women (1), focused on men (2) or neither/both/unclear (0) -Attribution of statements: Code each (sub)statement as attributed internally (1), externally (2) or neither/unclear (0) -Variable names: o No_s (number of statements) o f_s1 (focus of statement 1; Fortlaufende Nummerierung s2 für statement 2 usw.) Versuchsperson 1 hat insgesamt 3 bedeutungsvolle Statements abgegeben. Die ersten beiden Erklärungen legen den Fokus auf Frauen, die dritte Erklärung fokussiert sich auf Männer. Bsp. für Statement 1 "Lots of women want to stay at home" (internale Attribuierung) -Versuchsperson 3 hat 1 bedeutungsvolles Statement abgegeben. Es bezieht sich auf Männer und hat eine externale Attribuierung Bsp. für Statement 1 "Male dominated culture is reluctant to embrace change" -Versuchsperson 14 hat 2 bedeutungsvolle Statements abgegeben. Der Fokus des ersten Statements ist jedoch unklar. Das zweite Statement bezieht sich auf Frauen und weist eine externale Attribuierung auf. Bsp. für Statement 2 "Women are still seen as the carer at home" women (the statement is about women, including women's actions or attributes, beliefs about women, reactions to women, etc.; can also be indirectly about women, e.g., "maternity") Standardized Replication Template version 0.5 2 = focus on men (the statement is about men, including men's actions or attributes, beliefs about men, reactions to men etc.; can also be something indirectly about men, e.g. "masculinity", attribution (something about women's or men's biology, character, behaviors, or choices -including children, unless it is explicitly external as in the third example in 3.2),</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><graphic coords="20,89.85,278.30,415.25,256.25" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><graphic coords="65,89.85,186.06,401.25,407.09" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_5"><graphic coords="67,89.85,72.00,407.95,446.89" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_0"><head>Table 1</head><label>1</label><figDesc>Differences Between the Original and the Replication Study.The metaphor effect was homogeneous and in line with intuition. The replication therefore tests only the focus-of-comparison effects and says nothing about metaphor effects.</figDesc><table><row><cell>Standardized Replication Template version 0.5</cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_1"><head>Table 2</head><label>2</label><figDesc>Descriptive Statistics and Item Characteristics for Support for Given Interventions</figDesc><table><row><cell></cell><cell>m in m ax</cell><cell>M</cell><cell>S D</cell><cell>p i</cell><cell>r it_2</cell><cell>r it_1</cell></row><row><cell cols="2">Leadership and Career Training -3 3</cell><cell>1.16</cell><cell>1.72</cell><cell>38.75</cell><cell>.70</cell><cell>.67</cell></row><row><cell></cell><cell>-3 3</cell><cell>.95</cell><cell>1.83</cell><cell>31.67</cell><cell>.71</cell><cell>.71</cell></row><row><cell>Mentoring Programs</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>-3 3</cell><cell>1.50</cell><cell>1.61</cell><cell>50.01</cell><cell>.76</cell><cell>.73</cell></row><row><cell>Female Role Models</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell>Recognition of Successful</cell><cell>-3 3</cell><cell>.87</cell><cell>1.85</cell><cell>29.04</cell><cell>.70</cell><cell>.71</cell></row><row><cell>Women</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>-3 3</cell><cell>1.66</cell><cell>1.44</cell><cell>55.44</cell><cell>.54</cell><cell>.49</cell></row><row><cell>Objective Evaluation Criteria</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>-3 3</cell><cell>1.28</cell><cell>1.86</cell><cell>42.77</cell><cell>.72</cell><cell>.71</cell></row><row><cell>Diversity Training</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>-3 3</cell><cell>1.98</cell><cell>1.38</cell><cell>65.94</cell><cell>.55</cell><cell>.53</cell></row><row><cell>Work-Life Balance Programs</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row><row><cell></cell><cell>-3 3</cell><cell>1.54</cell><cell>1.64</cell><cell>51.29</cell><cell>.68</cell><cell>.70</cell></row><row><cell>Hiring Process Review</cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell><cell></cell></row></table></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" type="table" xml:id="tab_2"><head>Table 3</head><label>3</label><figDesc>Rotated Factor Matrix for Support for Given Interventions</figDesc><table><row><cell>Factor</cell><cell></cell></row><row><cell>1</cell><cell>2</cell></row></table></figure>
+		</body>
+		<back>
+
+			
+			<div type="acknowledgement">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Acknowledgements</head><p>/</p></div>
+			</div>
+
+
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding statement</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>No funding</head><p>Standardized Replication Template version 0.5</p></div>
+			</div>
+
+
+			<div type="conflict">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Conflicts of interest</head><p>No conflict of interest</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Other information required for submission, not for review Contribution Statement</head><p>Judith I. Volmer: Conceptualization, Supervision, Project administration, Writingreview &amp; editing. Anja S. Göritz: Methodology, Data collection (via online panel), Writing -review &amp; editing. Elisabeth Baranzew: Data curation (data proofing), Formal analysis, Writing -original draft (parts of the manuscript). Anselm Illies: Data curation (data proofing), Formal analysis, Writing -original draft (parts of the manuscript). Anna-Maria Müler: Writing -original draft. Wrote the master's thesis on which this manuscript is based.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Ethical Statement</head><p>The Ethics Committee</p><p>of the University of Bamberg approved the study on February 4 th , 2023. Dossier number 2023-01/03 Appendix A: Test Statistics and Tables Variable name Short Label Original Item Wording int_women_01 Leadership and Career Training Total 1.0017 1.40239 240 Total female 1.4396 1.18322 285 male .7395 1.28555 220 Total 1.1347 1.27583 505 Table A.36 Tests of Between-Subjects Effects for Scale 'Total Support for Given Interventions' Dependent Variable: Total_Int_Scale Source Type III Sum of Squares df Mean Square F Sig. Partial Eta Squared Corrected Model 72.469 a 3 24.156 16.182 &lt;.001 .088 Konstanter Term 581.339 1 581.339 389.418 &lt;.001 .437 c_0001 9.237 1 9.237 6.188 .013 .012 sex 62.015 1 62.015 41.541 &lt;.001 .077 c_0001 * sex 3.682 1 3.682 2.467 .117 .005 Error 747.914 501 1.493 Total 1470.540 505 Corrected Total 820.384 504 a. R Squared = .088 (Adjusted R Squared = .083) Standardized Replication Template version 0.5 Appendix B: Study Materials Introduction In this study, we are interested in your perceptions of men and women in the workplace. You will read a paragraph with a bit of information about gender in the workplace. We will then ask you for your thoughts and opinions about what you have read as well as about men and women more generally. Completing this study should take about 15 minutes, but you may take more time if you wish. Please respond to the questions in the order that they are presented.Your participation is voluntary, and you may choose to discontinue at any time. Your responses will remain anonymous, that is, no identifying information will be asked of you. This study has been approved by the Ethics Committee of the University of Bamberg. If you would like to discuss aspects of this study you may contact the researchers via judith.volmer@uni-bamberg.de. Research reports can be made available to you on your request.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>v_113</head><p>If you have read and understood the information above and would like to participate in the study, please select "Yes" to continue.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>a) Yes (1) -------------------------new page ------------------------------------</head><note type="other">Standardized Replication</note><p>Template version 0.5 Demogra phics sex What is your gender? a) female (1) b) male (2) c) diverse (3) age What is your age? -Followed by a text box -country Which country do you currently live in? -Followed by a text box -occ What is your current occupation? -Followed by a text box -occ_level Would you describe your current position (or the last position you have held) as... a) quite junior (1) b) intermediate (2) c) quite senior (3) d) very senior (4) Standardized Replication Template version 0.5 Appendix C: Coding Instructions Procedure Coder 1: Coding Participants' Explanations ("own explanations"): Hier sollten sich die Proband*innen mögliche Erklärungen für ein Problem ausdenken -Excludes obvious nonresponses (e.g., "no idea") (durchstreichen oder grau einfärben) -Divides all other responses into meaningful (sub)statements (meaningful explanations) Note: Whenever several statements come from the same participant, earlier statements by the same participant can be used to decide whom the statement focuses on; Example: Traditionally men have been leaders. They might also be innately better at it.  from the first sentence it becomes clear that "they" in the second sentence refers to men (and that "it" refers to leadership).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Coding Categories for Participants' Interventions:</head><p>Hier sollten sich die Proband*innen mögliche Interventionen ausdenken</p><p>-Number of interventions: Count number of meaningful (sub)statements -Category of interventions: Code each (sub)statement regarding categories: (1) No suggestion Standardized Replication Template version 0.5 (2) Intervention aimed at changing women (3) Intervention aimed at organizational/systemic changes (4) Explicit suggestion to do nothing (9) other -Variable names: o No_int (number of meaningful interventions) o Cat_int1 (category of intervention 1; fortlaufende Nummerierung int2 für vorgeschlagene Intervention 2 usw.) Example: Coding Categories for Participants' Suggestions for Interventions (Bruckmüller &amp; Braun, 2020) (0) = no answer (i.e., leaving the respective text box blank or equivalent response, e.g. "no idea") (1) = responses that do not actually discuss interventions (e.g., "where I work we have a lot of women in senior positions") (2) = interventions aimed at changing women, for example via special training or mentoring programs (3) = interventions aimed at changing the situation, for example by improving organizational structures or reducing stereotypes (4) = explicit suggestions to do nothing (e.g., "nothing needs to be done") (9) = "other" any responses that do not fall into one of these categories Standardized Replication Template version 0.5</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_6"><figDesc>e.g., "men will always be seen as superior in their own heads and like to maintain this by promoting other men" contains two substatements, one on presumed male superiority and one on men supporting other men Example (using font colors to define and divide statements): Coding Categories for Participants' Interventions ("own interventions"): Hier sollten sich die Proband*innen mögliche Interventionen ausdenken Standardized Replication Template version 0.5</figDesc></figure>
+			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">The glass ceiling for women managers: Antecedents and consequences for work family interface and well being at work</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Babic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Hansez</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2021.618250</idno>
+		<ptr target="https://doi.org/10.3389/fpsyg.2021.618250" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">12</biblScope>
+			<biblScope unit="page">618250</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Babic, A., &amp; Hansez, I. (2021). The glass ceiling for women managers: Antecedents and consequences for work family interface and well being at work. Frontiers in Psychology, 12, Article 618250. https://doi.org/10.3389/fpsyg.2021.618250</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Grounded cognition</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">W</forename><surname>Barsalou</surname></persName>
+		</author>
+		<idno type="DOI">10.1146/annurev.psych.59.103006.093639</idno>
+		<ptr target="https://doi.org/10.1146/annurev.psych.59.103006.093639" />
+	</analytic>
+	<monogr>
+		<title level="j">Annual Review of Psychology</title>
+		<imprint>
+			<biblScope unit="volume">59</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="617" to="645" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Barsalou, L. W. (2008). Grounded cognition. Annual Review of Psychology, 59(1), 617-645. https://doi.org/10.1146/annurev.psych.59.103006.093639</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Non normal data: Is ANOVA still a valid option?</title>
+		<author>
+			<persName><forename type="first">Blanca</forename><surname>Mena</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Alarcón Postigo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Arnau Gras</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bono Cabré</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Bendayan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename></persName>
+		</author>
+		<idno type="DOI">10.7334/psicothema2016.383</idno>
+		<ptr target="https://doi.org/10.7334/psicothema2016.383https://diposit.ub.edu/dspace/handle/2445/122126" />
+	</analytic>
+	<monogr>
+		<title level="j">Psicothema</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="552" to="557" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Blanca Mena, M. J., Alarcón Postigo, R., Arnau Gras, J., Bono Cabré, R., &amp; Bendayan, R. (2017). Non normal data: Is ANOVA still a valid option? Psicothema, 29(4), 552-557. https://doi.org/10.7334/psicothema2016.383 https://diposit.ub.edu/dspace/handle/2445/122126</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<analytic>
+		<title level="a" type="main">New evidence on gender differences in promotion rates: An empirical analysis of a sample of new hires</title>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">D</forename><surname>Blau</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Devaro</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/j.1468-232X.2007.00479.x</idno>
+		<ptr target="https://doi.org/10.1111/j.1468-232X.2007.00479.x" />
+	</analytic>
+	<monogr>
+		<title level="j">Industrial Relations: A Journal of Economy and Society</title>
+		<imprint>
+			<biblScope unit="volume">46</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="511" to="550" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Blau, F. D., &amp; Devaro, J. (2007). New evidence on gender differences in promotion rates: An empirical analysis of a sample of new hires. Industrial Relations: A Journal of Economy and Society, 46(3), 511-550. https://doi.org/10.1111/j.1468-232X.2007.00479.x</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">Gender discrimination at work: Connecting gender stereotypes, institutional policies, and gender composition of workplace</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Bobbitt-Zeher</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0891243211424741</idno>
+		<ptr target="https://doi.org/10.1177/0891243211424741" />
+	</analytic>
+	<monogr>
+		<title level="j">Gender &amp; Society</title>
+		<imprint>
+			<biblScope unit="volume">25</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="764" to="786" />
+			<date type="published" when="2011">2011</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bobbitt-Zeher, D. (2011). Gender discrimination at work: Connecting gender stereotypes, institutional policies, and gender composition of workplace. Gender &amp; Society, 25(6), 764-786. https://doi.org/10.1177/0891243211424741</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<analytic>
+		<title level="a" type="main">Reference point reasoning and comparison asymmetries</title>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bowdle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Medin</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 23rd annual conference of the Cognitive Science Society</title>
+		<editor>
+			<persName><forename type="first">J</forename><surname>Moore</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">K</forename><surname>Stenning</surname></persName>
+		</editor>
+		<meeting>the 23rd annual conference of the Cognitive Science Society</meeting>
+		<imprint>
+			<publisher>Erlbaum</publisher>
+			<date type="published" when="2001">2001</date>
+			<biblScope unit="page" from="116" to="121" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bowdle, B., &amp; Medin, D. (2001). Reference point reasoning and comparison asymmetries. In J. Moore &amp; K. Stenning (Eds.), Proceedings of the 23rd annual conference of the Cognitive Science Society (pp. 116-121). Erlbaum.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">The replication recipe: What makes for a convincing replication?</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Brandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Ijzerman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Dijksterhuis</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><forename type="middle">J</forename><surname>Farach</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Geller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Giner-Sorolla</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">A</forename><surname>Grange</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Perugini</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Spies</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Van 't Veer</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.jesp.2013.10.005</idno>
+		<ptr target="https://doi.org/10.1016/j.jesp.2013.10.005" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Experimental Social Psychology</title>
+		<imprint>
+			<biblScope unit="volume">50</biblScope>
+			<biblScope unit="page" from="217" to="224" />
+			<date type="published" when="2014">2014</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brandt, M. J., IJzerman, H., Dijksterhuis, A., Farach, F. J., Geller, J., Giner-Sorolla, R., Grange, J. A., Perugini, M., Spies, J. R., &amp; van &apos;t Veer, A. (2014). The replication recipe: What makes for a convincing replication? Journal of Experimental Social Psychology, 50, 217-224. https://doi.org/10.1016/j.jesp.2013.10.005</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<monogr>
+		<title level="m" type="main">Psychological reactance: A theory of freedom and control</title>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">S</forename><surname>Brehm</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">W</forename><surname>Brehm</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1981">1981</date>
+			<publisher>Academic Press</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brehm, S. S., &amp; Brehm, J. W. (1981). Psychological reactance: A theory of freedom and control. Academic Press.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Singled out as the effect to be explained: Implications for collective self esteem</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruckmüller</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0146167212471686</idno>
+		<ptr target="https://doi.org/10.1177/0146167212471686" />
+	</analytic>
+	<monogr>
+		<title level="j">Personality and Social Psychology Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="237" to="249" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bruckmüller, S. (2013). Singled out as the effect to be explained: Implications for collective self esteem. Personality and Social Psychology Bulletin, 39(2), 237- 249. https://doi.org/10.1177/0146167212471686</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Comparison focus in intergroup comparisons: Who we compare to whom influences who we see as powerful and agentic</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruckmüller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Abele</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0146167210383581</idno>
+		<ptr target="https://doi.org/10.1177/0146167210383581" />
+	</analytic>
+	<monogr>
+		<title level="j">Personality and Social Psychology Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">36</biblScope>
+			<biblScope unit="issue">10</biblScope>
+			<biblScope unit="page" from="1424" to="1435" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bruckmüller, S., &amp; Abele, A. E. (2010). Comparison focus in intergroup comparisons: Who we compare to whom influences who we see as powerful and agentic. Personality and Social Psychology Bulletin, 36(10), 1424-1435. https://doi.org/10.1177/0146167210383581</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">One group&apos;s advantage or another group&apos;s disadvantage? How comparative framing shapes explanations of, and reactions to, workplace gender inequality</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruckmüller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Braun</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0261927X20932631</idno>
+		<ptr target="https://doi.org/10.1177/0261927X20932631" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Language and Social Psychology</title>
+		<imprint>
+			<biblScope unit="volume">39</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="457" to="475" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bruckmüller, S., &amp; Braun, M. (2020). One group&apos;s advantage or another group&apos;s disadvantage? How comparative framing shapes explanations of, and reactions to, workplace gender inequality. Journal of Language and Social Psychology, 39(4), 457-475. https://doi.org/10.1177/0261927X20932631</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Framing gender differences: Linguistic normativity affects perceptions of power and gender stereotypes</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruckmüller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hegarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">E</forename><surname>Abele</surname></persName>
+		</author>
+		<idno type="DOI">10.1002/ejsp.858</idno>
+		<ptr target="https://doi.org/10.1002/ejsp.858" />
+	</analytic>
+	<monogr>
+		<title level="j">European Journal of Social Psychology</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="210" to="218" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bruckmüller, S., Hegarty, P., &amp; Abele, A. E. (2012). Framing gender differences: Linguistic normativity affects perceptions of power and gender stereotypes. European Journal of Social Psychology, 42(2), 210-218. https://doi.org/10.1002/ejsp.858</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Is higher inequality less legitimate? Depends on how you frame it!</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruckmüller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Reese</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Martiny</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/bjso.12202</idno>
+		<ptr target="https://doi.org/10.1111/bjso.12202" />
+	</analytic>
+	<monogr>
+		<title level="j">British Journal of Social Psychology</title>
+		<imprint>
+			<biblScope unit="volume">56</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="766" to="781" />
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Bruckmüller, S., Reese, G., &amp; Martiny, S. E. (2017). Is higher inequality less legitimate? Depends on how you frame it! British Journal of Social Psychology, 56(4), 766-781. https://doi.org/10.1111/bjso.12202</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Biases in social comparative judgments: The role of nonmotivated factors in above average and comparative optimism effects</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Chambers</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">D</forename><surname>Windschitl</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-2909.130.5.813</idno>
+		<ptr target="https://doi.org/10.1037/0033-2909.130.5.813" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">130</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="813" to="838" />
+			<date type="published" when="2004">2004</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Chambers, J. R., &amp; Windschitl, P. D. (2004). Biases in social comparative judgments: The role of nonmotivated factors in above average and comparative optimism effects. Psychological Bulletin, 130(5), 813-838. https://doi.org/10.1037/0033-2909.130.5.813</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Are horses like zebras, or vice versa? Children&apos;s sensitivity to the asymmetries of directional comparisons</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Chestnut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Markman</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/cdev.12476</idno>
+		<ptr target="https://doi.org/10.1111/cdev.12476" />
+	</analytic>
+	<monogr>
+		<title level="j">Child Development</title>
+		<imprint>
+			<biblScope unit="volume">87</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="568" to="582" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Chestnut, E. K., &amp; Markman, E. M. (2016). Are horses like zebras, or vice versa? Children&apos;s sensitivity to the asymmetries of directional comparisons. Child Development, 87(2), 568-582. https://doi.org/10.1111/cdev.12476</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">Girls are as good as boys at math&quot; implies that boys are probably better: A study of expressions of gender equality</title>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">K</forename><surname>Chestnut</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">M</forename><surname>Markman</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/cogs.12637</idno>
+		<ptr target="https://doi.org/10.1111/cogs.12637" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognitive Science</title>
+		<imprint>
+			<biblScope unit="volume">42</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="2229" to="2249" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Chestnut, E. K., &amp; Markman, E. M. (2018). &quot;Girls are as good as boys at math&quot; implies that boys are probably better: A study of expressions of gender equality. Cognitive Science, 42(7), 2229-2249. https://doi.org/10.1111/cogs.12637</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<title level="m" type="main">Statistical power analysis for the behavioral sciences</title>
+		<author>
+			<persName><forename type="first">J</forename><surname>Cohen</surname></persName>
+		</author>
+		<idno type="DOI">10.4324/9780203771587</idno>
+		<ptr target="https://doi.org/10.4324/9780203771587" />
+		<imprint>
+			<date type="published" when="1988">1988</date>
+			<publisher>Lawrence Erlbaum Associates</publisher>
+		</imprint>
+	</monogr>
+	<note>2nd ed</note>
+	<note type="raw_reference">Cohen, J. (1988). Statistical power analysis for the behavioral sciences (2nd ed.). Lawrence Erlbaum Associates. https://doi.org/10.4324/9780203771587</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">Gender stereotypes influence how people explain gender disparities in the workplace</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">L</forename><surname>Cundiff</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">K</forename><surname>Vescio</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11199-016-0593-2</idno>
+		<ptr target="https://doi.org/10.1007/s11199-016-0593-2" />
+	</analytic>
+	<monogr>
+		<title level="j">Sex Roles</title>
+		<imprint>
+			<biblScope unit="volume">75</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="126" to="138" />
+			<date type="published" when="2016">2016</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Cundiff, J. L., &amp; Vescio, T. K. (2016). Gender stereotypes influence how people explain gender disparities in the workplace. Sex Roles, 75(3), 126-138. https://doi.org/10.1007/s11199-016-0593-2</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<analytic>
+		<title level="a" type="main">Framing economic inequality and policy as group disadvantages versus group advantages spurs support for action</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Dietze</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">A</forename><surname>Craig</surname></persName>
+		</author>
+		<idno type="DOI">10.1038/s41562-020-00988-4</idno>
+		<ptr target="https://doi.org/10.1038/s41562-020-00988-4" />
+	</analytic>
+	<monogr>
+		<title level="j">Nature Human Behaviour</title>
+		<imprint>
+			<biblScope unit="volume">5</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<date type="published" when="2021">2021</date>
+		</imprint>
+	</monogr>
+	<note>Article 3</note>
+	<note type="raw_reference">Dietze, P., &amp; Craig, M. A. (2021). Framing economic inequality and policy as group disadvantages versus group advantages spurs support for action. Nature Human Behaviour, 5(3), Article 3. https://doi.org/10.1038/s41562-020- 00988-4</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">Modern robust statistical methods: An easy way to maximize the accuracy and power of your research</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">M</forename><surname>Erceg-Hurn</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">M</forename><surname>Mirosevich</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0003-066X.63.7.591</idno>
+		<ptr target="https://doi.org/10.1037/0003-066X.63.7.591" />
+	</analytic>
+	<monogr>
+		<title level="j">American Psychologist</title>
+		<imprint>
+			<biblScope unit="volume">63</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="591" to="601" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Erceg-Hurn, D. M., &amp; Mirosevich, V. M. (2008). Modern robust statistical methods: An easy way to maximize the accuracy and power of your research. American Psychologist, 63(7), 591-601. https://doi.org/10.1037/0003-066X.63.7.591</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<analytic>
+		<title level="a" type="main">Similar, and similar concepts</title>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">R</forename><surname>Gleitman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Gleitman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ostrin</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/0010-0277(95)00686-9</idno>
+		<ptr target="https://doi.org/10.1016/0010-0277(95)00686-9" />
+	</analytic>
+	<monogr>
+		<title level="j">Cognition</title>
+		<imprint>
+			<biblScope unit="volume">58</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="321" to="376" />
+			<date type="published" when="1996">1996</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Gleitman, L. R., Gleitman, H., Miller, C., &amp; Ostrin, R. (1996). Similar, and similar concepts. Cognition, 58(3), 321-376. https://doi.org/10.1016/0010- 0277(95)00686-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">Asymmetric explanations of group differences: Experimental evidence of Foucault&apos;s disciplinary power</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hegarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bruckmüller</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/spc3.12017</idno>
+		<ptr target="https://doi.org/10.1111/spc3.12017" />
+	</analytic>
+	<monogr>
+		<title level="j">Social and Personality Psychology Compass</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="176" to="186" />
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hegarty, P., &amp; Bruckmüller, S. (2013). Asymmetric explanations of group differences: Experimental evidence of Foucault&apos;s disciplinary power. Social and Personality Psychology Compass, 7(3), 176-186. https://doi.org/10.1111/spc3.12017</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Androcentric reporting of gender differences in APA journals: 1965-2004</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hegarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Buechel</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/1089-2680.10.4.377</idno>
+		<ptr target="https://doi.org/10.1037/1089-2680.10.4.377" />
+	</analytic>
+	<monogr>
+		<title level="j">Review of General Psychology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="377" to="389" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hegarty, P., &amp; Buechel, C. (2006). Androcentric reporting of gender differences in APA journals: 1965-2004. Review of General Psychology, 10(4), 377-389. https://doi.org/10.1037/1089-2680.10.4.377</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<analytic>
+		<title level="a" type="main">The effects of social category norms and stereotypes on explanations for intergroup differences</title>
+		<author>
+			<persName><forename type="first">P</forename><surname>Hegarty</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Pratto</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0022-3514.80.5.723</idno>
+		<ptr target="https://doi.org/10.1037/0022-3514.80.5.723" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Personality and Social Psychology</title>
+		<imprint>
+			<biblScope unit="volume">80</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="723" to="735" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hegarty, P., &amp; Pratto, F. (2001). The effects of social category norms and stereotypes on explanations for intergroup differences. Journal of Personality and Social Psychology, 80(5), 723-735. https://doi.org/10.1037/0022-3514.80.5.723</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">The gender wage gap: 2017</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Hegewisch</surname></persName>
+		</author>
+		<ptr target="https://arc.accesslex.org/fe-curriculum/24" />
+	</analytic>
+	<monogr>
+		<title level="m">Financial Education Curriculum</title>
+		<imprint>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hegewisch, A. (2018). The gender wage gap: 2017. Financial Education Curriculum. https://arc.accesslex.org/fe-curriculum/24</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Norm theory: Comparing reality to its alternatives</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kahneman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Miller</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-295X.93.2.136</idno>
+		<ptr target="https://doi.org/10.1037/0033-295X.93.2.136" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">93</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="136" to="153" />
+			<date type="published" when="1986">1986</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kahneman, D., &amp; Miller, D. T. (1986). Norm theory: Comparing reality to its alternatives. Psychological Review, 93(2), 136-153. https://doi.org/10.1037/0033-295X.93.2.136</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<analytic>
+		<title level="a" type="main">Prospect theory: An analysis of decision under risk</title>
+		<author>
+			<persName><forename type="first">D</forename><surname>Kahneman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tversky</surname></persName>
+		</author>
+		<idno type="DOI">10.2307/1914185</idno>
+		<ptr target="https://doi.org/10.2307/1914185" />
+	</analytic>
+	<monogr>
+		<title level="j">Econometrica</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="263" to="291" />
+			<date type="published" when="1979">1979</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kahneman, D., &amp; Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263-291. https://doi.org/10.2307/1914185</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<analytic>
+		<title level="a" type="main">Child penalties across countries: Evidence and explanations</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Kleven</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Landais</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Posch</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Steinhauer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Zweimüller</surname></persName>
+		</author>
+		<idno type="DOI">10.1257/pandp.20191078</idno>
+		<ptr target="https://doi.org/10.1257/pandp.20191078" />
+	</analytic>
+	<monogr>
+		<title level="j">AEA Papers and Proceedings</title>
+		<imprint>
+			<biblScope unit="volume">109</biblScope>
+			<biblScope unit="page" from="122" to="126" />
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kleven, H., Landais, C., Posch, J., Steinhauer, A., &amp; Zweimüller, J. (2019). Child penalties across countries: Evidence and explanations. AEA Papers and Proceedings, 109, 122-126. https://doi.org/10.1257/pandp.20191078</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<monogr>
+		<title level="m" type="main">Führung messen: Inklusive Toolbox mit Messinstrumenten und Fragebögen</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kraus</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Kreitenweis</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-662-60518-9</idno>
+		<ptr target="https://doi.org/10.1007/978-3-662-60518-9" />
+		<imprint>
+			<date type="published" when="2020">2020</date>
+			<publisher>Springer</publisher>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Kraus, R., &amp; Kreitenweis, T. (2020). Führung messen: Inklusive Toolbox mit Messinstrumenten und Fragebögen. Springer. https://doi.org/10.1007/978-3- 662-60518-9</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<analytic>
+		<author>
+			<persName><forename type="first">C</forename><surname>Lopez Lloreda</surname></persName>
+		</author>
+		<ptr target="https://www.science.org/content/article/women-researchers-cited-less-men-heres-why-what-can-done" />
+	</analytic>
+	<monogr>
+		<title level="m">Women researchers are cited less than men. Here&apos;s why and what can be done about it</title>
+		<imprint>
+			<date type="published" when="2022-10-13">2022. October 13</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lopez Lloreda, C. (2022, October 13). Women researchers are cited less than men. Here&apos;s why and what can be done about it. Science. https://www.science.org/content/article/women-researchers-cited-less- men-heres-why-what-can-done</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<analytic>
+		<title level="a" type="main">Framing inequity safely: Whites&apos; motivated perceptions of racial privilege</title>
+		<author>
+			<persName><forename type="first">B</forename><forename type="middle">S</forename><surname>Lowery</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">D</forename><surname>Knowles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">M</forename><surname>Unzueta</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0146167207303016</idno>
+		<ptr target="https://doi.org/10.1177/0146167207303016" />
+	</analytic>
+	<monogr>
+		<title level="j">Personality and Social Psychology Bulletin</title>
+		<imprint>
+			<biblScope unit="volume">33</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1237" to="1250" />
+			<date type="published" when="2007">2007</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Lowery, B. S., Knowles, E. D., &amp; Unzueta, M. M. (2007). Framing inequity safely: Whites&apos; motivated perceptions of racial privilege. Personality and Social Psychology Bulletin, 33(9), 1237-1250. https://doi.org/10.1177/0146167207303016</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<analytic>
+		<title level="a" type="main">Comparison of nonparametric analysis of variance methods: A vote for van der Waerden</title>
+		<author>
+			<persName><forename type="first">H</forename><surname>Luepsen</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/03610918.2017.1353613</idno>
+		<ptr target="https://doi.org/10.1080/03610918.2017.1353613" />
+	</analytic>
+	<monogr>
+		<title level="j">Communications in Statistics: Simulation and Computation</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="2547" to="2576" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Luepsen, H. (2018). Comparison of nonparametric analysis of variance methods: A vote for van der Waerden. Communications in Statistics: Simulation and Computation, 47(9), 2547-2576. https://doi.org/10.1080/03610918.2017.1353613</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Gender gaps: Who needs to be explained?</title>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">T</forename><surname>Miller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Taylor</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">L</forename><surname>Buck</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0022-3514.61.1.5</idno>
+		<ptr target="https://doi.org/10.1037/0022-3514.61.1.5" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Personality and Social Psychology</title>
+		<imprint>
+			<biblScope unit="volume">61</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="5" to="12" />
+			<date type="published" when="1991">1991</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Miller, D. T., Taylor, B., &amp; Buck, M. L. (1991). Gender gaps: Who needs to be explained? Journal of Personality and Social Psychology, 61(1), 5-12. https://doi.org/10.1037/0022-3514.61.1.5</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">Collective guilt as distress over illegitimate intergroup inequality</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">M</forename><surname>Miron</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><forename type="middle">R</forename><surname>Branscombe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">T</forename><surname>Schmitt</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1368430206062075</idno>
+		<ptr target="https://doi.org/10.1177/1368430206062075" />
+	</analytic>
+	<monogr>
+		<title level="j">Group Processes &amp; Intergroup Relations</title>
+		<imprint>
+			<biblScope unit="volume">9</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="163" to="180" />
+			<date type="published" when="2006">2006</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Miron, A. M., Branscombe, N. R., &amp; Schmitt, M. T. (2006). Collective guilt as distress over illegitimate intergroup inequality. Group Processes &amp; Intergroup Relations, 9(2), 163-180. https://doi.org/10.1177/1368430206062075</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Die Theorie psychologischer Reaktanz</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>Raab</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Unger</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Unger</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/978-3-8349-6314-7_5</idno>
+		<ptr target="https://doi.org/10.1007/978-3-8349-6314-7_5" />
+	</analytic>
+	<monogr>
+		<title level="m">Marktpsychologie: Grundlagen und Anwendung</title>
+		<editor>
+			<persName><forename type="first">G</forename><surname>Raab</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">A</forename><surname>Unger</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">F</forename><surname>Unger</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Gabler</publisher>
+			<date type="published" when="2010">2010</date>
+			<biblScope unit="page" from="65" to="76" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Raab, G., Unger, A., &amp; Unger, F. (2010). Die Theorie psychologischer Reaktanz. In G. Raab, A. Unger, &amp; F. Unger (Eds.), Marktpsychologie: Grundlagen und Anwendung (pp. 65-76). Gabler. https://doi.org/10.1007/978-3-8349-6314- 7_5</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<analytic>
+		<title level="a" type="main">A global look at psychological barriers to women&apos;s progress in management</title>
+		<author>
+			<persName><forename type="first">V</forename><forename type="middle">E</forename><surname>Schein</surname></persName>
+		</author>
+		<idno type="DOI">10.1111/0022-4537.00235</idno>
+		<ptr target="https://doi.org/10.1111/0022-4537.00235" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Social Issues</title>
+		<imprint>
+			<biblScope unit="volume">57</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="675" to="688" />
+			<date type="published" when="2001">2001</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Schein, V. E. (2001). A global look at psychological barriers to women&apos;s progress in management. Journal of Social Issues, 57(4), 675-688. https://doi.org/10.1111/0022-4537.00235</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b36">
+	<analytic>
+		<title level="a" type="main">Is it really robust?</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Schmider</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Ziegler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Danay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Beyer</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bühner</surname></persName>
+		</author>
+		<idno type="DOI">10.1027/1614-2241/a000016</idno>
+		<ptr target="https://doi.org/10.1027/1614-2241/a000016" />
+	</analytic>
+	<monogr>
+		<title level="j">Methodology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="147" to="151" />
+			<date type="published" when="2010">2010</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Schmider, E., Ziegler, M., Danay, E., Beyer, L., &amp; Bühner, M. (2010). Is it really robust? Methodology, 6(4), 147-151. https://doi.org/10.1027/1614-2241/a000016</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b37">
+	<analytic>
+		<title level="a" type="main">Gender inequalities in the workplace: The effects of organizational structures, processes, practices, and decision makers&apos; sexism</title>
+		<author>
+			<persName><forename type="first">C</forename><surname>Stamarski</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Son</forename><surname>Hing</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2015.01400</idno>
+		<ptr target="https://doi.org/10.3389/fpsyg.2015.01400" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">6</biblScope>
+			<biblScope unit="page">1400</biblScope>
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Stamarski, C., &amp; Son Hing, L. (2015). Gender inequalities in the workplace: The effects of organizational structures, processes, practices, and decision makers&apos; sexism. Frontiers in Psychology, 6, Article 1400. https://doi.org/10.3389/fpsyg.2015.01400</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b38">
+	<analytic>
+		<title level="a" type="main">Features of similarity</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Tversky</surname></persName>
+		</author>
+		<idno type="DOI">10.1037/0033-295X.84.4.327</idno>
+		<ptr target="https://doi.org/10.1037/0033-295X.84.4.327" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Review</title>
+		<imprint>
+			<biblScope unit="volume">84</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="327" to="352" />
+			<date type="published" when="1977">1977</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Tversky, A. (1977). Features of similarity. Psychological Review, 84(4), 327-352. https://doi.org/10.1037/0033-295X.84.4.327</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b39">
+	<monogr>
+		<title level="m" type="main">The female FTSE board report 2022: What works</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Vinnicombe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Tessaro</surname></persName>
+		</author>
+		<ptr target="https://www.cranfield.ac.uk/femaleftseboardreport" />
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+		<respStmt>
+			<orgName>Cranfield University</orgName>
+		</respStmt>
+	</monogr>
+	<note type="raw_reference">Vinnicombe, S., &amp; Tessaro, M. (2022). The female FTSE board report 2022: What works? Cranfield University. https://www.cranfield.ac.uk/femaleftseboardreport</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b40">
+	<monogr>
+		<author>
+			<persName><forename type="first">E</forename><surname>Wehling</surname></persName>
+		</author>
+		<title level="m">Politisches framing: Wie eine Nation sich ihr Denken einredet und daraus Politik macht</title>
+		<imprint>
+			<publisher>Ullstein Buchverlage</publisher>
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wehling, E. (2018). Politisches framing: Wie eine Nation sich ihr Denken einredet und daraus Politik macht. Ullstein Buchverlage.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b41">
+	<analytic>
+		<title level="a" type="main">How to talk about gender inequity in the workplace: Using WAGES as an experiential learning tool to reduce reactance and promote self efficacy</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Zawadzki</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">L</forename><surname>Danube</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">A</forename><surname>Shields</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s11199-012-0181-z</idno>
+		<ptr target="https://doi.org/10.1007/s11199-012-0181-z" />
+	</analytic>
+	<monogr>
+		<title level="j">Sex Roles</title>
+		<imprint>
+			<biblScope unit="volume">67</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page" from="605" to="616" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Zawadzki, M. J., Danube, C. L., &amp; Shields, S. A. (2012). How to talk about gender inequity in the workplace: Using WAGES as an experiential learning tool to reduce reactance and promote self efficacy. Sex Roles, 67(11), 605-616. https://doi.org/10.1007/s11199-012-0181-z</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

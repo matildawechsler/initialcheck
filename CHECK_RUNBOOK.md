@@ -154,6 +154,26 @@ For the plagiarism report, a low overlap % (e.g. ~1%) is a normal, clean result.
   precedes the stated data-collection window and check the authors' footnote
   about any pre-registration deviation.
 
+### Step 2b — Check licenses + data-use terms before using the data/code
+Before you re-run the authors' analysis (Step 3) or reimplement it, verify the
+terms under which the data, code, and any third-party materials may be used.
+This is a quick read of the repository record / README / license file, not a
+full legal review.
+
+- **Identify the license** on the data and code (OSF / Zenodo / Dataverse record,
+  or an explicit `LICENSE`/`README` in the package). Common cases: CC0, CC-BY
+  (4.0/3.0), MIT, BSD, Apache-2.0, GPL, or a custom repository terms-of-use.
+- **Read the usage restrictions, not just the license.** Look for anything that
+  limits **automated / AI processing** or **redistribution** — e.g. a dataset
+  license or terms that say "no AI training / no automated processing", a
+  restricted-access dataset, or a custom "non-commercial / request-only" clause.
+- **Do not proceed with a live run or reimplementation that would violate those
+  terms.** If a restriction blocks a check, record that check as NOT CHECKED (or
+  "would require permission") and say why in the assessment.
+- **Record the finding** in `Editorial_Assessment.md` (Section 1 or the checks
+  table) and in `findings.json` (a `rows` entry, e.g. `"Data License / Use
+  Terms"`), and flag any AI-use restriction to the handling editor.
+
 ### Step 3 — ReproAI reproducibility check
 The full check lives in the external ReproAI package (`config.json` → `reproai_dir`,
 e.g. `ReproAI\<Author>`). If a check already exists for the submission, copy
@@ -395,6 +415,9 @@ These are the concrete bottlenecks hit on the first run, with fixes:
       deviations listed in the assessment.
 - [ ] Plagiarism check run; note whether it used the local PDF folder / API email
       or ran online-only.
+- [ ] License / data-use terms checked (Step 2b) before using the authors'
+      data/code; any AI-processing or redistribution restriction recorded in the
+      assessment and flagged to the editor.
 - [ ] ReproAI report present in `ReproAI check\`.
 - [ ] The ReproAI check explicitly covered the four "code runs but wrong" failure
       modes from Step 3 (raw→clean label swap, model-spec/quantity bug, stale

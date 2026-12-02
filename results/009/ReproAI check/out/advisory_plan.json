@@ -1,0 +1,43 @@
+{
+  "audit": "ReproAI reproducibility check - Kaicher, Markman & Gwilliams (2026) Lupyan-2007 replication",
+  "audit_date": "2026-10-30",
+  "package": "R2 Kaicher",
+  "remediation": [
+    {
+      "id": "KCH-001",
+      "severity": "P2",
+      "action": "Correct the §3.8 'did not deviate' statement and list each deviation from the preregistration: planned-comparison adjust (sidak vs tukey), ad-hoc cleaning (age==7->NA, gender 'make'->M), and the unregistered exploratory analyses. Reconcile the verification-trial count (9, and the 'vs 14' original) with the prereg (9 vs 10).",
+      "priority": "high"
+    },
+    {
+      "id": "KCH-002",
+      "severity": "P2",
+      "action": "Implement a genuine mixed/repeated-measures model (aov_ez or a mixed-effects model with a random participant intercept) so Block is modelled as a true within-subjects factor, OR describe the model accurately as an OLS cell-means glm with emmeans::joint_tests().",
+      "priority": "high"
+    },
+    {
+      "id": "KCH-003",
+      "severity": "P3",
+      "action": "Change the pooled and written-vs-location Condition x Block entries in Table 6 from 't' to 'F' (F(8, 666) = 0.205; F(8, 324) = 0.276).",
+      "priority": "medium"
+    },
+    {
+      "id": "KCH-004",
+      "severity": "P3",
+      "action": "Correct the power-analysis effect-size conversion: partial eta2 = 0.07 corresponds to partial Cohen's f ~ 0.27 (not 0.87). Restate using the non-partial f ~ 0.264 for consistency with the G*Power sample sizes quoted.",
+      "priority": "medium"
+    },
+    {
+      "id": "KCH-005",
+      "severity": "P3",
+      "action": "Reconcile the younger-group N (38 vs 40) between the text, the Figure 5 caption, and the per-condition counts (8+11+9+12=40). The reported df=324 match n=38.",
+      "priority": "medium"
+    },
+    {
+      "id": "KCH-006",
+      "severity": "P3",
+      "action": "Add the required AI/LLM-use statement if the journal mandates one.",
+      "priority": "low"
+    }
+  ]
+}

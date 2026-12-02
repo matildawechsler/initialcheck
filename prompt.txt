@@ -16,6 +16,13 @@ runs-and-reproduces-but-semantically-wrong model spec (wrong quantity/SE fed to
 the model), stale/version-mismatched artifacts, and a method note for every
 non-reproduced value.
 
+Before you use the authors' data or code (for the ReproAI run or a
+reimplementation), check the license and any data-use terms. Record what license
+applies and, importantly, whether the terms forbid automated / AI processing or
+redistribution. If a restriction blocks a check, record that check as NOT
+CHECKED (or "would require permission") and say why in the assessment; flag any
+AI-use restriction to the handling editor.
+
 Very clearly label everything that you did not check (e.g. in the initial
 editorial assessment file).
 

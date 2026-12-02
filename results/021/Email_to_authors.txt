@@ -1,0 +1,148 @@
+AUTHOR EMAIL: Volmer, Göritz, Baranzew, Illies & Müller
+"Replication of Comparative Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?"
+===========================================================================
+
+Two versions are provided, depending on the editorial decision:
+
+    OPTION A: send back to the authors (changes BEFORE peer review)
+    OPTION B: assign to an associate editor (findings + assessment so far)
+
+Choose the one you need and delete the other before sending.
+
+===========================================================================
+OPTION A: SEND BACK TO AUTHORS (changes before peer review)
+===========================================================================
+
+Subject: Replication Research: requested changes before peer review
+
+Dear Dr. Volmer and colleagues,
+
+Thank you for submitting your manuscript, "Replication of Comparative
+Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?", to
+Replication Research. We appreciate the effort of a close replication with a
+sizeable panel sample and the honest reporting that the original focus effects
+did not replicate.
+
+We have completed our initial editorial checks. The submission is within
+scope. Before we can send it to peer review, we ask you to address the
+following points:
+
+1. Data and code. We could not find any data or analysis code. Please deposit
+   the raw and processed data (anonymised), a codebook, the coded statements
+   (with both coders' codes), and the analysis scripts or syntax in a public
+   repository (e.g. OSF), and add the data/materials/code sections of the
+   template (3.4-3.7). Please also state which software and versions you used
+   (the text says RStudio 4.6.1, the appendix tables look like SPSS output).
+   Without these we cannot run our reproducibility check.
+
+2. Preregistration link and description. The Method section and Table 1 cite
+   osf.io/3xab8, which is private; the public registration is osf.io/ajrnm
+   (registered 12 Feb 2023). Please correct the links and state the actual
+   data-collection window. The registration contains no materials, so the
+   statement that "all materials are available in the preregistration" needs
+   correcting (please share the materials, including the English pretest and
+   coding instructions, publicly).
+
+3. Deviations from the preregistration. Please add a section listing all
+   deviations. From the registration (hypotheses, N >= 100, three exclusion
+   rules, "same analysis as the original study") we identified at least:
+   (a) parametric ANOVAs instead of the original robust trimmed-mean ANOVAs;
+   (b) six of eight exclusion categories that were not registered (< 3 years
+   of experience, age/experience plausibility, duration = -1, "fraud",
+   diverse gender, non-responses; 311 of 745 excluded cases), and a
+   definition of the "fraud" criterion; (c) the exploratory factor analysis
+   and the two new sum-score DVs; (d) the one-tailed testing mentioned in
+   Table 1, which was neither registered nor used for the F tests; (e) the
+   omission of the original metaphor hypothesis (registered, but please give
+   the reason in the text rather than "results were homogeneous"). Please also
+   report the sample-size rationale (the power field is empty).
+
+4. Exploratory vs confirmatory. The only significant focus effects (F = 8.31,
+   p = .004; F = 6.19, p = .013) come from exploratory sum-score DVs; the
+   registered relative-support DV is null (F(1, 501) = 0.56, p = .453).
+   Please label these effects as exploratory in the Abstract, Results and
+   Discussion, and report the simple effects by participant gender (the focus
+   effect appears to sit in men; Tables A.33/A.35).
+
+5. Undocumented claims. The Discussion mentions a reanalysis of the original
+   studies, "one-fifth mentioned quotas", and a reactance reading of men's
+   open answers without method, tables or numbers. Please document them
+   (or remove them).
+
+6. Statistical and reporting inconsistencies. (a) The "item difficulty index"
+   equals M/3 x 100, which is not a difficulty index (and gives -0.40 for
+   Gender Quotas); please rename/recompute; "sum scores" are item means.
+   (b) Section 4.2 says there is "no trend in the predicted direction", but
+   Tables A.11 and A.31 show differences of +.065 and +.061 in the predicted
+   direction. (c) Codable statements: 939 in the text vs 938 in Table A.5;
+   Table A.6 valid Ns sum to 725; Table A.7 sums to 819 vs 821 in the text.
+   (d) Hypothesis numbering differs between the Method (original H1/H2/H3)
+   and the Results; "Table 2" is cited for the factor loadings (Table 3);
+   Table 2 has an extra unlabeled column; Table 1's justification column
+   contains stray text; data collection is "March 2023" in one place and
+   "2022/2023" in another.
+
+7. Required sections. Please add an AI-use statement (also if none was used),
+   a Social Impact & Responsibility section, the lay summary, and ORCIDs if
+   you wish. Please also correct "Müler" / "Müller" and state whether the
+   master's thesis is publicly available.
+
+8. References. We verified all 42 references; none appears fabricated. Please
+   correct: (a) Dietze & Craig (2021): Nature Human Behaviour, 5(3), 349-360
+   (3 is the issue, not an article number); (b) Hegewisch (2018): cite the
+   IWPR fact sheet "The gender wage gap: 2017" (Fact Sheet C473,
+   https://iwpr.org/wp-content/uploads/2018/09/C473.pdf) rather than the
+   AccessLex repository; (c) Vinnicombe & Tessaro (2022): the Cranfield URL is
+   dead (current record:
+   https://dspace.lib.cranfield.ac.uk/items/2fc81f01-3606-488f-81eb-6b31d0c79164/full);
+   (d) restore hyphens lost in compound words (work-family, well-being,
+   non-normal, self-esteem, above-average, self-efficacy); (e) Raab, Unger &
+   Unger are authors of the book, not editors; (f) cite the StaRT template
+   (Roeseler et al.) in the text and add it to the list or remove it from
+   the header. Details: References_Verification_claude.md (available on
+   request).
+
+We look forward to your revised version.
+
+Kind regards,
+[Name]
+Replication Research
+
+===========================================================================
+OPTION B: ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+===========================================================================
+
+Subject: Replication Research: submission for handling (Volmer et al.)
+
+Dear [AE name],
+
+would you be willing to handle the submission "Replication of Comparative
+Framing in the Workplace: Who Is Seen as Liable for Gender Inequality?"
+(Volmer, Göritz, Baranzew, Illies & Müller)? The initial editorial checks are
+done; summary:
+
+- Study: close replication of Bruckmüller & Braun (2020) on a German online
+  panel, N = 505 (from 1250). Original focus effects on explanations and own
+  intervention suggestions not replicated; exploratory sum-score DVs show an
+  effect on support for interventions (F = 8.31, p = .004; F = 6.19, p =
+  .013), whereas the registered relative-support DV is null (p = .453).
+- Preregistration: public registration osf.io/ajrnm (12 Feb 2023, before the
+  stated March 2023 data collection) but very thin; the manuscript cites the
+  private osf.io/3xab8. Undisclosed deviations: parametric ANOVA vs the
+  original robust ANOVA, 6 of 8 exclusion categories (311 cases, incl. an
+  undefined "fraud" criterion of 210), EFA and new DVs, a one-tailed claim.
+  No deviations section.
+- Data/code: none shared, so the reproducibility check could not be run
+  (internal audit of 276 appendix values: 249 match, 7 discrepant).
+- Technical: plagiarism check 0.9% overlap (thesis not compared); references
+  verified (none fabricated, 3 need correction); no AI-use statement; no
+  Social Impact section.
+- Not checked: Grammarly screening, Problematic Paper Screener, PubPeer,
+  ReproCrowd bundle, anything from raw data, original-study numbers.
+
+My recommendation: obtain data/code and a deviations section before review
+(the list of requested changes is in the send-back email above). Full report:
+Editorial_Assessment.md and OUTCOMES.html.
+
+Best wishes,
+[Name]

@@ -1,0 +1,278 @@
+[OK        ] A flow | sum of exclusions | reported=745 | recomputed=745 
+[OK        ] A flow | 1250 - exclusions = final N | reported=505 | recomputed=505 
+[OK        ] A flow | exclusion % (59.6) | reported=59.6 | recomputed=59.6 
+[OK        ] A flow | women+men = 505 | reported=505 | recomputed=505 
+[OK        ] A flow | % women (56.4) | reported=56.4 | recomputed=56.43564 
+[OK        ] A flow | occupational levels sum | reported=505 | recomputed=505 
+[OK        ] A flow | % occ level junior | reported=7.7 | recomputed=7.72277 
+[OK        ] A flow | % occ level intermediate | reported=40.2 | recomputed=40.19802 
+[OK        ] A flow | % occ level senior | reported=37.4 | recomputed=37.42574 
+[OK        ] A flow | % occ level very senior | reported=14.7 | recomputed=14.65347 
+[OK        ] A flow | mean occupational level (2.59) | reported=2.59 | recomputed=2.5901 
+[OK        ] A flow | mean gender code (1.44) | reported=1.44 | recomputed=1.43564 
+[OK        ] A flow | mean cond code (1.48) = 1+240/505 | reported=1.48 | recomputed=1.47525 
+[OK        ] A flow | 95.25% Germany/DACH implies integer n | reported=95.25 | recomputed=95.24752 n=481 of 505
+[OK        ] A flow | A.11 cell Ns sum to 480 | reported=480 | recomputed=480 
+[OK        ] A flow | A.16 cell Ns sum to 476 | reported=476 | recomputed=476 
+[OK        ] A flow | A.31 cell Ns sum to 505 | reported=505 | recomputed=505 
+[OK        ] A flow | A.4 missing: 480+25 / 476+29 | reported=505 | recomputed=505 analysis-level attrition 25 (explanations) / 29 (interventions) not in the exclusion flow
+[DISCREPANT] A flow | statements: text 939 vs Table A.5 938 | reported=939 | recomputed=938 text says 939; Table A.5 prints 938 and its footnote says 'a total sum score of 939'
+[DISCREPANT] A flow | sum of N valid in Table A.6 (focus stmt 1-9) vs 938 | reported=938 | recomputed=725 gap of 213; statement-1 N=382 although 479 participants have >=1 statement
+[DISCREPANT] A flow | sum of N valid in Table A.7 (cat int 1-6) vs 821 | reported=821 | recomputed=819 gap of 2
+[OK        ] B one-sample | A.8-10 explanation focus: SE | reported=0.03247 | recomputed=0.03247 
+[OK        ] B one-sample | A.8-10 explanation focus: t | reported=6.664 | recomputed=6.66482 from rounded M/SE
+[OK        ] B one-sample | A.8-10 explanation focus: d = M/SD | reported=0.304 | recomputed=0.30421 
+[OK        ] B one-sample | A.8-10 explanation focus: d CI lower | reported=0.213 | recomputed=0.21254 
+[OK        ] B one-sample | A.8-10 explanation focus: d CI upper | reported=0.396 | recomputed=0.39556 
+[OK        ] B one-sample | A.8-10 explanation focus: two-sided p (<.001) | reported=<.001 | recomputed=0.0 
+[OK        ] B one-sample | A.8-10 explanation focus: lower bound (table prints 'inf' upper) | reported=0.1629 | recomputed=0.16286 table A.9 CI is ONE-sided (t_.95), whereas A.29 is two-sided
+[OK        ] B one-sample | A.13-15 intervention focus: SE | reported=0.035 | recomputed=0.03511 
+[OK        ] B one-sample | A.13-15 intervention focus: t | reported=-5.078 | recomputed=-5.06985 from rounded M/SE
+[OK        ] B one-sample | A.13-15 intervention focus: d = M/SD | reported=-0.233 | recomputed=-0.23238 
+[OK        ] B one-sample | A.13-15 intervention focus: d CI lower | reported=-0.324 | recomputed=-0.3233 
+[OK        ] B one-sample | A.13-15 intervention focus: d CI upper | reported=-0.142 | recomputed=-0.14122 
+[OK        ] B one-sample | A.13-15 intervention focus: two-sided p (<.001) | reported=<.001 | recomputed=0.0 
+[OK        ] B one-sample | A.13-15 intervention focus: upper bound (table prints '-Inf' lower) | reported=-0.12 | recomputed=-0.12014 table A.14 CI is ONE-sided
+[OK        ] B one-sample | A.28-30 conceptual diff: SE | reported=0.04879 | recomputed=0.04879 
+[OK        ] B one-sample | A.28-30 conceptual diff: t | reported=-10.125 | recomputed=-10.12614 from rounded M/SE
+[OK        ] B one-sample | A.28-30 conceptual diff: d = M/SD | reported=-0.451 | recomputed=-0.45061 
+[OK        ] B one-sample | A.28-30 conceptual diff: d CI lower | reported=-0.542 | recomputed=-0.54195 
+[OK        ] B one-sample | A.28-30 conceptual diff: d CI upper | reported=-0.359 | recomputed=-0.35886 
+[OK        ] B one-sample | A.28-30 conceptual diff: two-sided p (<.001) | reported=<.001 | recomputed=0.0 
+[OK        ] B one-sample | A.28-30 conceptual diff: 95% CI of difference (two-sided) | reported=-0.5899,-0.3982 | recomputed=-0.5899,-0.3982 
+[OK        ] C ANOVA | A.11/12 explanation focus: error SS (sum (n-1)SD^2) | reported=241.833 | recomputed=241.82502 rebuilt from rounded cell SDs
+[OK        ] C ANOVA | A.11/12 explanation focus: error df | reported=476 | recomputed=476 
+[OK        ] C ANOVA | A.11/12 explanation focus: cond SS | reported=0.52 | recomputed=0.51851 
+[OK        ] C ANOVA | A.11/12 explanation focus: cond F(1,476) rebuilt from cell stats | reported=1.023 | recomputed=1.02061 
+[OK        ] C ANOVA | A.11/12 explanation focus: cond p from reported F | reported=0.312 | recomputed=0.31232 p-range from F rounding: 0.3122-0.3124
+[OK        ] C ANOVA | A.11/12 explanation focus: cond partial eta2 from reported F | reported=0.002 | recomputed=0.00214 
+[OK        ] C ANOVA | A.11/12 explanation focus: sex SS | reported=0.036 | recomputed=0.03612 
+[OK        ] C ANOVA | A.11/12 explanation focus: sex F(1,476) rebuilt from cell stats | reported=0.071 | recomputed=0.07111 
+[OK        ] C ANOVA | A.11/12 explanation focus: sex p from reported F | reported=0.79 | recomputed=0.79 p-range from F rounding: 0.7893-0.7907
+[OK        ] C ANOVA | A.11/12 explanation focus: sex partial eta2 from reported F | reported=0.0 | recomputed=0.00015 
+[OK        ] C ANOVA | A.11/12 explanation focus: inter SS | reported=0.006 | recomputed=0.00562 
+[OK        ] C ANOVA | A.11/12 explanation focus: inter F(1,476) rebuilt from cell stats | reported=0.011 | recomputed=0.01105 
+[OK        ] C ANOVA | A.11/12 explanation focus: inter p from reported F | reported=0.916 | recomputed=0.91651 p-range from F rounding: 0.9146-0.9184
+[OK        ] C ANOVA | A.11/12 explanation focus: inter partial eta2 from reported F | reported=0.0 | recomputed=2e-05 
+[OK        ] C ANOVA | A.16/17 intervention focus: error SS (sum (n-1)SD^2) | reported=278.112 | recomputed=278.08594 rebuilt from rounded cell SDs
+[OK        ] C ANOVA | A.16/17 intervention focus: error df | reported=472 | recomputed=472 
+[OK        ] C ANOVA | A.16/17 intervention focus: cond SS | reported=0.001 | recomputed=0.00143 
+[OK        ] C ANOVA | A.16/17 intervention focus: cond F(1,472) rebuilt from cell stats | reported=0.002 | recomputed=0.00243 
+[OK        ] C ANOVA | A.16/17 intervention focus: cond p from reported F | reported=0.961 | recomputed=0.96435 p-range from F rounding: 0.9601-0.9691
+[OK        ] C ANOVA | A.16/17 intervention focus: cond partial eta2 from reported F | reported=0.0 | recomputed=0.0 
+[OK        ] C ANOVA | A.16/17 intervention focus: sex SS | reported=0.54 | recomputed=0.53217 
+[OK        ] C ANOVA | A.16/17 intervention focus: sex F(1,472) rebuilt from cell stats | reported=0.916 | recomputed=0.90325 
+[OK        ] C ANOVA | A.16/17 intervention focus: sex p from reported F | reported=0.339 | recomputed=0.33902 p-range from F rounding: 0.3389-0.3391
+[OK        ] C ANOVA | A.16/17 intervention focus: sex partial eta2 from reported F | reported=0.002 | recomputed=0.00194 
+[OK        ] C ANOVA | A.16/17 intervention focus: inter SS | reported=0.243 | recomputed=0.2418 
+[OK        ] C ANOVA | A.16/17 intervention focus: inter F(1,472) rebuilt from cell stats | reported=0.412 | recomputed=0.41042 
+[OK        ] C ANOVA | A.16/17 intervention focus: inter p from reported F | reported=0.521 | recomputed=0.52127 p-range from F rounding: 0.5210-0.5215
+[OK        ] C ANOVA | A.16/17 intervention focus: inter partial eta2 from reported F | reported=0.001 | recomputed=0.00087 
+[OK        ] C ANOVA | A.31/32 conceptual diff: error SS (sum (n-1)SD^2) | reported=604.195 | recomputed=604.23159 rebuilt from rounded cell SDs
+[OK        ] C ANOVA | A.31/32 conceptual diff: error df | reported=501 | recomputed=501 
+[OK        ] C ANOVA | A.31/32 conceptual diff: cond SS | reported=0.681 | recomputed=0.68748 
+[OK        ] C ANOVA | A.31/32 conceptual diff: cond F(1,501) rebuilt from cell stats | reported=0.564 | recomputed=0.57002 
+[OK        ] C ANOVA | A.31/32 conceptual diff: cond p from reported F | reported=0.453 | recomputed=0.45301 p-range from F rounding: 0.4528-0.4532
+[OK        ] C ANOVA | A.31/32 conceptual diff: cond partial eta2 from reported F | reported=0.001 | recomputed=0.00112 
+[OK        ] C ANOVA | A.31/32 conceptual diff: sex SS | reported=0.01 | recomputed=0.00895 
+[OK        ] C ANOVA | A.31/32 conceptual diff: sex F(1,501) rebuilt from cell stats | reported=0.008 | recomputed=0.00742 
+[OK        ] C ANOVA | A.31/32 conceptual diff: sex p from reported F | reported=0.928 | recomputed=0.92877 p-range from F rounding: 0.9266-0.9310
+[OK        ] C ANOVA | A.31/32 conceptual diff: sex partial eta2 from reported F | reported=0.0 | recomputed=2e-05 
+[OK        ] C ANOVA | A.31/32 conceptual diff: inter SS | reported=1.296 | recomputed=1.30134 
+[OK        ] C ANOVA | A.31/32 conceptual diff: inter F(1,501) rebuilt from cell stats | reported=1.074 | recomputed=1.07901 
+[OK        ] C ANOVA | A.31/32 conceptual diff: inter p from reported F | reported=0.3 | recomputed=0.30054 p-range from F rounding: 0.3004-0.3007
+[OK        ] C ANOVA | A.31/32 conceptual diff: inter partial eta2 from reported F | reported=0.002 | recomputed=0.00214 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: error SS (sum (n-1)SD^2) | reported=747.841 | recomputed=747.84213 rebuilt from rounded cell SDs
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: error df | reported=501 | recomputed=501 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: cond SS | reported=12.407 | recomputed=12.41164 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: cond F(1,501) rebuilt from cell stats | reported=8.312 | recomputed=8.3149 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: cond p from reported F | reported=0.004 | recomputed=0.00411 p-range from F rounding: 0.0041-0.0041
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: cond partial eta2 from reported F | reported=0.016 | recomputed=0.01632 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: sex SS | reported=44.404 | recomputed=44.40537 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: sex F(1,501) rebuilt from cell stats | reported=29.748 | recomputed=29.74837 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: sex p from reported F ('<.001') | reported=<.001 | recomputed=0.0 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: sex partial eta2 from reported F | reported=0.056 | recomputed=0.05605 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: inter SS | reported=2.364 | recomputed=2.36399 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: inter F(1,501) rebuilt from cell stats | reported=1.584 | recomputed=1.5837 
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: inter p from reported F | reported=0.209 | recomputed=0.20877 p-range from F rounding: 0.2087-0.2088
+[OK        ] C ANOVA | A.33/34 Sum_Int_women_org: inter partial eta2 from reported F | reported=0.003 | recomputed=0.00315 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: error SS (sum (n-1)SD^2) | reported=747.914 | recomputed=747.91525 rebuilt from rounded cell SDs
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: error df | reported=501 | recomputed=501 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: cond SS | reported=9.237 | recomputed=9.23483 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: cond F(1,501) rebuilt from cell stats | reported=6.188 | recomputed=6.18606 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: cond p from reported F | reported=0.013 | recomputed=0.01319 p-range from F rounding: 0.0132-0.0132
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: cond partial eta2 from reported F | reported=0.012 | recomputed=0.0122 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: sex SS | reported=62.015 | recomputed=62.00956 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: sex F(1,501) rebuilt from cell stats | reported=41.541 | recomputed=41.53785 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: sex p from reported F ('<.001') | reported=<.001 | recomputed=0.0 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: sex partial eta2 from reported F | reported=0.077 | recomputed=0.07657 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: inter SS | reported=3.682 | recomputed=3.68359 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: inter F(1,501) rebuilt from cell stats | reported=2.467 | recomputed=2.46749 
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: inter p from reported F | reported=0.117 | recomputed=0.11689 p-range from F rounding: 0.1169-0.1169
+[OK        ] C ANOVA | A.35/36 Total_Int_Scale: inter partial eta2 from reported F | reported=0.005 | recomputed=0.0049 
+[OK        ] C ANOVA | A.12: R2 | reported=0.002 | recomputed=0.0023 
+[OK        ] C ANOVA | A.12: adj R2 | reported=-0.004 | recomputed=-0.00399 
+[OK        ] C ANOVA | A.17: R2 | reported=0.003 | recomputed=0.00294 
+[OK        ] C ANOVA | A.17: adj R2 | reported=-0.003 | recomputed=-0.00339 
+[OK        ] C ANOVA | A.32: R2 | reported=0.003 | recomputed=0.00295 
+[OK        ] C ANOVA | A.32: adj R2 | reported=-0.003 | recomputed=-0.00302 
+[OK        ] C ANOVA | A.34: R2 | reported=0.071 | recomputed=0.07115 
+[OK        ] C ANOVA | A.34: adj R2 | reported=0.066 | recomputed=0.06558 
+[OK        ] C ANOVA | A.36: R2 | reported=0.088 | recomputed=0.08834 
+[OK        ] C ANOVA | A.36: adj R2 | reported=0.083 | recomputed=0.08288 
+[OK        ] C ANOVA | A.12: corrected total SS = SD^2 (n-1) | reported=242.39 | recomputed=242.38983 
+[OK        ] C ANOVA | A.17: corrected total SS = SD^2 (n-1) | reported=278.934 | recomputed=278.7091 
+[OK        ] C ANOVA | A.32: corrected total SS = SD^2 (n-1) | reported=605.982 | recomputed=605.98748 
+[OK        ] C ANOVA | A.34: corrected total SS = SD^2 (n-1) | reported=805.121 | recomputed=805.12412 
+[OK        ] C ANOVA | A.36: corrected total SS = SD^2 (n-1) | reported=820.384 | recomputed=820.38206 
+[OK        ] C ANOVA | A.12 intercept F = 22.062/.508 | reported=43.425 | recomputed=43.42913 
+[OK        ] C ANOVA | A.12 total SS = corrected + n*M^2 | reported=264.862 | recomputed=264.8679 
+[OK        ] C text | text: F(1,501)=8.31 p=.004 | reported=0.004 | recomputed=0.00411 
+[OK        ] C text | text: F(1,501)=29.75 p<.001 | reported=<.001 | recomputed=0.0 
+[OK        ] C text | text: F(1,501)=6.19 p=.013 | reported=0.013 | recomputed=0.01317 
+[OK        ] C text | text: F(1,501)=41.54 p<.001 | reported=<.001 | recomputed=0.0 
+[OK        ] C text | text: eta2p .02 for F=8.31 (table .016) | reported=0.02 | recomputed=0.01632 
+[OK        ] C text | text: eta2p .01 for F=6.19 (table .012) | reported=0.01 | recomputed=0.0122 
+[OK        ] D marginals | expl: wf total mean | reported=0.2479 | recomputed=0.24788 
+[OK        ] D marginals | expl: mf total mean | reported=0.1824 | recomputed=0.18243 
+[OK        ] D marginals | expl: female total mean | reported=0.2086 | recomputed=0.2086 
+[OK        ] D marginals | expl: male total mean | reported=0.2264 | recomputed=0.22639 
+[OK        ] D marginals | expl: grand mean | reported=0.2164 | recomputed=0.21638 
+[OK        ] D marginals | int: wf total mean | reported=-0.183 | recomputed=-0.18259 
+[OK        ] D marginals | int: mf total mean | reported=-0.174 | recomputed=-0.17349 
+[OK        ] D marginals | int: female total mean | reported=-0.209 | recomputed=-0.20832 
+[OK        ] D marginals | int: male total mean | reported=-0.139 | recomputed=-0.13909 
+[OK        ] D marginals | int: grand mean | reported=-0.178 | recomputed=-0.17821 
+[OK        ] D marginals | diff: wf total mean | reported=-0.465 | recomputed=-0.46483 
+[OK        ] D marginals | diff: mf total mean | reported=-0.526 | recomputed=-0.52612 
+[OK        ] D marginals | diff: female total mean | reported=-0.5 | recomputed=-0.49974 
+[OK        ] D marginals | diff: male total mean | reported=-0.486 | recomputed=-0.48648 
+[OK        ] D marginals | diff: grand mean | reported=-0.494 | recomputed=-0.49396 
+[OK        ] D marginals | sum8: wf total mean | reported=1.5118 | recomputed=1.51182 
+[OK        ] D marginals | sum8: mf total mean | reported=1.2109 | recomputed=1.21091 
+[OK        ] D marginals | sum8: female total mean | reported=1.6272 | recomputed=1.62719 
+[OK        ] D marginals | sum8: male total mean | reported=1.0341 | recomputed=1.03408 
+[OK        ] D marginals | sum8: grand mean | reported=1.3688 | recomputed=1.36881 
+[OK        ] D marginals | tot10: wf total mean | reported=1.2551 | recomputed=1.25509 
+[OK        ] D marginals | tot10: mf total mean | reported=1.0017 | recomputed=1.0017 
+[OK        ] D marginals | tot10: female total mean | reported=1.4396 | recomputed=1.43965 
+[OK        ] D marginals | tot10: male total mean | reported=0.7395 | recomputed=0.73957 
+[OK        ] D marginals | tot10: grand mean | reported=1.1347 | recomputed=1.13467 
+[OK        ] D Table 1 d | expl: focus effect d (Table 1, pooled SD) | reported=0.09 | recomputed=0.092 
+[OK        ] D Table 1 d | int: focus effect d (Table 1, pooled SD) | reported=-0.01 | recomputed=-0.01187 
+[OK        ] D Table 1 d | diff: focus effect d (Table 1, pooled SD) | reported=0.06 | recomputed=0.05586 
+[OK        ] D Table 1 d | sum8: focus effect d (Table 1, pooled SD) | reported=0.24 | recomputed=0.23954 
+[OK        ] D Table 1 d | tot10: focus effect d (Table 1, pooled SD) | reported=0.2 | recomputed=0.19939 
+[OK        ] D Table 1 d | sum8: participant-gender d (.48) | reported=0.48 | recomputed=0.48206 
+[OK        ] D Table 1 d | tot10: participant-gender d (.57) | reported=0.57 | recomputed=0.56971 
+[DISCREPANT] D direction | A.11: women-focused minus men-focused on explanation focus (predicted > 0) | reported=s4.2: 'no trend in the predicted direction' | recomputed=0.0655 +.065 IS in the predicted direction (Table 1 comment also says so) -> s4.2 claim not supported for explanations
+[DISCREPANT] D direction | A.31: women-focused minus men-focused on relative support (predicted > 0) | reported=s4.2: 'no trend in the predicted direction' | recomputed=0.061 +.061 in predicted direction -> s4.2 claim not supported for the support DV
+[INFO      ] D direction | A.16: women-focused minus men-focused on intervention focus (predicted > 0) | reported=predicted >0 | recomputed=-0.009 -.009: opposite sign but ~0
+[INFO      ] D exploratory | sum8: simple focus effect among women participants (wf minus mf) | reported=not reported by authors | recomputed=diff=0.178, t(501)=1.23, p=0.2190 
+[INFO      ] D exploratory | sum8: simple focus effect among men participants (wf minus mf) | reported=not reported by authors | recomputed=diff=0.455, t(501)=2.76, p=0.0060 
+[INFO      ] D exploratory | tot10: simple focus effect among women participants (wf minus mf) | reported=not reported by authors | recomputed=diff=0.101, t(501)=0.69, p=0.4880 
+[INFO      ] D exploratory | tot10: simple focus effect among men participants (wf minus mf) | reported=not reported by authors | recomputed=diff=0.446, t(501)=2.70, p=0.0071 
+[OK        ] E item difficulty | Leadership and Career Training: pi vs M/3*100 | reported=38.75 | recomputed=38.66667 
+[INFO      ] E item difficulty | Leadership and Career Training: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=38.75 | recomputed=69.33333 standard formula would give 69.3 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Mentoring Programs: pi vs M/3*100 | reported=31.67 | recomputed=31.66667 
+[INFO      ] E item difficulty | Mentoring Programs: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=31.67 | recomputed=65.83333 standard formula would give 65.8 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Female Role Models: pi vs M/3*100 | reported=50.01 | recomputed=50.0 
+[INFO      ] E item difficulty | Female Role Models: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=50.01 | recomputed=75.0 standard formula would give 75.0 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Recognition of Successful Women: pi vs M/3*100 | reported=29.04 | recomputed=29.0 
+[INFO      ] E item difficulty | Recognition of Successful Women: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=29.04 | recomputed=64.5 standard formula would give 64.5 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Objective Evaluation Criteria: pi vs M/3*100 | reported=55.44 | recomputed=55.33333 
+[INFO      ] E item difficulty | Objective Evaluation Criteria: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=55.44 | recomputed=77.66667 standard formula would give 77.7 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Diversity Training: pi vs M/3*100 | reported=42.77 | recomputed=42.66667 
+[INFO      ] E item difficulty | Diversity Training: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=42.77 | recomputed=71.33333 standard formula would give 71.3 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Work-Life Balance Programs: pi vs M/3*100 | reported=65.94 | recomputed=66.0 
+[INFO      ] E item difficulty | Work-Life Balance Programs: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=65.94 | recomputed=83.0 standard formula would give 83.0 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Hiring Process Review: pi vs M/3*100 | reported=51.29 | recomputed=51.33333 
+[INFO      ] E item difficulty | Hiring Process Review: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=51.29 | recomputed=75.66667 standard formula would give 75.7 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Gender Quotas: pi vs M/3*100 | reported=-0.4 | recomputed=-0.33333 
+[INFO      ] E item difficulty | Gender Quotas: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=-0.4 | recomputed=49.83333 standard formula would give 49.8 (informational: the paper's pi follows M/3*100 instead)
+[OK        ] E item difficulty | Preferential Hiring of Women: pi vs M/3*100 | reported=13.6 | recomputed=13.66667 
+[INFO      ] E item difficulty | Preferential Hiring of Women: pi vs (M+3)/6*100 [standard 0-100 difficulty for a -3..3 scale] | reported=13.6 | recomputed=56.83333 standard formula would give 56.8 (informational: the paper's pi follows M/3*100 instead)
+[DISCREPANT] E item difficulty | pi (Gender Quotas) = -0.40 is impossible for a difficulty index (defined on 0-100) | reported=-0.4 | recomputed=valid range 0-100 pi = M/3*100 is a scaled mean, not an item difficulty; 'difficult to solve' wording (text) does not apply to an attitude scale
+[OK        ] E item difficulty | SD <= sqrt(9-M^2) (bound for a -3..3 variable) | reported=all items | recomputed=0.76998 
+[OK        ] E scale means | 8-item mean (A.33 1.3688) = sum(M)/8 | reported=1.3688 | recomputed=1.3675 
+[OK        ] E scale means | 10-item mean (A.35 1.1347) = sum(M)/10 | reported=1.1347 | recomputed=1.134 
+[DISCREPANT] E scale means | A.33/A.35 are item MEANS (range -3..3) but text calls them 'sum scores' | reported='sum score' | recomputed=mean of items labelling only
+[OK        ] E scale means | diff score A.31 (-.4941) = mean(women items) - mean(org items) | reported=-0.4941 | recomputed=-0.495 
+[OK        ] E alpha | A.23 scale mean if 'Leadership and Career Training' deleted | reported=9.788 | recomputed=9.78 
+[OK        ] E alpha | A.23 scale mean if 'Mentoring Programs' deleted | reported=10.0 | recomputed=9.99 
+[OK        ] E alpha | A.23 scale mean if 'Female Role Models' deleted | reported=9.448 | recomputed=9.44 
+[OK        ] E alpha | A.23 scale mean if 'Recognition of Successful Women' deleted | reported=10.079 | recomputed=10.07 
+[OK        ] E alpha | A.23 scale mean if 'Objective Evaluation Criteria' deleted | reported=9.287 | recomputed=9.28 
+[OK        ] E alpha | A.23 scale mean if 'Diversity Training' deleted | reported=9.667 | recomputed=9.66 
+[OK        ] E alpha | A.23 scale mean if 'Work-Life Balance Programs' deleted | reported=8.972 | recomputed=8.96 
+[OK        ] E alpha | A.23 scale mean if 'Hiring Process Review' deleted | reported=9.412 | recomputed=9.4 
+[OK        ] E alpha | A.27 scale mean if 'Leadership and Career Training' deleted | reported=10.184 | recomputed=10.18 
+[OK        ] E alpha | A.27 scale mean if 'Mentoring Programs' deleted | reported=10.396 | recomputed=10.39 
+[OK        ] E alpha | A.27 scale mean if 'Female Role Models' deleted | reported=9.844 | recomputed=9.84 
+[OK        ] E alpha | A.27 scale mean if 'Recognition of Successful Women' deleted | reported=10.475 | recomputed=10.47 
+[OK        ] E alpha | A.27 scale mean if 'Objective Evaluation Criteria' deleted | reported=9.683 | recomputed=9.68 
+[OK        ] E alpha | A.27 scale mean if 'Diversity Training' deleted | reported=10.063 | recomputed=10.06 
+[OK        ] E alpha | A.27 scale mean if 'Work-Life Balance Programs' deleted | reported=9.368 | recomputed=9.36 
+[OK        ] E alpha | A.27 scale mean if 'Hiring Process Review' deleted | reported=9.808 | recomputed=9.8 
+[OK        ] E alpha | A.27 scale mean if 'Gender Quotas' deleted | reported=11.358 | recomputed=11.35 
+[OK        ] E alpha | A.27 scale mean if 'Preferential Hiring of Women' deleted | reported=10.939 | recomputed=10.93 
+[OK        ] E alpha | A.25 scale mean if deleted (.408 / -.012) = M of the other item | reported=.408/-.012 | recomputed=0.41/-0.01 
+[OK        ] E alpha | A.22 alpha 8 items (.892) from A.23 item stats | reported=0.892 | recomputed=0.89187 implied total var per item: 102.3, 102.2, 102.2, 102.2, 102.2, 102.3, 102.2, 102.2
+[OK        ] E alpha | var of 8-item total from A.33 SD, (1.26391*8)^2 | reported=102.2206646444983 | recomputed=102.23798 cross-table check A.23 vs A.33
+[OK        ] E alpha | A.26 alpha 10 items (.896) from A.27 item stats | reported=0.896 | recomputed=0.89634 implied total var per item: 162.8, 162.8, 162.7, 162.8, 162.7, 162.8, 162.7, 162.7, 162.8, 162.8
+[OK        ] E alpha | var of 10-item total from A.35 SD, (1.27583*10)^2 | reported=162.7669964901685 | recomputed=162.77422 cross-table check A.27 vs A.35
+[OK        ] E alpha | A.24 alpha 2 items (.820) from covariance with r_it=.698 | reported=0.82 | recomputed=0.81954 
+[OK        ] E alpha | A.24 standardized alpha (.822) = 2r/(1+r) | reported=0.822 | recomputed=0.82214 
+[OK        ] E alpha | A.25 squared multiple corr (.488) = r^2 | reported=0.488 | recomputed=0.4872 
+[OK        ] E alpha | A.25 scale variance if deleted (4.024/4.972) = SD^2 of the other item | reported=4.024/4.972 | recomputed=4.040/4.973 
+[OK        ] E Table 2 | Leadership and Career Training: rit_2 vs A.23/A.25 | reported=0.7 | recomputed=0.696 
+[OK        ] E Table 2 | Leadership and Career Training: rit_1 vs A.27 | reported=0.67 | recomputed=0.674 
+[OK        ] E Table 2 | Mentoring Programs: rit_2 vs A.23/A.25 | reported=0.71 | recomputed=0.708 
+[OK        ] E Table 2 | Mentoring Programs: rit_1 vs A.27 | reported=0.71 | recomputed=0.711 
+[OK        ] E Table 2 | Female Role Models: rit_2 vs A.23/A.25 | reported=0.76 | recomputed=0.764 
+[OK        ] E Table 2 | Female Role Models: rit_1 vs A.27 | reported=0.73 | recomputed=0.733 
+[OK        ] E Table 2 | Recognition of Successful Women: rit_2 vs A.23/A.25 | reported=0.7 | recomputed=0.697 
+[OK        ] E Table 2 | Recognition of Successful Women: rit_1 vs A.27 | reported=0.71 | recomputed=0.709 
+[OK        ] E Table 2 | Objective Evaluation Criteria: rit_2 vs A.23/A.25 | reported=0.54 | recomputed=0.536 
+[OK        ] E Table 2 | Objective Evaluation Criteria: rit_1 vs A.27 | reported=0.49 | recomputed=0.493 
+[OK        ] E Table 2 | Diversity Training: rit_2 vs A.23/A.25 | reported=0.72 | recomputed=0.718 
+[OK        ] E Table 2 | Diversity Training: rit_1 vs A.27 | reported=0.71 | recomputed=0.712 
+[OK        ] E Table 2 | Work-Life Balance Programs: rit_2 vs A.23/A.25 | reported=0.55 | recomputed=0.549 
+[OK        ] E Table 2 | Work-Life Balance Programs: rit_1 vs A.27 | reported=0.53 | recomputed=0.534 
+[OK        ] E Table 2 | Hiring Process Review: rit_2 vs A.23/A.25 | reported=0.68 | recomputed=0.676 
+[OK        ] E Table 2 | Hiring Process Review: rit_1 vs A.27 | reported=0.7 | recomputed=0.698 
+[OK        ] E Table 2 | Gender Quotas: rit_2 vs A.23/A.25 | reported=0.7 | recomputed=0.698 
+[OK        ] E Table 2 | Gender Quotas: rit_1 vs A.27 | reported=0.53 | recomputed=0.529 
+[OK        ] E Table 2 | Preferential Hiring of Women: rit_2 vs A.23/A.25 | reported=0.7 | recomputed=0.698 
+[OK        ] E Table 2 | Preferential Hiring of Women: rit_1 vs A.27 | reported=0.68 | recomputed=0.679 
+[OK        ] F EFA | initial eigenvalues sum = 10 items | reported=10.0 | recomputed=9.999 
+[OK        ] F EFA | eigenvalue 1: % of variance | reported=52.952 | recomputed=52.95 
+[OK        ] F EFA | eigenvalue 2: % of variance | reported=10.814 | recomputed=10.81 
+[OK        ] F EFA | eigenvalue 3: % of variance | reported=8.484 | recomputed=8.48 
+[OK        ] F EFA | eigenvalue 4: % of variance | reported=6.201 | recomputed=6.2 
+[OK        ] F EFA | eigenvalue 5: % of variance | reported=5.396 | recomputed=5.4 
+[OK        ] F EFA | eigenvalue 6: % of variance | reported=4.502 | recomputed=4.5 
+[OK        ] F EFA | eigenvalue 7: % of variance | reported=3.38 | recomputed=3.38 
+[OK        ] F EFA | eigenvalue 8: % of variance | reported=3.157 | recomputed=3.16 
+[OK        ] F EFA | eigenvalue 9: % of variance | reported=2.642 | recomputed=2.64 
+[OK        ] F EFA | eigenvalue 10: % of variance | reported=2.472 | recomputed=2.47 
+[OK        ] F EFA | cumulative % after factor 2 (63.767) | reported=63.767 | recomputed=63.766 
+[OK        ] F EFA | cumulative % after factor 10 (100) | reported=100.0 | recomputed=100.0 
+[OK        ] F EFA | ML extraction cumulative (31.730+25.800) | reported=57.53 | recomputed=57.53 
+[OK        ] F EFA | rotation cumulative (38.370+19.160) | reported=57.53 | recomputed=57.53 
+[INFO      ] F EFA | text 38.37%/19.16% are ROTATED variance shares (eigenvalue shares are 52.95/10.81) | reported=38.37/19.16 | recomputed=rotated not an error, but the eigenvalue>1 criterion and the % quoted refer to different tables
+[OK        ] F EFA | Bartlett df = p(p-1)/2 | reported=45 | recomputed=45.0 
+[OK        ] F EFA | SS of printed F1 loadings vs rotated SS 3.837 | reported=3.837 | recomputed=3.8157 printed 3.816 (loadings <.30 suppressed): plausible
+[OK        ] F EFA | SS of printed F2 loadings vs rotated SS 1.916 | reported=1.916 | recomputed=1.71036 printed 1.710; remainder 0.206 spread over 5 suppressed loadings (avg |.18|): plausible
+[INFO      ] F EFA | quota item communality >= .986^2 | reported=<1 | recomputed=0.9722 near-Heywood: factor 2 is essentially the single quota item (r(quota,pref)=.698 ~ .986*.640 + cross-loading product)
+[INFO      ] F EFA | implied quota F1 loading from r(quota,pref)=.698 | reported=suppressed (<.30) | recomputed=0.15149 
+[NOT_COMPARABLE] G original (UNVERIFIED) | S1 explanations: chi2=8.82; p vs chi2(1) two-tailed | reported=0.007 | recomputed=0.00298 WRS2 t3way chi2 is reported without df in the paper; p need not equal chi2(1)
+[OK        ] G original (UNVERIFIED) | S1 interventions: chi2=7.96; p vs chi2(1) two-tailed | reported=0.006 | recomputed=0.00478 WRS2 t3way chi2 is reported without df in the paper; p need not equal chi2(1)
+[OK        ] G original (UNVERIFIED) | S2 explanations: chi2=2.84; p vs chi2(1) one-tailed | reported=0.047 | recomputed=0.04597 WRS2 t3way chi2 is reported without df in the paper; p need not equal chi2(1)
+[OK        ] G original (UNVERIFIED) | S2 interventions: chi2=6.46; p vs chi2(1) one-tailed | reported=0.006 | recomputed=0.00552 WRS2 t3way chi2 is reported without df in the paper; p need not equal chi2(1)
+[OK        ] G original (UNVERIFIED) | S2 support diff (chi2<3.21; p>.075): chi2=3.21; p vs chi2(1) two-tailed | reported=0.075 | recomputed=0.07319 WRS2 t3way chi2 is reported without df in the paper; p need not equal chi2(1)
+[OK        ] G original (UNVERIFIED) | S2 expl one-tailed p=.047 -> two-tailed ~.094 (Table 1) | reported=0.094 | recomputed=0.094 
+[OK        ] G original (UNVERIFIED) | S1 N=228 (110+118); S2 N=495 (274+221) | reported=228/495 | recomputed=228/495 
+[NOT_COMPARABLE] G original (UNVERIFIED) | prereg item5 n's (H2: 206/452; H3a: 228/462) vs Table 1 N (228/495) | reported=206/452/228/462 | recomputed=228/495 cannot be reconciled without the original paper
+
+SUMMARY {'OK': 249, 'DISCREPANT': 7, 'INFO': 18, 'NOT_COMPARABLE': 2} n checks = 276

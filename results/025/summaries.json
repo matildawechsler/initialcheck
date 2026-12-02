@@ -1,0 +1,5 @@
+{
+  "metacheck_server_report.html": "Remote metacheck (server): no statistics or p-values to check (perspective, not an empirical study); no power analyses; ethics approval not applicable (no human participants); references present; no preregistration links (not applicable).",
+  "chetameck_report_To-replicate-or-not-to-replicate--My-nine-failures.html": "ChetaMeck: 5 references, all cited (ref_consistency 'red' and ref_accuracy 'yellow' are GROBID parsing artifacts — all 5 references verified correct against CrossRef by hand); funding, COI and AI-use statements present; no statistics/p-values; open_practices green flag ('Data are openly available') is a false positive — the text discusses data-sharing practices but the perspective contains no data; no retractions/PubPeer; prereg_check none (not applicable).",
+  "plagiarism_report_To-replicate-or-not-to-replicate--My-nine-failures.html": "Plagiarism / text-overlap check: 0.0% overlap across 3 source(s); 0.0% from sources not in the reference list; 82 phrases searched. No plagiarised passages (green)."
+}
