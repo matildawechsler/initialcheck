@@ -421,11 +421,6 @@ def render_submission(sid, path, base, out_dir):
     else:
         title_html = f'<h2 class="r2-title">{html.escape(title)}</h2>'
 
-    # Summary paragraphs (drop the signal line)
-    summary = [str(x) for x in findings.get("summary", [])]
-    summary = [x for x in summary if x.strip() and not re.match(r"Desk-stage signal:", x)]
-    summary_html = "".join(f"<p>{html.escape(x)}</p>" for x in summary) if summary else ""
-
     # Findings table
     rows = findings.get("rows", {})
     if isinstance(rows, dict) and rows:
@@ -504,12 +499,8 @@ def render_submission(sid, path, base, out_dir):
 {title_html}
 <p>{signal_badge(sig_label, sig_color)}</p>
 {"<p class='signal-note' style='color:var(--muted);margin:.2rem 0 1rem;'>"+html.escape(sig_note)+"</p>" if sig_note else ""}
-<section class="summary">
-  <h2>Summary</h2>
-  {summary_html}
-</section>
-{("<h2>Findings</h2>"+rows_html) if rows_html else ""}
 {("<h2>Editorial assessment</h2>"+ea_btns+ea_html) if ea_html else ""}
+{("<h2>Findings</h2>"+rows_html) if rows_html else ""}
 {("<h2>Email templates</h2>"+email_html) if email_html else ""}
 {("<h2>Documents &amp; reports</h2>"+doc_html) if doc_html else ""}
 {email_js}
