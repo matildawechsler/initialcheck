@@ -1,0 +1,165 @@
+AUTHOR EMAIL — de Leeuw et al. (2026), submission 10441
+"Visual search with many targets in mind: A successful replication of Drew, Boettcher, and Wolfe (2017)"
+===========================================================================
+
+Two versions are provided, depending on the editorial decision:
+
+    OPTION A — send back to the authors (changes BEFORE peer review)
+    OPTION B — assign to an associate editor (email with findings + assessment so far)
+
+Choose the one you need and delete the other before sending.
+
+===========================================================================
+OPTION A — SEND BACK TO AUTHORS (changes before peer review)
+===========================================================================
+
+Subject: Replication Research — submission 10441: requested changes before peer review
+
+Dear Dr. de Leeuw and colleagues,
+
+Thank you for submitting your manuscript, "Visual search with many targets in
+mind: A successful replication of Drew, Boettcher, and Wolfe (2017)", to
+Replication Research. We were pleased to receive it, and we appreciate the
+care you have taken with the transparency and openness of the submission.
+
+We have completed our initial editorial checks. Overall, we were impressed:
+the manuscript is clearly within the journal's scope, it is preregistered and
+openly available, and our reproducibility check found that every statistic in
+the paper reproduces exactly from your shipped code and raw data. There are no
+issues that would prevent review; the points below are minor, mostly
+administrative or hygiene-related, and we would ask you to address them before
+we send the manuscript out for peer review.
+
+Please make the following changes:
+
+1. Funding transparency. The Funding section currently reads only "Funding was
+   provided through internal college funds for our laboratory class." Please
+   state explicitly whether any external grant or funding was received, and if
+   so provide the funding source, grant number (if applicable), and recipient.
+   If no external funding was received, please say so explicitly.
+
+2. AI-use statement. Please add the version number of the model you used to the
+   AI-use disclosure (you state "Claude Opus 5.5"; please confirm the exact
+   model version).
+
+3. Align the shipped analysis source with the published manuscript. The
+   manuscript.qmd in the repository is a different/stale version from the PDF
+   (e.g. an author name appears as "Klaus Misko" in the source vs "Nicholas
+   Misko" in the PDF, and the data-availability location differs). Please
+   archive the version that matches the published manuscript, or clearly label
+   the versions and state which one produces the PDF.
+
+4. Update the README reproduction instructions to match the shipped folder
+   layout. A reader following the README ("unzip the three archives, run
+   quarto render analysis/manuscript.qmd") cannot reproduce the analysis
+   without restructuring, because the shipped layout is double-nested and the
+   data location differs. Please align the archive structure with the README
+   (or update the README and the here() setup) and add a one-command
+   reproduction path.
+
+5. Document the environment / version requirement. The preprint extension
+   requires Quarto >= 1.9.36, which is not documented; the documented
+   reproduction step fails on common Quarto installs. Please state the Quarto
+   version requirement and ideally pin the environment (e.g. renv.lock /
+   quarto lock).
+
+6. Cite one canonical data-availability location. The README, the manuscript
+   source, and the published PDF cite three different locations (GitHub repo,
+   OSF project k9c8h, and Zenodo record 23503684). Please pick one canonical
+   DOI/URL and cite it consistently throughout.
+
+7. Minor hygiene (optional but appreciated). In the submitted demo archive,
+   rename "app.js.Download" to "app.js"; consider seeding the stimulus-
+   assignment helper script (randomize_images.js) so the image assignment is
+   reproducible; and, if available, please include the source for the
+   demographic data (age/sex), which is not verifiable from the current package.
+
+If you have any questions about these points, please don't hesitate to contact
+us. We look forward to receiving the revised version and to moving forward with
+peer review.
+
+With best wishes,
+The Editors
+Replication Research
+
+===========================================================================
+OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
+===========================================================================
+
+Subject: Replication Research — submission 10441: initial editorial assessment
+
+Dear [Associate Editor / Editor],
+
+Thank you for taking on this submission. Below is our initial editorial
+assessment, including the results of our reproducibility check, so you can
+proceed to peer review with full context. We have not sent this back to the
+authors yet; if you agree, the changes in section 4 could be requested either
+before review or as part of the review process.
+
+1. Manuscript and scope
+   - Title: "Visual search with many targets in mind: A successful replication
+     of Drew, Boettcher, and Wolfe (2017)".
+   - Article type: close/direct replication (N=38) of Drew, Boettcher, & Wolfe
+     (2017), Journal of Vision 17(11):5.
+   - Scope fit: CLEARLY_WITHIN_SCOPE_FOR_REVIEW. A direct replication of a
+     previously published study, transparent, preregistered, openly available.
+
+2. Summary of what the study does
+   - Replicates a hybrid (visual + memory) search eye-tracking experiment.
+   - Reports that the key pattern ("one visual search, many memory searches")
+     reproduces: dwell time per fixation grows with memory set size (approx.
+     178 -> 252 ms), revisit rates stay modest (up to 37%), search times scale
+     logarithmically, and the functional visual field shrinks with memory load.
+   - Adds value: larger sample (38 vs 14), different population/equipment, and
+     a more diagnostic per-fixation dwell-time measure.
+
+3. Reproducibility check (ReproAI, REPRO_STANDARDS.md)
+   - Verdict: fully reproducible. 0 P0, 0 P1, 3 P2, 3 P3. Every statistic in
+     the paper reproduces exactly at printed precision from the shipped code
+     and raw data, confirmed by both a live run of the author's R/afex code and
+     an independent Python reimplementation.
+   - Findings are documentation/hygiene only: stale manuscript.qmd vs the
+     published PDF (ADV-001); README/folder-layout mismatch (ADV-002);
+     undocumented Quarto >= 1.9.36 requirement (ADV-003); demographics not
+     verifiable from the package (ADV-004); unseeded stimulus-assignment script
+     (ADV-005); inconsistent data-availability location across README/qmd/PDF
+     (ADV-006).
+
+4. Points that could be requested of the authors (pre-review or during review)
+   - Funding statement is minimal ("internal college funds"); no external
+     funding / grant number specified.
+   - AI-use statement lacks an explicit model version number.
+   - Align the shipped analysis source with the published manuscript; update
+     README to match the folder layout; document the Quarto version; cite one
+     canonical data location; fix the "app.js.Download" filename and seed the
+     assignment script.
+
+5. Points to pass on to reviewers
+   - The documented deviations from the original: 80 vs 160 trials per block;
+     a single practice block; different eye tracker (Tobii X3-120 vs EyeLink
+     1000, 120Hz binocular vs 500Hz monocular); no chin rest; Engbert & Kliegl
+     fixation detection vs the EyeLink algorithm; larger screen with scaled
+     AOIs; and the inferred 4-level MSS (the original Methods text is ambiguous
+     about MSS 32).
+   - The non-preregistered fixation post-processing (I-VT merge of adjacent
+     fixations <75 ms / <0.5deg; discard <60 ms) — documented by the authors.
+   - The deviation from the pre-registered cumulative dwell-time measure to a
+     per-fixation dwell measure — documented and justified.
+   - Note: the original-study background numbers cited in the manuscript (N=14,
+     53/291 ms, 0.26/1.27 visits, 86% accuracy, 285/150 ms/item, eta2G_O) were
+     taken as given and were not independently recomputed.
+
+6. Checks that were NOT performed (please label accordingly)
+   - An automated text-overlap/plagiarism check WAS run (plagcheck v0.2.0):
+     1.0% overlap across 43 sources, green. The Editorial Board's own Grammarly
+     screening, the Problematic Paper Screener, and PubPeer author screening
+     were not run.
+   - The ReproCrowd certification bundle was not produced; the ReproAI
+     reproducibility report is provided instead.
+
+Overall, this is a strong, clean replication submission that we recommend
+sending out for peer review.
+
+Best regards,
+[Editorial office]
+Replication Research

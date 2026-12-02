@@ -1,0 +1,61 @@
+{
+  "audit": "ReproAI reproducibility check - de Leeuw et al. (2026) hybrid search replication",
+  "audit_date": "2026-10-22",
+  "engine": "opencode (DeepSeek-V4-Flash) + R 4.6.1 + Python 3.8.10",
+  "package": "R2 de Leeuw",
+  "findings": [
+    {
+      "id": "ADV-001",
+      "severity": "P2",
+      "title": "Shipped analysis manuscript.qmd is a stale/different version from the published manuscript.pdf",
+      "evidence": "analysis/analysis/manuscript.qmd vs manuscript.pdf: (a) author name 'Klaus Misko' (qmd l.178) vs 'Nicholas Misko' (PDF p.1); (b) data location 'https://osf.io/k9c8h/' (qmd l.423) vs 'https://zenodo.org/records/23503684' (PDF); (c) IRB approval statement absent in qmd, present in PDF; (d) 'We used an LLM' (qmd author note) vs 'We used an LLM (Claude Opus 5.5)' (PDF transparency statement).",
+      "impact": "All printed numbers DO reproduce from the shipped code, so the analysis is consistent with the PDF, but the shipped manuscript source cannot be used to regenerate the published PDF. Provenance/documentation gap.",
+      "fix": "Ship the manuscript.qmd version that matches the published PDF (or archive both versions explicitly and state which produces the PDF)."
+    },
+    {
+      "id": "ADV-002",
+      "severity": "P2",
+      "title": "README reproduction instructions do not match the shipped folder layout",
+      "evidence": "README says: unzip three archives into the same folder to create analysis/ and experiment/ plus a top-level .here, then 'quarto render analysis/manuscript.qmd'. Shipped layout instead has analysis/analysis/ (double-nested), data under data/analysis/data/ (not analysis/data/), and the only .here file inside analysis/. The manuscript reads list.files('analysis/data', ...) relative to here(), which with the shipped .here resolves to analysis/, i.e. analysis/analysis/data (does not exist).",
+      "impact": "A fresh user following the README cannot reproduce the analysis without restructuring. A documented lossless setup (top-level .here + analysis/data junction) was required for this audit.",
+      "fix": "Align the archive structure with the README (or update the README and here() setup to the actual layout)."
+    },
+    {
+      "id": "ADV-003",
+      "severity": "P2",
+      "title": "Quarto version requirement not documented; render fails on a common Quarto install",
+      "evidence": "The mvuorre/preprint extension requires Quarto >= 1.9.36; installed Quarto 1.5.53 fails immediately: 'ERROR: The extension Preprint is incompatible with this quarto version. Extension requires: >=1.9.36'. The qmd comment references Quarto 1.9.37 but the README only says 'Install R, Quarto'.",
+      "impact": "quarto render fails on older-but-common Quarto. Workaround used here: knitr::purl to extract and run the R chunks directly (the R code runs cleanly, 14 min).",
+      "fix": "Document the Quarto version requirement (>= 1.9.36) and/or pin the environment (renv, quarto lock)."
+    },
+    {
+      "id": "ADV-004",
+      "severity": "P3",
+      "title": "Demographics claim not verifiable from the shipped package",
+      "evidence": "Manuscript: '38 Vassar College students (average age 19.9 years; 12 male, 24 female, 2 non-binary)'. The experiment.js collects no demographics block and no demographics file is shipped; the raw jsPsych data contain no age/gender fields (field scan of 38 files found none).",
+      "impact": "Cannot be independently checked from the package; likely collected on a separate form. Documented as not independently checkable.",
+      "fix": "Ship the demographics source (or state its provenance)."
+    },
+    {
+      "id": "ADV-005",
+      "severity": "P3",
+      "title": "Stimulus-assignment helper script is unseeded and destructive",
+      "evidence": "experiment/utils/randomize_images.js uses Math.random() (unseeded), hard-codes sourceFolder='images/', and MOVES (renameSync) source files. The manuscript correctly states the assignment was 'made once ... and held fixed', so the exact assignment is not reproducible bit-for-bit, but the helper is not deterministic.",
+      "impact": "The specific image-to-block assignment cannot be regenerated exactly; only the counts (560/1840/460x4/920) match the manuscript.",
+      "fix": "Seed the RNG and note the fixed assignment file; do not move source files."
+    },
+    {
+      "id": "ADV-006",
+      "severity": "P3",
+      "title": "Data-availability location is stated inconsistently across README/qmd/PDF",
+      "evidence": "README: GitHub 'jodeleeuw/219-2026-replication' + OSF project 'k9c8h'. Shipped manuscript.qmd: OSF 'https://osf.io/k9c8h/'. Published manuscript.pdf: Zenodo 'https://zenodo.org/records/23503684'.",
+      "impact": "Three different locations cited; a reader cannot tell which is authoritative for the analyzed version.",
+      "fix": "Pick one canonical DOI/URL and state it everywhere."
+    }
+  ],
+  "reproducibility_summary": {
+    "author_code_live_execution": "OK - author R/afex code (via knitr::purl extraction) ran end-to-end in 14 min on R 4.6.1, all statistics reproduced",
+    "python_independent_reimplementation": "OK - matches R exactly on all headline statistics",
+    "printed_numbers_reproduced": "All at printed precision (accuracy 95.76%, all 8 ANOVA F/df/eta2_G, dwell 178->252ms, revisit 37%, visits 0.28->1.28, FVF 9.76->3.70 deg, coverage 86-96%)"
+  }
+}

@@ -1,0 +1,19 @@
+﻿# config.json
+/config.json
+# Python
+__pycache__/
+*.pyc
+# OS
+Thumbs.db
+.DS_Store
+# Editors
+.vscode/
+.idea/
+# Local scratch / working copies for a submission check
+# (agents do their work in a temp copy; only committed results live under results/)
+exec_check/
+extracted/
+submission_tmp/
+
+# built site
+_site/

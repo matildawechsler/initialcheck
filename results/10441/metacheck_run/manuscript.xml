@@ -1,0 +1,1175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xml:space="preserve" xmlns="http://www.tei-c.org/ns/1.0" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+xsi:schemaLocation="http://www.tei-c.org/ns/1.0 https://raw.githubusercontent.com/kermitt2/grobid/master/grobid-home/schemas/xsd/Grobid.xsd"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+	<teiHeader xml:lang="en">
+		<fileDesc>
+			<titleStmt>
+				<title level="a" type="main">Visual search with many targets in mind: A successful replication of</title>
+			</titleStmt>
+			<publicationStmt>
+				<publisher/>
+				<availability status="unknown"><licence/></availability>
+			</publicationStmt>
+			<sourceDesc>
+				<biblStruct status="extracted">
+					<analytic>
+						<author>
+							<persName><surname>Drew</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Wolfe</forename><surname>Boettcher</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author role="corresp">
+							<persName><forename type="first">Joshua</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+							<email>jdeleeuw@vassar.edu.</email>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">John</forename><forename type="middle">H</forename><surname>Long</surname><genName>Jr</genName></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hana</forename><surname>Colley</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Asher</forename><surname>Donnelly</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Layla</forename><surname>Fakki</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Carmen</forename><surname>Haley</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">John</forename><surname>Jarolimek</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Sydney</forename><surname>Jones</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Ellie</forename><surname>Kogan</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Gabriel</forename><surname>Leonard</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Mingyang</forename><surname>Liao</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nicholas</forename><surname>Misko</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Esme</forename><surname>Nix</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Zoe</forename><surname>North</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Nidhi</forename><surname>Pandru Vada</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Samip</forename><surname>Paudel</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Cassidy</forename><surname>Schuchat</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Hannah</forename><surname>Tsukamoto</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Kinsey</forename><surname>Wang</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Joselyn</forename><surname>Xachin</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<author>
+							<persName><forename type="first">Aijia</forename><surname>Zou</surname></persName>
+							<affiliation key="aff0">
+								<orgName type="department">Cognitive Science Department</orgName>
+								<orgName type="institution">Vassar College</orgName>
+							</affiliation>
+						</author>
+						<title level="a" type="main">Visual search with many targets in mind: A successful replication of</title>
+					</analytic>
+					<monogr>
+						<imprint>
+							<date/>
+						</imprint>
+					</monogr>
+					<idno type="MD5">AF337BD6BEDD7854B1B98CA09D1B0EFC</idno>
+				</biblStruct>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<appInfo>
+				<application version="0.9.1" ident="GROBID" when="2026-10-29T15:14+0000">
+					<desc>GROBID - A machine learning software for extracting information from scholarly documents</desc>
+					<label type="revision">0.9.1</label>
+					<label type="parameters">startPage=-1, endPage=-1, consolidateCitations=0, consolidateHeader=0, consolidateFunders=0, includeRawAffiliations=false, includeRawCitations=true, includeRawCopyrights=false, generateTeiIds=false, generateTeiCoordinates=[], flavor=null, debugLabelingCollector=disabled</label>
+					<ref target="https://github.com/kermitt2/grobid"/>
+				</application>
+			</appInfo>
+		</encodingDesc>
+		<profileDesc>
+			<abstract>
+<div xmlns="http://www.tei-c.org/ns/1.0"><p>We conducted a direct replication of <ref type="bibr" target="#b10">Drew et al. (2017)</ref>. The experiment examines visual search behavior, including eye movements, when participants are looking for one of many memorized objects. The original experiment found that the search strategy for this kind of search, called hybrid search, involves "one visual search [and] many memory searches. " Our replication (N=38) finds strong agreement with the original (N=14) results. As the number of memorized objects increases, participants fixate longer on each individual object. Furthermore, refixations are generally rare, with fewer than half of the visual items refixated during search. We conducted this replication as part of the course Research Methods in Cognitive Science at Vassar College, and we briefly discuss the pedagogical framing of this work.</p></div>
+			</abstract>
+		</profileDesc>
+	</teiHeader>
+	<text xml:lang="en">
+		<body>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Introduction</head><p>Many everyday tasks require looking for any of several items held in memory. A shopper walking the aisles of a grocery store with a dozen items on a mental list, for instance, must scan visual displays of products while checking candidates against the list. This kind of simultaneous search of the visual environment and memory is called hybrid search <ref type="bibr" target="#b34">(Wolfe et al., 2015)</ref>.</p><p>How hybrid search is actually performed is not obvious. A variety of strategies are possible (for a review of candidate architectures for multipletarget search, see <ref type="bibr" target="#b19">Ort &amp; Olivers, 2020)</ref>. At one extreme, a searcher might cycle through memorized targets one at a time, scanning the visual scene fully for each before moving on. At the other extreme, they might fixate each visual item once and check it against every memorized target before shifting gaze. Intermediate strategies could involve searching the display for a subset of the memorized items, conducting subsequent searches for other memorized items. These strategies make different predictions about how eye movements should change with the size of the memory set: if searchers look for subsets of memorized items, then they should require multiple visual passes through the display, and the number of passes should scale with the size of the memorized set <ref type="bibr" target="#b10">(Drew et al., 2017)</ref>. <ref type="bibr" target="#b10">Drew et al. (2017)</ref> addressed these questions directly. They tasked participants with memo rizing a set of objects and then searching for any item from the set in a display that contained many distractors. They varied the number of items that participants had to memorize (1, 4, 16, or 100) and used eye tracking to examine how gaze behavior changes as the number of memorized items increases. Two of their results are particularly important for understanding how we perform these hybrid searches. First, replicating prior work <ref type="bibr" target="#b32">(Wolfe, 2012)</ref>, they found that search times increased logarithmically with the number of items in memory. Second, they found that participants tended to look at each visual item only one or two times, but that dwell times on those items increased with the number of memorized items. This suggests, as they highlight in their paper title, that hybrid search involves "one visual search <ref type="bibr">[and]</ref> many memory searches. " This paper presents a replication attempt of this work. We attempted this replication as part of the course Research Methods in Cognitive Science at Vassar College. In the course, students and professors collaborated to plan, conduct, analyze, and publish the project, an approach with which we've had previous success (de <ref type="bibr" target="#b6">Leeuw, Andrews, Altman, et al., 2019;</ref><ref type="bibr" target="#b7">de Leeuw et al., 2021;</ref><ref type="bibr" target="#b14">James et al., 2025)</ref>. The context of conducting this replication as part of a course informed some of our choices, including why we selected <ref type="bibr" target="#b10">Drew et al. (2017)</ref> for replication in the first place. We looked for previously unreplicated papers with low sample sizes so that our replication attempt could collect a large enough sample to be informative while operating in the constraints of a halfsemester project. Second, we wanted to select a topic (search behavior) with rich theoretical and empirical work <ref type="bibr" target="#b0">(BellaFernández et al., 2022;</ref><ref type="bibr" target="#b24">Todd &amp; Hills, 2020;</ref><ref type="bibr" target="#b33">Wolfe, 2013)</ref> that could form the basis of studentled projects after conducting the replication. Third, we needed a design that students could implement and run in a limited time frame. Finally, we sought to introduce the students to a methodological approach (eye tracking) beyond basic behavioral experiments. The target paper met all these criteria.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Methods</head><p>Our materials, data, analysis files, and instructions for reproducing our complete manuscript are available on Zenodo at <ref type="url" target="https://zenodo.org/records/23503684">https://zenodo.org/records/23503684</ref>. We preregistered the replication at tempt at <ref type="url" target="https://osf.io/b58mc/">https://osf.io/b58mc/</ref>.1 A demo of the experiment, without eye tracking or data collection, is available to try at <ref type="url" target="https://jodeleeuw.github.io/219-2026-replication/experiment/">https://jodeleeuw.github.io/2192026replication/experiment/</ref>. The study was approved (as exempt) by the Vassar College Institutional Review Board. Participants 38 Vassar College students (average age 19.9 years; 12 male, 24 female, 2 nonbinary) completed the experiment. This matched our preregistered analytic sample size. We set a target sample size of 38 based, in part, on the heuristic of 2.5x the original sample size (n=14) suggested by <ref type="bibr" target="#b22">Simonsohn (2015)</ref>. However, with 19 students in the class, we increased the sample from 35 to 38 so that each student would have the opportunity to run data collection twice.</p><p>Prior to testing, participants completed two vision screenings: the Ishihara Color Test to assess color vision deficiencies and the Safe Eyes America Home Vision Test to confirm visual acuity. Only participants who passed both screenings proceeded to the experiment. Therefore, all participants had normal or correctedtonormal vision (at least 20/25 visual acuity) and were screened for color vision deficiencies, with no significant color blindness detected. Upon completing the experiment, each participant received $20.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Procedure</head><p>The experiment included four blocks, each using a different memory set size (MSS): 1, 4, 16, or 100 unique objects (see Materials below for details on the objects). We randomized block order across participants. Each block proceeded through three phases in a fixed order -memorization, recognition, and search. Figure <ref type="figure" target="#fig_0">1</ref> shows the sequence of one trial in each of these phases. During recognition, participants saw every memorized target plus an equal number of foils one at a time, responding by keypress; they had to pass two such tests at 90% accuracy or better before moving on. During search, they clicked the memorized object when one was present or the "Absent" button at the left of the screen when none was. The search task shows scenes from the experiment at actual scale relative to the screen; the text and images of the other panels are not to scale in order to facilitate readability.</p><p>Each block began with a memorization phase. After a brief 2 second "study the following images carefully" message, each object appeared one at a time for 3 seconds in the center of the screen. Participants attempted to memorize all of the images.</p><p>After memorization, participants completed a recognition test to verify that they had learned the targets. Each test contained every memorized target plus an equal number of foils, presented one at a time in random order. On each trial, a single object appeared and participants pressed P if it was one of the memorized targets or A if it was not. To advance to the search task, participants had to pass two recognition tests at ≥90% accuracy within the block. A failed test was followed by another presentation of the memory set and another test, while a passed test that was not yet the second pass was followed directly by another test without representing the memory set. The two passes did not need to be consecutive: a failure between two passes did not reset the count of prior passes. Foils used in earlier tests within a block were excluded from later tests in that block until the foil pool was exhausted. To save time, we stopped any individual recognition test immediately once it became mathematically impossible to reach 90% accuracy on that test. Experimenters used their judgment on when to abort the experiment if participants failed a memory test after multiple attempts. This was not a preregistered exclusion criteria, but became necessary to avoid over taxing our participants. Three participants failed to pass the N=100 memory test after multiple attempts, and did not complete the experiment. Their data are not included in the analysis, and are not counted in the sample of 38. Among the 38 participants included in the analysis, 18 took the minimum of two attempts, 17 took three attempts, and 3 took four attempts.</p><p>Once participants met the memorization criterion, they began the hybrid search task. On each search trial, either one memorized item was present or none were. Participants clicked on the memorized item to complete the trial. If there was no target present in the display, participants clicked a button indicating that none of the objects were a target (Figure <ref type="figure" target="#fig_0">1</ref>). The display contained either 8 or 16 objects (the visual set size, or VSS) varying randomly trialbytrial within each block, with half the trials at each VSS. A target object appeared on 50% of trials. Items were placed at randomly selected cells of a 5 × 5 grid spanning a search region that occupied 90% of the screen width and 80% of the screen height; each item was rendered at 10% of the viewport's smaller dimension (approximately 108 pixels, or ≈2.8° of visual angle on our display). Within each block, distractor images were sampled without replacement, so no distractor appeared on more than one trial. A 1 second central fixation cross separated search trials. Each block contained 80 trials.</p><p>Before the first main block, participants completed a practice session to learn the task. The practice session began with a 6item memorization phase and accompanying recognition test, using the same ≥90%accuracy / twopass criterion as the main blocks, followed by 12 practice search trials that crossed VSS (8 vs. 16) with target presence (3 trials per cell). Unlike main block trials, practice search trials provided immediate accuracy feedback (a green "Correct!" or red "Wrong!" message for 1 second) after each response. The 6 practice memorization targets and the practice distractors were drawn from a separate image pool; no image used in practice was also used in a main block (see Materials).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Apparatus and Calibration</head><p>We used a Tobii Pro X3120 eye tracker, which measures eye movements at 120 Hz. The eye tracker connected to a Lenovo ThinkStationE31 25532C2 desktop equipped with an Intel Xeon E31275 V2 processor, 20 GB of DDR3 memory, and Windows 10 Enterprise. The monitor used was a ViewSonic VG2448A. The monitor has a 24 inch IPS screen, 60 Hz refresh rate, and 1920 × 1080 pixel resolution.</p><p>For calibration, participants sat in an adjustable chair directly in front of the display. We adjusted chair and monitor height to align each participant's eyes with the center of the screen and establish a consistent viewing distance. An onscreen procedure verified both eyetracker accuracy and viewing distance: a face stimulus appeared, with the eyes turning green when the participant was 57-63 cm from the center of the screen and red otherwise.</p><p>The full calibration and validation routine consisted of the viewingdistance check described above, a 9point calibration, and a 9point validation requiring mean gaze error ≤ 0.05 in normalized screen coordinates (≈2.5° horizontally, ≈1.4° vertically at our viewing distance), averaged across the nine points, with the routine repeated if validation did not succeed. We ran this routine immediately before each set of search trials: once after the practice memorization and recognition phases and before the practice search trials, and once within each of the four main blocks, after that block's memorization and recognition phases. Participants therefore completed at least five calibration/validation cycles over the course of the experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Materials</head><p>We wrote the experiment code in jsPsych (de <ref type="bibr" target="#b4">Leeuw, 2015;</ref><ref type="bibr" target="#b9">de Leeuw et al., 2023)</ref>, using a custom adapter to connect jsPsych with the Tobii system via the Tobii SDK (de Leeuw, 2026).</p><p>Stimuli for the main blocks came from the 2,400 unique object images used by <ref type="bibr" target="#b2">Brady et al. (2008)</ref>, available at <ref type="url" target="https://bradylab.ucsd.edu/stimuli.html">https://bradylab.ucsd.edu/stimuli.html</ref>. We used the entire set: 560 of the 2,400 images were set aside as the pool from which memorization targets and recognitiontest foils were drawn, and the remaining 1,840 served as search distractors. The distractor images were divided at random into four groups of 460, and each of the four memory set size blocks was assigned two of these groups (920 distractors), such that each pair of blocks shared either 460 distractors or none. The 920 distractors assigned to a block are exactly the number needed to fill that block's 80 search trials without repeating a distractor. The assignment of images to the memorization pool and to the four distractor groups was made once, with a script, and then held fixed for every participant; block order was randomized per participant, as described above.</p><p>Practice images came from a separate set: the 400 objects (200 large, 200 small) collected by <ref type="bibr" target="#b15">Konkle &amp; Oliva (2012)</ref> and distributed by the Konk Lab at Harvard (<ref type="url" target="https://konklab.fas.harvard.edu">https://konklab.fas.harvard.  edu</ref>). The practice memorization targets and the practice search distractors were both sampled from this set, so no image file used in practice was also used in a main block. However, we discovered after completing the experiment that the two sets are not fully independent. 131 of the 400 practice images are differently cropped versions of a photograph that also appears in the <ref type="bibr" target="#b2">Brady et al. (2008)</ref> set (106 of them of a distractor, 25 of an image in the memorization pool). Participants could therefore encounter the same object in practice and in a main block, although they never saw the identical image twice.</p><p>Although Drew et al. did not explicitly specify the source of their stimulus images, we selected the images from <ref type="bibr" target="#b2">Brady et al. (2008)</ref> because it contains many of the same object images that appear in the <ref type="bibr" target="#b10">Drew et al. (2017)</ref> publication, and is potentially the exact image set used in the original experiment.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Deviations from the original study</head><p>We deviated from the original study in a few ways: 1. We reduced the number of visual search trials per block from 160 to 80. We did this mainly due to time constraints. Without this modification, the experiment duration would have been too long for our scheduling process. We also worried about participant fatigue. The experiment took about an hour as we ran it; any longer felt like a difficult ask for people to maintain concentration. 2. We included one 12trial practice, rather than 12 practice trials per block. This was also done to reduce the overall length. 3. Our equipment differed from the original. We used a Tobii X3120 recording binocularly at 120Hz; the original used an EyeLink 1000 recording one eye at 500Hz. Our participants did not use a chin rest, while the original method did. 4. The original used an Eyelink algorithm for fixation detection. We used a datadriven method from <ref type="bibr" target="#b11">Engbert &amp; Kliegl (2003)</ref> combined with filtering for a minimum duration and movement between sequential fixations. 5. Our screen size was slightly larger than the original, so we modified the size of the Areas of Interest (AOIs) to be approximately the same in terms of visual angle. 6. There was one place of ambiguity in the methods of the original. The methods section of <ref type="bibr" target="#b10">Drew et al. (2017)</ref> reports that participants "were each tested on five blocks, each with a different MSS of 1, 4, 16, 32, or 100 unique objects. " However, none of the visualizations contain data for a memory set size of 32, and the number of trials reported doesn't make sense unless there were only four blocks. Therefore, we ultimately concluded that testing memory set sizes of 1, 4, 16, and 100 was the most faithful replication.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Results</head><p>We 𝐺 is followed by a 90% confidence interval, estimated with a percentile bootstrap that resampled participants with replacement (2,000 resamples). To facilitate direct comparison of our replication with the original, we also report the 𝜂 2 𝐺 for the original as 𝜂 2 𝐺 𝑂 when it was reported in the original. Not all results in the original included a report of effect size.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Search time and accuracy</head></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Accuracy</head><p>Before examining patterns in response times and eye movements, we first verified that participants performed the search task accurately. Overall, participants were 95.76% accurate (SD = 2.00, min = 90.62). No participants were excluded for accuracy rates at or below 50%.</p><p>To assess how accuracy varied with memory load and target presence, we conducted a 4 (MSS: 1, 4, 16, 100) × 2 (target present vs. absent) repeatedmeasures ANOVA on each participant's mean error rate. As shown in Figure <ref type="figure" target="#fig_2">2 B</ref>, participants were more accurate on target absent than target present trials, F(1, 37) = 83.23, p &lt; .001, 𝜂 2 𝐺 = .28 [.20, .37], 𝜂 2 𝐺 𝑂 = .26,2 and more accurate for smaller memorized set sizes, F(2.33, 86.06) = 41.08, p &lt; .001, 𝜂 2 𝐺 = .26 [.20, .33], 𝜂 2 𝐺 𝑂 = .52. There was also a significant interaction between MSS and target presence, F(2.2, 81.45) = 12.69, p &lt; .001, 𝜂 2 𝐺 = .11 [.07, .17], 𝜂 2 𝐺 𝑂 = .05: errors increased more steeply with MSS on target present trials than on target absent trials. Despite these effects, accuracy remained high across all conditions, replicating the high accuracy reported in the original study and giving us confidence that the response time and eyetracking data reflect successful search.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Response time</head><p>A central question of the original study was how response time scales with memory load. Linear growth in response time would suggest that participants compare each visual item against memory in a serial, exhaustive manner, while logarithmic growth would imply a more efficient memory search process <ref type="bibr" target="#b32">(Wolfe, 2012)</ref>. To address this question, we examined response times on correct trials as a function of MSS and target presence.</p><p>We computed each participant's mean response time on correct trials in each combination of MSS (1, 4, 16, 100) and target presence, then analyzed these means with a 4 × 2 repeatedmeasures ANOVA. As shown in Figure <ref type="figure" target="#fig_2">2</ref> A, participants were faster on target present than target absent trials, F(1, 37) = 187.44, p &lt; .001, 𝜂 2 𝐺 = .38 [.30, .54], 𝜂 2 𝐺 𝑂 = .25, and faster for smaller memorized set sizes, F(2.33, 86.37) = 203.41, p &lt; .001, 𝜂 2 𝐺 = .58 [.48, .74], 𝜂 2 𝐺 𝑂 = .52. The MSS × target presence interaction was also significant, F(2.57, 94.97) = 49.49, p &lt; .001, 𝜂 2 𝐺 = .09 [.06, .17], 𝜂 2 𝐺 𝑂 = .04. Crucially, the rise in response times across MSS clearly flattened as the memory set grew, consistent with a logarithmic rather than linear relationship between memory load and search time. To make this comparison concrete and following <ref type="bibr" target="#b10">Drew et al. (2017)</ref>, we fit the groupmean response times at MSS of 1, 4, and 16, separately for each combination of target presence and visual set size, with both a linear and a logarithmic function of MSS, and used each model to extrapolate to MSS = 100 (open shapes in Figure <ref type="figure" target="#fig_2">2 A</ref>). The logarithmic predictions track the observed values much more closely than the linear ones, replicating the key behavioral result of <ref type="bibr" target="#b10">Drew et al. (2017)</ref>.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Search slope</head><p>The search slope -how much each additional item in the visual display adds to the response time -provides a measure of search efficiency. If memorizing more items causes participants to spend longer at each fixated item, then search slopes should grow with MSS.</p><p>For each participant and each combination of MSS and target presence, we estimated the search slope as the coefficient of visual set size in the withinsubject regression of response time on visual set size. We then analyzed these slopes with a 4 × 2 repeatedmeasures ANOVA. As shown in Figure <ref type="figure" target="#fig_2">2</ref> C, slopes were steeper on target absent than target present trials, F(1, 37) = 131.71, p &lt; .001, 𝜂 2 𝐺 = .38 [.31, .50], 𝜂 2 𝐺 𝑂 = .28, consistent with the standard observation that target absent trials require an exhaustive search of the display. Slopes also grew with MSS, F(2.27, 83.83) = 102.43, p &lt; .001, 𝜂 2 𝐺 = .42 [.36, .55], 𝜂 2 𝐺 𝑂 = .47, with a larger increase on target absent trials, as reflected in a significant MSS × target presence interaction, F(2.58, 95.46) = 13.01, p &lt; .001, 𝜂 2 𝐺 = .05 [.03, .09]. The growth in search slopes with MSS is consistent with participants spending more time at each visual location as memory load increases -a key prediction of the "one visual search, many memory searches" account that we examine more directly with the eyetracking data below.</p><p>2Reported degrees of freedom for withinsubjects effects with more than one numerator degree of freedom are GreenhouseGeisser corrected.</p><p>Linear Prediction Log Prediction Set Size 8 Set Size 16 Target Absent Target Present 1 4 16 100 1 4 16 100 10000 20000 Response Time (ms) A 0.00 0.05 0.10 0.15 1 4 16 100 Error Rate Target Absent Target Present </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Eye tracking data</head><p>The behavioral results show that response times and search slopes both grow with memory load, but they do not, on their own, distinguish between two qualitatively different accounts of how the search is performed: a single visual scan of the display in which each fixation involves checking the item against the entire memory set, or repeated visual scans of the display, one per memorized target. The eyetracking data let us discriminate between these accounts directly. The singlesearch account predicts that the rate of distractor revisits should be roughly stable across MSS, while dwell time on each fixated item should increase with increases in MSS. The repeatedsearch account predicts the opposite: stable dwell times alongside large increases in revisits.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Fixation patterns</head><p>Fixation processing. The Tobii X3120 recorded samples at 120 Hz in screennormalized coordi nates, which we converted to pixel coordinates using the 1920 × 1080 resolution of the display. We then classified samples into fixations and saccades on each trial using the velocitybased algorithm of <ref type="bibr" target="#b11">Engbert &amp; Kliegl (2003)</ref>. For each sample, we computed the x and y components of gaze velocity over a fivesample window and estimated the standard deviation of each velocity component using a medianbased estimator that is robust to outlying samples. We classified a sample as a saccade if its velocity vector fell outside an elliptical threshold in twodimensional velocity space, with each axis scaled by a factor of 6 times its standard deviation; otherwise we classified it as belonging to a fixation. We then grouped runs of consecutively classified samples into events and discarded the saccade events, retaining each fixation event's median (x, y) position and its duration. Following the defaults of Tobii's IVT fixation filter <ref type="bibr" target="#b17">(Olsen, 2012)</ref>, we then merged adjacent fixations separated by less than 75 ms and less than 0.5° of visual angle, and discarded fixations shorter than 60 ms. This final step was not preregistered, and running the analysis without it produces the same pattern of results. However, without this step there are several thousand fixations that are less than 16ms, which are clearly misidentified by <ref type="bibr" target="#b11">the Engbert &amp; Kliegl (2003)</ref> algorithm we preregistered.</p><p>To link fixations to items in the search display, we used a 140 × 140 pixel area of interest centered on each item, slightly larger than each item's rendered footprint of approximately 108 × 108 pixels. We treated any such fixation that fell within this AOI as a fixation on the corresponding item in the analyses below. Following <ref type="bibr" target="#b10">Drew et al. (2017)</ref>, we restricted all eyetracking analyses to trials with a correct response, excluding 515 of 12160 search trials (4.2%).</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Dwell time.</head><p>A core prediction of the "one visual search, many memory searches" account is that as the number of memorized items grows, the time spent evaluating each fixated item should grow with it: every item must be checked against more entries in memory before search moves on. A repeatedsearch account makes a different prediction. If participants scan the display more than once, comparing each item against only part of the memory set on any one pass, then the time spent on an item during a single look need not change with MSS. <ref type="bibr" target="#b10">Drew et al. (2017)</ref> describe their eyetracking measures as including cumulative dwell time: the durations of all fixations an item received on a trial, summed so that an item fixated three times contributes one total rather than three observations. They report it averaged both over every distractor in the display, so that distractors that were never fixated contribute zero, and over fixated distractors only. A cumulative measure of this kind cannot distinguish the two accounts, because both predict that it will grow with MSS. Under a single visual search with longer memory comparisons, the total grows because each look at an item lasts longer. Under repeated visual searches, it grows because each additional pass through the display contributes another fixation to the same item, so time accumulates on an item as MSS increases even if no individual look ever lengthens. Averaging over every distractor adds a third source of growth: that version also rises whenever more distractors are fixated at all. We therefore measured dwell time per fixation. For each distractor that a participant fixated on a trial, we averaged the durations of the fixations it received; for each participant we then averaged these peritem values within each MSS × target presence cell and analyzed the resulting means with a 4 × 2 repeatedmeasures ANOVA. This approach deviates from our preregistered plan to measure cumulative dwell time. However, based on the logic above, we think this is a critical change which we did not realize until after data analysis was underway.</p><p>As shown in Figure <ref type="figure">3 B</ref>, dwell time per fixation grew with MSS, F(1.75, 64.93) = 72.71, p &lt; .001, 𝜂 2 𝐺 = .37 [.26, .53], rising from approximately 178 ms at MSS = 1 to approximately 252 ms at MSS = 100 on target absent trials. Fixations were also longer on target absent than target present trials, F(1, 37) = 72.98, p &lt; .001, 𝜂 2 𝐺 = .06 [.03, .10], and the MSS × target presence interaction was small, F(1.54, 57) = 4.16, p = .030, 𝜂 2 𝐺 = .01 [.00, .02]. Because <ref type="bibr" target="#b10">Drew et al. (2017)</ref> do not report this measure, no effect size from the original is available for comparison. The cumulative measure we preregistered grew with MSS as well, replicating both versions reported in the original. Averaged over every distractor, it grew from approximately 53 ms at MSS = 1 to approximately 327 ms at MSS = 100 on target absent trials (53 and 291 ms in the original), F(1.71, 63.14) = 157.21, p &lt; .001, 𝜂 2 𝐺 = .56 [.47, .71], 𝜂 2 𝐺 𝑂 = .37; averaged over fixated distractors only, it also grew with MSS, F(1.92, 71.18) = 79.73, p &lt; .001, 𝜂 2 𝐺 = .37 [.29, .55], 𝜂 2 𝐺 𝑂 = .24. However, that growth on its own favors neither account. The systematic growth in the duration of individual fixations is what a memory search conducted at each fixated item predicts. Figure <ref type="figure">4</ref> illustrates how accumulated dwell time on a representative target absent display grows with MSS.</p><p>Distractor revisits. The complementary prediction of the singlevisualsearch account is that participants should rarely return to a distractor: once a distractor has been compared against the entire memory set, there is little reason to look at it again. If, however, participants are conducting multiple visual scans, they should revisit a substantial proportion of distractors, with that proportion growing as MSS grows.</p><p>For each trial, we computed the proportion of fixated distractors that received more than one fixation, averaged these proportions across trials within each MSS × target presence cell for each participant, and analyzed the resulting means with a 4 × 2 repeatedmeasures ANOVA. As shown in Figure <ref type="figure">3 C</ref>, revisit rates were higher on target absent than target present trials, F(1, 37) = 105.65, p &lt; .001, 𝜂 2 𝐺 = .33 [.27, .44], and grew with MSS, F(2.61, 96.47) = 105.31, p &lt; .001, 𝜂 2 𝐺 = .46 [.39, .58], 𝜂 2 𝐺 𝑂 = .19, with a significant MSS × target presence interaction, F(2.65, 97.99) = 45.68, p &lt; .001, 𝜂 2 𝐺 = .14 <ref type="bibr">[.11, .20</ref>]. <ref type="bibr" target="#b10">Drew et al. (2017)</ref> also report the closely related rate of visits per distractor, computed over every distractor in the display rather than only those that were fixated. That measure grew with MSS as well, F(2.47, 91.21) = 249.24, p &lt; .001, 𝜂 2 𝐺 = .65 [.57, .77], 𝜂 2 𝐺 𝑂 = .36, from 0.28 visits per distractor at MSS = 1 to 1.28 at MSS = 100 on target absent trials, against the 0.26 and 1.27 reported originally. Even at the largest MSS, however, the proportion of fixated distractors that were revisited remained modest (see Figure <ref type="figure">3 C</ref>), and items were still not fixated twice on average, well below the level predicted if participants performed a separate visual search for each memorized target. Together with the dwelltime results, this pattern supports the "one visual search, many memory searches" account. MSS = 16 MSS = 100 MSS = 1 MSS = 4 Dwell Time (ms) 0 100 200 300 400 500 Figure 4. Heatmaps of average cumulative dwell time across all participants on a representative targetabsent search display at each memory set size. Warmer colors indicate longer accumulated dwell time within a 100pixel (≈2.6° of visual angle) radius of the cell. The area with dwell time at the middle of the left edge is the location of the button to indicate no target present. Proportion of distractors fixated &amp; functional visual field. One consequence of holding multiple search targets in memory during visual search is that processing demands increase and the ability to inspect items that are peripheral to fixation could decrease. Following Drew et al. (2017), we tested this in two ways: first we examined the proportion of distractors fixated on each trial. Then we measured the functional visual field (FVF), which is an estimate of the area around each fixation in which targets can be detected without refixating.</p><p>For each trial, we computed the proportion of distractors that received at least one fixation, averaged these proportions across trials within each MSS × target presence cell for each participant, and analyzed the resulting means with a 4 × 2 repeatedmeasures ANOVA. As shown in Figure <ref type="figure">3</ref> A, participants fixated a higher proportion of distractors on target absent than target present trials, F(1, 37) = 1430.85, p &lt; .001, 𝜂 2 𝐺 = .70 [.65, .75], and on trials with larger MSS, F(2.67, 98.93) = 410.21, p &lt; .001, 𝜂 2 𝐺 = .80 [.76, .84], 𝜂 2 𝐺 𝑂 = .55. The MSS × target presence interaction was also significant, F(2.22, 81.98) = 48.86, p &lt; .001, 𝜂 2 𝐺 = .15 <ref type="bibr">[.10, .21]</ref>. Although the proportion fixated did grow with MSS, the magnitude of the increase was far smaller than the increase predicted by an account in which participants conduct a separate visual search for each memorized target (see Figure <ref type="figure">3 A</ref>).</p><p>To examine how functional processing of the visual scene changed as the number of memo rized items grew, we estimated the FVF on each target present trial as the smallest radius around the trial's fixation points that encompassed 50% of the distractors in the display.</p><p>We computed each participant's mean FVF radius (in degrees of visual angle) at each MSS and tested for an effect of MSS with a oneway repeatedmeasures ANOVA. As shown in Figure <ref type="figure" target="#fig_4">5</ref> A, the FVF shrank as MSS grew, F(2.71, 100.26) = 224.71, p &lt; .001, 𝜂 2 𝐺 = .79 [.73, .86], 𝜂 2 𝐺 𝑂 = .81, replicating the pattern reported by <ref type="bibr" target="#b10">Drew et al. (2017)</ref>. This narrowing aligns with the dwelltime and searchslope results: as memory load increases, evaluating a peripheral item becomes more costly and participants rely more on direct fixation to evaluate items.</p><p>The radiusbased FVF estimate is meaningful only on target present trials, where the stopping rule that motivates the 50% criterion applies. On target absent trials, we instead asked the comple mentary question: given each participant's MSSspecific FVF radius (estimated from target present trials), what proportion of distractors on a target absent trial fell within that radius of any fixation? This proportion is called coverage. If FVF estimates generalize to target absent trials, coverage should be high, since participants should keep searching the display until they are confident no target is present. We tested for an effect of MSS on each participant's mean coverage with a one way repeatedmeasures ANOVA. As shown in Figure <ref type="figure" target="#fig_4">5 B</ref>, coverage was somewhat lower for the MSS=1 condition, F(1.93, 71.23) = 33.26, p &lt; .001, 𝜂 2 𝐺 = .36 [.25, .51], 𝜂 2 𝐺 𝑂 = .08, but remained high across all conditions, suggesting that the FVF estimates from target present trials generalize reasonably well to target absent trials and that participants did effectively scan the full display when no target was present. </p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Discussion</head><p>Our results replicate <ref type="bibr" target="#b10">Drew et al. (2017)</ref>. Dwell time per fixation on fixated objects grew with the number of memorized items, from approximately 178 ms at MSS = 1 to approximately 252 ms at MSS = 100 on target absent trials, while participants revisited only a modest fraction of the distractors they fixated and did not, on average, look at an item twice even when holding 100 objects in memory. Combined with the logarithmic scaling of search time with memory load (Figure <ref type="figure" target="#fig_2">2</ref> A), these results reproduce the patterns that <ref type="bibr" target="#b10">Drew et al. (2017)</ref> took to support a single visual search combined with repeated memory searches. While all of the theoretically relevant results replicated, there were a few differences in perfor mance between our sample and <ref type="bibr" target="#b10">Drew et al. (2017)</ref>. Participants in our study were more accurate: at MSS = 100 they responded correctly on 92% of trials, compared with 86% in the original. Their search slopes were also steeper. At MSS = 100, slopes were 405 ms/item on target absent trials and 203 ms/item on target present trials, compared with approximately 285 and 150 ms/item in the original (estimated from their Figure <ref type="figure">3</ref>). In terms of eye movements, our participants refixated fewer distractors: at MSS = 100, 37% of fixated distractors on target absent trials were fixated again, compared with 60% in the original, and looked at more items in target absent trials (coverage was in the 8696% range in our sample, but around 75% in <ref type="bibr" target="#b10">Drew et al. (2017)</ref>). This pattern of differences is consistent with our sample leaning more towards accuracy in the classic speedaccuracy tradeoff, which includes spending more search time on more items.</p><p>Our results strengthen the overall evidence for the "one visual search, many memory searches" account in two ways. First, a successful replication with more than double the participants in a different population with different equipment is evidence that the effects are reliable and robust to some sources of variation. Second, our analysis of dwell time is more appropriate for differentiating competing ideas about how hybrid search works. Dwell time per fixation should increase as the number of memorized items increases if each fixation involves searching through memorized items. On the other hand, cumulative dwell time could increase with a larger set of memorized items simply because items are revisited more often. We do, however, note that "one visual search" is maybe a bit of a misnomer here, since refixations were not uncommon. <ref type="bibr" target="#b10">Drew et al. (2017)</ref> suggest that this could be because of partial forgetting during the search. Participants may be executing a single visual search, but occasionally forget where they have already looked.</p><p>Finally, returning to the pedagogical motivations for running this study, we want to highlight some of the benefits of conducting replication work in an undergraduate research methods course. Like others who have adopted similar approaches <ref type="bibr" target="#b1">(Boyce et al., 2023;</ref><ref type="bibr" target="#b8">de Leeuw, Andrews, Livingston, et al., 2019;</ref><ref type="bibr" target="#b12">Frank &amp; Saxe, 2012;</ref><ref type="bibr" target="#b13">Hawkins et al., 2018;</ref><ref type="bibr" target="#b25">Wagge et al., 2019)</ref>, we have found the learning opportunities are myriad: students had to closely read empirical work to be able to reimplement every detail; they learned how to organize and execute a team research project, how to use an eye tracker, and how to analyze data in R to generate a reproducible manuscript. We use the process of conducting a publishable replication as a way to focus on concepts related to executing an experiment, while setting aside questions about designing a good experiment to answer a wellmotivated research question. We turn to those challenging topics in the second half of the course, once students have some research experience. Finally, despite the overwhelm ingly successful replication, the results provided moments for us to think critically about what a successful replication entails and how to use theory to understand what kinds of variation in data are relevant to scientific questions.</p></div><figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_0"><head>Figure 1 .</head><label>1</label><figDesc>Figure 1. Behavioral task. In each of the four blocks, participants completed a memorization, recognition, and search task. During memorization, participants viewed each object for 3 seconds.During recognition, participants saw every memorized target plus an equal number of foils one at a time, responding by keypress; they had to pass two such tests at 90% accuracy or better before moving on. During search, they clicked the memorized object when one was present or the "Absent" button at the left of the screen when none was. The search task shows scenes from the experiment at actual scale relative to the screen; the text and images of the other panels are not to scale in order to facilitate readability.</figDesc><graphic coords="3,79.37,73.70,436.54,306.94" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_1"><figDesc>conducted all analyses in R (version 4.4.0, R Core Team, 2024) using the afex package (version 1.5.1, Singmann et al., 2025) for repeatedmeasures ANOVAs; ggplot2 (version 4.0.0, Wickham et al., 2025), patchwork (version 1.3.2, Pedersen, 2025), and ggpath (version 1.1.1, Carl, 2025) for figures; the dplyr (version 1.2.0, Wickham et al., 2026), tidyr (version 1.3.1, Wickham et al., 2024), stringr (version 1.5.1, Wickham, 2023), purrr (version 1.0.2, Wickham &amp; Henry, 2023), and jsonlite (version 1.8.8, Ooms, 2023) packages for data manipulation; here (version 1.0.2, Müller, 2025) for path management; osfr (version 0.2.9, Wolen &amp; Hartgerink, 2022) for retrieving data from OSF; and knitr (version 1.51, Xie, 2025) within Quarto to compile the manuscript.Throughout the results, we report generalized eta squared (𝜂 2 𝐺 ) as a measure of standardized effect size. Each 𝜂 2</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_2"><head>Figure 2 .</head><label>2</label><figDesc>Figure 2. Search time and accuracy. Panel (A) shows that search times are longer with larger memorized set sizes and that this increase is better fit by a logarithmic function than a linear one. Panel (B) shows that the error rate increases with larger memorized set sizes, but is generally quite low. Panel (C) shows a strong relationship between the number of memorized items and the search slope; as the memorized set size increases, search times increase more with each additional item in the visual display.</figDesc></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_3"><head>Figure 3 .Figure 4 .</head><label>34</label><figDesc>Figure 3. Fixation patterns in the eye tracking data. Panel (A) shows that more distractors are fixated in target absent trials and in trials with larger memorized sets. Panel (B) shows that dwell time per fixation on fixated items increases with larger memorized sets. Panel (C) shows that participants revisit fixated distractors more often with larger memorized set sizes and on target absent trials, but that less than half of the fixated items are revisited.</figDesc><graphic coords="9,68.52,337.07,189.34,106.93" type="bitmap" /></figure>
+<figure xmlns="http://www.tei-c.org/ns/1.0" xml:id="fig_4"><head>Figure 5 .</head><label>5</label><figDesc>Figure 5. (A) Functional visual field estimates on target present trials and (B) estimates of object coverage in target absent trials.</figDesc></figure>
+			<note xmlns="http://www.tei-c.org/ns/1.0" place="foot" xml:id="foot_0"><p>1We mistakenly ran one participant in the experiment prior to submitting the final preregistration on OSF. We did not look at the data from that participant until after preregistering.</p></note>
+		</body>
+		<back>
+
+			
+			<div type="funding">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Funding</head><p>Funding was provided through internal college funds for our laboratory class.</p></div>
+			</div>
+
+
+			<div type="contribution">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Transparency Statement</head><p>All authors declare that they have no conflicts of interest. We report how we determined our sample size, all data exclusions (if any), all manipulations, and all measures in the study. We have reported all studies that we carried out on this topic. We used an LLM (Claude Opus 5.5) to assist in preparation of the manuscript. We gave the LLM access to our experiment code, pre registration, analysis files, and draft of the manuscript and asked it to identify any discrepancies and suggest edits for clarity. It identified some omissions and made several helpful suggestions that we incorporated into the manuscript.</p></div>
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Author Contributions</head><p>Conceptualization: Joshua R. de Leeuw and John H. Long, Jr. Data curation: All authors Formal analysis: Joshua R. de Leeuw and John H. Long, Jr. Funding acquisition: Joshua R. de Leeuw and John H. Long, Jr. Investigation: All authors Methodology: All authors Project administration: Joshua R. de Leeuw and John H. Long, Jr. Resources: Joshua R. de Leeuw and John H. Long, Jr. Software: All authors Supervision: Joshua R. de Leeuw and John H. Long, Jr. Validation: All authors Visualization: All authors Writing -original draft: All authors Writing -review &amp; editing: Joshua R. de Leeuw and John H. Long, Jr.</p></div>
+			</div>
+
+			<div type="annex">
+<div xmlns="http://www.tei-c.org/ns/1.0"><head>Social Impact &amp; Responsibility Statement</head><p>This study examines a basic question about the relationship between visual search and memory search. We see no direct risks to individuals or groups. We caution against overgeneralization of the finding to realworld settings where individuals must search for large numbers of targets, as the original study and our replication were both conducted in controlled laboratory settings with recently memorized photographs.</p></div>			</div>
+			<div type="references">
+
+				<listBibl>
+
+<biblStruct status="extracted" xml:id="b0">
+	<analytic>
+		<title level="a" type="main">Foraging behavior in visual search: A review of theoretical and mathematical models in humans and animals</title>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bellafernández</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Suero Suñé</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Gilgómez De Liaño</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/s00426-021-01499-1</idno>
+		<ptr target="https://doi.org/10.1007/s00426021014991" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Research</title>
+		<imprint>
+			<biblScope unit="volume">86</biblScope>
+			<biblScope unit="issue">2</biblScope>
+			<biblScope unit="page" from="331" to="349" />
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">BellaFernández, M., Suero Suñé, M., &amp; GilGómez de Liaño, B. (2022). Foraging behavior in visual search: A review of theoretical and mathematical models in humans and animals. Psychological Research, 86(2), 331-349. https://doi.org/10.1007/s00426021014991</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Eleven years of student replication projects provide evidence on the correlates of replicability in psychology</title>
+		<author>
+			<persName><forename type="first">V</forename><surname>Boyce</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Mathur</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Frank</surname></persName>
+		</author>
+		<idno type="DOI">10.1098/rsos.231240</idno>
+		<ptr target="https://doi.org/10.1098/rsos.231240" />
+	</analytic>
+	<monogr>
+		<title level="j">Royal Society Open Science</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Boyce, V., Mathur, M., &amp; Frank, M. C. (2023). Eleven years of student replication projects provide evidence on the correlates of replicability in psychology. Royal Society Open Science, 10(11). https://doi.org/10.1098/rsos.231240</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Visual longterm memory has a massive storage capacity for object details</title>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">F</forename><surname>Brady</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Konkle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><forename type="middle">A</forename><surname>Alvarez</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oliva</surname></persName>
+		</author>
+		<idno type="DOI">10.1073/pnas.0803390105</idno>
+		<ptr target="https://doi.org/10.1073/pnas.0803390105" />
+	</analytic>
+	<monogr>
+		<title level="j">Proceedings of the National Academy of Sciences</title>
+		<imprint>
+			<biblScope unit="volume">105</biblScope>
+			<biblScope unit="issue">38</biblScope>
+			<biblScope unit="page" from="14325" to="14329" />
+			<date type="published" when="2008">2008</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Brady, T. F., Konkle, T., Alvarez, G. A., &amp; Oliva, A. (2008). Visual longterm memory has a massive storage capacity for object details. Proceedings of the National Academy of Sciences, 105(38), 14325-14329. https://doi.org/10.1073/pnas.0803390105</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b3">
+	<monogr>
+		<title level="m" type="main">ggpath: Robust image rendering support for ggplot2</title>
+		<author>
+			<persName><forename type="first">S</forename><surname>Carl</surname></persName>
+		</author>
+		<ptr target="https://github.com/mrcaseb/ggpath" />
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Carl, S. (2025). ggpath: Robust image rendering support for ggplot2. https://github.com/mrcaseb/ ggpath</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b4">
+	<analytic>
+		<title level="a" type="main">jsPsych: A JavaScript library for creating behavioral experiments in a web browser</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+		</author>
+		<idno type="DOI">10.3758/s13428-014-0458-y</idno>
+		<ptr target="https://doi.org/10.3758/s134280140458y" />
+	</analytic>
+	<monogr>
+		<title level="j">Behavior Research Methods</title>
+		<imprint>
+			<biblScope unit="volume">47</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="1" to="12" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">de Leeuw, J. R. (2015). jsPsych: A JavaScript library for creating behavioral experiments in a web browser. Behavior Research Methods, 47(1), 1-12. https://doi.org/10.3758/s134280140458y</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b5">
+	<monogr>
+		<title level="m" type="main">jspsych/tobii-integration: v0.2</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+		</author>
+		<idno type="DOI">10.5281/zenodo.20348161</idno>
+		<ptr target="https://doi.org/10.5281/zenodo.20348161" />
+		<imprint>
+			<date type="published" when="2026">2026</date>
+		</imprint>
+	</monogr>
+	<note>Version v0.2.1 Computer software</note>
+	<note type="raw_reference">de Leeuw, J. R. (2026). jspsych/tobii-integration: v0.2.1 (Version v0.2.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20348161</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Similar eventrelated potentials to structural violations in music and language: A replication of Patel</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Andrews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Z</forename><surname>Altman</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Andrews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Appleby</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Bonnano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">I</forename><surname>Destefano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Doyle Samay</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Faruqui</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Griesmer</surname></persName>
+		</author>
+		<idno type="DOI">10.15626/MP.2018.1481</idno>
+		<ptr target="https://doi.org/10.15626/MP.2018.1481" />
+	</analytic>
+	<monogr>
+		<title level="j">Meta-Psychology</title>
+		<editor>
+			<persName><forename type="first">Ratner</forename><surname>Gibson</surname></persName>
+		</editor>
+		<editor>
+			<persName><surname>Besson</surname></persName>
+		</editor>
+		<editor>
+			<persName><surname>Holcomb</surname></persName>
+		</editor>
+		<imprint>
+			<biblScope unit="volume">3</biblScope>
+			<date type="published" when="1998">2019. 1998</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">de Leeuw, J. R., Andrews, J., Altman, Z., Andrews, R., Appleby, R., Bonnano, J., DeStefano, I., Doyle Samay, E., Faruqui, A., Griesmer, C., et al. (2019). Similar eventrelated potentials to structural violations in music and language: A replication of Patel, Gibson, Ratner, Besson, &amp; Holcomb (1998). Meta-Psychology, 3. https://doi.org/10.15626/MP.2018.1481</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Words may jumpstart meaning more than vision: A non replication of early ERP effects in Boutonnet and Lupyan</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Andrews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Barney</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Bigler</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">J</forename><surname>Bruna</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Chen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Cherry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><forename type="middle">R</forename><surname>Dowie</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Forbes</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Haffey</surname></persName>
+		</author>
+		<idno type="DOI">10.1525/collabra.29763</idno>
+		<ptr target="https://doi.org/10.1525/collabra.29763" />
+	</analytic>
+	<monogr>
+		<title level="j">Collabra: Psychology</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">29763</biblScope>
+			<date type="published" when="2015">2021. 2015</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">de Leeuw, J. R., Andrews, J., Barney, L., Bigler, M., Bruna, P. J., Chen, Y., Cherry, R., Dowie, D. R., Forbes, E., Haffey, B., et al. (2021). Words may jumpstart meaning more than vision: A non replication of early ERP effects in Boutonnet and Lupyan (2015). Collabra: Psychology, 7(1), 29763. https://doi.org/10.1525/collabra.29763</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Using replication studies to teach research methods in cognitive science</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Andrews</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Livingston</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Franke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Hartshorne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Hawkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Wagge</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the Annual Meeting of the Cognitive Science Society</title>
+		<meeting>the Annual Meeting of the Cognitive Science Society</meeting>
+		<imprint>
+			<date type="published" when="2019">2019</date>
+			<biblScope unit="volume">41</biblScope>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">de Leeuw, J. R., Andrews, J., Livingston, K., Franke, M., Hartshorne, J., Hawkins, R., &amp; Wagge, J. (2019). Using replication studies to teach research methods in cognitive science. Proceedings of the Annual Meeting of the Cognitive Science Society, 41.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b9">
+	<analytic>
+		<title level="a" type="main">jsPsych: Enabling an opensource collab orative ecosystem of behavioral experiments</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>De Leeuw</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">A</forename><surname>Gilbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Luchterhandt</surname></persName>
+		</author>
+		<idno type="DOI">10.21105/joss.05351</idno>
+		<ptr target="https://doi.org/10.21105/joss.05351" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Open Source Software</title>
+		<imprint>
+			<biblScope unit="volume">8</biblScope>
+			<biblScope unit="issue">85</biblScope>
+			<biblScope unit="page">5351</biblScope>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">de Leeuw, J. R., Gilbert, R. A., &amp; Luchterhandt, B. (2023). jsPsych: Enabling an opensource collab orative ecosystem of behavioral experiments. Journal of Open Source Software, 8(85), 5351. https://doi.org/10.21105/joss.05351</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b10">
+	<analytic>
+		<title level="a" type="main">One visual search, many memory searches: An eye tracking investigation of hybrid search</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Boettcher</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wolfe</surname></persName>
+		</author>
+		<idno type="DOI">10.1167/17.11.5</idno>
+		<ptr target="https://doi.org/10.1167/17.11.5" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Vision</title>
+		<imprint>
+			<biblScope unit="volume">17</biblScope>
+			<biblScope unit="issue">11</biblScope>
+			<biblScope unit="page">5</biblScope>
+			<date type="published" when="2017">2017</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Drew, T., Boettcher, S. E., &amp; Wolfe, J. M. (2017). One visual search, many memory searches: An eye tracking investigation of hybrid search. Journal of Vision, 17(11), 5. https://doi.org/10.1167/17. 11.5</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b11">
+	<analytic>
+		<title level="a" type="main">Microsaccades uncover the orientation of covert attention</title>
+		<author>
+			<persName><forename type="first">R</forename><surname>Engbert</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Kliegl</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/S0042-6989(03)00084-1</idno>
+		<ptr target="https://doi.org/10.1016/S00426989(03)000841" />
+	</analytic>
+	<monogr>
+		<title level="j">Vision Research</title>
+		<imprint>
+			<biblScope unit="volume">43</biblScope>
+			<biblScope unit="issue">9</biblScope>
+			<biblScope unit="page" from="1035" to="1045" />
+			<date type="published" when="2003">2003</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Engbert, R., &amp; Kliegl, R. (2003). Microsaccades uncover the orientation of covert attention. Vision Research, 43(9), 1035-1045. https://doi.org/10.1016/S00426989(03)000841</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Teaching replication</title>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">C</forename><surname>Frank</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Saxe</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/1745691612460686</idno>
+		<ptr target="https://doi.org/10.1177/1745691612460686" />
+	</analytic>
+	<monogr>
+		<title level="j">Perspectives on Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">7</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="600" to="604" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Frank, M. C., &amp; Saxe, R. (2012). Teaching replication. Perspectives on Psychological Science, 7(6), 600- 604. https://doi.org/10.1177/1745691612460686</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b13">
+	<analytic>
+		<title level="a" type="main">Improving the replicability of psychological science through pedagogy</title>
+		<author>
+			<persName><forename type="first">R</forename><forename type="middle">X</forename><surname>Hawkins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><forename type="middle">N</forename><surname>Smith</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Au</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Arias</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Catapano</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">E</forename><surname>Hermann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Keil</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Lampinen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Raposo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Reynolds</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/2515245917740427</idno>
+		<ptr target="https://doi.org/10.1177/2515245917740427" />
+	</analytic>
+	<monogr>
+		<title level="j">Advances in Methods and Practices in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page" from="7" to="18" />
+			<date type="published" when="2018">2018</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Hawkins, R. X., Smith, E. N., Au, C., Arias, J. M., Catapano, R., Hermann, E., Keil, M., Lampinen, A., Raposo, S., Reynolds, J., et al. (2018). Improving the replicability of psychological science through pedagogy. Advances in Methods and Practices in Psychological Science, 1(1), 7-18. https://doi.org/10.1177/2515245917740427</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b14">
+	<analytic>
+		<title level="a" type="main">What paradigms can webcam eyetracking be used for? Attempted replications of five cognitive science experiments</title>
+		<author>
+			<persName><forename type="first">A</forename><forename type="middle">N</forename><surname>James</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>Ryskin</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">K</forename><surname>Hartshorne</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Backs</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Bala</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Barcenasmeade</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><surname>Bhattarai</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Charles</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">G</forename><surname>Copoulos</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Coss</surname></persName>
+		</author>
+		<idno type="DOI">10.1525/collabra.140755</idno>
+		<ptr target="https://doi.org/10.1525/collabra.140755" />
+	</analytic>
+	<monogr>
+		<title level="j">Collabra: Psychology</title>
+		<imprint>
+			<biblScope unit="volume">11</biblScope>
+			<biblScope unit="issue">1</biblScope>
+			<biblScope unit="page">140755</biblScope>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">James, A. N., Ryskin, R., Hartshorne, J. K., Backs, H., Bala, N., BarcenasMeade, L., Bhattarai, S., Charles, T., Copoulos, G., Coss, C., et al. (2025). What paradigms can webcam eyetracking be used for? Attempted replications of five cognitive science experiments. Collabra: Psychology, 11(1), 140755. https://doi.org/10.1525/collabra.140755</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b15">
+	<analytic>
+		<title level="a" type="main">A realworld size organization of object responses in occipitotem poral cortex</title>
+		<author>
+			<persName><forename type="first">T</forename><surname>Konkle</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">A</forename><surname>Oliva</surname></persName>
+		</author>
+		<idno type="DOI">10.1016/j.neuron.2012.04.036</idno>
+		<ptr target="https://doi.org/10.1016/j.neuron.2012.04.036" />
+	</analytic>
+	<monogr>
+		<title level="j">Neuron</title>
+		<imprint>
+			<biblScope unit="volume">74</biblScope>
+			<biblScope unit="issue">6</biblScope>
+			<biblScope unit="page" from="1114" to="1124" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Konkle, T., &amp; Oliva, A. (2012). A realworld size organization of object responses in occipitotem poral cortex. Neuron, 74(6), 1114-1124. https://doi.org/10.1016/j.neuron.2012.04.036</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b16">
+	<monogr>
+		<author>
+			<persName><forename type="first">K</forename><surname>Müller</surname></persName>
+		</author>
+		<ptr target="https://here.rlib.org/" />
+		<title level="m">here: A simpler way to find your files</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Müller, K. (2025). here: A simpler way to find your files. https://here.rlib.org/</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b17">
+	<analytic>
+		<title level="a" type="main">The Tobii I-VT fixation filter: Algorithm description</title>
+		<author>
+			<persName><forename type="first">A</forename><surname>Olsen</surname></persName>
+		</author>
+		<ptr target="https://web.archive.org/web/20220619010849/https://www.tobiipro.com/siteassets/tobiipro/learnandsupport/analyze/howdoweclassifyeyemovements/tobiiproivtfixationfilter.pdf" />
+	</analytic>
+	<monogr>
+		<title level="m">Tobii Technology</title>
+		<imprint>
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Olsen, A. (2012). The Tobii I-VT fixation filter: Algorithm description. Tobii Technology. https://web.archive.org/web/20220619010849/https://www.tobiipro.com/siteassets/tobiipro/ learnandsupport/analyze/howdoweclassifyeyemovements/tobiiproivtfixationfilter. pdf</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b18">
+	<monogr>
+		<author>
+			<persName><forename type="first">J</forename><surname>Ooms</surname></persName>
+		</author>
+		<ptr target="https://jeroen.runiverse.dev/jsonlite" />
+		<title level="m">jsonlite: A simple and robust JSON parser and generator for R</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ooms, J. (2023). jsonlite: A simple and robust JSON parser and generator for R. https://jeroen.r universe.dev/jsonlite</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b19">
+	<analytic>
+		<title level="a" type="main">The capacity of multipletarget search</title>
+		<author>
+			<persName><forename type="first">E</forename><surname>Ort</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><forename type="middle">N L</forename><surname>Olivers</surname></persName>
+		</author>
+		<idno type="DOI">10.1080/13506285.2020.1772430</idno>
+		<ptr target="https://doi.org/10.1080/13506285.2020.1772430" />
+	</analytic>
+	<monogr>
+		<title level="j">Visual Cognition</title>
+		<imprint>
+			<biblScope unit="volume">28</biblScope>
+			<biblScope unit="issue">5-8</biblScope>
+			<biblScope unit="page" from="330" to="355" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Ort, E., &amp; Olivers, C. N. L. (2020). The capacity of multipletarget search. Visual Cognition, 28(5-8), 330-355. https://doi.org/10.1080/13506285.2020.1772430</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b20">
+	<monogr>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Pedersen</surname></persName>
+		</author>
+		<ptr target="https://patchwork.dataimaginist.com" />
+		<title level="m">patchwork: The composer of plots</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Pedersen, T. L. (2025). patchwork: The composer of plots. https://patchwork.dataimaginist.com</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b21">
+	<analytic>
+		<title level="a" type="main">R: A language and environment for statistical computing</title>
+		<author>
+			<persName><forename type="first">Team</forename><surname>Core</surname></persName>
+		</author>
+		<ptr target="https://www.Rproject.org/" />
+	</analytic>
+	<monogr>
+		<title level="m">R Foundation for Statistical Computing</title>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">R Core Team. (2024). R: A language and environment for statistical computing. R Foundation for Statistical Computing. https://www.Rproject.org/</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b22">
+	<analytic>
+		<title level="a" type="main">Small telescopes: Detectability and the evaluation of replication results</title>
+		<author>
+			<persName><forename type="first">U</forename><surname>Simonsohn</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0956797614567341</idno>
+		<ptr target="https://doi.org/10.1177/0956797614567341" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">26</biblScope>
+			<biblScope unit="issue">5</biblScope>
+			<biblScope unit="page" from="559" to="569" />
+			<date type="published" when="2015">2015</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Simonsohn, U. (2015). Small telescopes: Detectability and the evaluation of replication results. Psychological Science, 26(5), 559-569. https://doi.org/10.1177/0956797614567341</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b23">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><surname>Singmann</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Bolker</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><surname>Westfall</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">F</forename><surname>Aust</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">S</forename><surname>Benshachar</surname></persName>
+		</author>
+		<ptr target="https://afex.singmann.science/" />
+		<title level="m">afex: Analysis of factorial experiments</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Singmann, H., Bolker, B., Westfall, J., Aust, F., &amp; BenShachar, M. S. (2025). afex: Analysis of factorial experiments. https://afex.singmann.science/</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b24">
+	<analytic>
+		<title level="a" type="main">Foraging in mind</title>
+		<author>
+			<persName><forename type="first">P</forename><forename type="middle">M</forename><surname>Todd</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">T</forename><surname>Hills</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0963721420915861</idno>
+		<ptr target="https://doi.org/10.1177/0963721420915861" />
+	</analytic>
+	<monogr>
+		<title level="j">Current Directions in Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">29</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page" from="309" to="315" />
+			<date type="published" when="2020">2020</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Todd, P. M., &amp; Hills, T. T. (2020). Foraging in mind. Current Directions in Psychological Science, 29(3), 309-315. https://doi.org/10.1177/0963721420915861</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b25">
+	<analytic>
+		<title level="a" type="main">Publishing research with undergraduate students via replication work: The collab orative replications and education project</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">R</forename><surname>Wagge</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><forename type="middle">J</forename><surname>Brandt</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><forename type="middle">B</forename><surname>Lazarevic</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">N</forename><surname>Legate</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Christopherson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">B</forename><surname>Wiggins</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">E</forename><surname>Grahe</surname></persName>
+		</author>
+		<idno type="DOI">10.3389/fpsyg.2019.00247</idno>
+		<ptr target="https://doi.org/10.3389/fpsyg.2019.00247" />
+	</analytic>
+	<monogr>
+		<title level="j">Frontiers in Psychology</title>
+		<imprint>
+			<biblScope unit="volume">10</biblScope>
+			<biblScope unit="page">247</biblScope>
+			<date type="published" when="2019">2019</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wagge, J. R., Brandt, M. J., Lazarevic, L. B., Legate, N., Christopherson, C., Wiggins, B., &amp; Grahe, J. E. (2019). Publishing research with undergraduate students via replication work: The collab orative replications and education project. Frontiers in Psychology, 10, 247. https://doi.org/10. 3389/fpsyg.2019.00247</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b26">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wickham</surname></persName>
+		</author>
+		<ptr target="https://stringr.tidyverse.org" />
+		<title level="m">stringr: Simple, consistent wrappers for common string operations</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wickham, H. (2023). stringr: Simple, consistent wrappers for common string operations. https:// stringr.tidyverse.org</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b27">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wickham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">W</forename><surname>Chang</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Henry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><forename type="middle">L</forename><surname>Pedersen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Takahashi</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Wilke</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Woo</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">H</forename><surname>Yutani</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Dunnington</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Van Den</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Brand</surname></persName>
+		</author>
+		<ptr target="https://ggplot2.tidyverse.org" />
+		<title level="m">ggplot2: Create elegant data visualisations using the grammar of graphics</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wickham, H., Chang, W., Henry, L., Pedersen, T. L., Takahashi, K., Wilke, C., Woo, K., Yutani, H., Dunnington, D., &amp; van den Brand, T. (2025). ggplot2: Create elegant data visualisations using the grammar of graphics. https://ggplot2.tidyverse.org</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b28">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wickham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">R</forename><surname>François</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Henry</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">K</forename><surname>Müller</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vaughan</surname></persName>
+		</author>
+		<ptr target="https://dplyr.tidyverse.org" />
+		<title level="m">dplyr: A grammar of data manipulation</title>
+		<imprint>
+			<date type="published" when="2026">2026</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wickham, H., François, R., Henry, L., Müller, K., &amp; Vaughan, D. (2026). dplyr: A grammar of data manipulation. https://dplyr.tidyverse.org</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b29">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wickham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">L</forename><surname>Henry</surname></persName>
+		</author>
+		<ptr target="https://purrr.tidyverse.org/" />
+		<title level="m">purrr: Functional programming tools</title>
+		<imprint>
+			<date type="published" when="2023">2023</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wickham, H., &amp; Henry, L. (2023). purrr: Functional programming tools. https://purrr.tidyverse.org/</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b30">
+	<monogr>
+		<author>
+			<persName><forename type="first">H</forename><surname>Wickham</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">D</forename><surname>Vaughan</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">M</forename><surname>Girlich</surname></persName>
+		</author>
+		<ptr target="https://tidyr.tidyverse.org" />
+		<title level="m">tidyr: Tidy messy data</title>
+		<imprint>
+			<date type="published" when="2024">2024</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wickham, H., Vaughan, D., &amp; Girlich, M. (2024). tidyr: Tidy messy data. https://tidyr.tidyverse.org</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b31">
+	<monogr>
+		<author>
+			<persName><forename type="first">A</forename><surname>Wolen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">C</forename><surname>Hartgerink</surname></persName>
+		</author>
+		<ptr target="https://docs.ropensci.org/osfr/" />
+		<title level="m">osfr: Interface to the Open Science Framework (OSF)</title>
+		<imprint>
+			<date type="published" when="2022">2022</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wolen, A., &amp; Hartgerink, C. (2022). osfr: Interface to the Open Science Framework (OSF). https://docs. ropensci.org/osfr/</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b32">
+	<analytic>
+		<title level="a" type="main">Saved by a log: How do humans perform hybrid visual and memory search?</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wolfe</surname></persName>
+		</author>
+		<idno type="DOI">10.1177/0956797612443968</idno>
+		<ptr target="https://doi.org/10.1177/0956797612443968" />
+	</analytic>
+	<monogr>
+		<title level="j">Psychological Science</title>
+		<imprint>
+			<biblScope unit="volume">23</biblScope>
+			<biblScope unit="issue">7</biblScope>
+			<biblScope unit="page" from="698" to="703" />
+			<date type="published" when="2012">2012</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wolfe, J. M. (2012). Saved by a log: How do humans perform hybrid visual and memory search? Psychological Science, 23(7), 698-703. https://doi.org/10.1177/0956797612443968</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b33">
+	<analytic>
+		<title level="a" type="main">When is it time to move to the next raspberry bush? Foraging rules in human visual search</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wolfe</surname></persName>
+		</author>
+		<idno type="DOI">10.1167/13.3.10</idno>
+		<ptr target="https://doi.org/10.1167/13.3.10" />
+	</analytic>
+	<monogr>
+		<title level="j">Journal of Vision</title>
+		<imprint>
+			<biblScope unit="volume">13</biblScope>
+			<biblScope unit="issue">3</biblScope>
+			<biblScope unit="page">10</biblScope>
+			<date type="published" when="2013">2013</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wolfe, J. M. (2013). When is it time to move to the next raspberry bush? Foraging rules in human visual search. Journal of Vision, 13(3), 10. https://doi.org/10.1167/13.3.10</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b34">
+	<analytic>
+		<title level="a" type="main">Hybrid search: Picking up a thread from Schneider and Shiffrin</title>
+		<author>
+			<persName><forename type="first">J</forename><forename type="middle">M</forename><surname>Wolfe</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">T</forename><surname>Drew</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">S</forename><forename type="middle">E</forename><surname>Boettcher</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="m">Cognitive modeling in perception and memory</title>
+		<imprint>
+			<publisher>Psychology Press</publisher>
+			<date type="published" when="1977">2015. 1977</date>
+			<biblScope unit="page" from="63" to="77" />
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Wolfe, J. M., Drew, T., &amp; Boettcher, S. E. (2015). Hybrid search: Picking up a thread from Schneider and Shiffrin (1977). In Cognitive modeling in perception and memory (pp. 63-77). Psychology Press.</note>
+</biblStruct>
+
+<biblStruct status="extracted" xml:id="b35">
+	<monogr>
+		<author>
+			<persName><forename type="first">Y</forename><surname>Xie</surname></persName>
+		</author>
+		<ptr target="https://yihui.org/knitr/" />
+		<title level="m">knitr: A general-purpose package for dynamic report generation in R</title>
+		<imprint>
+			<date type="published" when="2025">2025</date>
+		</imprint>
+	</monogr>
+	<note type="raw_reference">Xie, Y. (2025). knitr: A general-purpose package for dynamic report generation in R. https://yihui. org/knitr/</note>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>

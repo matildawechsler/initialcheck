@@ -1,0 +1,44 @@
+{
+  "audit": "ReproAI reproducibility check - de Leeuw et al. (2026) hybrid search replication",
+  "audit_date": "2026-10-22",
+  "package": "R2 de Leeuw",
+  "remediation": [
+    {
+      "id": "ADV-001",
+      "severity": "P2",
+      "action": "Archive the manuscript.qmd version that matches the published manuscript.pdf (or explicitly label both versions). Reconcile author name (Klaus vs Nicholas Misko), data location (OSF vs Zenodo), IRB statement, and LLM attribution.",
+      "priority": "high"
+    },
+    {
+      "id": "ADV-002",
+      "severity": "P2",
+      "action": "Align the shipped archive structure with the README (top-level .here, analysis/data). Add a single command that reproduces the layout and renders, or update the README to the actual layout.",
+      "priority": "high"
+    },
+    {
+      "id": "ADV-003",
+      "severity": "P2",
+      "action": "Document the Quarto >= 1.9.36 requirement and pin the analysis environment (renv.lock or quarto lock). Consider shipping a rendered HTML/PDF artifact.",
+      "priority": "high"
+    },
+    {
+      "id": "ADV-004",
+      "severity": "P3",
+      "action": "Ship the demographics source (age/sex data) or state its provenance explicitly in the package.",
+      "priority": "medium"
+    },
+    {
+      "id": "ADV-005",
+      "severity": "P3",
+      "action": "Seed the RNG in randomize_images.js, save the generated assignment as a manifest, and avoid moving (renameSync) source files.",
+      "priority": "low"
+    },
+    {
+      "id": "ADV-006",
+      "severity": "P3",
+      "action": "Pick one canonical data DOI/URL and cite it consistently in README, qmd, and PDF.",
+      "priority": "low"
+    }
+  ],
+  "no_priority_blockers": "No P0/P1 findings. All manuscript statistics reproduce exactly from the shipped code and data."
+}

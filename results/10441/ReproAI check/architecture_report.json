@@ -1,0 +1,40 @@
+{
+  "audit": "ReproAI reproducibility check - de Leeuw et al. (2026) hybrid search replication",
+  "audit_date": "2026-10-22",
+  "package": "R2 de Leeuw",
+  "manifesto": "Visual search with many targets in mind: A successful replication of Drew, Boettcher, and Wolfe (2017)",
+  "source_links": {
+    "preregistration": "https://osf.io/b58mc/",
+    "osf_project_qmd": "https://osf.io/k9c8h/",
+    "zenodo_pdf": "https://zenodo.org/records/23503684",
+    "github": "https://github.com/jodeleeuw/219-2026-replication"
+  },
+  "input_layout": {
+    "analysis": "analysis/analysis/manuscript.qmd (Quarto/R, afex)",
+    "data": "data/analysis/data/data-<id>.json (38 jsPsych JSON files, 1.45 GB)",
+    "experiment": "experiment/experiment/src/experiment.js (jsPsych) + utils/randomize_images.js"
+  },
+  "environment": {
+    "r": "R 4.6.1",
+    "python": "3.8.10 (numpy 1.24.4, pandas 2.0.3, scipy 1.10.1)",
+    "quarto": "1.5.53 (too old for preprint ext; requires >=1.9.36)",
+    "packages_installed": "afex, dplyr, jsonlite, tidyr, osfr, ggplot2, stringr, purrr, ggpath, patchwork, ragg, knitr, rmarkdown, here"
+  },
+  "data_integrity": {
+    "participants": 38,
+    "main_visual_search_trials": 12160,
+    "correct_trials": 11645,
+    "incorrect_excluded": 515,
+    "per_participant_trials": 320,
+    "tobii_samples_total": 4895946,
+    "mss100_attempts": {"2": 18, "3": 17, "4": 3},
+    "unique_participant_ids": 38,
+    "pii_scan": "no emails, no IPs, random participant IDs"
+  },
+  "pipeline": {
+    "author_code_run": "run_and_dump.R (knitr::purl extraction of manuscript.qmd chunks) -> out/author_stats.rds",
+    "python_reimplementation": "py_reimpl/step3_fixations.py + step4_measures.py",
+    "setup_needed": "top-level .here + analysis/data junction (documented lossless setup, ADV-002)"
+  },
+  "verification_result": "ALL printed statistics reproduced exactly at printed precision by BOTH the author R/afex code and the independent Python reimplementation"
+}

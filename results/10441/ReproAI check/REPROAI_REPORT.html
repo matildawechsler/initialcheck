@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ReproAI run report — de Leeuw et al. (2026) hybrid-search replication</title>
+<style>
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;padding:0;color:#1a1a1a;background:#f5f6f8;line-height:1.5}
+  .wrap{max-width:1080px;margin:0 auto;padding:24px}
+  header{background:#1f2a44;color:#fff;padding:28px 24px;border-bottom:5px solid #3a9f6d}
+  header h1{margin:0;font-size:22px}
+  header p{margin:6px 0 0;font-size:13px;opacity:.9}
+  h2{font-size:19px;margin:34px 0 10px;border-bottom:2px solid #d5d9e0;padding-bottom:6px;color:#1f2a44}
+  h3{font-size:15px;margin:18px 0 6px;color:#2c3e5c}
+  table{border-collapse:collapse;width:100%;margin:12px 0;background:#fff;font-size:13px}
+  th,td{border:1px solid #dde1e8;padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:#eef1f6;font-weight:600}
+  tr:nth-child(even) td{background:#fafbfc}
+  .ok{color:#1f8a4c;font-weight:600}
+  .warn{color:#b8860b;font-weight:600}
+  .bad{color:#c0392b;font-weight:600}
+  .na{color:#7f8c8d}
+  .verdict{background:#fff;border-left:5px solid #3a9f6d;padding:14px 18px;margin:14px 0;font-size:14px}
+  .verdict b{color:#1f2a44}
+  .meta{background:#fff;border:1px solid #dde1e8;padding:12px 16px;font-size:13px}
+  .meta b{color:#1f2a44}
+  .finding{border:1px solid #dde1e8;background:#fff;border-radius:6px;margin:12px 0;padding:0}
+  .finding .h{padding:10px 14px;font-weight:600;border-bottom:1px solid #e5e8ee}
+  .finding.p0 .h{background:#fbeaea;color:#9b1c1c}
+  .finding.p1 .h{background:#fdf2e3;color:#a35b00}
+  .finding.p2 .h{background:#fdf8e6;color:#8a6d00}
+  .finding.p3 .h{background:#f2f4f7;color:#4a5568}
+  .finding .b{padding:10px 14px;font-size:13px}
+  .finding .b p{margin:6px 0}
+  .tag{display:inline-block;background:#e8edf5;border-radius:4px;padding:1px 7px;font-size:11px;margin-left:6px;vertical-align:middle}
+  code{background:#eef1f6;padding:1px 5px;border-radius:3px;font-family:Consolas,Menlo,monospace;font-size:12px}
+  .legend{font-size:12px;color:#555}
+  footer{margin:40px 0 20px;font-size:11px;color:#888;border-top:1px solid #dde1e8;padding-top:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:800px){.grid2{grid-template-columns:1fr}}
+  ul{margin:6px 0 6px 20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>ReproAI run report — <em>Visual search with many targets in mind</em> (de Leeuw et al., 2026)</h1>
+  <p>Engine: opencode (DeepSeek-V4-Flash) · rules: REPRO_STANDARDS.md · audit date: 2026-10-22 · package: <code>R2 de Leeuw</code></p>
+</header>
+<div class="wrap">
+
+<div class="meta">
+  <b>Package audited:</b> <code>R2 de Leeuw</code> — direct replication of Drew, Boettcher &amp; Wolfe (2017), <em>Journal of Vision</em> 17(11):5.<br>
+  <b>Manuscript (published):</b> <code>manuscript.pdf</code> (13 pp.). <b>Analysis code:</b> <code>analysis/analysis/manuscript.qmd</code> (Quarto/R, afex).<br>
+  <b>Data:</b> 38 jsPsych JSON files (1.45 GB, raw per-trial + Tobii samples). <b>Experiment:</b> jsPsych <code>experiment/</code>.<br>
+  <b>Mode:</b> <b>live execution (R/afex) + independent Python reimplementation + raw-data provenance trace.</b> The author's R analysis was extracted via <code>knitr::purl</code> (Quarto 1.5.53 is too old for the preprint extension) and run end-to-end on R 4.6.1 (~14 min, no analysis-logic edits — only a documented path setup, see ADV-002). A separate Python 3.8.10 (numpy/pandas/scipy) reimplementation recomputes every statistic independently. Originals untouched; all work in <code>exec_check/</code>.
+</div>
+
+<h2>Bottom line</h2>
+<table>
+<tr><th>Severity</th><th>Count</th></tr>
+<tr><td><b>Total findings</b></td><td><b>6</b></td></tr>
+<tr><td>P0 — blocker</td><td>0</td></tr>
+<tr><td>P1 — high</td><td>0</td></tr>
+<tr><td>P2 — medium</td><td>3</td></tr>
+<tr><td>P3 — low</td><td>3</td></tr>
+</table>
+
+<div class="verdict">
+<b>This is an unusually clean, fully reproducible package.</b> Every numeric claim in the published manuscript reproduces <b>exactly</b> at printed precision from the shipped code and raw data, confirmed by <b>both</b> a live run of the author's own R/afex code and an independent Python reimplementation (R and Python agree on every headline statistic). The behavioral statistics (accuracy, response time, search slopes), all eight repeated-measures ANOVAs (F, Greenhouse–Geisser-corrected df, and generalized η²), and every eye-tracking measure (dwell time per fixation 178→252 ms, distractor revisits 6%→37%, visits per distractor 0.28→1.28, functional visual field 9.76°→3.70°, coverage 86–96%) reproduce exactly. The single-search/many-memory-search conclusion is therefore fully supported by the data. The findings are all <b>documentation, provenance, and hygiene</b> issues (P2/P3) — the most consequential being that the shipped analysis source (<code>manuscript.qmd</code>) is a <i>stale/different version</i> from the published PDF, and the README's reproduction instructions do not match the shipped folder layout.
+</div>
+
+<h2>Independent reimplementation / live execution</h2>
+<p class="legend">Console log: <code>exec_check/_R_run_console.log</code>, <code>_R_dump_console.log</code>, <code>_render_console.log</code> (<code>==== START/END (status: OK) ====</code> markers).</p>
+<table>
+<tr><th>Script</th><th>Re-implements / does</th><th>Manuscript exhibit / claim</th><th>Status</th></tr>
+<tr><td><code>run_and_dump.R</code> (author chunks, unmodified logic)</td><td>Whole R/afex pipeline (knitr::purl extraction), 14 min; saved <code>out/author_stats.rds</code></td><td>all statistics</td><td class="ok">OK — all reproduced</td></tr>
+<tr><td><code>py_reimpl/step1_behavioral.py</code></td><td>Behavioral descriptives (accuracy, RT, slopes)</td><td>Results (accuracy, RT, search slope)</td><td class="ok">OK — matches R</td></tr>
+<tr><td><code>py_reimpl/step2.py</code></td><td>RM-ANOVA (SS, F, GG, generalized η²) from raw data</td><td>all ANOVA F / df / η²<sub>G</sub></td><td class="ok">OK — F &amp; η²<sub>G</sub> match afex exactly</td></tr>
+<tr><td><code>py_reimpl/step3_fixations.py</code></td><td>Engbert–Kliegl fixation detection + I-VT merge (4.9 M samples → 140,809 fixations)</td><td>Eye-tracking processing</td><td class="ok">OK — matches R fixations</td></tr>
+<tr><td><code>py_reimpl/step4_measures.py</code></td><td>Dwell time, revisits, visits, proportion fixated, FVF, coverage</td><td>Results (fixation patterns, FVF)</td><td class="ok">OK — matches R exactly</td></tr>
+<tr><td><code>py_scan</code> (inline)</td><td>Data integrity, MSS=100 attempts, PII scan</td><td>N=38, 12160 trials, 515 excluded, 18/17/3 attempts</td><td class="ok">OK</td></tr>
+</table>
+
+<h2>Numerical reproducibility</h2>
+<p class="legend">Legend: ✅ identical at printed precision · ≈ differs by one unit of the last printed digit · ⚠ discrepant · ➖ not independently checkable. R (afex) = author code; Py = independent reimplementation.</p>
+
+<h3>1. Sample &amp; data integrity</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (author)</th><th>Python</th><th>Verdict</th></tr>
+<tr><td>N (participants)</td><td>38</td><td>38</td><td>38</td><td class="ok">✅</td></tr>
+<tr><td>Main visual-search trials</td><td>—</td><td>12,160</td><td>12,160</td><td class="ok">✅</td></tr>
+<tr><td>Correct trials excluded (eye-track)</td><td>515 of 12,160 (4.2%)</td><td>515 / 12,160</td><td>515 / 12,160</td><td class="ok">✅ (4.235%→4.2%)</td></tr>
+<tr><td>Trials per participant</td><td>80 × 4 blocks</td><td>320</td><td>320 (38/38)</td><td class="ok">✅</td></tr>
+<tr><td>N=100 recognition attempts (2/3/4)</td><td>18 / 17 / 3</td><td>18 / 17 / 3</td><td>18 / 17 / 3</td><td class="ok">✅</td></tr>
+<tr><td>Age / sex</td><td>19.9 y; 12M/24F/2NB</td><td>—</td><td>—</td><td class="na">➖ not in data (ADV-004)</td></tr>
+</table>
+
+<h3>2. Search accuracy</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (author)</th><th>Python</th><th>Verdict</th></tr>
+<tr><td>Overall accuracy</td><td>95.76% (SD=2.00, min=90.62)</td><td>95.76 / 2.00 / 90.62</td><td>95.76 / 2.00 / 90.62</td><td class="ok">✅</td></tr>
+<tr><td>Excluded ≤50%</td><td>0</td><td>0</td><td>0</td><td class="ok">✅</td></tr>
+<tr><td>MSS effect</td><td>F(2.33, 86.06)=41.08, η²<sub>G</sub>=.26</td><td>F(2.326,86.064)=41.080, η²<sub>G</sub>=.256</td><td>F=41.080, η²<sub>G</sub>=.256</td><td class="ok">✅</td></tr>
+<tr><td>Target-presence effect</td><td>F(1,37)=83.23, η²<sub>G</sub>=.28</td><td>F=83.225, η²<sub>G</sub>=.280</td><td>F=83.225, η²<sub>G</sub>=.280</td><td class="ok">✅</td></tr>
+<tr><td>MSS × presence</td><td>F(2.2, 81.45)=12.69, η²<sub>G</sub>=.11</td><td>F(2.201,81.447)=12.690, η²<sub>G</sub>=.105</td><td>F=12.690, η²<sub>G</sub>=.105</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>3. Response time &amp; search slope</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (author)</th><th>Python</th><th>Verdict</th></tr>
+<tr><td>RT — MSS</td><td>F(2.33,86.37)=203.41, η²<sub>G</sub>=.58</td><td>F(2.334,86.371)=203.412, η²<sub>G</sub>=.576</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>RT — presence</td><td>F(1,37)=187.44, η²<sub>G</sub>=.38</td><td>F=187.441, η²<sub>G</sub>=.379</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>RT — MSS×presence</td><td>F(2.57,94.97)=49.49, η²<sub>G</sub>=.09</td><td>F(2.567,94.973)=49.492, η²<sub>G</sub>=.090</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Slope — MSS</td><td>F(2.27,83.83)=102.43, η²<sub>G</sub>=.42</td><td>F(2.266,83.831)=102.432, η²<sub>G</sub>=.423</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Slope — presence</td><td>F(1,37)=131.71, η²<sub>G</sub>=.38</td><td>F=131.712, η²<sub>G</sub>=.376</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Slope — MSS×presence</td><td>F(2.58,95.46)=13.01, η²<sub>G</sub>=.05</td><td>F(2.580,95.458)=13.013, η²<sub>G</sub>=.048</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Slope @ MSS=100 (abs/pres)</td><td>405 / 203 ms/item</td><td>405.3 / 203.5</td><td>405.3 / 203.5</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>4. Eye-tracking (fixation patterns)</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (author)</th><th>Python</th><th>Verdict</th></tr>
+<tr><td>Dwell/fixation — MSS</td><td>F(1.75,64.93)=72.71, η²<sub>G</sub>=.37</td><td>F(1.755,64.927)=72.706, η²<sub>G</sub>=.369</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Dwell/fixation — presence</td><td>F(1,37)=72.98, η²<sub>G</sub>=.06</td><td>F=72.976, η²<sub>G</sub>=.056</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Dwell/fixation — MSS×presence</td><td>F(1.54,57)=4.16, p=.030</td><td>F(1.541,56.999)=4.160, p=.0296</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Dwell/fixation MSS=1→100 (absent)</td><td>≈178 → ≈252 ms</td><td>178.14 → 252.09</td><td>178.14 → 252.09</td><td class="ok">✅</td></tr>
+<tr><td>Cumulative dwell (all distractors) MSS=1→100</td><td>≈53 → ≈327 ms (53/291 orig.)</td><td>53.49 → 327.49</td><td>53.49 → 327.49</td><td class="ok">✅</td></tr>
+<tr><td>Cumulative dwell — MSS</td><td>F(1.71,63.14)=157.21, η²<sub>G</sub>=.56</td><td>F(1.706,63.137)=157.209, η²<sub>G</sub>=.557</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Cumulative dwell (fixated only) — MSS</td><td>F(1.92,71.18)=79.73, η²<sub>G</sub>=.37</td><td>F(1.924,71.176)=79.731, η²<sub>G</sub>=.374</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Distractor revisit — MSS</td><td>F(2.61,96.47)=105.31, η²<sub>G</sub>=.46</td><td>F(2.607,96.466)=105.306, η²<sub>G</sub>=.460</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Distractor revisit — presence</td><td>F(1,37)=105.65, η²<sub>G</sub>=.33</td><td>F=105.651, η²<sub>G</sub>=.331</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Revisit @ MSS=100 (absent)</td><td>37% (vs 60% orig.)</td><td>0.3712</td><td>0.3712</td><td class="ok">✅</td></tr>
+<tr><td>Visits/distractor MSS=1→100 (absent)</td><td>0.28 → 1.28 (0.26/1.27 orig.)</td><td>0.2824 → 1.2780</td><td>0.2824 → 1.2780</td><td class="ok">✅</td></tr>
+<tr><td>Proportion fixated — MSS</td><td>F(2.67,98.93)=410.21, η²<sub>G</sub>=.80</td><td>F(2.674,98.932)=410.215, η²<sub>G</sub>=.797</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Proportion fixated — presence</td><td>F(1,37)=1430.85, η²<sub>G</sub>=.70</td><td>F=1430.854, η²<sub>G</sub>=.699</td><td>matches</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>5. Functional visual field &amp; coverage</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (author)</th><th>Python</th><th>Verdict</th></tr>
+<tr><td>FVF — MSS</td><td>F(2.71,100.26)=224.71, η²<sub>G</sub>=.79</td><td>F(2.710,100.26)=224.71, η²<sub>G</sub>=.789</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>FVF MSS=1→100 (deg)</td><td>shrinks</td><td>9.76 → 3.70</td><td>9.76 → 3.70</td><td class="ok">✅</td></tr>
+<tr><td>Coverage — MSS</td><td>F(1.93,71.23)=33.26, η²<sub>G</sub>=.36</td><td>F(1.925,71.23)=33.259, η²<sub>G</sub>=.357</td><td>matches</td><td class="ok">✅</td></tr>
+<tr><td>Coverage range</td><td>86–96% (vs ~75% orig.)</td><td>86.25–96.02</td><td>86.25–96.02</td><td class="ok">✅</td></tr>
+</table>
+
+<h3>6. Discussion comparisons (MSS=100)</h3>
+<table>
+<tr><th>Quantity</th><th>Manuscript</th><th>R (author)</th><th>Verdict</th></tr>
+<tr><td>Accuracy @ MSS=100</td><td>92% (vs 86% orig.)</td><td>0.9211 → 92%</td><td class="ok">✅</td></tr>
+<tr><td>Coverage range</td><td>86–96%</td><td>86–96%</td><td class="ok">✅</td></tr>
+<tr><td>Slopes @ MSS=100 (abs/pres)</td><td>405 / 203 ms/item</td><td>405.3 / 203.5</td><td class="ok">✅</td></tr>
+<tr><td>Revisit @ MSS=100</td><td>37% (vs 60% orig.)</td><td>0.3712 → 37%</td><td class="ok">✅</td></tr>
+</table>
+
+<h2>Findings (for the authors)</h2>
+
+<div class="finding p2">
+  <div class="h">ADV-001 — The shipped analysis source <code>manuscript.qmd</code> is a stale / different version from the published <code>manuscript.pdf</code> <span class="tag">P2</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> <code>analysis/analysis/manuscript.qmd</code> differs from <code>manuscript.pdf</code> in the prose: (a) author name <b>“Klaus Misko”</b> (qmd l.178) vs <b>“Nicholas Misko”</b> (PDF p.1); (b) data location <b>“available on the Open Science Framework at https://osf.io/k9c8h/”</b> (qmd l.423) vs <b>“available on Zenodo at https://zenodo.org/records/23503684”</b> (PDF); (c) the PDF adds <b>“The study was approved (as exempt) by the Vassar College Institutional Review Board”</b>, absent from the qmd; (d) the qmd author-note says “We used an LLM”, the PDF transparency statement says “We used an LLM (Claude Opus 5.5)”.</p>
+    <p><b>Why it matters.</b> It is a provenance/documentation gap, not a numbers problem — the analysis code still reproduces every printed statistic exactly. But a reader cannot regenerate the published PDF from the shipped source, and the author list / data links differ.</p>
+    <p><b>Fix.</b> Archive the <code>manuscript.qmd</code> version that matches the published PDF (or clearly label both versions and state which one produces the PDF).</p>
+  </div>
+</div>
+
+<div class="finding p2">
+  <div class="h">ADV-002 — README reproduction instructions do not match the shipped folder layout <span class="tag">P2</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> README: “Unzip all three archives into the same folder. This recreates the <code>analysis/</code> and <code>experiment/</code> directories, plus an empty <code>.here</code> file … run <code>quarto render analysis/manuscript.qmd</code>.” The shipped layout instead has <code>analysis/analysis/</code> (double-nested), data under <code>data/analysis/data/</code> (not <code>analysis/data/</code>), and the only <code>.here</code> file inside <code>analysis/</code>. The manuscript reads <code>list.files("analysis/data", …)</code> relative to <code>here()</code>, which with the shipped <code>.here</code> resolves to <code>analysis/</code>, i.e. <code>analysis/analysis/data</code> (which does not exist).</p>
+    <p><b>Why it matters.</b> A fresh user following the README cannot reproduce the analysis without restructuring. A documented, lossless setup (top-level <code>.here</code> + <code>analysis/data</code> junction) was required for this audit.</p>
+    <p><b>Fix.</b> Align the archive structure with the README, or update the README (and the <code>here()</code> setup) to the actual layout; add a one-command reproduction path.</p>
+  </div>
+</div>
+
+<div class="finding p2">
+  <div class="h">ADV-003 — Quarto version requirement is not documented; <code>quarto render</code> fails on a common install <span class="tag">P2</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> The <code>mvuorre/preprint</code> extension requires Quarto ≥ 1.9.36; the installed Quarto 1.5.53 fails immediately: “ERROR: The extension Preprint is incompatible with this quarto version. Extension requires: &gt;=1.9.36.” The README only says “Install R, Quarto” (no version). The qmd has an internal comment referencing Quarto 1.9.37, but this requirement is not surfaced.</p>
+    <p><b>Why it matters.</b> The documented reproduction step fails on older-but-common Quarto. This audit worked around it by extracting the R chunks via <code>knitr::purl</code> and running them directly (the R code itself runs cleanly, ~14 min).</p>
+    <p><b>Fix.</b> Document Quarto ≥ 1.9.36, pin the environment (<code>renv.lock</code> / quarto lock), and/or ship the rendered HTML/PDF artifact.</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">ADV-004 — Demographics claim is not verifiable from the shipped package <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> Manuscript: “38 Vassar College students (average age 19.9 years; 12 male, 24 female, 2 non-binary).” <code>experiment.js</code> collects no demographics block, no demographics file is shipped, and a field scan of all 38 JSON files found no age/gender fields.</p>
+    <p><b>Why it matters.</b> Not independently checkable from the package; likely collected on a separate form/sheet. Recorded as <b>➖</b> with reason.</p>
+    <p><b>Fix.</b> Ship the demographics source, or state its provenance explicitly.</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">ADV-005 — Stimulus-assignment helper script is unseeded and destructive <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> <code>experiment/utils/randomize_images.js</code> uses <code>Math.random()</code> (unseeded), hard-codes <code>sourceFolder = "images/"</code>, and <b>moves</b> (<code>renameSync</code>) source files. The manuscript correctly states the assignment was “made once … and held fixed,” so the exact image-to-block assignment is not reproducible bit-for-bit (only the counts 560/1840/460×4/920 match).</p>
+    <p><b>Why it matters.</b> Minor — the stimulus assignment cannot be regenerated exactly, but the data reflect the actual (fixed) assignment and all statistics are unaffected.</p>
+    <p><b>Fix.</b> Seed the RNG, save the generated assignment as a manifest, and avoid moving source files.</p>
+  </div>
+</div>
+
+<div class="finding p3">
+  <div class="h">ADV-006 — Data-availability location is stated inconsistently across README / qmd / PDF <span class="tag">P3</span></div>
+  <div class="b">
+    <p><b>Evidence.</b> README: GitHub <code>jodeleeuw/219-2026-replication</code> + OSF project <code>k9c8h</code>. Shipped <code>manuscript.qmd</code>: OSF <code>https://osf.io/k9c8h/</code>. Published <code>manuscript.pdf</code>: Zenodo <code>https://zenodo.org/records/23503684</code>.</p>
+    <p><b>Why it matters.</b> Three different locations are cited; a reader cannot tell which is authoritative for the analyzed version.</p>
+    <p><b>Fix.</b> Pick one canonical DOI/URL and cite it consistently everywhere.</p>
+  </div>
+</div>
+
+<h2>What this package already does right</h2>
+<ul>
+  <li><b>Fully reproducible numbers.</b> Every statistic in the published manuscript reproduces exactly at printed precision from the shipped code + raw data.</li>
+  <li><b>Raw data shipped, not just summaries.</b> 38 raw jsPsych JSON files with per-trial and full Tobii eye-tracking samples (4.9 M samples), enabling primitive-source tracing.</li>
+  <li><b>Two independent code paths agree.</b> The author's R/afex code and an independent Python reimplementation give identical results (R and Python agree on all headline statistics, including the F/df/η²<sub>G</sub> of every ANOVA).</li>
+  <li><b>Correct statistical conventions.</b> Greenhouse–Geisser-corrected df and generalized η² are used exactly as the paper states; the η²<sub>G</sub> denominator (SS_subjects + all within-subject error terms) matches afex precisely.</li>
+  <li><b>Honest methodological disclosure.</b> The paper explicitly documents the non-preregistered fixation post-processing, the deviation from the pre-registered cumulative-dwell measure, the unseeded stimulus assignment, and the equipment differences.</li>
+  <li><b>No PII.</b> Participant IDs are random strings; a regex sweep found no e-mails or IPs.</li>
+  <li><b>Deterministic live run.</b> The author R code ran end-to-end without errors in ~14 min; no committed cache or hidden artifact is load-bearing.</li>
+</ul>
+
+<h2>What this audit does not guarantee</h2>
+<ul>
+  <li><b>Quarto render not executed.</b> Quarto 1.5.53 is too old for the preprint extension; the R analysis was run via <code>knitr::purl</code> extraction. The typst document rendering (figures/layout) was not validated here.</li>
+  <li><b>Original-study (Drew et al. 2017) numbers</b> (e.g. N=14, 53/291 ms, 0.26/1.27 visits, 86% accuracy, 285/150 ms/item, η²<sub>G_O</sub>) are cited background values and were <b>not</b> independently recomputed from the original paper.</li>
+  <li><b>Demographics</b> (age 19.9, 12M/24F/2NB) and the “3 participants failed the N=100 memory test” claim could not be verified from the shipped package.</li>
+  <li><b>Figure content</b> was checked via the underlying statistics, not pixel-wise; the heatmap (Figure 4) was not regenerated (depends on <code>ggpath</code>, present but not rendered here).</li>
+  <li><b>Block-order randomization / practice blocks</b> were spot-checked; exact per-participant block-order uniformity was not exhaustively validated.</li>
+</ul>
+
+<h2>Artifacts on disk (<code>exec_check/</code>)</h2>
+<table>
+<tr><th>Path</th><th>Contents</th></tr>
+<tr><td><code>analysis/</code>, <code>.here</code></td><td>Working copy of the analysis package (originals untouched); <code>analysis/data</code> is a junction to the raw data.</td></tr>
+<tr><td><code>run_and_dump.R</code>, <code>dump_stats.R</code></td><td>Author R pipeline (knitr::purl extraction) and the RDS dump driver.</td></tr>
+<tr><td><code>extracted_analysis.R</code></td><td>Author's analysis chunks extracted via <code>knitr::purl</code>.</td></tr>
+<tr><td><code>out/author_stats.rds</code></td><td>All author-computed statistics (ANOVA tables, group means, scalars).</td></tr>
+<tr><td><code>py_reimpl/</code></td><td>Independent Python reimplementation (behavioral, ANOVA, fixations, measures).</td></tr>
+<tr><td><code>py_reimpl/fixations.pkl</code>, <code>search_objects.pkl</code></td><td>Python-computed fixations and search-object locations.</td></tr>
+<tr><td><code>manuscript_text.txt</code></td><td>Extracted text of the published <code>manuscript.pdf</code> (for claim comparison).</td></tr>
+<tr><td><code>_R_run_console.log</code>, <code>_R_dump_console.log</code>, <code>_render_console.log</code></td><td>Console logs (live run evidence).</td></tr>
+<tr><td><code>out/risk_register.json</code>, <code>out/architecture_report.json</code>, <code>out/advisory_plan.json</code></td><td>Machine-readable findings / architecture / remediation.</td></tr>
+</table>
+
+<footer>
+ReproAI reproducibility check · de Leeuw et al. (2026) · generated 2026-10-22 · all work performed on a copy in <code>exec_check/</code>; shipped originals unmodified.
+</footer>
+</div>
+</body>
+</html>

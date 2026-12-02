@@ -1,0 +1,58 @@
+STEP pdf: done - Input was already a PDF.
+STEP grobid: running - Converting PDF to XML via https://grobidOrg-grobid.hf.space...
+STEP grobid: done - Produced manuscript.xml.
+STEP metacheck: running - Running Plagiarism Check...
+Plagiarism check: 6889 words (6577 scored; 112 quoted words excluded).
+Plagiarism check: scanning 734 library files in C:\<user>\sciebo - Röseler, Lukas (<email>)@uni-muenster.sciebo.de\03_Promotion\Literatur_temp ...
+Plagiarism check: library 25/734
+Plagiarism check: library 50/734
+Plagiarism check: library 75/734
+Plagiarism check: library 100/734
+Plagiarism check: library 125/734
+Plagiarism check: library 150/734
+Plagiarism check: library 175/734
+Plagiarism check: library 200/734
+Plagiarism check: library 225/734
+Plagiarism check: library 250/734
+Plagiarism check: library 275/734
+Plagiarism check: library 300/734
+Plagiarism check: library 325/734
+Plagiarism check: library 350/734
+Plagiarism check: library 375/734
+Plagiarism check: library 400/734
+Plagiarism check: library 425/734
+Plagiarism check: library 450/734
+Plagiarism check: library 475/734
+Plagiarism check: library 500/734
+Plagiarism check: library 525/734
+Plagiarism check: library 550/734
+Plagiarism check: library 575/734
+Plagiarism check: library 600/734
+Plagiarism check: library 625/734
+Plagiarism check: library 650/734
+Plagiarism check: library 675/734
+Plagiarism check: library 700/734
+Plagiarism check: library 725/734
+Plagiarism check: 302 searchable phrases in this manuscript (120 already used in earlier runs).
+Plagiarism check: searching 120 phrases (seed 345569) in Europe PMC and OpenAlex...
+Plagiarism check: searched 20/120 phrases...
+Plagiarism check: searched 40/120 phrases...
+Plagiarism check: searched 60/120 phrases...
+Plagiarism check: searched 80/120 phrases...
+Plagiarism check: searched 100/120 phrases...
+Plagiarism check: searched 120/120 phrases...
+Plagiarism check: 12 candidate sources found.
+Plagiarism check: compared with Visual search as an embodied process: The effects of perspec
+Plagiarism check: compared with Temporal dynamics of daylight perception: Detection threshol
+Plagiarism check: compared with Reduced visual attention in heterogeneous textures is reflec
+Plagiarism check: compared with Typical visual search performance and atypical gaze behavior
+Plagiarism check: compared with Visual search of experts in medical image reading: the effec
+Plagiarism check: compared with Determinants of dwell time in visual search: similarity or p
+Plagiarism check: compared with Call to build health equity.
+Plagiarism check: compared with Challenges and complications in secondary rhytidectomies, a 
+Plagiarism check: compared with Sex-specific considerations in migraine therapy.
+Plagiarism check: compared with Assessment of Pharmacokinetic Drug Interaction of Asciminib 
+Plagiarism check: compared with A multi-centre, phase 1a/1b dose escalation and expansion st
+Plagiarism check: compared with Genetic predisposition in sarcomas: clinical implications an
+Plagiarism report written to plagiarism_report_Visual-search-with-many-targets-in-mind--A-success.html
+STEP metacheck: done - Plagiarism Check: report generated (html).

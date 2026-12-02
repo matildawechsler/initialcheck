@@ -1,0 +1,28 @@
+Conduct the initial editorial assessment of the submission you are given (an
+external path or URL to the manuscript and its data/code). The workflow, tools
+and standards are in this repo; read CHECK_RUNBOOK.md and AGENTS.md first.
+
+The .docx form should be updated (says template version) and its tables filled
+out. You can run metacheck / ChetaMeck via the metacheck venv configured in
+config.json (see CHECK_RUNBOOK.md Step 1).
+
+Also run the ReproAI reproducibility check (next to the ReproCrowd check) with
+an HTML report in the R2 house style, and follow REPRO_STANDARDS.md in this repo.
+
+For the ReproAI check, go beyond "the code runs and the numbers recur."
+Explicitly look for the four failure modes in REPRO_STANDARDS.md §2–§3 (see
+CHECK_RUNBOOK Step 3): raw-to-clean label/mapping swap,
+runs-and-reproduces-but-semantically-wrong model spec (wrong quantity/SE fed to
+the model), stale/version-mismatched artifacts, and a method note for every
+non-reproduced value.
+
+Very clearly label everything that you did not check (e.g. in the initial
+editorial assessment file).
+
+Apart from saving all the outputs in `results/<submission-id>/`, also generate a
+.txt file with an email text for the authors (in case the editor decides to send
+it back) with a brief thanks for submitting and a numbered list of changes
+BEFORE PEER REVIEW, or (in case the editor decides to assign it to an associate
+editor) the email with findings and your assessment so far.
+
+Then push `results/<submission-id>/` to git so the result is published online.
