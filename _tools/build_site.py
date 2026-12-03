@@ -434,6 +434,7 @@ def render_index(submissions, out_dir, base, logo):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>R2 Initial Editorial Checks</title>
+<link rel="icon" type="image/png" href="favicon.png">
 <style>{CSS}</style></head><body>
 <header class="r2-header">
   <img src="{url_enc(logo)}" alt="Replication Research (R2)" class="r2-logo">
@@ -565,6 +566,7 @@ def render_submission(sid, path, base, out_dir):
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} — R2 initial check</title>
+<link rel="icon" type="image/png" href="../favicon.png">
 <style>{CSS}</style></head><body>
 <header class="r2-header">
   <img src="../logo.png" alt="Replication Research (R2)" class="r2-logo">
@@ -627,6 +629,12 @@ def build(results_dir: Path, out_dir: Path, base: str, logo: Path):
     if logo and logo.exists():
         try:
             shutil.copyfile(logo, out_dir / "logo.png")
+        except Exception:
+            pass
+    favicon = REPO_ROOT / "favicon.png"
+    if favicon.exists():
+        try:
+            shutil.copyfile(favicon, out_dir / "favicon.png")
         except Exception:
             pass
 
