@@ -1,4 +1,4 @@
-AUTHOR EMAIL — de Leeuw et al. (2026), submission 10441
+AUTHOR EMAIL — de Leeuw et al. (2026), submission 020
 "Visual search with many targets in mind: A successful replication of Drew, Boettcher, and Wolfe (2017)"
 ===========================================================================
 
@@ -13,7 +13,7 @@ Choose the one you need and delete the other before sending.
 OPTION A — SEND BACK TO AUTHORS (changes before peer review)
 ===========================================================================
 
-Subject: Replication Research — submission 10441: requested changes before peer review
+Subject: Replication Research — submission 020: requested changes before peer review
 
 Dear Dr. de Leeuw and colleagues,
 
@@ -86,7 +86,7 @@ Replication Research
 OPTION B — ASSIGN TO AN ASSOCIATE EDITOR (findings + assessment so far)
 ===========================================================================
 
-Subject: Replication Research — submission 10441: initial editorial assessment
+Subject: Replication Research — submission 020: initial editorial assessment
 
 Dear [Associate Editor / Editor],
 

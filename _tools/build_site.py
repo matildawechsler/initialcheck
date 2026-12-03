@@ -395,6 +395,10 @@ pre{background:var(--bg-alt);border:1px solid var(--rule);border-radius:.4rem;pa
 .assessment table{font-size:.88rem;}
 .assessment blockquote{border-left:3px solid var(--accent);margin:0 0 0 .2rem;padding:0 .9rem;
   color:var(--ink-soft);}
+table.sortable th.sortable{cursor:pointer;user-select:none;}
+table.sortable th.sortable .arrow{display:inline-block;margin-left:.3rem;font-size:.7rem;opacity:.35;}
+table.sortable th.sortable.asc .arrow::after{content:"\25B2";opacity:1;}
+table.sortable th.sortable.desc .arrow::after{content:"\25BC";opacity:1;}
 """
 
 JS_COMMON = """
@@ -422,26 +426,69 @@ function initEmails(){ Object.keys(collectEmails()).forEach(restoreEmail); }
 document.addEventListener('DOMContentLoaded', initEmails);
 """
 
+JS_SORT = """
+(function(){
+  var table = document.querySelector('table.sortable');
+  if(!table) return;
+  var tbody = table.tBodies[0];
+  var curKey = null, curDir = -1;
+  function rows(){ return Array.prototype.slice.call(tbody.rows); }
+  function sortBy(key, dir){
+    var th = table.querySelector('th[data-key="'+key+'"]');
+    var type = th ? th.getAttribute('data-type') : 'text';
+    rows().sort(function(a,b){
+      var av = a.getAttribute('data-'+key)||'';
+      var bv = b.getAttribute('data-'+key)||'';
+      if(type==='num'){ return (Number(av)-Number(bv))*dir; }
+      return String(av).localeCompare(String(bv))*dir;
+    }).forEach(function(r){ tbody.appendChild(r); });
+    var hs = table.querySelectorAll('th.sortable');
+    for(var i=0;i<hs.length;i++){ hs[i].classList.remove('asc','desc'); }
+    if(th){ th.classList.add(dir<0?'desc':'asc'); }
+    curKey = key; curDir = dir;
+  }
+  sortBy('id', -1);
+  var hs = table.querySelectorAll('th.sortable');
+  for(var i=0;i<hs.length;i++){
+    (function(th){
+      th.addEventListener('click', function(){
+        var key = th.getAttribute('data-key');
+        var dir = (key === curKey) ? -curDir : 1;
+        sortBy(key, dir);
+      });
+    })(hs[i]);
+  }
+})();
+"""
+
 
 def render_index(submissions, out_dir, base, logo):
     rows = []
-    for s in sorted(submissions, key=sort_key, reverse=True):
+    for s in sorted(submissions, key=lambda s: int(str(s["id"])), reverse=True):
         sid = html.escape(str(s["id"]))
-        title = html.escape(str(s.get("title", "")))
+        title_text = str(s.get("title", ""))
+        title = html.escape(title_text)
         if s.get("doi"):
             title = (f'<a href="https://doi.org/{html.escape(str(s["doi"]))}" '
                      f'target="_blank" rel="noopener">{title}</a>')
         label, color, note = signal_info(s.get("signal", ""))
         sig = signal_cell(label, color, note)
+        date = html.escape(str(s.get("date", "")))
         rows.append(
-            f'<tr><td><a href="{sid}/">{sid}</a></td>'
+            f'<tr data-id="{int(str(s["id"]))}" data-title="{html.escape(title_text)}" '
+            f'data-date="{date}" data-signal="{html.escape(label)}">'
+            f'<td><a href="{sid}/">{sid}</a></td>'
             f'<td class="title-cell">{title}</td>'
-            f'<td>{html.escape(str(s.get("date", "")))}</td>'
+            f'<td>{date}</td>'
             f'<td>{sig}</td></tr>')
 
     if rows:
-        table = ('<table><thead><tr><th>Submission</th><th>Title</th>'
-                 '<th>Checked</th><th>Desk-stage signal</th></tr></thead>'
+        table = ('<table class="sortable"><thead><tr>'
+                 '<th class="sortable" data-key="id" data-type="num">Submission <span class="arrow"></span></th>'
+                 '<th class="sortable" data-key="title" data-type="text">Title <span class="arrow"></span></th>'
+                 '<th class="sortable" data-key="date" data-type="text">Checked <span class="arrow"></span></th>'
+                 '<th class="sortable" data-key="signal" data-type="text">Desk-stage signal <span class="arrow"></span></th>'
+                 '</tr></thead>'
                  f'<tbody>{"".join(rows)}</tbody></table>')
     else:
         table = '<p class="note">No checked submissions yet. Run a check and push <code>results/&lt;submission-id&gt;/</code>.</p>'
@@ -459,6 +506,7 @@ def render_index(submissions, out_dir, base, logo):
 <p class="r2-description">All manuscripts submitted to Replication Research (R2) are subject to an initial editorial assessment before peer review. The assessment is carried out using the Initial Editorial Assessment Form (M&uuml;ller, M., R&ouml;seler, L., &amp; Wallrich, L., 2026, Version 1.01), available at <a href="https://doi.org/10.5281/zenodo.18229852" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.18229852</a>.</p>
 <h2>Submissions checked</h2>
 {table}
+<script>{JS_SORT}</script>
 </body></html>"""
     (out_dir / "index.html").write_text(page, encoding="utf-8")
 

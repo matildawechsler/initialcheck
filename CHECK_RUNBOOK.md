@@ -367,7 +367,7 @@ These are the concrete bottlenecks hit on the first run, with fixes:
 2. **Short, stable filenames.** The metacheck/ChetaMeck reports are named from
    the long manuscript title and get truncated at the 60-char path limit
    (`...A-successf.html`). Consider passing a short `--name <submission-id>`
-   slug (e.g. `10441`) to the driver so filenames are predictable. (Requires a
+   slug (e.g. `020`) to the driver so filenames are predictable. (Requires a
    small pipeline change or a rename step after the run.)
 
 3. **One config per submission.** Put everything about a submission in

@@ -58,7 +58,7 @@ The original prompt an editor uses is in `prompt.txt`. It tells you to:
 
 ## 2. Running a check for one submission
 
-A submission is identified by a short **submission id** (e.g. `10441`). You are
+A submission is identified by a short **submission id** (e.g. `020`). You are
 given the manuscript + data/code at an external path or URL.
 
 1. **Work on a copy, never the originals.** Download/clone the submission into a

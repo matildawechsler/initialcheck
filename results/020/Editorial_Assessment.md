@@ -3,7 +3,7 @@
 **Submission:** *Visual search with many targets in mind: A successful replication of Drew, Boettcher, and Wolfe (2017)*
 **Authors:** Joshua R. de Leeuw, John H. Long, Jr., Hana Colley, Asher Donnelly, Layla Fakki, Carmen Haley, John Jarolimek, Sydney Jones, Ellie Kogan, Gabriel Leonard, Mingyang Liao, Nicholas Misko, Esme Nix, Zoe North, Nidhi Pandruvada, Samip Paudel, Cassidy Schuchat, Hannah Tsukamoto, Kinsey Wang, Joselyn Xa-Chin & Aijia Zou (Vassar College, Cognitive Science Dept.)
 **Journal:** *Replication Research* (R2)
-**Submission ID:** 10441
+**Submission ID:** 020
 **Assessment date:** 2026-10-29
 **Assessor:** AI-assisted editorial screen (metacheck v0.4.1.8 local + metacheck v0.4.1.11 remote server + ChetaMeck v0.6.3 + plagiarism/text-overlap check v0.2.0 + ReproAI reproducibility check)
 

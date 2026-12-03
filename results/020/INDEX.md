@@ -1,4 +1,4 @@
-# Initial Check Outputs — submission 10441 (de Leeuw et al.)
+# Initial Check Outputs — submission 020 (de Leeuw et al.)
 
 Generated 2026-10-29 for the initial editorial assessment of
 *"Visual search with many targets in mind: A successful replication of Drew, Boettcher, and Wolfe (2017)"*.
