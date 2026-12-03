@@ -225,6 +225,81 @@ def find_reports(path: Path):
     return reports
 
 
+def extract_provenance(outcomes_html: str) -> dict:
+    """Pull the build provenance (submission, date, agent, model, prompter)."""
+    meta = {}
+    m = re.search(r'r2-meta-date">([^<]+)</div>\s*<div>([^<]+)</div>', outcomes_html)
+    if m:
+        meta["Submission"] = m.group(1).strip()
+        meta["Date"] = m.group(2).strip()
+    for m in re.finditer(r'<span class="r2-meta-key">([^<]+)</span>\s*([^<]+)', outcomes_html):
+        meta[m.group(1).strip()] = html.unescape(m.group(2)).strip()
+    return meta
+
+
+def locate_report(path: Path, fname: str) -> str:
+    for p in path.rglob(fname):
+        return p.relative_to(path).as_posix()
+    return fname
+
+
+def checks_summary_html(path: Path) -> str:
+    """Per-tool brief results, from summaries.json."""
+    sj = read_json(path / "summaries.json")
+    if not sj:
+        return ""
+    rows = []
+    for fname, result in sj.items():
+        href = url_enc(locate_report(path, fname))
+        label = fname
+        if fname.startswith("chetameck_report_"):
+            label = "ChetaMeck"
+        elif fname.startswith("metacheck_server_report"):
+            label = "Metacheck (remote server)"
+        elif fname.startswith("plagiarism_report_"):
+            label = "Plagiarism / text overlap"
+        elif fname.startswith("REPROAI_REPORT"):
+            label = "ReproAI reproducibility"
+        rows.append(
+            f'<tr><td><a href="{href}" target="_blank">{html.escape(label)}</a></td>'
+            f'<td>{html.escape(str(result))}</td></tr>')
+    return ('<table><thead><tr><th>Check</th><th>Brief result</th></tr></thead>'
+            f'<tbody>{"".join(rows)}</tbody></table>')
+
+
+def outcomes_html(findings: dict) -> str:
+    """The findings.json 'outcomes' summary sections (Results / key finding / …)."""
+    oc = findings.get("outcomes", [])
+    if not oc:
+        return ""
+    parts = []
+    for o in oc:
+        title = str(o.get("title", ""))
+        items = o.get("items", [])
+        lis = "".join(f"<li>{html.escape(str(i))}</li>" for i in items)
+        parts.append(f'<h2>{html.escape(title)}</h2><ul>{lis}</ul>')
+    return "".join(parts)
+
+
+def document_links(path: Path, reports) -> str:
+    """Documents & reports list, including the forms and machine-readable files."""
+    items = []
+    if (path / "manuscript.pdf").exists():
+        items.append('<li><a href="manuscript.pdf" target="_blank">Manuscript (PDF)</a></li>')
+    for rel, lbl in reports:
+        items.append(f'<li><a href="{url_enc(rel)}" target="_blank">{html.escape(lbl)}</a></li>')
+    extra = [
+        ("Initial Checks _ R2 (FILLED).docx", "Initial-checks form (filled)"),
+        ("Initial Checks _ R2 (blank template).docx", "Initial-checks form (blank)"),
+        ("Email_to_authors.txt", "E-mail templates (text)"),
+        ("findings.json", "Findings (machine-readable)"),
+    ]
+    for rel, lbl in extra:
+        if (path / rel).exists():
+            items.append(f'<li><a href="{url_enc(rel)}" target="_blank">{html.escape(lbl)}</a></li>')
+    return '<ul class="doc-list">' + "".join(items) + "</ul>"
+
+
 # ---------------------------------------------------------------------------
 # Index page
 # ---------------------------------------------------------------------------
@@ -247,6 +322,8 @@ body{font-family:var(--sans);max-width:1000px;margin:0 auto;padding:0 1rem 3rem;
 .r2-kicker a{color:var(--accent-dark);text-decoration:none;}
 .r2-kicker a:hover{text-decoration:underline;}
 .r2-id{color:var(--ink-soft);font-size:.9rem;margin:.2rem 0 0;}
+.r2-provenance{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;margin:.55rem 0 0;font-size:.8rem;color:var(--ink-soft);}
+.r2-provenance .prov-key{font-weight:700;color:var(--accent-dark);text-transform:uppercase;letter-spacing:.03em;font-size:.68rem;margin-right:.3rem;}
 .r2-actions{display:flex;gap:.6rem;flex-wrap:wrap;padding:.7rem 0;margin-bottom:.5rem;
   border-bottom:2px solid var(--accent);}
 .btn{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);
@@ -467,16 +544,22 @@ def render_submission(sid, path, base, out_dir):
         email_html = "".join(blocks)
         email_js = (f"<script>window.R2_SUB={{id:{json.dumps(sid)},emails:{json.dumps(emails_js)}}};</script>")
 
+    # Checks summary + outcomes + build provenance
+    checks_html = checks_summary_html(path)
+    outcomes = outcomes_html(findings)
+    prov = extract_provenance(oc_text)
+    prov_html = ""
+    if prov:
+        prov_parts = []
+        for key in ["Agent", "Model", "Prompter", "Generated"]:
+            if prov.get(key):
+                prov_parts.append(
+                    f'<div><span class="prov-key">{html.escape(key)}</span> {html.escape(prov[key])}</div>')
+        prov_html = '<div class="r2-provenance">' + "".join(prov_parts) + "</div>"
+
     # Documents / reports
     reports = find_reports(path)
-    doc_html = ""
-    if reports:
-        items = []
-        if (path / "manuscript.pdf").exists():
-            items.append('<li><a href="manuscript.pdf" target="_blank">Manuscript (PDF)</a></li>')
-        for rel, lbl in reports:
-            items.append(f'<li><a href="{url_enc(rel)}" target="_blank">{html.escape(lbl)}</a></li>')
-        doc_html = '<ul class="doc-list">' + "".join(items) + "</ul>"
+    doc_html = document_links(path, reports) if (reports or (path / "manuscript.pdf").exists()) else ""
 
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -489,17 +572,19 @@ def render_submission(sid, path, base, out_dir):
     <p class="r2-kicker"><a href="../index.html">← All submissions</a></p>
     <h1>Initial editorial check</h1>
     <p class="r2-id">Submission <strong>{html.escape(sid)}</strong> · assessed {html.escape(date_str)}</p>
+    {prov_html}
   </div>
 </header>
 <div class="r2-actions">
   <a class="btn" href="findings.json" download>JSON</a>
   <a class="btn ghost" href="manuscript.pdf" target="_blank">Manuscript</a>
-  <a class="btn ghost" href="OUTCOMES.html" target="_blank">Summary</a>
 </div>
 {title_html}
 <p>{signal_badge(sig_label, sig_color)}</p>
 {"<p class='signal-note' style='color:var(--muted);margin:.2rem 0 1rem;'>"+html.escape(sig_note)+"</p>" if sig_note else ""}
 {("<h2>Editorial assessment</h2>"+ea_btns+ea_html) if ea_html else ""}
+{outcomes}
+{("<h2>Checks summary</h2>"+checks_html) if checks_html else ""}
 {("<h2>Findings</h2>"+rows_html) if rows_html else ""}
 {("<h2>Email templates</h2>"+email_html) if email_html else ""}
 {("<h2>Documents &amp; reports</h2>"+doc_html) if doc_html else ""}
