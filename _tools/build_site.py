@@ -324,6 +324,7 @@ body{font-family:var(--sans);max-width:1000px;margin:0 auto;padding:0 1rem 3rem;
 .r2-id{color:var(--ink-soft);font-size:.9rem;margin:.2rem 0 0;}
 .r2-provenance{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;margin:.55rem 0 0;font-size:.8rem;color:var(--ink-soft);}
 .r2-provenance .prov-key{font-weight:700;color:var(--accent-dark);text-transform:uppercase;letter-spacing:.03em;font-size:.68rem;margin-right:.3rem;}
+.r2-description{margin:1.4rem 0 0;max-width:74ch;line-height:1.65;color:var(--ink);}
 .r2-actions{display:flex;gap:.6rem;flex-wrap:wrap;padding:.7rem 0;margin-bottom:.5rem;
   border-bottom:2px solid var(--accent);}
 .btn{display:inline-block;background:var(--accent-soft);color:var(--accent-dark);
@@ -440,6 +441,7 @@ def render_index(submissions, out_dir, base, logo):
   <img src="{url_enc(logo)}" alt="Replication Research (R2)" class="r2-logo">
   <div class="r2-brand"><h1>Initial editorial checks</h1></div>
 </header>
+<p class="r2-description">All manuscripts submitted to Replication Research (R2) are subject to an initial editorial assessment before peer review. The assessment is carried out using the Initial Editorial Assessment Form (M&uuml;ller, M., R&ouml;seler, L., &amp; Wallrich, L., 2026, Version 1.01), available at <a href="https://doi.org/10.5281/zenodo.18229852" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.18229852</a>.</p>
 <h2>Submissions checked</h2>
 {table}
 </body></html>"""
