@@ -267,18 +267,23 @@ def checks_summary_html(path: Path) -> str:
             f'<tbody>{"".join(rows)}</tbody></table>')
 
 
-def outcomes_html(findings: dict) -> str:
-    """The findings.json 'outcomes' summary sections (Results / key finding / …)."""
+def slug(text: str) -> str:
+    s = re.sub(r'[^A-Za-z0-9]+', '-', str(text)).strip('-').lower()
+    return s or 'section'
+
+
+def outcomes_html(findings: dict) -> list:
+    """The findings.json 'outcomes' sections (Results / key finding / …), each with an anchor."""
     oc = findings.get("outcomes", [])
-    if not oc:
-        return ""
-    parts = []
+    out = []
     for o in oc:
         title = str(o.get("title", ""))
         items = o.get("items", [])
         lis = "".join(f"<li>{html.escape(str(i))}</li>" for i in items)
-        parts.append(f'<h2>{html.escape(title)}</h2><ul>{lis}</ul>')
-    return "".join(parts)
+        anchor = slug(title)
+        html_block = f'<h2 id="{anchor}">{html.escape(title)}</h2><ul>{lis}</ul>'
+        out.append({"anchor": anchor, "title": title, "html": html_block})
+    return out
 
 
 def document_links(path: Path, reports) -> str:
@@ -343,6 +348,16 @@ tr:nth-child(even) td{background:var(--bg-alt);}
 a{color:var(--accent-dark);text-decoration:none;font-weight:600;}
 a:hover{color:var(--accent);text-decoration:underline;}
 .note{color:var(--muted);font-size:.9rem;}
+.layout{display:flex;gap:2rem;align-items:flex-start;margin-top:1rem;}
+.toc{width:220px;flex-shrink:0;position:sticky;top:1rem;align-self:flex-start;
+  background:var(--bg-alt);border:1px solid var(--rule);border-radius:6px;padding:.9rem 1rem 1rem;}
+.toc h4{margin:.2rem 0 .6rem;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-dark);}
+.toc ul{list-style:none;margin:0;padding:0;}
+.toc li{margin:.32rem 0;}
+.toc a{font-weight:600;font-size:.9rem;color:var(--accent-dark);text-decoration:none;}
+.toc a:hover{color:var(--accent);text-decoration:underline;}
+.content{flex:1;min-width:0;}
+@media(max-width:820px){.layout{flex-direction:column;}.toc{width:auto;position:static;}}
 .signal{display:inline-block;padding:.18rem .6rem;border-radius:1rem;font-size:.8rem;
   font-weight:700;white-space:nowrap;color:#fff;}
 .signal-green{background:var(--green);}
@@ -564,6 +579,34 @@ def render_submission(sid, path, base, out_dir):
     reports = find_reports(path)
     doc_html = document_links(path, reports) if (reports or (path / "manuscript.pdf").exists()) else ""
 
+    # Assemble page sections (in order) for the floating TOC
+    sections = []
+    if ea_html:
+        sections.append({"anchor": "editorial-assessment", "title": "Editorial assessment",
+                         "html": f'<h2 id="editorial-assessment">Editorial assessment</h2>{ea_btns}{ea_html}'})
+    for o in outcomes:
+        sections.append(o)
+    if checks_html:
+        sections.append({"anchor": "checks-summary", "title": "Checks summary",
+                         "html": f'<h2 id="checks-summary">Checks summary</h2>{checks_html}'})
+    if rows_html:
+        sections.append({"anchor": "findings", "title": "Findings",
+                         "html": f'<h2 id="findings">Findings</h2>{rows_html}'})
+    if email_html:
+        sections.append({"anchor": "emails", "title": "Email templates",
+                         "html": f'<h2 id="emails">Email templates</h2>{email_html}'})
+    if doc_html:
+        sections.append({"anchor": "documents", "title": "Documents & reports",
+                         "html": f'<h2 id="documents">Documents &amp; reports</h2>{doc_html}'})
+
+    if sections:
+        toc_items = "".join(
+            f'<li><a href="#{s["anchor"]}">{html.escape(s["title"])}</a></li>' for s in sections)
+        toc_html = f'<nav class="toc" aria-label="Contents"><h4>Contents</h4><ul>{toc_items}</ul></nav>'
+    else:
+        toc_html = ""
+    content = "".join(s["html"] for s in sections)
+
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -583,15 +626,15 @@ def render_submission(sid, path, base, out_dir):
   <a class="btn" href="findings.json" download>JSON</a>
   <a class="btn ghost" href="manuscript.pdf" target="_blank">Manuscript</a>
 </div>
+<div class="layout">
+{toc_html}
+<main class="content">
 {title_html}
 <p>{signal_badge(sig_label, sig_color)}</p>
 {"<p class='signal-note' style='color:var(--muted);margin:.2rem 0 1rem;'>"+html.escape(sig_note)+"</p>" if sig_note else ""}
-{("<h2>Editorial assessment</h2>"+ea_btns+ea_html) if ea_html else ""}
-{outcomes}
-{("<h2>Checks summary</h2>"+checks_html) if checks_html else ""}
-{("<h2>Findings</h2>"+rows_html) if rows_html else ""}
-{("<h2>Email templates</h2>"+email_html) if email_html else ""}
-{("<h2>Documents &amp; reports</h2>"+doc_html) if doc_html else ""}
+{content}
+</main>
+</div>
 {email_js}
 <script>{JS_COMMON}</script>
 </body></html>"""
