@@ -5,19 +5,22 @@
 **Journal:** *Replication Research* (R2)
 **Submission ID:** 027 (to be confirmed in OJS)
 **Proposed article type:** Close replication (empirical, secondary analysis of HRS data)
-**Assessment date:** 2026-11-30
-**Assessor:** AI-assisted editorial screen (metacheck remote server + ChetaMeck + plagiarism/text-overlap check) and a live ReproAI reproducibility run (R 4.6.1 re-implementation; Stata not installed).
+**Assessment date:** 2026-12-04 (independent re-check; supersedes the 2026-11-30 assessment)
+**Assessor:** AI-assisted editorial screen (Claude Code / Claude Opus 5.5). It draws on the public tool outputs (remote metacheck server, ChetaMeck, plagiarism/text-overlap check, the earlier ReproAI report) plus an independent re-read of the manuscript and cover letter, live URL checks, and an independent R 4.6.1 analysis of the **public** Zenodo dataset.
 
-> **Version assessed.** The submitted manuscript `Replication-Loneliness-Paper_final.docx` (converted to PDF), plus the cover letter (`Coverletter_Loneliness+Replication+Study_+Replication+Research.docx`). The original article under test is Theeke (2009), *Predictors of loneliness in U.S. adults over age sixty-five*, *Archives of Psychiatric Nursing* 23(1):25–34.
+> **Version assessed.** `manuscript.pdf` (PDF of `Replication-Loneliness-Paper_final.docx`, created 2026-11-30, 25 pp.) and the cover letter (`Coverletter_Loneliness+Replication+Study_+Replication+Research.docx`). The original study is Theeke, L. A. (2009), *Predictors of loneliness in U.S. adults over age sixty-five*, *Archives of Psychiatric Nursing*, 23(5), 387–396, https://doi.org/10.1016/j.apnu.2008.11.002.
+
+> **Data constraint (applies throughout).** The **reproducibility check on the 2020 HRS wave, the wave the manuscript describes, was NOT performed.** The source data (the RAND HRS Longitudinal File) are **not publicly available** (HRS registration required) and **are not used with AI**. Only the public Zenodo package was analysed: `replication_loneliness_dataset.dta`, `Replication Paper Code.do` and the RAND documentation PDF. The wave-mismatch finding below rests on that public dataset and the public RAND documentation.
 
 ---
 
 ## 1. What the manuscript does (desk-stage classification)
 
-- **Proposed article type:** Close replication of an already-published empirical study, using HRS data.
-- **One-sentence summary:** The authors re-run Theeke (2009)'s forward stepwise logistic-regression analysis of loneliness in U.S. adults aged 65+ on new HRS data, and report that the same predictors are retained (marital status, self-reported health, number of chronic illnesses, gross and fine motor impairment), that age/gender/home-care use/doctor visits are not, and that the replication odds ratios are "relatively similar" to the original.
-- **Is it an empirical study?** **Yes — an empirical, secondary-analysis replication.** It collects **no new data**, but it analyses real participant-level survey data (HRS) and reports inferential statistics, a model and robustness comparisons. The standard reproducibility / data / code / transparency checks **do apply** (and were run).
-- **Fit with R2 scope:** **BORDERLINE_SCOPE_OR_TRANSPARENCY.** The submission is transparently reported and within a replication journal's remit, and the reported statistics are internally reproducible from the shipped data. **But the central finding of this check is a data-integrity problem:** the shipped dataset is HRS **Wave 6 = 2002** — the **same wave as the original Theeke (2009) study** — while the manuscript claims it uses the **2020** wave. Because the reported results reproduce **exactly** from the 2002 data, the study is either (a) not actually a replication on a later wave, or (b) shipping the wrong dataset. This must be resolved before the submission can be considered.
+- **Proposed article type:** A close replication of an already-published empirical study using HRS data.
+- **One-sentence summary:** The authors re-run Theeke's (2009) forward stepwise logistic regression of loneliness in U.S. adults aged 65+ and report that the same predictors are retained (marital status, self-reported health, number of chronic illnesses, gross and fine motor impairment), that age, gender, home-care use and doctor visits are not, and that the replication odds ratios are "relatively similar" to the original (all z-test p ≥ .095).
+- **Claimed data:** the **2020** HRS wave. Abstract: "*we replicate Theeke (2009)'s study using 2020 data from the Health and Retirement Study*". Methods, p. 7: "*The original study analyzed the 2002 wave of the HRS, while the present study used the same data source but in a subsequent wave (2020)*".
+- **Is it an empirical study?** **Yes.** It is a secondary-analysis replication. No new data were collected, but participant-level survey data are analysed with inferential statistics. The data, code and transparency checks apply. The 2020-wave reproduction is out of scope (see the box above).
+- **Fit with R2 scope:** **BORDERLINE_SCOPE_OR_TRANSPARENCY.** The topic and design are within R2's remit and the paper is transparently structured. However, the public shipped dataset is HRS **Wave 6 = 2002**, the **same wave as the original study**, and every reported number reproduces exactly from it (see §7). On the public evidence, the paper is not yet a replication on a later wave. This must be resolved before review.
 
 ---
 
@@ -26,31 +29,37 @@
 | Item | Status | Notes |
 |---|---|---|
 | Ethical approval | ✅ Met | "This study is a secondary analysis of de-identified existing data and thus did not require IRB approval." |
-| Author contributions (CRediT) | ✅ Met | Formal CRediT statement listing each author's role(s) (Lee & Arp: Writing – Original Draft, Review & Editing, Formal analysis; Sun: Data curation, Formal analysis; Trivedi & Yam: Writing – Original Draft, Formal analysis; Stites: Writing – Original Draft, Review & Editing, Supervision). |
+| Author contributions (CRediT) | ✅ Met | Formal CRediT statement (Lee & Arp: Writing – Original Draft Preparation, Writing – Review & Editing, Formal analysis; Sun: Data curation, Formal analysis; Trivedi & Yam: Writing – Original Draft Preparation, Formal analysis; Stites: Writing – Original Draft Preparation, Writing – Review & Editing, Supervision). |
 | Conflicts of interest | ✅ Met | "The authors declare that they have no conflicts of interest." |
 | Funding transparency | ✅ Met | "This project was supported by a grant from the National Institute on Aging (R25AG069719) awarded to Shana Stites." |
 | AI use statement | ✅ Met | "No artificial intelligence-assisted technologies were used in the research or the creation of this article." |
 
 ## 3. Study registration & reproducibility
 
-The study is **not preregistered** — the authors state this explicitly (Study Disclosures: "No aspects of the study were preregistered, and no analysis plan was registered"). This is transparent and appropriate for a secondary analysis of observational data; no preregistration-vs-report comparison is applicable.
+**Registration.** The study is **not preregistered**, and the authors say so: "*No aspects of the study were preregistered, and no analysis plan was registered.*" This is appropriate for a secondary analysis of observational data. No preregistration-vs-report comparison applies.
 
-**Data and code availability (open, but with a data-integrity problem):** the dataset, analysis script and materials are at `https://doi.org/10.5281/zenodo.24459556` (record 24459556, resolves HTTP 200); the HRS source data are public. ChetaMeck's open_practices green flag ("Data are openly available") is correct here. **However, the shipped dataset is HRS Wave 6 = 2002** (only `r6*` variables), **not the 2020 wave the manuscript describes** — see §7 and the key finding below.
+**Data and code availability.** The Zenodo record `https://doi.org/10.5281/zenodo.24459556` (CC BY 4.0) contains `replication loneliness_dataset.dta`, `Replication Paper Code.do` and `RAND HRS Longitudinal File 2022.pdf`. The file sizes match the local copies checked here. The package is open, but it **does not match the study as described**:
+
+- the dataset is Wave 6 (2002), not 2020 (§7);
+- the code does not run as shipped (§4, §7);
+- the PDF labelled "2022" is the RAND HRS Longitudinal File **2020 (V2)** documentation (title page; May 2024).
+
+**Reproducibility.** The reproducibility check on the 2020 wave was **NOT performed** (source data not public; not used with AI). Only the consistency of the reported numbers with the public shipped dataset was checked (§7).
 
 ---
 
-## 4. Manuscript contents & technical checks (metacheck / ChetaMeck)
+## 4. Manuscript contents & technical checks (metacheck / ChetaMeck + manual re-check)
 
 | Item | Status | Notes |
 |---|---|---|
-| References | ✅ Met | 24 references. ChetaMeck ref_consistency "red" (24 refs / 23 cited / 1 not cited / 18 orphan citations) and ref_accuracy "yellow" are **GROBID parsing artifacts** (the 18 "orphan" citations and the uncited reference come from GROBID mangling in-text citations). Key references (Theeke 2009; Bugliari et al. 2024 RAND; RAND codebook) resolve. |
-| Statistical reporting | ⚠️ BEFORE | The model statistics reproduce exactly from the shipped data (n = 9,055; Table 5 coefficients; Table 4 t-tests; classification 68.51%). **Issues:** (1) Table 3 marital n inconsistency — the "Lonely" column sums to 1,746, not 1,766, and the marital chi-square (1,030.72) is computed on n = 9,035; (2) Table 3 chi-squares differ under standard corrections (gender 91.07 vs Yates 90.55; home care 62.32 vs 61.54 from the data; marital 1,030.72 vs 1,055.46 from the data); (3) 8–10 p-values reported imprecisely (e.g. "<.005", "p < .001") rather than exactly (metacheck Exact P-Values); (4) Table 5 fine motor B = 0.158 vs Table 6 0.157. |
-| Effect size reporting | ⚠️ BEFORE | The final model reports B/SE/OR and 95% CIs and the McFadden/Nagelkerke pseudo-R² (good). But the bivariate tests report no effect sizes: Table 3 (chi-squares) has no Cramér's V / phi, and Table 4 (t-tests) has no Cohen's d. |
-| URL integrity | ⚠️ BEFORE | Most key URLs resolve (Zenodo 24459556 HTTP 200; preprint 20.500.14332/62226.2 HTTP 200 via UPenn DSpace; RAND TLA2097-1-v3 HTTP 200; Theeke DOI HTTP 200). **Two problems:** the GILC position-statement URL returns **404** (broken — fix or replace), and the SCIRP DOI (10.4236/ojn.2015.52016) is **unreachable** (timeout). The HRS codebook and RAND data-product links return **403** (publisher bot-block, not dead). |
-| Retractions | ✅ Met | None found (no retraction warnings). |
-| OSF / repository links | ✅ Met | Zenodo record 24459556 and the preprint resolve (HTTP 200). |
-| Supplementary materials | ✅ Met | Dataset (`replication_loneliness_dataset.dta`), analysis script (`Replication Paper Code.do`) and RAND documentation at the Zenodo record; HRS source data public. |
-| Manuscript text quality | ⚠️ BEFORE | Well-structured and transparent. **Data/consistency issues:** the wave mismatch (shipped data 2002 vs claimed 2020 — see §7); the RAND file-version inconsistency (p24 "2020, version 2" vs p46 "2022, version 2" vs reference "2020 (V2)"); p46 says the file "includes data from the inception of the survey through 2020" and reports "18,165 participants" (the full RAND file has ~40k; the shipped dataset has 42,405 rows); Table 3 marital n inconsistency (1,746 vs 1,766); and Table 5 vs Table 6 fine-motor B (0.158 vs 0.157). **Guideline gap:** the 21-word transparency statement is only partial ("We report all data exclusions (Fig. 1), all measures, and all analyses conducted for this study" — does not state how the sample size was determined). |
+| References | ✅ Met | 24 references. Key references checked: Theeke (2009) 23(5):387–396, DOI resolves; Bugliari et al. (2024), the RAND HRS Longitudinal File 2020 (V2) documentation, matches the shipped PDF; HRS Cross-Wave Tracker DOI 10.7826/OZGE2932 resolves to HRS. ChetaMeck ref_consistency "red" (18 orphan citations, 1 uncited) and ref_accuracy "yellow" are GROBID parsing artifacts. |
+| Statistical reporting | ⚠️ BEFORE | All model statistics are internally consistent with the shipped data. **(1) Table 3 marital rows.** The "Lonely" column sums to 1,746, not 1,766. Footnote c ("Missing data (n = 20)", widowed) is not supported: in the data, widowed-lonely = **1,022** (printed 1,002), there are no missing marital values in the analytic sample, and all 9,055 cases enter the Table 5 model. The printed χ² = 1,030.72 matches the misprinted cells (n = 9,035); the data give χ²(6) = 1,055.46 (V = .34 either way). **(2) p-values.** "<.005" is used throughout Tables 3–4 and the text, although every such p is < 10⁻¹¹; report p < .001 (metacheck: 8 imprecise p; ChetaMeck: 10 of 12). **(3)** Table 5 fine-motor B = 0.158 (matches the data) vs Table 6 0.157. **(4)** The gender and home-care χ² (91.07, 62.32) are uncorrected Pearson values and match the data; this corrects the earlier report, which listed them as discrepancies. **(5)** At the .19 cutoff, overall accuracy is 68.51%, below the 80.5% majority-class baseline, and Hosmer-Lemeshow χ²(8) = 18.13, p = .020 (poor fit, acknowledged). |
+| Effect size reporting | ✅ Met | Effect sizes **are** reported (this corrects the earlier report). Table 3: φ for gender (.10) and home care (.08); Cramér's V for marital status (.34) and health (.21). Table 4: Hedges' g with 95% CIs. The model: ORs with 95% CIs and McFadden/Nagelkerke pseudo-R². Minor: the data give V = .216 for health (rounds to .22) and g = 0.347 / 0.397 for chronic illnesses / fine motor (printed 0.34 / 0.39), which look truncated. The `.do` computes Cohen's d, not Hedges' g. |
+| URL integrity | ⚠️ BEFORE | Re-checked 2026-12-04. Resolve: Zenodo (200); preprint DOI (redirects to UPenn, 200); Theeke DOI (200); SCIRP DOI 10.4236/ojn.2015.52016 (200, now reachable). **Broken:** the GILC position-statement URL returns **404**. The HRS codebooks, RAND data-product, hrsonline and RAND TLA2097-1-v3 pages return 403 to automated clients (bot-block, not dead). |
+| Retractions | ✅ Met | None found. |
+| OSF / repository links | ✅ Met | The Zenodo record and the preprint resolve. |
+| Supplementary materials | ✅ Met (present) | Dataset, script and RAND documentation at Zenodo. Content problems are listed under §7. |
+| Manuscript text quality | ⚠️ BEFORE | Clearly written and well structured. **(a)** The 2020 wave claim is contradicted by the shipped 2002 data (§7). **(b)** The RAND release is named inconsistently: p. 3 "RAND Longitudinal data file 2020, version 2"; p. 7 "RAND HRS Longitudinal Data File 2022, version 2", which "includes data from the inception of the survey through 2020"; reference "2020 (V2)". The "18,165 participants in the RAND HRS Longitudinal Data File 2022" (p. 8) is the Wave-6 respondent count; the file has 42,405 rows. **(c)** Table 3 widowed-lonely misprint and the unsupported "missing n = 20" footnote. **(d)** The 21-word statement is partial (§6). |
 
 ---
 
@@ -58,76 +67,102 @@ The study is **not preregistered** — the authors state this explicitly (Study 
 
 | Item | Status | Notes |
 |---|---|---|
-| Open access (preprint) | ✅ Met | Preprint at `https://doi.org/20.500.14332/62226.2` (UPenn institutional repository, resolves HTTP 200). Submitted to the open-access R2 journal (CC BY on acceptance). |
-| Peer review transparency | ➖ N/A | Review-report publication decided at the editorial outcome. |
-| Plagiarism check | ✅ Met (0.7%) | Automated text-overlap check: **0.7% overlap** across 4 source(s); 0.7% from sources not in the reference list; 120 phrases searched. Effectively no plagiarised passages (green). Editorial Board's own Grammarly screening not run. |
-| Social impact & responsibility | ✅ Met | "Social Impact and Responsibility" section present, discussing the public-health relevance of loneliness in older adults, the limits of the cross-sectional design, and future directions. |
-| Problematic Paper Screener | ➖ NOT CHECKED | Not run (no tool access). |
-| PubPeer author screening | ➖ NOT CHECKED | Not performed. No PubPeer comments on cited refs. |
+| Open access (preprint) | ✅ Met | Preprint `https://doi.org/20.500.14332/62226.2` (UPenn institutional repository). |
+| Peer review transparency | ➖ N/A | Decided at the editorial outcome. |
+| Plagiarism check | ✅ Met (0.7%) | Automated text-overlap check: **0.7%** across 4 sources, 0.7% from sources not in the reference list, 120 of 201 phrases searched (green). The Editorial Board's own Grammarly screening was not run. |
+| Social impact & responsibility | ✅ Met | Section present. |
+| Problematic Paper Screener | ➖ NOT CHECKED | No tool access. |
+| PubPeer author screening | ➖ NOT CHECKED | Not performed. No PubPeer comments on the cited references (ChetaMeck). |
 
 ---
 
 ## 6. Submission-guideline compliance
 
-The submission was checked against the R2 Submission Preparation Checklist and Author Guidelines. Most items are met; the points below are the ones to raise with the authors (see also the numbered "Before peer review" list in `findings.json`, mirrored in the author e-mail Option A).
-
 | Guideline item | Status | Notes |
 |---|---|---|
-| Preprint on a non-commercial repository with DOI | ✅ Met | Preprint DOI `20.500.14332/62226.2` (UPenn DSpace). |
-| Cover letter: preprint DOI | ✅ Met | Cited in the cover letter; resolves. |
+| Preprint on a non-commercial repository with DOI | ✅ Met | `20.500.14332/62226.2` (UPenn). |
+| Cover letter: preprint DOI | ✅ Met | Given; resolves. |
 | Cover letter: ≥2 reviewer suggestions | ✅ Met | Ashwin Kotwal (UCSF); Luana Colloca (University of Maryland). |
-| Cover letter: list of applied-for badges | ✅ Met | Open Data, Open Materials, Open Code, Code Works (Preregistered marked N/A). |
-| Cover letter: reference to reporting guideline(s) | ⚠️ BEFORE | The cover letter lists APA/JARS, PRISMA, ARRIVE, ACRE, STROBE, SQuIRE but **does not mark which guideline was used** (no checkbox selected). |
-| Cover letter: optional results-blind review request | ➖ Optional | Not requested (this is a replication study; offer it). |
-| Preregistration link / non-preregistration statement | ✅ Met | Not preregistered; stated explicitly. |
-| Deviations from preregistration disclosed & discussed | ➖ N/A | Not preregistered. |
-| Data, materials, code openly available & linked | ✅ Met (with a caveat) | Available at `10.5281/zenodo.24459556`, but the shipped data are the 2002 wave and the code does not run as-shipped (see §7). |
-| Reproducibility instructions + link | ✅ Met | Data + analysis script are linked in the manuscript. |
-| Not under review elsewhere / CC BY 4.0 / MIT code / CC-BY or CC-0 data / copyright retained | ➖ OJS | Standard submission declaration. |
-| Authors agree with content, author order, CRediT, R2 policies | ➖ OJS | Standard submission declaration. |
+| Cover letter: list of applied-for badges | ✅ Met | Open Data, Open Materials, Open Code, Code Works ("(N/A) Preregistered"). Note: *Code Works* is currently not earned, because the code does not run as shipped. |
+| Cover letter: reference to reporting guideline(s) | ⚠️ BEFORE | The full option list (APA/JARS, PRISMA, ARRIVE, ACRE, STROBE, SQuIRE, Other) is pasted with **no selection**. STROBE appears appropriate. |
+| Cover letter: optional results-blind review request | ➖ Optional | Marked N/A. |
+| Preregistration link / non-preregistration statement | ✅ Met | Not preregistered; stated. |
+| Deviations from preregistration | ➖ N/A | Not preregistered. |
+| Data, materials, code openly available & linked | ⚠️ Caveat | Available (Zenodo, CC BY 4.0), but the data are the 2002 wave and the code does not run as shipped (§7). |
+| Reproducibility instructions + link | ⚠️ Caveat | The link is given, but no README/run instructions are provided, and the script needs an unshipped file. |
+| Not under review elsewhere / licences / copyright | ➖ OJS | Standard submission declaration. |
+| Authors agree with content, order, CRediT, policies | ➖ OJS | Standard submission declaration. |
 | 'Social Impact & Responsibility' subsection | ✅ Met | Present. |
-| COI and funding statements | ✅ Met | Both present. |
-| Ethics statement (if applicable) | ✅ Met | Secondary analysis of de-identified data; IRB not required. |
-| Legal right to publish figures/images/data; sources cited; no plagiarism | ✅ Met | Original analyses; 0.7% text overlap; references verified (key ones). |
-| 21-word transparency statement | ⚠️ BEFORE | Partial — "We report all data exclusions (Fig. 1), all measures, and all analyses conducted for this study" does not state how the sample size was determined. Add the full statement or a derivative. |
-| File-drawer statement (empirical) | ⚠️ BEFORE | Not present. This is a secondary analysis of an existing dataset; add a short statement that all analyses conducted on the data are reported. |
-| AI-use disclosure (model/version) | ✅ Met | "No artificial intelligence-assisted technologies were used in the research or the creation of this article." |
-| Reproductions (same data) / replication of a prior study | ✅ Met | Close replication of Theeke (2009); no overlapping authorship with the original author. |
+| COI and funding statements | ✅ Met | Present. |
+| Ethics statement | ✅ Met | Secondary analysis of de-identified data. |
+| Legal right / sources cited / no plagiarism | ✅ Met | 0.7% text overlap. |
+| 21-word transparency statement | ⚠️ BEFORE | "We report all data exclusions (Fig. 1), all measures, and all analyses conducted for this study" does not say how the sample size was determined. For secondary data: "fixed by the available respondents meeting the inclusion criteria". |
+| File-drawer statement (empirical) | ✅ Met (implicit) | "…all analyses conducted for this study" covers it. |
+| AI-use disclosure | ✅ Met | No AI used (stated). |
+| Replication of a prior study | ✅ Met | Close replication of Theeke (2009); no author overlap with the original. |
 
 ---
 
-## 7. AI-led reproducibility assessment (ReproAI)
+## 7. Reproducibility & data-integrity assessment (ReproAI scope, re-checked)
 
-**Verdict: REPRODUCIBLE (statistics) — DATA-INCONSISTENT (wave).** The reported statistics reproduce **exactly** from the shipped data, but the shipped data do not match the described study. Stata is not installed on this machine, so the reported analysis was re-implemented end-to-end in R 4.6.1 (`haven`/`MASS`) from the shipped `replication_loneliness_dataset.dta`. The `r6*` (wave-6) variables were re-mapped to the non-prefixed names the `.do` code expects, the sample derived exactly as described (age 65+, no proxy respondent, complete cases), and the models/tests refit.
+**Reproducibility of the study as described (2020 HRS wave): NOT CHECKED.** The 2020-wave analysis was not re-run because the source data (RAND HRS Longitudinal File) are not publicly available and are not used with AI. The earlier "REPRODUCIBLE (statistics)" verdict should **not** be read as a reproduction of the described 2020 study. It is a consistency check against the public shipped 2002 file only.
 
-- **Analytic sample (Table 2):** n = 9,055; 1,766 lonely (19.5%); 7,289 not lonely (80.5%).
-- **Table 5 final model:** all B/SE/OR/95% CI reproduce exactly; initial -2LL = 8936.11, final -2LL = 7534.38, LR chi²(12) = 1401.74, McFadden pseudo-R² = .157, Nagelkerke = .229, Hosmer-Lemeshow chi²(8, N = 9055) = 18.13, p = .020.
-- **Table 4 t-tests:** age 11.50; chronic 13.09; gross motor 20.55; fine motor 14.96; doctor visits 6.84 (means/SDs reproduce).
-- **Classification at cutoff .19:** overall 68.51%; "no" sensitivity 66.37%; "yes" specificity 77.35% (confusion: TN 4838, FN 400, FP 2451, TP 1366).
-- **Table 3 chi-squares:** gender 91.07 (no-Yates; 90.55 with Yates); marital 1,030.72 (reported cells, n = 9,035; 1,055.46 from the data); SRH 421.60; home care 62.32 (reported cells; 61.54 from the data).
+**Data-integrity verdict (public data only): DATA-INCONSISTENT (wave).** Stata is not installed. The reported analysis was independently re-implemented in R 4.6.1 (`haven`, `glm`) on the public `replication_loneliness_dataset.dta`. The script is saved as `Recheck_2002_wave_verification.R` in this folder and takes the dataset path as its argument.
+
+**What the shipped file is.** It has 42,405 rows, the documented size of the RAND HRS Longitudinal File 2020 (V2): "*It contains 42,405 observations or rows*". It has 23 variables. Apart from `hhidpn`, `hhid` and `ragender`, all are `r6*` and labelled "w6 …" (e.g. `r6flone` "w6 cesd: felt lonely"). The RAND wave table maps **Wave 6 → 2002** and **Wave 15 → 2020**. No Wave-15 variable is present.
+
+**What reproduces exactly from the 2002 file:**
+
+| Reported | From shipped 2002 data |
+|---|---|
+| Figure 1 "Total participants in **2020** HRS (n = 18,165)" | 18,165 Wave-6 respondents (RAND: INW6 "Resp, alive" = 18,165) |
+| Figure 1: aged ≤64 = 7,221; 65+ = 10,944; proxy = 1,439; 9,505; missing = 450; final 9,055 | 7,221; 10,944; 1,439; 9,505; 450; **9,055** |
+| 1,766 lonely (19.5%) / 7,289 not lonely | 1,766 (19.50%) / 7,289 |
+| Table 1: 5,327 female; age M = 74.3, SD = 7.10, range 65–109, mode 65; marital counts | identical |
+| Table 2 distributions (health, chronic illnesses, home care, gross/fine motor) | identical |
+| Table 4: t = 11.50, 13.09, 20.55, 14.96, 6.84 (with means and SDs) | identical |
+| Table 5: all B/SE/OR/95% CI; −2LL 8936.11 → 7534.38; LR χ²(12) = 1401.74; McFadden .157; Nagelkerke .229; HL χ²(8) = 18.13, p = .020 | identical |
+| Classification at .19: 77.35% / 66.37% / 68.51% | identical |
+| Age, gender, home care and doctor visits not retained | p = .244, .270, .613, .387 when added to the final model |
+
+**Interpretation.** On the public evidence, the reported analysis is the Theeke analysis re-run on the **2002** wave, the same wave as the original. The 2002 data are taken from the RAND 2020 V2 release, which explains the "2020" file-version label. Exact agreement across a seven-box flow chart, 13 coefficients and every descriptive table cannot plausibly arise from a different wave.
+
+Either:
+
+- **(a)** the analyses were run on 2002 data. Then the "close replication on a later wave" framing, the "stand up over time" question, the sample-size explanation ("different survey waves (2002 vs. 2020)"), the Table 6 interpretation and the period/COVID-19 discussion (pp. 18–19) are all unsupported. The study would be a re-analysis of the same wave with a different data release and variable construction, without living arrangement, and with n = 9,055 vs 8,932.
+- **(b)** 2020 analyses exist, but the wrong data and the wrong results were shipped and reported.
+
+Under (a), the close agreement in Table 6 (all p ≥ .095) is expected.
 
 **Findings (P1–P3):**
-- **LEE-001 (P1):** The shipped dataset is **HRS Wave 6 = 2002** (only `r6*` variables; RAND docs p34 "2002 (Wave 6)"), the **same wave as the original Theeke (2009)** study, not the **2020** wave the manuscript claims. Because the results reproduce **exactly** from the 2002 data, either the analyses were run on 2002 data (so the "close replication on a later wave" framing is not supported) or the wrong dataset was shipped. This is the dominant issue.
-- **LEE-002 (P2):** The `.do` code does not run as-shipped on the shipped data (non-prefixed vs `r6*` variable names); a manual mapping was required. It also contains a NOTE flagging a manuscript error: "Manuscript currently states p < .19, which appears to confuse variable entry with the classification cutoff of .19."
-- **LEE-003 (P2):** Table 3 marital-status inconsistency — the "Lonely" column sums to 1,746, not 1,766; the marital chi-square (1,030.72) is computed on n = 9,035.
-- **LEE-004 (P3):** Table 3 chi-squares differ under standard corrections (gender 91.07 vs Yates 90.55; home care 62.32 vs 61.54; marital 1,030.72 vs 1,055.46).
-- **LEE-005 (P3):** Table 5 fine motor B = 0.158 vs Table 6 0.157.
 
-**What the package does right:** the study is transparently reported (clear abstract, thorough Methods, transparency statement, explicit ethics statement, formal CRediT, Social Impact & Responsibility section); data, materials and code are openly available and linked; and the reported statistics are internally reproducible from the shipped data.
+- **LEE-001 (P1) — wave mismatch.** The shipped data and every reported number are from HRS Wave 6 (2002), while the manuscript repeatedly claims the 2020 wave (abstract; p. 7; p. 8; Figure 1; pp. 18–19).
+- **LEE-002 (P2) — code does not run as shipped and does not match the reported method.**
+  - It loads the unshipped `randhrs1992_2020v2.dta`.
+  - It uses variable names that exist in neither the shipped nor the RAND file (`ragey_b`, `rcesd_lonely`, `rmstat`, `radl_walk1blk`, `radl_dress`, …).
+  - It has syntax errors: `replace marital*= 2 if rmstat==2*`; a multi-line `drop if missing(` without `///`; pasted prose after `END`.
+  - It builds item-sum motor scores, whereas the reported numbers reproduce with the RAND indices `r6grossa`/`r6finea`.
+  - `stepwise, pe(.05) pr(.15)` without `forward` is a backward-stepwise specification, while the manuscript reports forward stepwise.
+  - A stale internal NOTE refers to "p < .19" and to relaxing to "p < .15". The current manuscript correctly states entry p < .05 and cutoff .19.
+- **LEE-003 (P2) — Table 3 marital cells.** The widowed-lonely cell is printed as 1,002 instead of 1,022. The "missing data (n = 20)" footnote is unsupported. The printed χ² = 1,030.72 matches the misprinted cells; the data give 1,055.46.
+- **LEE-004 (P3) — RAND file naming and participant count.** The release is named "2020 v2", "2022 v2" and "2020 (V2)" in different places, and the Zenodo PDF is labelled "2022". "18,165 participants" is the Wave-6 respondent count.
+- **LEE-005 (P3) — minor value inconsistencies.** Fine-motor B 0.158 (Table 5) vs 0.157 (Table 6); V = .21 vs .216; g = .34/.39 vs .347/.397.
+- *Withdrawn from the earlier report:* the "gender and home-care χ² differ under corrections" finding (both match the data as uncorrected Pearson χ²); "effect sizes missing" (they are reported); "SCIRP DOI unreachable" (it now resolves).
 
-**Scope limits of this audit:** a focused screen of the primary claims (Table 5 model, Table 4 t-tests, Table 3 chi-squares, classification) rather than a full claim-by-claim audit. Stata is not installed, so this is an R re-implementation rather than a Stata run. Each individual reference was not re-verified against CrossRef (key references checked).
+**What the package does right:** clear writing; complete transparency disclosures; effect sizes and fit statistics reported; data and code openly deposited with a DOI. The reported statistics are internally consistent with the deposited data.
 
 ---
 
 ## 8. What I did NOT check (please treat accordingly)
 
-- The Editorial Board's **plagiarism** screening (e.g. Grammarly). An automated text-overlap check WAS run (0.7% overlap) — see §5.
-- **Problematic Paper Screener** run.
+- **The reproducibility check on the 2020 HRS wave** (the wave the manuscript describes). This was **NOT performed**: the RAND HRS Longitudinal File source data are not publicly available and are not used with AI. Whether 2020-wave analyses exist, and what they would show, is unknown.
+- **A Stata run** of the `.do`. Stata is not installed; the analysis was re-implemented in R 4.6.1 on the public 2002 file. The `.do` problems listed above were found by reading the code.
+- The Editorial Board's own **plagiarism** screening (e.g. Grammarly). An automated text-overlap check was run (0.7%).
+- **Problematic Paper Screener**.
 - **PubPeer author screening**.
-- **A live Stata run** of the `.do` code — Stata is not installed on this machine; the analysis was re-implemented in R 4.6.1 (see §7).
-- **Each individual reference against CrossRef** — only the key references (Theeke 2009, Bugliari et al. 2024 RAND, RAND codebook) were checked.
-- **The original Theeke (2009) data/analysis in detail** — only the reported Table 6 "original" estimates were used for comparison.
-- **Whether the authors actually used 2020 data elsewhere** — the shipped file cannot be reconciled with the 2020 claim, because the results reproduce exactly from the 2002 file.
+- **Each reference against CrossRef.** Only the key references were checked.
+- **The original Theeke (2009) analysis in detail.** Only the "original" estimates in Table 6 were taken as printed; the Table 6 z-tests were spot-checked (widowed, separated/divorced, gross motor).
+- The stale `ANNOTATED_manuscript.html` and `Initial Checks _ R2 (FILLED).docx` were **not** regenerated in this re-check.
 
 ---
 
@@ -135,10 +170,25 @@ The submission was checked against the R2 Submission Preparation Checklist and A
 
 **BORDERLINE_SCOPE_OR_TRANSPARENCY.**
 
-This is a transparently-reported, well-written close replication of a classic loneliness study (Theeke 2009), with openly available data and code, and the reported statistics are internally reproducible from the shipped data. It is squarely within a replication-focused journal's remit.
+This is a clearly written, transparently structured close replication of a classic loneliness study (Theeke 2009). It openly shares data and code and reports effect sizes and model fit, and it is within a replication journal's remit.
 
-**However, the central finding of this check is a data-integrity problem that must be resolved before the submission can be considered.** The shipped dataset (`replication_loneliness_dataset.dta`) contains only `r6*` variables — HRS **Wave 6 = 2002**, the **same wave as the original Theeke (2009)** study — while the manuscript (abstract, Methods, Discussion) claims it uses the **2020** wave. Because the reported results reproduce **exactly** from the 2002 data, the study is either (a) not actually a replication on a later wave (it is an essentially identical re-analysis of the original wave, so the "close replication on a later wave" framing is not supported), or (b) shipping the wrong dataset (so the data/code availability is broken). This must be clarified with the authors: confirm which wave the analyses actually used, and ship the matching data and code.
+**However, it cannot go to review as it stands.** The public shipped dataset is HRS **Wave 6 = 2002**, the **same wave as the original**. Every reported number reproduces exactly from it, including the Figure 1 flow chart labelled "2020 HRS", while the paper is framed throughout as a replication on the **2020** wave. The authors must state which wave was analysed.
 
-Recommended path: **resolve the wave mismatch and the listed corrections, then proceed to review** (Option A, with the Option B email as the alternative). The points to raise are the wave mismatch (P1), the code-not-running-as-shipped (P2), the Table 3 marital n inconsistency (P2), the Table 3 chi-square corrections, the imprecisely-reported p-values, the missing effect sizes for the bivariate tests, the Table 5 vs Table 6 fine-motor B discrepancy, the broken GILC link and unreachable SCIRP DOI, the RAND file-version/participant-count inconsistency, and the partial 21-word transparency statement.
+- **If 2002:** the paper must be reframed as a re-analysis or reproduction of the same wave with a different data release and variable construction. That may still suit R2. The over-time comparison and the COVID/period discussion must then be removed.
+- **If 2020:** the correct data, code and results must be shipped and reported.
 
-The main substantive issue for reviewers is whether the replication on a (claimed) different wave adds beyond the original — and, given the shipped data, whether it is a replication on new data at all. Reviewers should also assess the model's modest predictive performance (overall 68.51% vs the 80% majority-class baseline; Hosmer-Lemeshow p = .02, which the manuscript acknowledges). The authors suggest Ashwin Kotwal (UCSF) and Luana Colloca (University of Maryland) as reviewers.
+The 2020-wave reproducibility check was **not** performed (source data not public; not used with AI).
+
+**Recommended path: Option A** (return to the authors before peer review). Points to raise:
+
+- the wave mismatch (P1);
+- the code (P2);
+- the Table 3 marital misprint (P2);
+- the RAND version/year/participant-count naming;
+- p-value reporting ("<.005" → p < .001);
+- minor value inconsistencies;
+- the partial 21-word statement;
+- the reporting guideline in the cover letter;
+- the broken GILC link.
+
+Reviewers should then assess what the study adds beyond the original, given which wave was actually analysed. They should also assess the model's limited predictive performance (68.51% overall vs an 80.5% majority-class baseline; HL p = .020, acknowledged). The authors suggest Ashwin Kotwal (UCSF) and Luana Colloca (University of Maryland) as reviewers.
